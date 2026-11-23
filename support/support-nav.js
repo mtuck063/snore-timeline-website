@@ -174,6 +174,12 @@
         ]}
     ];
 
+    // The footer language switcher reads this to avoid linking to translations that don't exist.
+    window.__stLangsFor = {};
+    GROUPS.forEach(function (g) { g.pages.forEach(function (p) {
+        window.__stLangsFor[p.slug] = p.enOnly ? ['en'] : (p.langs ? ['en'].concat(p.langs) : null);
+    }); });
+
     // Pages not translated yet stay out of the localized sidebars and pagers.
     // `langs` lists the locales that have the page; without it, every locale does.
     if (langPrefix) {
@@ -353,8 +359,14 @@
     ];
     var m = window.location.pathname.match(/^\/(zh-Hant|zh|ar|da|de|es|fil|fr|hi|id|it|ja|ko|ms|nl|no|pl|pt|ru|sv|th|tr|uk)\/support\//);
     var cur = m ? m[1] : 'en';
-    var rest = 'support/' + (document.body.getAttribute('data-support-page') || '');
-    function href(code) { return (code === 'en' ? '' : '/' + code) + '/' + rest; }
+    var slug = document.body.getAttribute('data-support-page') || '';
+    var rest = 'support/' + slug;
+    // A page that isn't translated into a language sends that language to its support home instead.
+    var have = (window.__stLangsFor || {})[slug];
+    function href(code) {
+        var path = (!have || have.indexOf(code) !== -1) ? rest : 'support/';
+        return (code === 'en' ? '' : '/' + code) + '/' + path;
+    }
     var c = LANGS.filter(function (l) { return l[0] === cur; })[0] || LANGS[0];
     var opts = LANGS.map(function (l) {
         return '<a href="' + href(l[0]) + '"' + (l[0] === cur ? ' class="active"' : '') +
