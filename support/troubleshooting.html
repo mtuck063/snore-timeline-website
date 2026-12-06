@@ -64,7 +64,7 @@
       "url": "https://snoretimeline.com/support/troubleshooting",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-09-09",
-      "dateModified": "2026-11-07",
+      "dateModified": "2026-12-30",
       "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
       "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
@@ -104,7 +104,7 @@
                     <span class="support-eyebrow">Help</span>
                     <h1 class="privacy-title">Troubleshooting</h1>
                     <p class="privacy-updated">Why it happened, and how to fix it.</p>
-                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-09-09">9 Sep 2026</time> &middot; Updated <time datetime="2026-11-07">7 Nov 2026</time></p>
+                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-09-09">9 Sep 2026</time> &middot; Updated <time datetime="2026-12-30">30 Dec 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -112,6 +112,7 @@
                         <summary>On this page</summary>
                         <ul>
                             <li><a href="#stopped-recording">A recording stopped mid-night</a></li>
+                            <li><a href="#silent-stretch">Part of your night has no sound</a></li>
                             <li><a href="#blank-timeline">You woke up to a blank timeline</a></li>
                             <li><a href="#focus-setup">Stop calls and alerts interrupting</a></li>
                             <li><a href="#other-audio">Listening to audio while you record</a></li>
@@ -129,207 +130,235 @@
                         </ul>
                     </details>
 
-                    <p class="privacy-intro">Most recording problems come down to a few causes: a phone call or another app taking the microphone, the battery running down, or storage running out. This page pairs each common symptom with the reason behind it and the fix, so you know what to change before the next night.</p>
+                    <p class="privacy-intro">Find your problem in the list below. Each section gives you the fix first, then the reason it happens. Most recordings stop for one of three reasons: a call or another app took the microphone, the battery ran low, or the phone ran out of space.</p>
 
                     <div class="privacy-section" id="stopped-recording">
                         <h2>A recording stopped mid-night</h2>
-                        <p>The most common reason is an interruption. A phone call, a system alarm, or another app that takes the microphone pauses the recording. When that happens you see <strong>Recording paused</strong>, and the app tries to resume on its own. It retries up to five times with growing waits of 1, 3, 7, 12, and 20 seconds.</p>
-                        <p id="recording-paused">If those retries fail while your phone is locked, the recording stays paused and tells you so. The Lock Screen, the Dynamic Island, and the home screen widget switch to <strong>Recording paused</strong> with a <strong>Resume Recording</strong> button. If you haven't resumed 30 seconds after the pause, a notification with sound follows: "Another app interrupted the recording. Tap to resume." It's a time-sensitive notification, so Sleep Focus lets it through. Tapping any of these opens the app and restarts the recording, and opening the app on your own does the same. Nothing is recorded while the night sits paused, so resume as soon as you notice. If the app still can't get the microphone back with you there, it shows <strong>Can't resume recording</strong>.</p>
-                        <p>Music, podcasts, and meditation apps can play all night without stopping the recording. <a href="#other-audio">Listening to audio while you record</a> covers how that works.</p>
-                        <p>Other causes:</p>
+                        <p>On iPhone, if the app shows <strong>Recording paused</strong>, tap <strong>Resume Recording</strong>. The button is on your Lock Screen, in the Dynamic Island, and on the home screen widget. You can also open the app. Nothing is recorded while the night is paused, so resume as soon as you notice.</p>
+                        <p>On Android, there is no button to tap. The <strong>Recording paused</strong> notification says what took the microphone, and the recording resumes when the microphone is free. If another app is recording, close that app.</p>
+                        <p>To stop it happening again, do this before bed:</p>
+                        <ol>
+                            <li>Plug the phone in.</li>
+                            <li>Put it <strong>face-down</strong>, one to two feet from your head. On iPhones with an Always-On Display, this saves battery and prevents <a href="#silent-stretch">silent stretches</a>.</li>
+                            <li>Turn on <strong>Sleep Focus or Do Not Disturb</strong> so calls can't take the microphone.</li>
+                            <li>Close other apps that record audio, such as voice memo apps.</li>
+                            <li>Check that you have at least 500 MB of free space (100 MB on Android). If you don't, see <a href="#storage-full">Storage full</a>.</li>
+                        </ol>
+                        <p>These are the usual causes:</p>
                         <ul>
-                            <li><strong>Low Power Mode or a low battery.</strong> The app keeps the microphone active all night, so if the battery runs down the recording can end early. iOS may also close background apps when power gets low.</li>
-                            <li><strong>Storage running out mid-session.</strong> You see <strong>Storage full - recording stopped</strong> when the device has no room left to save audio.</li>
-                            <li><strong>Another app that records</strong>, such as a voice memo app or a call, taking the microphone during the night.</li>
+                            <li><strong>A phone call, a system alarm, or another app</strong> took the microphone.</li>
+                            <li><strong>The battery ran low.</strong> At 10%, if the phone isn't charging, the app stops the recording to save power. A banner on that night tells you. iOS may also close background apps when power is low.</li>
+                            <li><strong>The phone ran out of space.</strong> You see <strong>Storage full - recording stopped</strong>.</li>
                         </ul>
-                        <p>To reduce mid-night stops:</p>
+                        <p id="recording-paused"><strong>What the app does by itself.</strong> When something takes the microphone, the iPhone app tries to resume up to five times. It waits 1, 3, 7, 12, and then 20 seconds between tries, so a short interruption usually fixes itself. If your phone is locked and all five tries fail, the recording stays paused. After 30 seconds you get a notification with sound: "Another app interrupted the recording. Tap to resume." Sleep Focus lets it through. If you open the app and it still can't get the microphone, it shows <strong>Can't resume recording</strong>. The Android app keeps trying through the night, and waits until a phone call ends.</p>
+                        <p>Music, podcasts, and meditation apps can play all night without stopping the recording. See <a href="#other-audio">Listening to audio while you record</a>.</p>
+                    </div>
+
+                    <div class="privacy-section" id="silent-stretch">
+                        <h2>Part of your night has no sound</h2>
+                        <p>To record the whole night, do one of these:</p>
                         <ul>
-                            <li>Keep the phone <strong>plugged in</strong> and put it <strong>face-down</strong> one to two feet away. Face-down switches off the Always-On Display on iPhones that have one, and plugging in guards against an early battery cutoff.</li>
-                            <li>Turn on <strong>Sleep Focus or Do Not Disturb</strong> so calls and alerts don't interrupt the session.</li>
-                            <li><strong>Close apps that record audio</strong>, such as voice memo apps, before you start.</li>
-                            <li>Confirm you have enough free space, or set a Storage Limit (see <a href="/support/storage-and-quality#freeing-space">Storage &amp; Quality</a>).</li>
+                            <li><strong>Lay your phone screen down.</strong> The display goes dark when you put it down, and the microphone keeps recording.</li>
+                            <li><strong>If you want the screen facing up</strong>, open iPhone Settings &gt; Display &amp; Brightness and turn off Always On Display.</li>
                         </ul>
-                        <div class="callout callout--tip">
-                            <span class="callout-label">Tip</span>
-                            <p>A brief interruption usually recovers through the five resume attempts. The habits above matter most for interruptions that go on longer than the app can wait out.</p>
-                        </div>
+                        <p>Some iPhones mute the microphone when iOS turns off the Always-On Display overnight. The recording keeps running, but it has no sound until you pick up the phone. If that lasts 5 minutes or more, a banner on that night gives the times, like "Silent from 2:10 AM to 4:45 AM".</p>
+                        <p>The app can't recover the silent part, because the microphone never sent any sound.</p>
                     </div>
 
                     <div class="privacy-section" id="blank-timeline">
                         <h2>You woke up to a blank timeline</h2>
-                        <p>A blank timeline usually means the recording never captured audio, or it stopped early in the night. Work through these checks:</p>
+                        <p>A blank timeline usually means the app never got any sound, or the recording stopped early. Check these in order:</p>
                         <ol>
-                            <li><strong>Microphone permission.</strong> Confirm it's granted under iOS Settings &gt; Snore Timeline &gt; Microphone. If it's off, the app can't record and shows <strong>Microphone unavailable. Please check permissions.</strong></li>
-                            <li><strong>Recording Delay.</strong> No audio is recorded during the delay window, which you can set up to 180 minutes. If recording was interrupted or stopped during that period, nothing gets saved. The delay also only counts down after you tap Record or Start Countdown. Setting it in Settings alone never starts a night.</li>
-                            <li><strong>Free space.</strong> The app won't start if storage is too low, showing <strong>Cannot record - only (82)MB free</strong>.</li>
-                            <li><strong>Another app held the mic.</strong> If something else kept the microphone the whole time, recording may have been blocked from the start.</li>
+                            <li><strong>Microphone permission.</strong> If the mic button shows a crossed-out mic, tap it. The app says <strong>Microphone access is required</strong>. Tap <strong>Open Settings</strong> and turn on Microphone. You can also find the switch in iPhone Settings &gt; Apps &gt; Snore Timeline.</li>
+                            <li><strong>Recording Delay.</strong> Open Settings &gt; Recording Delay and check how long it waits. Nothing is recorded during the delay, which can last up to 180 minutes. If the night ended before the delay did, there's nothing to show.</li>
+                            <li><strong>Did the night start?</strong> Setting a delay doesn't start a recording. The countdown begins when you tap Record or <strong>Start Countdown Now</strong>.</li>
+                            <li><strong>Free space.</strong> If you saw a message like <strong>Cannot record - only 82MB free</strong>, the recording never started. See <a href="#storage-full">Storage full</a>.</li>
+                            <li><strong>Another app.</strong> If another app was using the microphone, close it before you record again.</li>
+                            <li><strong>Distance.</strong> Keep the phone one to two feet from your head.</li>
                         </ol>
-                        <p>Placement matters too. Keep the phone one to two feet from your head so it picks up your sounds clearly. Look back at any status messages the app showed, then check permissions and free space before the next session. You may also have had a quiet night with little to detect, which is a perfectly normal outcome and doesn't mean anything failed.</p>
+                        <p>If all of these are fine, you may have had a quiet night with little to detect.</p>
                     </div>
 
                     <div class="privacy-section" id="focus-setup">
                         <h2>Stop calls and alerts interrupting</h2>
-                        <p>Phone calls and system alarms take over the microphone and pause the recording. To keep the night clear:</p>
+                        <p>Phone calls and system alarms take the microphone and pause the recording. Before bed, turn on <strong>Sleep Focus or Do Not Disturb</strong> so calls and notifications stay silent.</p>
                         <ul>
-                            <li>Turn on <strong>Sleep Focus or Do Not Disturb</strong> for your sleep hours so calls and notifications stay silent and don't grab the microphone.</li>
-                            <li>Leave your music, podcast, or sleep sounds playing if you like. They play alongside the recording, as <a href="#other-audio">the next section</a> explains.</li>
+                            <li>You can leave music, podcasts, or sleep sounds playing. They play alongside the recording, as <a href="#other-audio">the next section</a> explains.</li>
+                            <li>Your bedtime reminder still reaches the Lock Screen during Sleep Focus. It can't interrupt a recording that's already running.</li>
                         </ul>
-                        <p>If an interruption does happen, the app shows <strong>Recording paused</strong> and tries to resume up to five times, so a brief one usually recovers. A pause during the fall-asleep delay doesn't restart the delay: the app finishes the minutes you had left, then starts recording. The optional bedtime reminder is marked time-sensitive, so it can still reach your lock screen during Sleep Focus. It only prompts you to begin a session and won't interrupt one that's already running. The <a href="/support/getting-started#through-the-night">Getting Started</a> page covers the same setup for a fresh install.</p>
+                        <p>If a call does get through, the app shows <strong>Recording paused</strong> and tries to resume up to five times. <a href="/support/getting-started#through-the-night">Getting Started</a> covers the rest of the bedtime setup.</p>
                     </div>
 
                     <div class="privacy-section" id="other-audio">
                         <h2>Listening to audio while you record</h2>
-                        <p>You can fall asleep to music, a podcast, an audiobook, or a meditation app while Snore Timeline records. The other app keeps playing and the recording carries on for the whole night.</p>
+                        <p>You can fall asleep to music, a podcast, an audiobook, or a meditation app. It keeps playing, and Snore Timeline keeps recording. Start your audio before or after you tap Record. You don't need to come back to the app.</p>
                         <ul>
-                            <li><strong>Start your audio whenever you like</strong>, before or after you tap record. About 2 seconds after another app starts playing, Snore Timeline adjusts its recording in the background, with no need to come back to the app. When the other audio stops, it switches back 20 seconds later.</li>
-                            <li><strong>Through the phone speaker</strong>, the other app plays at its normal volume. The microphone hears it too, so the app corrects its loudness readings while the phone plays audio, and it tracks steady sound like music or rain as background noise instead of snoring. A quieter room still gives cleaner results.</li>
-                            <li><strong>Through AirPods or headphones</strong>, choose <strong>iPhone Microphone</strong> in Settings so the headphones keep full-quality sound. iOS may turn the other app down a little, because Snore Timeline stays in its most accurate recording mode when the sound isn't coming out of the phone. <a href="#bluetooth">Bluetooth and AirPods</a> has more on the Microphone setting.</li>
+                            <li><strong>If you use the phone speaker</strong>, the other app plays at its normal volume. The microphone hears it too, so the app corrects its loudness readings and treats steady sound like music or rain as background noise. A quieter room still gives cleaner results.</li>
+                            <li><strong>If you use AirPods or headphones</strong>, open Settings &gt; <strong>Microphone</strong> and choose <strong>iPhone Microphone</strong>. Your headphones then keep full-quality sound. iOS may turn the other app down a little. See <a href="#bluetooth">Bluetooth and AirPods</a>.</li>
                         </ul>
-                        <p>Phone calls and system alarms still pause the recording, and the app resumes after them on its own. A few audio apps can still take the microphone when they start. If that happens, the recording pauses and you get a Resume Recording button and a notification, covered in <a href="#recording-paused">A recording stopped mid-night</a>.</p>
+                        <p>The app adjusts its recording about 2 seconds after other audio starts, and switches back 20 seconds after it stops.</p>
+                        <p>A few audio apps can still take the microphone when they start. If one does, the recording pauses and you get a notification, with a <strong>Resume Recording</strong> button on iPhone. See <a href="#recording-paused">What the app does by itself</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="mic-busy">
                         <h2>Status messages explained</h2>
-                        <p>Snore Timeline shows short status messages so you know what's going on:</p>
-                        <ul>
-                            <li><strong>Recording paused</strong>: a call, an alarm, or another app took over the microphone and recording stopped temporarily.</li>
-                            <li><strong>Attempting to resume recording...</strong> and <strong>Retrying resume...</strong>: the app is trying to get the microphone back.</li>
-                            <li><strong>Recording resumed!</strong>: it succeeded.</li>
-                            <li><strong>Can't resume recording</strong>: it gave up after five tries.</li>
-                            <li><strong>Another app's audio blocked recording</strong>: iOS refused to restart the microphone over another app's playback while Snore Timeline was in the background. The recording stays paused until you tap <strong>Resume Recording</strong> on the Lock Screen, the widget, or the notification, or open the app.</li>
-                            <li><strong>Blocked by call or audio</strong>: a phone call or system audio such as an alarm is using the mic.</li>
-                            <li><strong>Storage full - recording stopped</strong> and <strong>Cannot record - only (82)MB free</strong>: both point to needing more free space.</li>
-                            <li><strong>Switched to (AirPods, iPhone Microphone, Headset Microphone)</strong>: your input changed to the named device, and recording kept going without stopping.</li>
-                        </ul>
-                        <p>People sometimes ask whether the Recording Delay starts over when a recording is interrupted and resumes. It doesn't. The delay is a one-time fall-asleep timer that only applies at the start of a session. After an interruption, the app starts capturing audio again right away instead of going quiet for another delay period. If the interruption comes during the delay itself, the countdown carries on with the time that was left.</p>
+                        <p>Find the message you saw:</p>
+                        <div role="region" aria-labelledby="cap-messages" tabindex="0" class="cmp-table-wrap">
+                            <table class="cmp-table" style="min-width:0">
+                            <caption id="cap-messages">Status messages and what to do.</caption>
+                            <thead><tr><th scope="col">Message</th><th scope="col">What to do</th></tr></thead>
+                            <tbody>
+                            <tr><th scope="row">Recording paused</th><td>A call, an alarm, or another app took the microphone. If it doesn't resume by itself, tap <strong>Resume Recording</strong>.</td></tr>
+                            <tr><th scope="row">Attempting to resume recording...</th><td>The app is trying to get the microphone back. Wait a few seconds.</td></tr>
+                            <tr><th scope="row">Retrying resume...</th><td>The first try failed and the app is trying again. Wait a few seconds.</td></tr>
+                            <tr><th scope="row">Recording resumed!</th><td>The app is recording again. You don't need to do anything.</td></tr>
+                            <tr><th scope="row">Can't resume recording</th><td>All five tries failed. End the call or close the other app, then start a new recording.</td></tr>
+                            <tr><th scope="row">Another app's audio blocked recording</th><td>iOS wouldn't restart the microphone while another app was playing. Tap <strong>Resume Recording</strong> on the Lock Screen, the widget, or the notification, or open the app.</td></tr>
+                            <tr><th scope="row">Blocked by call or audio</th><td>A phone call or system audio, such as an alarm, is using the microphone. End it first.</td></tr>
+                            <tr><th scope="row">Storage full - recording stopped</th><td>The phone ran out of space during the night. <a href="#storage-full">Free up space</a>.</td></tr>
+                            <tr><th scope="row">Cannot record - only 82MB free</th><td>There isn't enough space to start. The number is what you have left. On Android, the message is <strong>Not enough storage space to start recording</strong>. <a href="#storage-full">Free up space</a>.</td></tr>
+                            <tr><th scope="row">Switched to AirPods</th><td>The app now records through the device it names. The recording didn't stop.</td></tr>
+                            </tbody>
+                            </table>
+                        </div>
+                        <p><strong>Does the Recording Delay start over after an interruption?</strong> No. After an interruption, the app starts recording again right away. If the interruption comes during the delay, the countdown continues from where it stopped.</p>
                     </div>
 
                     <div class="privacy-section" id="bluetooth">
                         <h2>Bluetooth and AirPods</h2>
-                        <p>Snore Timeline works with Bluetooth audio devices including AirPods. The <strong>Microphone</strong> setting in Settings controls which mic records:</p>
+                        <p>Snore Timeline works with AirPods and other Bluetooth devices. To choose which microphone records, open Settings &gt; <strong>Microphone</strong>:</p>
                         <ul>
-                            <li><strong>Automatic</strong> records through your headphones' mic whenever they're connected.</li>
-                            <li><strong>iPhone Microphone</strong> records with the phone's built-in mic even while headphones are connected.</li>
+                            <li><strong>iPhone Microphone</strong> always records with the phone. Choose this if you fall asleep to music or a podcast on AirPods. They keep full-quality sound all night.</li>
+                            <li><strong>Automatic</strong> records through your headphones whenever they're connected. AirPods then switch to lower-quality call sound while you listen.</li>
                         </ul>
-                        <p><strong>Fall asleep to music or a podcast on AirPods?</strong> Choose iPhone Microphone. The phone's built-in mic handles the recording and your AirPods keep their full-quality audio connection all night. On Automatic, the AirPods' own mic records, which forces them into lower-quality call mode while you listen.</p>
-                        <p>If your input changes during the night, between the built-in mic, wired headphones, or a Bluetooth mic, the app shows <strong>Switched to (AirPods, iPhone Microphone, Headset Microphone)</strong> and recording carries on without stopping.</p>
-                        <p>Two things to keep in mind when you record through Bluetooth earbuds:</p>
+                        <p>I recommend iPhone Microphone, with the phone face-down one to two feet from your head. Detection is tuned for that position, and it hears your breathing best there.</p>
+                        <p>If you record through earbuds:</p>
                         <ul>
-                            <li><strong>Bluetooth earbuds run their own battery down</strong> and may disconnect when it's gone, which changes the input.</li>
-                            <li><strong>AirPods sit in or near your ears</strong>, which changes how loud and clear sounds come through compared to the phone mic.</li>
+                            <li><strong>Their battery can run out.</strong> When they disconnect, the recording continues on the phone's microphone, and you see a message like <strong>Switched to iPhone Microphone</strong>.</li>
+                            <li><strong>Your sounds have a different loudness.</strong> AirPods sit in your ears, so their readings don't compare with the phone's.</li>
                         </ul>
-                        <p>For the most consistent all-night results, put the phone face-down one to two feet away and let the built-in microphone handle the recording. That's the placement the detection is tuned for, and it gives the steadiest breathing capture.</p>
                     </div>
 
                     <div class="privacy-section" id="battery">
                         <h2>Battery and charging</h2>
-                        <p>Recording through the night does use battery, since the microphone stays active while you sleep. On many iPhones the screen is the biggest factor:</p>
+                        <p>Plug the phone in and put it face-down. The microphone stays on all night, so recording does use battery.</p>
                         <ul>
-                            <li><strong>Face-down halves the drain.</strong> An iPhone with Always-On Display left face-up overnight can use about twice the battery of one placed face-down, because face-down switches the display off.</li>
-                            <li><strong>Charging while recording is fine.</strong> The app keeps recording in the background with the screen locked whether or not the phone is plugged in, so charging through the night just keeps the battery topped up.</li>
+                            <li><strong>Face-down</strong> turns the display off. An iPhone with Always-On Display can use about twice the battery overnight when it's face-up. Face-down also prevents <a href="#silent-stretch">silent stretches</a>.</li>
+                            <li><strong>Charging</strong> doesn't affect the recording. The app records with the screen locked whether or not the phone is plugged in.</li>
+                            <li><strong>A long cable</strong> lets the phone charge and still sit one to two feet from your head.</li>
                         </ul>
-                        <p>Use a cable that reaches your nightstand so the phone can stay one to two feet away while it charges. If you got no recording at all, as opposed to an early stop, check microphone permission and free space too, since either one can stop recording from starting.</p>
+                        <p>If the recording never started, the battery probably isn't the cause. See <a href="#blank-timeline">You woke up to a blank timeline</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="storage-full">
                         <h2>Storage full</h2>
-                        <p>Snore Timeline needs free space to save audio. At the start of a session, too little space shows <strong>Cannot record - only (82)MB free</strong> and the session won't begin. If space runs out mid-session, you see <strong>Storage full - recording stopped</strong>. A recording needs about 500 MB free to start.</p>
-                        <p>To prevent it:</p>
-                        <ul>
-                            <li>Set a <strong>Storage Limit</strong> (1, 2, 4, or 8 GB) so the app deletes audio from the oldest nights when the limit is reached.</li>
-                            <li>Turn on <strong>Keep History</strong> so only the audio files get removed and the episodes, sleep analysis, and timeline history stay.</li>
-                            <li>Turn on <strong>Episode-Only Storage</strong> to strip silent portions and keep just the segments with detected episodes.</li>
-                            <li>Lower the recording quality to shrink file sizes, and free up general storage on your iPhone.</li>
-                        </ul>
-                        <p><a href="/support/storage-and-quality#freeing-space">Storage &amp; Quality</a> walks through each of these settings.</p>
+                        <p>A recording needs about 500 MB of free space to start on iPhone, and 100 MB on Android. If there isn't enough, the iPhone app shows a message like <strong>Cannot record - only 82MB free</strong>. If space runs out during the night, you see <strong>Storage full - recording stopped</strong>.</p>
+                        <p>To free up space now, delete apps, photos, or videos you don't need from your iPhone.</p>
+                        <p>To stop it happening again, open Settings &gt; <strong>Storage</strong> in Snore Timeline:</p>
+                        <ol>
+                            <li>Turn on <strong>Storage Limit</strong> and choose 1, 2, 4, or 8 GB. When you reach the limit, the app clears your oldest nights.</li>
+                            <li>Turn on <strong>Keep History</strong>, which appears under the limit. It's off at first. With it on, the app only deletes audio. With it off, the app deletes the episodes and sleep analysis for those nights too.</li>
+                            <li>Turn on <strong>Episode-Only Storage</strong> to keep only the parts of the night with episodes.</li>
+                        </ol>
+                        <p>You can also choose a lower <strong>Audio Quality</strong> in Settings to make each recording smaller. <a href="/support/storage-and-quality#freeing-space">Storage &amp; Quality</a> explains each setting.</p>
                     </div>
 
                     <div class="privacy-section" id="detection-off">
                         <h2>Detection seems off</h2>
-                        <p>Snore Timeline detects coughs as their own category, alongside snoring and gasps, so a cough is normally labeled a cough. Detection runs on acoustic patterns and confidence scores, so the occasional sound lands in the wrong category, especially when two sounds overlap or bedding muffles one. Misclassifications are a normal limit of automated sound detection and don't mean anything is wrong with your recording.</p>
-                        <p>If an event looks off, play back the audio for that moment and hear what happened. Raising the sensitivity catches more faint sounds but lets in more false detections. Lowering it keeps only the clearer, louder events. <a href="/support/how-detection-works#confidence">How Detection Works</a> explains the confidence thresholds behind each label.</p>
+                        <p>Play the sound first, so you know what the app heard. A wrong label now and then is normal, especially when two sounds overlap or bedding muffles one. It doesn't mean anything is wrong with your recording.</p>
+                        <p>If it happens often, open Settings &gt; <strong>Snoring</strong> and move <strong>Snore Sensitivity</strong>:</p>
+                        <ul>
+                            <li><strong>If the app misses quiet snores</strong>, raise it. You may get more false detections.</li>
+                            <li><strong>If other sounds are labeled as snoring</strong>, lower it. The app may miss some quiet snores.</li>
+                        </ul>
+                        <p>On Android, the setting is called <strong>Snore Certainty</strong>, and the slider works the other way. If the app misses quiet snores, move it toward <strong>Any hint</strong>. If other sounds are labeled as snoring, move it toward <strong>Certain</strong>. Coughs, gasps, and snoring each have their own label. <a href="/support/how-detection-works#confidence">How Detection Works</a> explains how the app chooses one.</p>
                     </div>
 
                     <div class="privacy-section" id="nudge-sound">
 
                         <h2>Can't hear or feel the Snore Nudge</h2>
-
-                        <p>The nudge tone plays through the app's own audio engine, over the recording, and if your iPhone's media volume sits below half, the app raises it to half while the tone plays. If it isn't reaching you:</p>
-
-                        <ul>
-
-                            <li><strong>Check the delivery.</strong> If only Vibrate or Wrist tap is on under <strong>Nudge with</strong> in Settings, the iPhone stays silent by design. Turn on Sound.</li>
-
-                            <li><strong>Check where the audio goes.</strong> The tone follows the recording's audio route. Recording through AirPods puts it in the AirPods, and a Bluetooth speaker connected to your iPhone can play it instead of the phone. Use Test Nudge during a recording to hear exactly where it lands and how loud.</li>
-
-                            <li><strong>Check the volume warning.</strong> If the app says your iPhone volume is low when the recording starts, turn it up before bed. The app lifts it to half for each tone, so anything louder than that is up to you. The warning next to Test Nudge in Settings updates as you change the volume.</li>
-
-                            <li><strong>Check the ringing duration.</strong> If the tone ends before it wakes you enough to roll over, raise <strong>Ringing duration</strong> under Snore Nudge in Settings. It goes from 2 to 30 seconds, and the default is 8. The same length sets how long the phone vibrates and how many times your watch taps.</li>
-
-                        </ul>
-
-                        <p>If you chose Vibrate and the phone doesn't buzz, check two iPhone settings: Sounds &amp; Haptics &gt; Haptics set to <strong>Always Play</strong>, and Accessibility &gt; Touch &gt; Vibration turned on. A change to Vibrate applies from the next recording you start. For wrist taps, see <a href="#wrist-taps">Wrist taps don't arrive</a>.</p>
-                        <p>The tone isn't a notification, so Sleep Focus and the silent switch don't mute it. Sleep Focus can hold back the Stop Sound notification, but the Stop Sound button on the Live Activity still works, and the tone ends on its own when its ringing duration runs out. <a href="/support/snore-nudge#delivery">Snore Nudge</a> covers the delivery options.</p>
-
+                        <p>Open Settings &gt; <strong>Snore Nudge</strong> and check these in order:</p>
+                        <ol>
+                            <li><strong>Is Sound on?</strong> Look under <strong>Nudge with</strong>. If only Vibrate or Wrist tap is on, the iPhone makes no sound.</li>
+                            <li><strong>Is the volume high enough?</strong> If your iPhone's volume is below half, the app raises it to half for each tone. If you need it louder, turn the volume up before bed. The Android app never changes your volume, so set the media volume before bed.</li>
+                            <li><strong>Is the nudge long enough?</strong> Raise <strong>Ringing duration</strong>. It goes from 2 to 30 seconds (0.5 to 30 on Android), and the default is 8. It also sets how long the phone vibrates and how many times your watch taps.</li>
+                            <li><strong>Is the sound going somewhere else?</strong> Start a recording and tap <strong>Test Nudge</strong>. If you record through AirPods, the tone plays in the AirPods. A connected Bluetooth speaker can also play it instead of the phone.</li>
+                        </ol>
+                        <p>If you chose Vibrate and the phone doesn't buzz:</p>
+                        <ol>
+                            <li>Turn off <strong>Silent Mode</strong>. This is the usual cause.</li>
+                            <li>In iPhone Settings &gt; Sounds &amp; Haptics &gt; Haptics, choose <strong>Always Play</strong>.</li>
+                            <li>In iPhone Settings &gt; Accessibility &gt; Touch, turn on <strong>Vibration</strong>.</li>
+                            <li>Start a new recording. A change to Vibrate doesn't apply to one that's already running.</li>
+                        </ol>
+                        <p>Sleep Focus and Silent Mode don't mute the tone. Sleep Focus can hide the Stop Nudge notification, but the <strong>Stop Nudge</strong> button on the Lock Screen still works. For wrist taps, see <a href="#wrist-taps">Wrist taps don't arrive</a>. For every delivery option, see <a href="/support/snore-nudge#delivery">Snore Nudge</a>.</p>
                     </div>
 
 
                     <div class="privacy-section" id="wrist-taps">
                         <h2>Wrist taps don't arrive</h2>
-                        <p>Snore Nudge and the wake-up alarm deliver wrist taps as iPhone notifications, and your watch taps when it shows one. Tap <strong>Test Nudge</strong> in Settings, and if nothing arrives, tap <strong>Didn't feel anything?</strong> under it for a checklist. It covers these, in this order:</p>
+                        <p>Snore Nudge and the wake-up alarm send wrist taps as iPhone notifications. Your watch taps you when it shows one. To test it, open Settings &gt; <strong>Snore Nudge</strong>, tap <strong>Test Nudge</strong>, and lock your iPhone right away. While the iPhone is unlocked, the notification stays on the phone and the watch doesn't get it.</p>
+                        <p>If nothing arrives, check these in order. The app has the same list under <strong>Didn't feel anything?</strong></p>
                         <ol>
-                            <li><strong>Lock your iPhone right after the test.</strong> Notifications stay on the iPhone while it's unlocked, so the watch never gets them.</li>
-                            <li><strong>Let the notifications through.</strong> In iPhone Settings &gt; Notifications &gt; Snore Timeline, turn on Allow Notifications, Sounds, Time Sensitive Notifications, Lock Screen, Notification Center, and Banners, and set Show Previews to Always.</li>
-                            <li><strong>On an Apple Watch:</strong> in the Watch app on your iPhone, open My Watch &gt; Notifications, scroll to the list of apps, and turn on Snore Timeline. Wear the watch and unlock it, with Wrist Detection on. On the watch, set Settings &gt; Sounds &amp; Haptics &gt; Haptics to Default or Prominent.</li>
-                            <li><strong>On another watch:</strong> allow Snore Timeline in the watch's own app and keep that app running in the background, turn off the watch's Do Not Disturb and sleep mode at night, and turn on Share System Notifications for the watch under iPhone Settings &gt; Bluetooth. <a href="/support/snore-nudge#other-watches">Wrist taps on other watches</a> has the steps for each brand.</li>
-                            <li><strong>Check your iPhone's Focus.</strong> Turn off Sleep and Do Not Disturb, or allow Snore Timeline in them.</li>
+                            <li><strong>iPhone notifications.</strong> Open iPhone Settings &gt; Notifications &gt; Snore Timeline. Turn on Allow Notifications, Sounds, and Time Sensitive Notifications. Under Alerts, check Lock Screen. If your watch isn't an Apple Watch, also check Notification Center and set Show Previews to Always.</li>
+                            <li><strong>Apple Watch notifications.</strong> In the Watch app on your iPhone, open My Watch &gt; Notifications, scroll to the list of apps, and turn on Snore Timeline.</li>
+                            <li><strong>Apple Watch haptics.</strong> Wear the watch, unlock it, and keep Wrist Detection on. On the watch, open Settings &gt; Sounds &amp; Haptics and check that haptics are on. For firmer taps, turn on <strong>Prominent Haptic</strong>.</li>
+                            <li><strong>Another watch.</strong> Allow Snore Timeline in the watch's own app, and keep that app running in the background. Turn off the watch's Do Not Disturb and sleep mode at night. In iPhone Settings &gt; Bluetooth, turn on Share System Notifications for the watch. <a href="/support/snore-nudge#other-watches">Wrist taps on other watches</a> has the steps for each brand.</li>
+                            <li><strong>iPhone Focus.</strong> In iPhone Settings &gt; Focus, open each Focus you use at night, such as Sleep or Do Not Disturb. Under Allowed Notifications &gt; Apps, add Snore Timeline.</li>
                         </ol>
-                        <p>Still nothing on a non-Apple watch? Turn Bluetooth off and on, restart the watch, and test again. If that fails, remove the watch in its app and pair it again.</p>
-                        <p>If the taps arrive but you sleep through them, <a href="/support/snore-nudge#sleep-through">If you sleep through the nudges</a> has the fixes.</p>
+                        <p>If a watch that isn't an Apple Watch still doesn't tap, turn Bluetooth off and on, restart the watch, and test again. If that fails, remove the watch in its own app and pair it again.</p>
+                        <p>If the taps arrive but you sleep through them, see <a href="/support/snore-nudge#sleep-through">If you sleep through the nudges</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="quiet-audio">
                         <h2>Audio quieter than expected</h2>
-                        <p>A couple of things can make playback sound quieter or more muffled than you expected:</p>
                         <ul>
-                            <li><strong>Recording quality.</strong> On Basic (Snore-Focused) quality, quieter snores sound more muffled and softer sounds carry less detail, because that setting compresses the recording to focus on the lower frequencies where snoring sits. Switching to Standard or High Fidelity in Settings gets you more detail and clarity.</li>
-                            <li><strong>Microphone distance.</strong> The farther your phone sits from you, the fainter the recording. Keep it about one to two feet away with the microphone unobstructed.</li>
+                            <li><strong>Move the phone closer.</strong> Keep it one to two feet from your head, and don't cover the microphone.</li>
+                            <li><strong>Raise the quality.</strong> Open Settings &gt; <strong>Audio Quality</strong> and choose Standard or High Fidelity. Basic makes smaller files, but quiet snores sound muffled. The change applies to your next recording.</li>
                         </ul>
-                        <p>One more note on starting a session. Siri or a widget can't begin recording if a session is already running (you'll see <strong>Recording is already in progress</strong>), if storage is too low, or if microphone access is off. <a href="/support/siri-and-shortcuts#siri">Siri, Shortcuts &amp; Widgets</a> covers those launch conditions.</p>
+                        <p>If Siri or a widget won't start a recording, see <a href="/support/siri-and-shortcuts#why-it-fails">When Siri or a widget will not start</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="wearable-data">
                         <h2>Wearable data isn't showing up</h2>
-                        <p>Snore Timeline reads sleep stages and vitals from Apple Health, so a missing Oura, Whoop, Garmin, or other device almost always means the data never reached Health or the app isn't allowed to read it. Match what you see to the fix:</p>
+                        <p>On iPhone, Snore Timeline reads sleep stages and vitals from Apple Health. If data from an Oura, Whoop, Garmin, or other device is missing, either the device didn't send it to Health or Snore Timeline isn't allowed to read it. Find what you see:</p>
                         <ul>
-                            <li><strong>The night shows "Connect Apple Health".</strong> Apple Health is off in Snore Timeline. Tap the prompt, or turn on <strong>Apple Health</strong> in Settings under Health Integration, and approve the permissions sheet.</li>
-                            <li><strong>The night says your device's sleep is syncing.</strong> The device recorded you, but its app hasn't sent the finished sleep stages yet. Open the device's app to sync it now. The night fills in on its own once the data lands.</li>
-                            <li><strong>Your device never appears.</strong> Open the Health app and go to Browse, then Sleep, then Data Sources &amp; Access. If your device's app isn't listed there, it isn't writing sleep to Health. Turn on its Apple Health connection in that app's own settings. If it is listed, check that Snore Timeline may read Sleep: in the Health app, tap your profile picture, then Apps, then Snore Timeline.</li>
-                            <li><strong>The whole night shows as Light sleep.</strong> Your device wrote "asleep" to Health without splitting it into stages. Snore Timeline counts that time as Light. Some devices only send stages when a setting in their app is on, so check its Apple Health options.</li>
-                            <li><strong>Stages appear but heart rate or HRV don't.</strong> Vitals are separate permissions. Allow them in your device's app and for Snore Timeline in the Health app.</li>
-                            <li><strong>Older nights are missing.</strong> Tap <strong>Re-import history</strong> in Settings under Apple Health. It pulls up to 2 years of nights from every source and fills gaps without overwriting anything.</li>
+                            <li><strong>The night shows "Connect Apple Health".</strong> Tap it, or open Settings &gt; <strong>Apple Health</strong> and turn it on. Then allow the data types on the permission sheet.</li>
+                            <li><strong>The night says your device's sleep is syncing.</strong> Open the device's own app so it sends the finished sleep stages. The night then fills in by itself.</li>
+                            <li><strong>Your device never appears.</strong> Open the Health app and go to Browse &gt; Sleep &gt; Data Sources &amp; Access. If your device's app isn't listed, turn on its Apple Health connection in that app's settings. If it is listed, tap your profile picture in the Health app, then Apps &gt; Snore Timeline, and allow Sleep.</li>
+                            <li><strong>The whole night shows as Light sleep.</strong> Your device sent "asleep" without stages, and Snore Timeline counts that as Light. Look for a sleep stages option in your device's app. If another watch, ring, or band recorded stages that night, your sleep score uses those.</li>
+                            <li><strong>Stages appear but heart rate or HRV don't.</strong> These have their own permissions. Allow them in your device's app, and allow Snore Timeline to read them in the Health app.</li>
+                            <li><strong>Older nights are missing.</strong> Open Settings &gt; Apple Health and tap <strong>Re-import history</strong>. It brings in up to 2 years of nights, fills the gaps, and updates the last 30 nights to match Apple Health.</li>
                         </ul>
-                        <p>Still nothing after a full night? Tap <strong>Send Feedback</strong> in Settings, or use the <a href="/support/contact">contact form</a>, and name your device model. Full setup steps are on the <a href="/support/apple-watch#connect-a-wearable">Apple Watch &amp; Apple Health</a> page.</p>
-                        <p><strong>On Android</strong>, the app reads through Health Connect instead. Check that Health Connect is installed and that <strong>Google Health Connect</strong> is on in Settings under Integrations, that your device's app writes sleep and vitals to Health Connect, and that Snore Timeline has read access in Health Connect's app permissions. A tracker that reports sleep without stages shows the night as Asleep, with no deep or REM split. For older nights, tap <strong>Re-import</strong> in Settings. The <a href="/support/android#health-connect">Android page</a> has the details.</p>
+                        <p><strong>On Android</strong>, the app reads from Health Connect. Check these in order:</p>
+                        <ol>
+                            <li>In Snore Timeline, open Settings &gt; <strong>Health Connect</strong> and check that it's on. If Health Connect isn't installed, the switch takes you to Google Play.</li>
+                            <li>In your device's app, turn on its Health Connect connection for sleep and vitals.</li>
+                            <li>In Health Connect's app permissions, allow Snore Timeline to read them.</li>
+                            <li>If older nights are missing, tap <strong>Re-import history</strong> on the Health Connect page in Settings.</li>
+                        </ol>
+                        <p>If your tracker sends sleep without stages, Android shows the night as Asleep, with no deep or REM. See the <a href="/support/android#health-connect">Android page</a>.</p>
+                        <p>If the data is still missing after a full night, tap <strong>Send Feedback</strong> in Settings and tell me your device model. Attach the diagnostics report, which shows me what the app received. You can also use the <a href="/support/contact">contact form</a>, but it can't attach the report when you open it from here. For the full setup, see <a href="/support/apple-watch#connect-a-wearable">Connect your watch, ring, or band</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="zero-kb-download">
                         <h2>An episode download saved as a 0 KB file</h2>
-                        <p>Older versions could save an empty file when you downloaded an episode recorded at Basic or Standard quality or through a Bluetooth microphone. The current version exports those correctly. A download that fails now deletes its partial file, tapping the red X retries it, and a download keeps going for a short while if you switch apps.</p>
-                        <p>Empty files saved by an older version stay in the Files app until you delete them. Download the episode again and the new file replaces the empty one.</p>
+                        <p>Update the app, then download the episode again. The new file replaces the empty one.</p>
+                        <p>Older versions could save an empty file if you recorded at Basic or Standard quality, or through a Bluetooth microphone. Empty files stay in the Files app until you replace or delete them.</p>
+                        <p>If a download fails now, the app deletes the unfinished file. Tap the red X to try again.</p>
                     </div>
 
                     <div class="privacy-section" id="restart">
                         <h2>Restart the app</h2>
-                        <p>When the app is acting up, force-quit it and reopen:</p>
+                        <p>If you're recording, stop the recording first. Closing the app this way ends it. Then:</p>
                         <ol>
-                            <li>Swipe up from the bottom of the screen and pause in the middle to open the App Switcher. On older iPhones with a Home button, double-tap Home instead.</li>
-                            <li>Swipe up on the Snore Timeline card to close it.</li>
-                            <li>Tap the icon on your Home Screen to relaunch, then start a new recording.</li>
+                            <li>Swipe up from the bottom of the screen and stop in the middle. If your iPhone has a Home button, double-tap it instead.</li>
+                            <li>Swipe up on the Snore Timeline card.</li>
+                            <li>Open Snore Timeline from your Home Screen.</li>
                         </ol>
                         <div class="callout callout--tip">
                             <span class="callout-label">Still stuck?</span>
-                            <p>If a problem won't go away, get in touch from <a href="/support/contact">the support hub</a>. Include your <strong>phone model and iOS version</strong>, <strong>what you were doing</strong> when it happened, and <strong>any error messages</strong> you saw. With those three details I can usually reproduce the problem quickly.</p>
+                            <p>Send me a message from the <a href="/support/contact">contact page</a>. Tell me your <strong>phone model and iOS or Android version</strong>, <strong>what you were doing</strong>, and <strong>any message you saw</strong>. With those I can usually find the problem quickly.</p>
                         </div>
                     </div>
 
@@ -377,12 +406,13 @@
                     <li><a href="/support/faq">FAQ</a></li>
                     <li><a href="/blog/">Guides</a></li>
                     <li><a href="/support/contact">Contact</a></li>
+                    <li><a href="/tip">Donate</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

@@ -64,7 +64,7 @@
       "url": "https://snoretimeline.com/support/deeper-sleep-data",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-28",
       "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
       "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
@@ -104,7 +104,7 @@
                     <span class="support-eyebrow">Guide</span>
                     <h1 class="privacy-title">Going Deeper: Stages, Biometrics &amp; Trends</h1>
                     <p class="privacy-updated">Combine sound, stages, and watch sensors into a picture you can chart over months.</p>
-                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-06-13">13 Jun 2026</time> &middot; Updated <time datetime="2026-11-14">14 Nov 2026</time></p>
+                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-06-13">13 Jun 2026</time> &middot; Updated <time datetime="2026-12-28">28 Dec 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -119,7 +119,7 @@
                         </ul>
                     </details>
 
-                    <p class="privacy-intro">You already record most nights, and the snore count has stopped surprising you. This guide goes past that. It covers how to feed the sleep-stage estimator clean data, fold in Apple Watch biometrics, read those signals together against your timeline, and pull everything into a spreadsheet so you can chart the trend across weeks and months. Treat every number here as a personal estimate. None of it is a clinical reading. The point is to spot patterns in your own data and ask better questions.</p>
+                    <p class="privacy-intro">You already record most nights, and the snore count has stopped surprising you. This guide goes past that. It covers how to feed the sleep-stage estimator clean data, fold in Apple Watch biometrics, read those signals together against your timeline, follow them over months in Trends, and pull everything into a spreadsheet when you want your own charts. Treat every number here as a personal estimate. None of it is a clinical reading. The point is to spot patterns in your own data and ask better questions.</p>
 
                     <div class="privacy-section" id="set-up-for-good-stage-data">
                         <h2>Set up for good stage data</h2>
@@ -143,18 +143,18 @@
                         <p>A paired watch also adds biometrics to your summary and your export:</p>
                         <ul>
                             <li><strong>Heart rate</strong>, including average, minimum, maximum, and a resting estimate.</li>
-                            <li><strong>Heart rate variability (HRV)</strong>.</li>
-                            <li><strong>Blood oxygen (SpO2)</strong>. With watch SpO2 data, the app can show the percentage of the night spent below 95% oxygen saturation and your lowest reading.</li>
+                            <li><strong>Heart rate variability (HRV)</strong>, on iPhone.</li>
+                            <li><strong>Blood oxygen (SpO2)</strong>. With watch SpO2 data, the app shows your lowest and average reading for the night.</li>
                             <li><strong>Respiratory rate</strong> from the watch, alongside the app's own audio estimate.</li>
-                            <li><strong>Wrist temperature</strong>, which appears in the per-night aggregates.</li>
+                            <li><strong>Wrist temperature</strong>, on iPhone, which appears in the per-night aggregates.</li>
                         </ul>
-                        <p>All of this comes through Apple Health on iPhone and <a href="/support/android#health-connect">Health Connect</a> on Android. Snore Timeline reads watch biometrics from there, and it works fully with microphone access alone, so the watch is an extra and never a requirement. Health and other permissions only come up when you turn those features on. Setup steps, the full biometrics list, and notes on other wearables are in <a href="/support/apple-watch#biometrics">Apple Watch &amp; Biometrics</a>, with details on the data exchange in the <a href="/support/apple-watch#apple-health">Apple Health</a> and <a href="/support/apple-watch#other-wearables">other wearables</a> sections.</p>
+                        <p>All of this comes through Apple Health on iPhone. On Android, <a href="/support/android#health-connect">Health Connect</a> brings in everything except HRV and wrist temperature. Snore Timeline reads watch biometrics from there, and it works fully with microphone access alone, so the watch is an extra and never a requirement. Health and other permissions only come up when you turn those features on. Setup steps, the full biometrics list, and notes on other wearables are in <a href="/support/apple-watch#biometrics">Apple Watch &amp; Biometrics</a>, with details on the data exchange in the <a href="/support/apple-watch#apple-health">Apple Health</a> and <a href="/support/apple-watch#other-wearables">other wearables</a> sections.</p>
                         <figure class="support-figure support-figure--phone">
                             <picture>
-                                <source srcset="/support/img/shot-biometrics.webp" type="image/webp">
-                                <img src="/support/img/shot-biometrics.png" alt="Nightly summary with watch biometrics alongside audio metrics" loading="lazy" width="600" height="1207">
+                                <source srcset="/support/img/ios/shot-biometrics.webp" type="image/webp">
+                                <img src="/support/img/ios/shot-biometrics.png" alt="Sleep Vitals on the Sleep Score page: resting heart rate 58 bpm, HRV 97 ms, 16.9 breaths a minute and 94% blood oxygen from Apple Watch" loading="lazy" width="600" height="1305">
                             </picture>
-                            <figcaption>Watch biometrics sit next to the app's audio metrics on the nightly summary.</figcaption>
+                            <figcaption>Your watch's readings on the Sleep Score page.</figcaption>
                         </figure>
                     </div>
 
@@ -162,33 +162,33 @@
                         <h2>Read the full picture</h2>
                         <p>One signal on its own tells you very little. The value comes from reading them together for a single night, then doing that night after night. Work through the summary in this order:</p>
                         <ol>
-                            <li><strong>Start with the hypnogram.</strong> Get the shape of the night. When Deep clustered, when REM built toward morning, where you woke. Snore Timeline treats Deep sleep around 13 to 23 percent of your sleep and REM around 20 to 25 percent as general guidelines.</li>
+                            <li><strong>Start with the hypnogram.</strong> It's on the Sleep Score page: tap <strong>View Breakdown</strong> on the Sleep Score card. Get the shape of the night. When Deep clustered, when REM built toward morning, where you woke. Snore Timeline treats Deep sleep around 13 to 23 percent of your sleep and REM around 20 to 25 percent as general guidelines.</li>
                             <li><strong>Lay snoring and disruptions over it.</strong> Open the <a href="/support/episodes-and-events">episode list</a> and note when the loud stretches landed. Did heavy snoring line up with lighter stages, or with a cluster of <a href="/support/breathing-disruptions">breathing disruptions</a>? The timeline lets you jump to any moment and play it back. See <a href="/support/timeline-and-playback">Timeline &amp; Playback</a>.</li>
                             <li><strong>Add the biometrics.</strong> Check whether your watch SpO2 dipped during the same window, or whether heart rate stayed high through a noisy stretch. These are correlations to notice. They don't prove a cause.</li>
-                            <li><strong>Read the sleep score last.</strong> The 0 to 100 score rolls all of this into one number. Duration carries the most weight, with 7 or more hours treated as ideal. Deep and REM percentages, efficiency, time to fall asleep, awakenings, bedtime consistency, snoring, and breathing disruptions all feed in too. Tap the score badge for a factor-by-factor breakdown. The <a href="/support/sleep-score#score">Sleep Score</a> page explains each input.</li>
+                            <li><strong>Read the sleep score last.</strong> The 0 to 100 score rolls all of this into one number. Duration carries the most weight, with 7 or more hours treated as ideal. Deep and REM percentages, time to fall asleep, time awake, awakenings, bedtime consistency, snoring, and breathing disruptions all feed in too. Tap <strong>View Breakdown</strong> on the Sleep Score card for a factor-by-factor breakdown. The <a href="/support/sleep-score#score">Sleep Score</a> page explains each input.</li>
                         </ol>
-                        <p>Snore Timeline also keeps a <a href="/support/apple-watch#sleep-bank">Sleep Bank</a> against your nightly <a href="/support/sleep-score#sleep-goal">sleep goal</a>, 7 hours unless you change it, so you can see sleep debt building up instead of judging one night. Pair that with the <a href="/support/sleep-score#weekly-trends">weekly trends</a> view and your <a href="/support/sleep-score#sleep-deficit">sleep deficit</a> to read the direction over time instead of reacting to one rough night.</p>
+                        <p>Snore Timeline also keeps a <a href="/support/apple-watch#sleep-bank">Sleep Bank</a> against your nightly <a href="/support/sleep-score#sleep-goal">sleep goal</a>, 7 hours unless you change it, so you can see sleep debt building up instead of judging one night. <a href="/support/sleep-score#weekly-trends">Trends</a> charts your vitals, stages and <a href="/support/sleep-score#sleep-deficit">sleep debt</a> over months, so you can read the direction instead of reacting to one rough night.</p>
                     </div>
 
                     <div class="privacy-section" id="analyze-trends-in-a-spreadsheet">
                         <h2>Analyze trends in a spreadsheet</h2>
-                        <p>The in-app trends answer most questions, but a spreadsheet lets you chart your own metrics and join nights to anything you track outside the app. Snore Timeline exports your data as CSV files bundled in one ZIP. Build the export like this:</p>
+                        <p>Trends charts a week, a year or every night you have, so you may not need a spreadsheet. Use one to join your nights to something you track outside the app, or to build a chart of your own. Snore Timeline exports your data as CSV files bundled in one ZIP. Build the export like this:</p>
                         <ol>
-                            <li>Open the export screen and pick a date range. Last 7 days, Last 30 days, or All time. For trend work, choose All time and filter inside the spreadsheet.</li>
-                            <li>Choose the categories you want. Each one becomes its own CSV. <strong>Nightly Summary</strong> (one row per night), <strong>Sleep Stages</strong> (stages over time from phone and watch), <strong>Detected Events</strong> (snoring, sleep talking, coughs, gasps, breathing disruptions), and <strong>Watch Biometrics</strong>.</li>
-                            <li>Generate the report, then tap Share Export to send the ZIP by email, Messages, AirDrop, or into a cloud drive. The files open in Numbers, Excel, or Google Sheets.</li>
+                            <li>Open a night, tap the <strong>share button</strong> at the top, and choose <strong>All time</strong>. You can filter inside the spreadsheet.</li>
+                            <li>Choose the categories you want. Each one becomes its own CSV. <strong>Nightly Summary</strong> (one row per night), <strong>Sleep Stages</strong> (called Sleep Phases on Android; stages over time from phone and watch), <strong>Detected Events</strong> (snoring, sleep talking, coughs, gasps, breathing disruptions), and <strong>Watch Biometrics</strong>.</li>
+                            <li>Tap <strong>Export</strong>. The share sheet opens so you can send the ZIP by email, Messages, AirDrop, or into a cloud drive. The files open in Numbers, Excel, or Google Sheets.</li>
                         </ol>
                         <p>For charting trends across many nights, the <strong>Nightly Summary CSV</strong> is your main table. It has one row per night, with columns including Night, Sleep Score, Sleep Efficiency, Total Sleep (s), Time to Sleep (s), Light Sleep (s), Deep Sleep (s), REM Sleep (s), Silence (s), Awake (s), WASO (s), Awakenings, Avg Respiratory Rate (bpm), Episode Count, Snore Score, Loudest Peak (dB), Average Peak (dB), Total Snore Signals, Total Gasp Events, Total Cough Events, Total Sleep Talking Events, Total Breathing Disruptions, and Breathing Disruptions per Hour, with more breathing columns after it. Durations are in seconds, so divide by 3600 to chart hours.</p>
                         <p>The supporting files let you go finer-grained:</p>
                         <ul>
                             <li><strong>Sleep Stages CSV</strong> has Night, Source, Stage, Start Time, End Time, Duration (s), Reason, and Breathing Rate (bpm). Source tells you whether a stage came from Snore Timeline or a watch, so you can compare the two.</li>
                             <li><strong>Detected Events CSV</strong> has Type, Timestamp, End Time, Peak dB, Source, Silence Start, Silence Duration (s), Recovery Strength (dB), Silent, Likely Full Airway Blockage, Cluster, Position in Cluster, Recovery Sound, and Sleep Stage. The silence columns give each breathing disruption's start and length, and the last six describe it.</li>
-                            <li><strong>Watch Biometrics</strong> ships as two files: a Samples file of individual readings (Night, Source, Metric, Timestamp, Value, Unit) and an Aggregates file with per-night summaries of heart rate, HRV, SpO2, respiratory rate, and wrist temperature.</li>
+                            <li><strong>Watch Biometrics</strong> ships as two files: a Samples file of individual readings (Night, Source, Metric, Timestamp, Value, Unit) and an Aggregates file with per-night summaries of heart rate, SpO2 and respiratory rate, plus HRV and wrist temperature on iPhone.</li>
                         </ul>
                         <p>Timestamps are ISO 8601 with timezone (for example 2024-01-15T22:30:45-08:00) and night identifiers are plain YYYY-MM-DD dates, which sort and filter cleanly. To chart a trend, put Night on the x-axis and the metric you care about on the y-axis. Sleep Score over 90 days, Total Breathing Disruptions per week, or Deep Sleep as a percentage of Total Sleep. The full column reference and audio-bundling options are in <a href="/support/export-and-sharing#csv-files">Export &amp; Sharing</a>, and the <a href="/support/export-and-sharing#export-report">export report</a> section covers building the file.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tip</span>
-                            <p>Automate the pull. Build a Shortcut that opens the export on a schedule so your spreadsheet stays current without you doing it by hand. See <a href="/support/siri-and-shortcuts">Siri, Shortcuts &amp; Widgets</a>.</p>
+                            <p>You can have each night saved to a folder without opening the app. <a href="/support/automate-exports">Save Your Sleep Data Automatically</a> has the steps. To ask questions in plain words, give your nights to an AI chat with <a href="/support/analyze-with-ai">this guide</a>.</p>
                         </div>
                     </div>
 
@@ -196,7 +196,7 @@
                         <h2>The limits</h2>
                         <div class="callout callout--medical">
                             <span class="callout-label">Important</span>
-                            <p>Every metric in this guide is an estimate for your own insight. None of it is a clinical measurement or a diagnosis. Snore Timeline works out stages, respiratory rate, and breathing disruptions from sound, and reads heart rate and SpO2 from a consumer wearable. Clinical sleep staging uses brain waves, eye movement, and muscle activity, which audio can't capture, so an audio-based stage estimate lands around 70 percent agreement with polysomnography as a rough figure, with no guarantee. Disruption counts from audio skip events with no audible recovery, so treat them as a conservative floor. The app doesn't diagnose sleep apnea or any condition. If your trends worry you, or you notice daytime sleepiness, morning headaches, or a partner mentions pauses in your breathing, share the recordings and your export with a healthcare provider and let them interpret it.</p>
+                            <p>Every metric in this guide is an estimate for your own insight. None of it is a clinical measurement or a diagnosis. Snore Timeline works out stages, respiratory rate, and breathing disruptions from sound, and reads heart rate and SpO2 from a consumer wearable. Clinical sleep staging uses brain waves, eye movement, and muscle activity, which audio can't capture, so an audio-based stage estimate lands around 70 percent agreement with polysomnography as a rough figure, with no guarantee. Disruption counts from audio miss most partial blockages and hear less from quiet breathers, so treat them as a minimum. The app doesn't diagnose sleep apnea or any condition. If your trends worry you, or you notice daytime sleepiness, morning headaches, or a partner mentions pauses in your breathing, share the recordings and your export with a healthcare provider and let them interpret it.</p>
                         </div>
                         <p>Read across nights. A single rough reading often comes down to a noisy room or a phone too far away, and says nothing about your sleep. The trend is what carries the signal. The <a href="/support/sleep-stages#accuracy">accuracy notes</a> for stages and the guidance on when stages <a href="/support/sleep-stages#no-stages">don't appear</a> are worth reading before you lean on any one figure.</p>
                     </div>
@@ -245,12 +245,13 @@
                     <li><a href="/support/faq">FAQ</a></li>
                     <li><a href="/blog/">Guides</a></li>
                     <li><a href="/support/contact">Contact</a></li>
+                    <li><a href="/tip">Donate</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

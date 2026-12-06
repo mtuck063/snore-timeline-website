@@ -82,9 +82,9 @@
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "홈", "item": "https://snoretimeline.com/ko/"},
-        {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://snoretimeline.com/ko/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "AutoSleep 대안(2026): Apple Health, Snore Timeline과 비교", "item": "https://snoretimeline.com/ko/blog/autosleep-alternatives"}
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://snoretimeline.com/ko/" },
+        { "@type": "ListItem", "position": 2, "name": "가이드", "item": "https://snoretimeline.com/ko/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "AutoSleep 대안(2026): Apple Health, Snore Timeline과 비교", "item": "https://snoretimeline.com/ko/blog/autosleep-alternatives" }
       ]
     }
     </script>
@@ -95,14 +95,14 @@
       "headline": "AutoSleep 대안(2026): Apple Health, Snore Timeline과 비교",
       "description": "AutoSleep, Apple 기본 건강 앱, Snore Timeline 비교와 다른 Apple Watch 수면 앱 5개: 가격, 자동 추적, 스마트 알람, 소리, 정확도.",
       "url": "https://snoretimeline.com/ko/blog/autosleep-alternatives",
-      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://snoretimeline.com/ko/blog/autosleep-alternatives"},
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://snoretimeline.com/ko/blog/autosleep-alternatives" },
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-11-08",
       "dateModified": "2026-11-08",
       "articleSection": "Compare",
       "inLanguage": "ko",
-      "author": {"@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about"},
-      "publisher": {"@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": {"@type": "ImageObject", "url": "https://snoretimeline.com/logo.png"}},
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/ko/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/ko/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/ko/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/ko/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } },
       "citation": [
         {"@type": "CreativeWork", "name": "AutoSleep on the App Store", "url": "https://apps.apple.com/us/app/id1164801111"},
         {"@type": "CreativeWork", "name": "AutoSleep", "url": "https://autosleepapp.tantsissa.com/"},
@@ -133,19 +133,47 @@
         {"@type": "CreativeWork", "name": "Sleep Cycle Freemium vs. Premium Features", "url": "https://support.sleepcycle.com/hc/en-us/articles/206704909-Sleep-Cycle-Freemium-vs-Premium-Features"},
         {"@type": "CreativeWork", "name": "Share your health data on iPhone", "url": "https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios"}
       ],
-      "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"]}
+      "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"] }
     }
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "AutoSleep이 Apple 기본 건강 앱보다 나을까요?", "acceptedAnswer": {"@type": "Answer", "text": "같은 워치로 더 많은 일을 합니다. 낮잠과 스마트 알람도 포함되고, 지켜야 할 일정도 없습니다. Apple 앱은 무료이고 AutoSleep이 그 수면 단계를 보여 줄 수 있어서, 둘을 함께 쓰는 사용자가 많습니다."}},
-        {"@type": "Question", "name": "AutoSleep은 Apple Watch 없이 작동하나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 등록 정보에 워치가 필요하다고 나와 있고, 침대에 있던 시간 모드도 워치를 씁니다. 휴대폰만으로 쓰는 추적 앱은 iPhone용 무료 수면 추적 앱을 참고하세요."}},
-        {"@type": "Question", "name": "Snore Timeline과 AutoSleep을 함께 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "예. 둘 다 Apple Health를 읽고 쓰는데, Apple Health는 한 번에 한 수면 소스만 차트로 보여 주므로 수면 > 데이터 소스 및 접근에서 우선 소스를 고르세요. AutoSleep이 워치를 추적하는 동안 Snore Timeline은 오디오를 더합니다."}},
-        {"@type": "Question", "name": "AutoSleep이 왜 밤 기록을 멈췄을까요?", "acceptedAnswer": {"@type": "Answer", "text": "iOS 27 이후 새로 생긴 건강 권한 화면 때문에 많은 사용자가 문제를 겪었습니다. AutoSleep FAQ의 해결 방법은 앱을 다시 설치하고, 두 기기를 재시동한 뒤, 모든 권한을 허용하는 것입니다."}}
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "AutoSleep이 Apple 기본 건강 앱보다 나을까요?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "같은 워치로 더 많은 일을 합니다. 낮잠과 스마트 알람도 포함되고, 지켜야 할 일정도 없습니다. Apple 앱은 무료이고 AutoSleep이 그 수면 단계를 보여 줄 수 있어서, 둘을 함께 쓰는 사용자가 많습니다."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "AutoSleep은 Apple Watch 없이 작동하나요?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "아니요. 등록 정보에 워치가 필요하다고 나와 있고, 침대에 있던 시간 모드도 워치를 씁니다. 휴대폰만으로 쓰는 추적 앱은 iPhone용 무료 수면 추적 앱을 참고하세요."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Snore Timeline과 AutoSleep을 함께 쓸 수 있나요?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "예. 둘 다 Apple Health를 읽고 쓰는데, Apple Health는 한 번에 한 수면 소스만 차트로 보여 주므로 수면 > 데이터 소스 및 접근에서 우선 소스를 고르세요. AutoSleep이 워치를 추적하는 동안 Snore Timeline은 오디오를 더합니다."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "AutoSleep이 왜 밤 기록을 멈췄을까요?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "iOS 27 이후 새로 생긴 건강 권한 화면 때문에 많은 사용자가 문제를 겪었습니다. AutoSleep FAQ의 해결 방법은 앱을 다시 설치하고, 두 기기를 재시동한 뒤, 모든 권한을 허용하는 것입니다."
+                      }
+                }
+          ]
     }
     </script>
 </head>
@@ -294,7 +322,7 @@
                         <h2>앱별 소개</h2>
 
                         <h3 id="app-snore-timeline">Snore Timeline</h3>
-                        <p>Snore Timeline은 iPhone 마이크로 녹음하고, 숨소리로 깨어 있음, 얕음, 깊은 수면, REM을 추정하며, 코골이와 잠꼬대를 하나하나 다시 들려줍니다. 워치가 있으면 워치의 수면 단계를 <a href="/ko/support/sleep-score">수면 점수</a>에 쓰고 회복도를 더합니다.</p>
+                        <p>Snore Timeline은 iPhone 마이크로 녹음하고, 숨소리로 각성, 얕은 수면, 깊은 수면, REM을 추정하며, 코골이와 잠꼬대를 하나하나 다시 들려줍니다. 워치가 있으면 워치의 수면 단계를 <a href="/ko/support/sleep-score">수면 점수</a>에 쓰고 회복도를 더합니다.</p>
                         <ul>
                             <li><strong>무료 범위:</strong> 스마트 기상 알람, <a href="/ko/support/snore-nudge">코골이 넛지</a>, Watch 앱을 포함한 모든 기능.</li>
                             <li><strong>가격:</strong> 없음 <a href="#sources">[13]</a>.</li>
@@ -341,7 +369,7 @@
                         </ul>
 
                         <h3 id="app-athlytic">Athlytic</h3>
-                        <p>Athlytic은 Apple Watch의 HRV, 안정 시 심박수, 워치가 Apple Health에 기록한 수면으로 회복 점수를 만듭니다 <a href="#sources">[19]</a>.</p>
+                        <p>Athlytic은 Apple Watch의 HRV, 휴식기 심박수, 워치가 Apple Health에 기록한 수면으로 회복 점수를 만듭니다 <a href="#sources">[19]</a>.</p>
                         <ul>
                             <li><strong>무료 범위:</strong> 사이트에는 7일 체험판만 나와 있고, 그 뒤 무료로 쓸 수 있는 기능은 없습니다 <a href="#sources">[20]</a>.</li>
                             <li><strong>가격:</strong> Pro, $4.99~$29.99.</li>
@@ -461,7 +489,7 @@
                             <li><a href="/ko/blog/best-free-sleep-tracking-apps-apple-watch">Apple Watch용 무료 수면 추적 앱 (2026)</a></li>
                             <li><a href="/ko/blog/best-free-sleep-tracker-apps-iphone">iPhone용 무료 수면 추적 앱 (2026)</a></li>
                             <li><a href="/ko/blog/best-snoring-apps-apple-watch">Apple Watch 사용자를 위한 코골이 앱 (2026)</a></li>
-                            <li><a href="/ko/support/apple-watch">Apple Watch, 생체 신호 &amp; Apple Health (지원)</a></li>
+                            <li><a href="/ko/support/apple-watch">Apple Watch, 생체 신호 &amp; Apple 건강 (지원)</a></li>
                             <li><a href="/ko/blog/">모든 가이드</a></li>
                         </ul>
                     </div>
@@ -531,6 +559,7 @@
                     <li><a href="/ko/support/faq">자주 묻는 질문</a></li>
                     <li><a href="/ko/blog/">가이드</a></li>
                     <li><a href="/ko/support/contact">문의하기</a></li>
+                    <li><a href="/ko/tip">후원하기</a></li>
                 </ul>
             </div>
         </div>

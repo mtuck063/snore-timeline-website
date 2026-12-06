@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/zh-Hant/support/episodes-and-events",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-10-30",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/zh-Hant/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/zh-Hant/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/zh-Hant/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/zh-Hant/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">你的結果</span>
                     <h1 class="privacy-title">片段、訊號與聲音事件</h1>
                     <p class="privacy-updated">一聲聲的打鼾如何變成你每天早上查看的片段。</p>
-                    <p class="article-meta">作者 <a href="/zh-Hant/about">Menelik Tucker</a> &middot; 發布於 <time datetime="2026-06-13">2026年6月13日</time> &middot; 更新於 <time datetime="2026-10-30">2026年10月30日</time></p>
+                    <p class="article-meta">作者 <a href="/zh-Hant/about">Menelik Tucker</a> &middot; 發布於 <time datetime="2026-06-13">2026年6月13日</time> &middot; 更新於 <time datetime="2026-12-28">2026年12月28日</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -127,7 +127,7 @@
                         <h2>訊號與片段的差別</h2>
                         <p>每當 Snore Timeline 聽到一次打鼾，就數一個<strong>鼾聲訊號</strong>。訊號是 App 追蹤的最小單位，一個偵測到的打鼾。訊號越多，打鼾越多。</p>
                         <p><strong>片段</strong>是一組在時間上彼此相近發生的訊號。凌晨 2 點左右一段斷斷續續的打鼾，會顯示為一個裝著數十個訊號的片段，而它告訴你這件事持續了多久、又有多密集。</p>
-                        <p>夜裡你也能看到這兩層。錄音進行時，即時動態會顯示兩個跑動的計數，波形圖示旁的<strong>片段數量</strong>和月亮圖示旁的<strong>訊號數</strong>。它們讓你對這一夜的走向有個粗略的感覺。完整的細項在隔天早上的 App 裡。設定方式請見<a href="/zh-Hant/support/siri-and-shortcuts#live-activity">即時動態</a>。</p>
+                        <p>夜裡你也能看到片段數量。錄音進行時，即時動態可以顯示 App 目前找到了多少個<strong>片段</strong>，例如「12 段打鼾」。這讓你對這一夜的走向有個粗略的感覺。完整的細項在隔天早上的 App 裡。設定方式請見<a href="/zh-Hant/support/siri-and-shortcuts#live-activity">即時動態</a>。</p>
                     </div>
 
                     <div class="privacy-section" id="grouping">
@@ -188,10 +188,10 @@
                             </svg>
                             <figcaption>20 秒的間隔仍留在同一個片段內。30 秒的靜默把它切成兩半。</figcaption>
                         </figure>
-                        <p>片段內部的安靜時刻也不會流失。一個片段內超過 10 秒的安靜會被記錄為<strong>顯著間隔</strong>，讓你看得見那些停頓，而片段不會因此散掉。</p>
+                        <p>片段內部的安靜時刻也不會流失。一個片段內超過 10 秒的安靜會計為一次<strong>靜默暫停</strong>。片段的頁面會顯示共有幾次，以及最長的一次有多久。</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">小提示</span>
-                            <p>顯著間隔和呼吸中斷不是同一回事。只有在前一分鐘聽得見的呼吸讓位給 10 秒以上的完全靜默，接著又被一個打鼾訊號打破時，App 才會標示為呼吸中斷。<a href="/zh-Hant/support/breathing-disruptions#detection-conditions">呼吸中斷</a>把完整的判定條件都攤開了。</p>
+                            <p>靜默暫停和呼吸中斷不是同一回事。呼吸中斷是 App 的偵測模型判斷聽起來像氣道受阻、持續 8 秒以上的時段，不論有沒有聲音。<a href="/zh-Hant/support/breathing-disruptions#detection-conditions">呼吸中斷</a>說明模型如何判斷。</p>
                         </div>
                     </div>
 
@@ -202,39 +202,39 @@
                             <li><strong>時長</strong>：該片段持續了多久。</li>
                             <li><strong>打鼾次數</strong>：片段內打鼾訊號的總數。</li>
                             <li><strong>峰值音量</strong>：最大聲的瞬間，以分貝計。</li>
-                            <li><strong>平均音量</strong>：整體的響度等級。</li>
+                            <li><strong>平均音量</strong>：整體的音量等級。</li>
                             <li><strong>事件細項</strong>：打鼾、喘息、咳嗽與夢話的次數。</li>
-                            <li><strong>每分鐘鼾聲</strong>：該片段的打鼾速率，會在超過一分鐘的打鼾片段上顯示於音量統計旁。</li>
+                            <li><strong>每分鐘訊號</strong>：聲音出現的頻率，顯示於超過一分鐘的片段。</li>
                             <li><strong>白話摘要</strong>：像是「嚴重鼾聲，持續超過20分鐘，伴有一次呼吸中斷」這樣的話。</li>
-                            <li>巨大聲響片段上的<strong>環境底噪</strong>和<strong>偵測閾值</strong>：當晚房間穩定的背景音量，以及聲音必須超過的音量。<a href="/zh-Hant/support/how-detection-works#loud-sound-detection">巨大聲響偵測</a>說明了這兩者。</li>
+                            <li>巨大聲響片段上的<strong>環境底噪</strong>和<strong>偵測門檻值</strong>：當晚房間穩定的背景音量，以及聲音必須超過的音量。<a href="/zh-Hant/support/how-detection-works#loud-sound-detection">巨大聲響偵測</a>說明了這兩者。</li>
                         </ul>
-                        <p>超過約五分鐘的打鼾片段，會把原本的小型波形條換成一張<strong>速率圖表</strong>。那是一條曲線，描出整個片段中每分鐘的打鼾次數，標出最忙碌與最安靜的那一分鐘，並把任何呼吸中斷以陰影區塊畫在真實的位置與寬度上。點一下圖表上的任何地方，就會從那一刻開始播放，播放時還有一個播放指標沿著曲線走。你拿到的不是「這個片段很糟」，而是「它在那次中斷之前，衝到每分鐘 37 次」。</p>
+                        <p>點一下片段即可打開它的頁面。如果是超過五分鐘的打鼾片段，頁面會以一張<strong>速率圖表</strong>取代波形。那是一條曲線，描出整個片段中每分鐘的打鼾次數，標出最忙碌與最安靜的那一分鐘，並把任何呼吸中斷以陰影區塊畫在真實的位置與寬度上。點一下圖表上的任何地方，就會從那一刻開始播放，播放時還有一個播放指標沿著曲線走。你拿到的不是「這個片段很糟」，而是「它在那次中斷之前，衝到每分鐘 37 次」。</p>
                         <figure class="support-figure support-figure--phone">
                             <picture>
-                                <source srcset="/support/img/zh-Hant/shot-rate-charts.webp" type="image/webp">
-                                <img src="/support/img/shot-rate-charts.png" alt="帶有每分鐘鼾聲速率圖表的片段卡片，圖表峰值達每分鐘 28 次打鼾" loading="lazy" width="603" height="1311">
+                                <source srcset="/support/img/ios/zh-Hant/shot-rate-charts.webp" type="image/webp">
+                                <img src="/support/img/ios/zh-Hant/shot-rate-charts.webp" alt="片段頁面：持續超過 10 分鐘的嚴重鼾聲，包含一次呼吸中斷、一張峰值達每分鐘 41 次打鼾的速率圖表、293 個鼾聲訊號，以及每分鐘 24.4 個訊號" loading="lazy" width="600" height="1304">
                             </picture>
-                            <figcaption>片段卡片上的速率圖表，以及波形下方的即時每分鐘鼾聲讀數。</figcaption>
+                            <figcaption>片段頁面上的速率圖表。</figcaption>
                         </figure>
                         <p>音量讀數用 dB SPL，App 最高量測到 105 dB。把它當作音量表來看。每個片段都會拿到一個峰值和一個平均值，而這很要緊，因為只響過一次的長片段，和全程都很響的短片段，是兩回事。<a href="/zh-Hant/support/how-detection-works#decibels">偵測原理</a>談了分貝刻度。</p>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/zh-Hant/shot-episodes.webp" type="image/webp">
-                                    <img src="/support/img/shot-episodes.png" alt="Snore Timeline 片段清單" loading="lazy" width="600" height="1170">
+                                    <source srcset="/support/img/ios/zh-Hant/shot-episodes.webp" type="image/webp">
+                                    <img src="/support/img/ios/zh-Hant/shot-episodes.webp" alt="「鼾聲片段」清單：標題為「嚴重鼾聲」和「明顯鼾聲」的卡片，附有時間、長度和峰值音量，每張都有播放按鈕" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:69.7%;width:96.0%;height:24.5%"></span>
+                                <span class="magnify-region" style="left:4.0%;top:50.9%;width:92.0%;height:13.6%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> 放大檢視</span>
                                 <picture>
-                                    <source srcset="/support/img/zh-Hant/shot-episode-card.webp" type="image/webp">
-                                    <img src="/support/img/shot-episode-card.png" alt="一張片段卡片，顯示起訖時間、持續時間、峰值與平均分貝，以及一個「打鼾訊號」標籤" loading="lazy" width="1000" height="498">
+                                    <source srcset="/support/img/ios/zh-Hant/shot-episode-card.webp" type="image/webp">
+                                    <img src="/support/img/ios/zh-Hant/shot-episode-card.webp" alt="標題為「明顯鼾聲」的片段卡片：上午 8:28、24 秒、峰值 59 dB、播放按鈕與波形" loading="lazy" width="1000" height="322">
                                 </picture>
-                                <figcaption>每個片段會顯示它的持續時間、峰值與平均分貝、事件標籤，以及一段白話摘要，例如「輕微鼾聲，伴有多次安靜期」。</figcaption>
+                                <figcaption>每張卡片都會顯示一個簡短標題，例如&#8220;輕微鼾聲&#8221;，以及開始時間、長度、峰值 dB，還有任何喘息、咳嗽或呼吸中斷。點一下可查看平均值和完整摘要。</figcaption>
                             </div>
                         </figure>
-                        <p>片段也和聲音本身綁在一起。在時間軸上點選任何片段，就能播放錄音中的那一段，並透過音訊增強讓睡眠中的聲音更容易聽清楚。<a href="/zh-Hant/support/timeline-and-playback#playback">時間軸與播放</a>會示範怎麼做。</p>
+                        <p>片段也和聲音本身綁在一起。點一下任何片段卡片上的播放按鈕，就能播放錄音中的那一段，並透過音訊增強讓睡眠中的聲音更容易聽清楚。<a href="/zh-Hant/support/timeline-and-playback#playback">時間軸與播放</a>會示範怎麼做。</p>
                     </div>
 
                     <div class="privacy-section" id="descriptions">
@@ -247,11 +247,11 @@
                             <li><strong>明顯</strong>：48 至 56 dB</li>
                             <li><strong>嚴重</strong>：56 dB 及以上</li>
                         </ul>
-                        <p><strong>節奏型態</strong>描述訊號之間的間隔：</p>
+                        <p><strong>節奏一致性</strong>顯示在五分鐘以上片段的頁面上，描述訊號之間的間隔：</p>
                         <ul>
                             <li><strong>有節律</strong>：打鼾之間間隔一致</li>
                             <li><strong>規律</strong>：時間上有些微變化</li>
-                            <li><strong>間歇</strong>：時停時起的活動</li>
+                            <li><strong>斷斷續續</strong>：訊號時停時起，或間隔不均勻</li>
                         </ul>
                         <p><strong>趨勢</strong>給出走向，也就是打鼾在片段過程中是變大聲、減弱，還是維持不變。</p>
                         <p>所以像「嚴重鼾聲，持續超過20分鐘」這樣的摘要，意思是該片段的音量落在 56 dB 以上的等級，而且它跑過了 20 分鐘這條線。每個字都能對回你在片段自身統計數據中查得到的數字。</p>
@@ -259,11 +259,11 @@
 
                     <div class="privacy-section" id="event-types">
                         <h2>片段與聲音事件的類型</h2>
-                        <p>打鼾並非 App 唯一會分類的東西，而每個片段都帶有一個類型標籤，讓你能瀏覽整夜，跳到你想看的部分。共有四種類型：</p>
+                        <p>打鼾並非 App 唯一會分類的東西，每個片段的標題都會寫明裡面有什麼。「篩選與排序」可以只顯示你想看的種類。App 的分組如下：</p>
                         <ul>
                             <li><strong>呼吸相關</strong>：打鼾、喘息、咳嗽與呼吸中斷。</li>
                             <li><strong>說夢話</strong>：睡眠中偵測到的說話聲。</li>
-                            <li><strong>響聲</strong>：孤立的巨大聲響，通常來自你的環境。</li>
+                            <li><strong>巨大聲響</strong>：孤立的響亮聲音，通常來自你的環境。</li>
                             <li><strong>混合</strong>：呼吸相關的聲音與夢話同時出現。</li>
                         </ul>
                         <p>最後一個被分類的聲音都沒有的片段，會顯示為<strong>安靜期</strong>。</p>
@@ -271,7 +271,7 @@
                         <p>如果你看到的「巨大聲響」標籤比你預期的多，原因通常出在房間。背景噪音蓋掉了打鼾分類器所倚賴的呼吸型態，而房間在安靜狀態下一旦超過約 45 dB，就有更多聲音被記成巨響訊號，而不是打鼾片段。少開風扇、白噪音機、空調以及開著沒關的電視，能幫 App 更準確地分類打鼾。<a href="/zh-Hant/support/how-detection-works#background-noise">背景噪音</a>談了該優先安靜下來的是什麼。</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">小提示</span>
-                            <p>想知道昨晚打了幾次鼾？打開那一夜，看每晚的總計與片段清單。每個片段都會顯示自己的訊號數，喘息與咳嗽則在打鼾旁邊單獨計數。</p>
+                            <p>想知道昨晚打了幾次鼾？打開那一夜，看每晚的總計與片段清單。點一下片段，可查看它自己的訊號數，喘息與咳嗽另外計數。</p>
                         </div>
                         <p>有一件事要記住。Snore Timeline 只分析音訊。片段的計數與事件標籤，是給你自己看的，或者帶去給醫師看的，App 並不診斷睡眠呼吸中止症或任何其他狀況。</p>
                     </div>
@@ -320,12 +320,13 @@
                     <li><a href="/zh-Hant/support/faq">常見問題</a></li>
                     <li><a href="/zh-Hant/blog/">指南</a></li>
                     <li><a href="/zh-Hant/support/contact">聯絡我們</a></li>
+                    <li><a href="/zh-Hant/tip">贊助</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. 保留所有權利。</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

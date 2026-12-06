@@ -64,7 +64,7 @@
       "url": "https://snoretimeline.com/support/episodes-and-events",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-28",
       "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
       "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
@@ -104,7 +104,7 @@
                     <span class="support-eyebrow">Your results</span>
                     <h1 class="privacy-title">Episodes, Signals &amp; Events</h1>
                     <p class="privacy-updated">How individual snore sounds become the episodes you review each morning.</p>
-                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-06-13">13 Jun 2026</time> &middot; Updated <time datetime="2026-11-14">14 Nov 2026</time></p>
+                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-06-13">13 Jun 2026</time> &middot; Updated <time datetime="2026-12-28">28 Dec 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -125,7 +125,7 @@
                         <h2>Signals vs. episodes</h2>
                         <p>Every time Snore Timeline hears a snore, it counts one <strong>snoring signal</strong>. A signal is the smallest unit the app tracks, one detected snore. More signals, more snoring.</p>
                         <p>An <strong>episode</strong> is a group of signals that happened close together. A stretch of on-and-off snoring around 2 AM shows up as one episode holding dozens of signals, which tells you how long it went on and how dense it was.</p>
-                        <p>You can see both layers during the night as well. While recording, the Live Activity shows two running counts, the <strong>episode count</strong> next to a waveform icon and the <strong>signal count</strong> next to a moon icon. They give you a rough sense of how the night is going. The full breakdown is in the app the next morning. See <a href="/support/siri-and-shortcuts#live-activity">Live Activity</a> for how to set it up.</p>
+                        <p>You can follow the episode count during the night as well. While recording, the Live Activity can show how many <strong>episodes</strong> the app has found so far, such as "12 snoring episodes". They give you a rough sense of how the night is going. The full breakdown is in the app the next morning. See <a href="/support/siri-and-shortcuts#live-activity">Live Activity</a> for how to set it up.</p>
                     </div>
 
                     <div class="privacy-section" id="grouping">
@@ -186,10 +186,10 @@
                             </svg>
                             <figcaption>A 20-second gap stays inside an episode. 30 seconds of silence splits it in two.</figcaption>
                         </figure>
-                        <p>Quiet moments inside an episode aren't lost either. A quiet stretch longer than 10 seconds within an episode gets tracked as a <strong>significant gap</strong>, so you can see the pauses without the episode breaking apart.</p>
+                        <p>Quiet moments inside an episode aren't lost either. A quiet stretch longer than 10 seconds within an episode gets counted as a <strong>silent pause</strong>. The episode's page shows how many there were and how long the longest one was.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tip</span>
-                            <p>A significant gap isn't the same thing as a breathing disruption. A disruption is a stretch of 8 seconds or more that the app's detection model judges to sound like a blocked airway, silent or not. <a href="/support/breathing-disruptions#detection-conditions">Breathing Disruptions</a> explains how the model decides.</p>
+                            <p>A silent pause isn't the same thing as a breathing disruption. A disruption is a stretch of 8 seconds or more that the app's detection model judges to sound like a blocked airway, silent or not. <a href="/support/breathing-disruptions#detection-conditions">Breathing Disruptions</a> explains how the model decides.</p>
                         </div>
                     </div>
 
@@ -202,37 +202,37 @@
                             <li><strong>Peak volume</strong>: the loudest moment, in decibels.</li>
                             <li><strong>Average volume</strong>: the overall loudness level.</li>
                             <li><strong>Event breakdown</strong>: counts of snoring, gasps, coughs, and sleep talking.</li>
-                            <li><strong>Snores per minute</strong>: the episode's snoring rate, shown next to the volume stats on snoring episodes longer than a minute.</li>
+                            <li><strong>Signals Per Minute</strong>: how often the sounds came, on episodes longer than a minute.</li>
                             <li><strong>Plain-English summary</strong>: something like "Heavy snoring for over 20 minutes, with a breathing disruption".</li>
                             <li><strong>Room Noise Floor</strong> and <strong>Detection Threshold</strong>, on Loud Sound episodes: the room's steady background level that night, and the level the sound had to cross. <a href="/support/how-detection-works#loud-sound-detection">Loud Sound Detection</a> explains both.</li>
                         </ul>
-                        <p>Snoring episodes longer than about five minutes swap the small waveform strip for a <strong>rate chart</strong>. It's a line tracing snores per minute across the episode, with the busiest and quietest minutes labeled, and any breathing disruptions drawn as shaded bands at their real position and width. Tap anywhere on the chart to start playback from that moment, and a playhead follows the line while the audio plays. Instead of "this episode was bad" you get "it peaked at 37 snores a minute, right before that disruption".</p>
+                        <p>Tap an episode to open its page. If it's a snoring episode longer than five minutes, the page shows a <strong>rate chart</strong> in place of the waveform. It's a line tracing snores per minute across the episode, with the busiest and quietest minutes labeled, and any breathing disruptions drawn as shaded bands at their real position and width. Tap anywhere on the chart to start playback from that moment, and a playhead follows the line while the audio plays. Instead of "this episode was bad" you get "it peaked at 37 snores a minute, right before that disruption".</p>
                         <figure class="support-figure support-figure--phone">
                             <picture>
-                                <source srcset="/support/img/shot-rate-charts.webp" type="image/webp">
-                                <img src="/support/img/shot-rate-charts.png" alt="An episode card with a snores-per-minute rate chart that peaks at 28 snores per minute" loading="lazy" width="603" height="1311">
+                                <source srcset="/support/img/ios/shot-rate-charts.webp" type="image/webp">
+                                <img src="/support/img/ios/shot-rate-charts.png" alt="An episode's page: Heavy snoring for over 10 minutes, with a breathing disruption, a rate chart that peaks at 41 snores a minute, 293 snoring signals and 24.4 signals per minute" loading="lazy" width="600" height="1305">
                             </picture>
-                            <figcaption>Rate charts on episode cards, and the live snores/min readout under the waveform.</figcaption>
+                            <figcaption>The rate chart on an episode's page.</figcaption>
                         </figure>
                         <p>Volume readings are in dB SPL, and the app measures up to 105 dB. Read it like a volume meter. Each episode gets both a peak and an average, and that matters, because a long episode with one loud burst is a different thing from a short one that stayed loud the whole way through. <a href="/support/how-detection-works#decibels">How Detection Works</a> covers the decibel scale.</p>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/shot-episodes.webp" type="image/webp">
-                                    <img src="/support/img/shot-episodes.png" alt="Snore Timeline episode list" loading="lazy" width="600" height="1170">
+                                    <source srcset="/support/img/ios/shot-episodes.webp" type="image/webp">
+                                    <img src="/support/img/ios/shot-episodes.png" alt="The Snoring Episodes list: cards titled Heavy snoring and Audible snoring with their time, length and peak loudness, each with a play button" loading="lazy" width="600" height="1305">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:69.7%;width:96.0%;height:24.5%"></span>
+                                <span class="magnify-region" style="left:4.0%;top:50.9%;width:92.0%;height:13.6%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Zoomed in</span>
                                 <picture>
-                                    <source srcset="/support/img/shot-episode-card.webp" type="image/webp">
-                                    <img src="/support/img/shot-episode-card.png" alt="An episode card showing start and end time, duration, peak and average decibels, and a Snoring Signals tag" loading="lazy" width="1000" height="498">
+                                    <source srcset="/support/img/ios/shot-episode-card.webp" type="image/webp">
+                                    <img src="/support/img/ios/shot-episode-card.png" alt="An episode card titled Audible snoring: 8:28 AM, 24 seconds, 59 dB peak, a play button and the waveform" loading="lazy" width="1000" height="323">
                                 </picture>
-                                <figcaption>Each episode shows its duration, peak and average dB, event tags, and a plain-English summary like &#8220;Light snoring, with multiple silent periods.&#8221;</figcaption>
+                                <figcaption>Each card shows a short title like &#8220;Light snoring&#8221;, the start time, the length, the peak dB, and any gasps, coughs or breathing disruptions. Tap it for the average and the full summary.</figcaption>
                             </div>
                         </figure>
-                        <p>Episodes are tied to the audio too. Tap any episode on the timeline to play that part of your recording, with audio enhancement so the sleep sounds are easier to hear. <a href="/support/timeline-and-playback#playback">Timeline &amp; Playback</a> shows how.</p>
+                        <p>Episodes are tied to the audio too. Tap the play button on any episode's card to play that part of your recording, with audio enhancement so the sleep sounds are easier to hear. <a href="/support/timeline-and-playback#playback">Timeline &amp; Playback</a> shows how.</p>
                     </div>
 
                     <div class="privacy-section" id="descriptions">
@@ -245,11 +245,11 @@
                             <li><strong>Audible</strong>: 48 to 56 dB</li>
                             <li><strong>Heavy</strong>: 56 dB and above</li>
                         </ul>
-                        <p><strong>Rhythm patterns</strong> describe the spacing between signals:</p>
+                        <p><strong>Rhythm Consistency</strong>, on the page of any episode of five minutes or more, describes the spacing between signals:</p>
                         <ul>
                             <li><strong>Rhythmic</strong>: consistent intervals between snores</li>
                             <li><strong>Regular</strong>: minor variations in timing</li>
-                            <li><strong>Intermittent</strong>: stop-and-start activity</li>
+                            <li><strong>On and off</strong>: signals that stopped and started, or came at uneven intervals</li>
                         </ul>
                         <p><strong>Trends</strong> give the direction, whether the snoring got louder, faded, or held steady over the episode.</p>
                         <p>So a summary like "Heavy snoring for over 20 minutes" means the episode's volume landed in the 56+ dB band and it ran past the 20-minute mark. Every word maps back to a number you can check in the episode's own metrics.</p>
@@ -257,7 +257,7 @@
 
                     <div class="privacy-section" id="event-types">
                         <h2>Episode and event types</h2>
-                        <p>Snoring isn't the only thing the app classifies, and episodes carry a type label so you can scan the night and jump to the parts you want. There are four types:</p>
+                        <p>Snoring isn't the only thing the app classifies, and each episode's title names what was in it. Filter &amp; Sort lets you show only the kinds you want. The app groups them this way:</p>
                         <ul>
                             <li><strong>Respiratory</strong>: snoring, gasps, coughs, and breathing disruptions.</li>
                             <li><strong>Sleep Talking</strong>: speech detected during sleep.</li>
@@ -269,7 +269,7 @@
                         <p>If you're seeing more Loud Sound labels than you'd expect, the room is usually the reason. Background noise covers up the breathing patterns the snoring classifier relies on, and once a room sits above about 45 dB at rest, more sounds get logged as Loud Sound signals instead of snoring episodes. Cutting down on fans, white noise machines, HVAC, and a TV left playing helps the app classify snoring more accurately. <a href="/support/how-detection-works#background-noise">Background noise</a> covers what to quiet first.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tip</span>
-                            <p>Want to know how many times you snored last night? Open that night and check the per-night totals and the episode list. Each episode shows its own signal count, with gasps and coughs counted separately next to the snoring.</p>
+                            <p>Want to know how many times you snored last night? Open that night and check the per-night totals and the episode list. Tap an episode for its own signal count, with gasps and coughs counted separately.</p>
                         </div>
                         <p>One thing to keep in mind. Snore Timeline only analyzes audio. Episode counts and event labels are for your own insight, or for bringing to a doctor, and the app doesn't diagnose sleep apnea or any other condition.</p>
                     </div>
@@ -318,12 +318,13 @@
                     <li><a href="/support/faq">FAQ</a></li>
                     <li><a href="/blog/">Guides</a></li>
                     <li><a href="/support/contact">Contact</a></li>
+                    <li><a href="/tip">Donate</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

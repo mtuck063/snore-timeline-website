@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/ja/support/episodes-and-events",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-10-30",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/ja/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/ja/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/ja/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/ja/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">記録の結果</span>
                     <h1 class="privacy-title">エピソード、シグナル、イベント</h1>
                     <p class="privacy-updated">個々のいびき音が、毎朝確認するエピソードになるまでの仕組み。</p>
-                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 公開日 <time datetime="2026-06-13">2026年6月13日</time> &middot; 更新日 <time datetime="2026-10-30">2026年10月30日</time></p>
+                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 公開日 <time datetime="2026-06-13">2026年6月13日</time> &middot; 更新日 <time datetime="2026-12-28">2026年12月28日</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -127,7 +127,7 @@
                         <h2>シグナルとエピソードの違い</h2>
                         <p>Snore Timeline がいびきを聞き取るたびに、1つの<strong>いびきシグナル</strong>を数えます。シグナルはアプリが追う最小の単位で、検出されたいびき1回分です。シグナルが多いほど、いびきも多いということです。</p>
                         <p><strong>エピソード</strong>とは、近い時間に起きたシグナルのまとまりです。午前2時ごろの断続的ないびきは、数十のシグナルを抱えた1つのエピソードとして表示され、それがどれくらい続いたか、どれくらい密だったかを教えてくれます。</p>
-                        <p>夜のあいだにも両方の層を見られます。録音中、ライブアクティビティにはリアルタイムで増える2つのカウントが出ます。波形アイコンの隣に<strong>エピソード数</strong>、月アイコンの隣に<strong>シグナル数</strong>です。夜がどう進んでいるかの大まかな感触が得られます。詳しい内訳は翌朝アプリの中にあります。設定方法は<a href="/ja/support/siri-and-shortcuts#live-activity">ライブアクティビティ</a>をご覧ください。</p>
+                        <p>エピソード数は夜のあいだにも確認できます。録音中、ライブアクティビティには「いびきエピソード12件」のように、それまでに見つかった<strong>エピソード</strong>の数が表示されることがあります。夜がどう進んでいるかの大まかな感触が得られます。詳しい内訳は翌朝アプリの中にあります。設定方法は<a href="/ja/support/siri-and-shortcuts#live-activity">ライブアクティビティ</a>をご覧ください。</p>
                     </div>
 
                     <div class="privacy-section" id="grouping">
@@ -188,10 +188,10 @@
                             </svg>
                             <figcaption>20秒の空きはエピソードの中にとどまります。30秒の無音はそれを2つに割ります。</figcaption>
                         </figure>
-                        <p>エピソードの中の静かな瞬間も失われません。エピソード内で10秒を超える静かな区間は<strong>有意な間隔</strong>として記録されるので、エピソードがばらばらになることなく、その休止を見られます。</p>
+                        <p>エピソードの中の静かな瞬間も失われません。エピソード内で10秒を超える静かな区間は<strong>無音の区間</strong>として数えられます。エピソードのページには、その回数と最も長かった区間の長さが表示されます。</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">ヒント</span>
-                            <p>有意な間隔は呼吸の乱れとは別物です。アプリが乱れとして印を付けるのは、直前1分間の聴こえる呼吸が10秒以上の完全な無音に変わり、そのあといびきシグナルがそれを破ったときだけです。条件のすべては<a href="/ja/support/breathing-disruptions#detection-conditions">呼吸の乱れ</a>に並べてあります。</p>
+                            <p>無音の区間は呼吸の乱れとは別物です。呼吸の乱れは、アプリの検出モデルが気道のふさがったような音だと判断した8秒以上の区間で、無音かどうかは問いません。モデルの判断方法は<a href="/ja/support/breathing-disruptions#detection-conditions">呼吸の乱れ</a>で説明しています。</p>
                         </div>
                     </div>
 
@@ -199,42 +199,42 @@
                         <h2>各エピソードに表示される情報</h2>
                         <p>どのエピソードを開いても、その区間の全体像が手に入ります。</p>
                         <ul>
-                            <li><strong>時間</strong>：エピソードがどのくらい続いたか。</li>
+                            <li><strong>継続時間</strong>：エピソードがどのくらい続いたか。</li>
                             <li><strong>いびき回数</strong>：エピソード内のいびきシグナルの総数。</li>
                             <li><strong>最大音量</strong>：最も大きかった瞬間のデシベル値。</li>
                             <li><strong>平均音量</strong>：全体的な音量レベル。</li>
                             <li><strong>イベント内訳</strong>：いびき、あえぎ、咳、寝言のそれぞれの回数。</li>
-                            <li><strong>1分あたりのいびき</strong>：そのエピソードのいびきの頻度。1分を超えるいびきエピソードで、音量の統計の隣に表示されます。</li>
-                            <li><strong>わかりやすい説明</strong>：「20分以上の激しいいびき、呼吸の乱れあり」といったもの。</li>
+                            <li><strong>シグナル数/分</strong>：音がどのくらいの頻度で出たか。1分を超えるエピソードで表示されます。</li>
+                            <li><strong>わかりやすい説明</strong>：「20分以上の激しいいびき（呼吸の乱れが1回）」といったもの。</li>
                             <li><strong>室内の暗騒音</strong>と<strong>検出しきい値</strong>（大きな音のエピソードのみ）：その夜の部屋の定常的な背景音のレベルと、音が超える必要があったレベル。どちらも<a href="/ja/support/how-detection-works#loud-sound-detection">大きな音の検出</a>で説明しています。</li>
                         </ul>
-                        <p>約5分を超えるいびきエピソードでは、小さな波形の帯が<strong>頻度グラフ</strong>に入れ替わります。エピソード全体にわたる1分あたりのいびきを折れ線でたどり、いちばん多かった分といちばん少なかった分にラベルを付け、呼吸の乱れがあれば実際の位置と幅のまま網掛けの帯で描きます。グラフのどこかをタップすればその瞬間から再生が始まり、音が流れるあいだ再生位置が折れ線をたどります。「このエピソードはひどかった」の代わりに「あの乱れの直前、1分あたり37回でピークだった」が手に入ります。</p>
+                        <p>エピソードをタップするとページが開きます。5分を超えるいびきエピソードなら、波形の代わりに<strong>頻度グラフ</strong>が表示されます。エピソード全体にわたる1分あたりのいびきを折れ線でたどり、いちばん多かった分といちばん少なかった分にラベルを付け、呼吸の乱れがあれば実際の位置と幅のまま網掛けの帯で描きます。グラフのどこかをタップすればその瞬間から再生が始まり、音が流れるあいだ再生位置が折れ線をたどります。「このエピソードはひどかった」の代わりに「あの乱れの直前、1分あたり37回でピークだった」が手に入ります。</p>
                         <figure class="support-figure support-figure--phone">
                             <picture>
-                                <source srcset="/support/img/ja/shot-rate-charts.webp" type="image/webp">
-                                <img src="/support/img/shot-rate-charts.png" alt="1分あたりのいびきの頻度グラフが付いたエピソードカード。グラフは1分あたり28回でピーク" loading="lazy" width="603" height="1311">
+                                <source srcset="/support/img/ios/ja/shot-rate-charts.webp" type="image/webp">
+                                <img src="/support/img/ios/ja/shot-rate-charts.webp" alt="エピソードのページ。10分以上の激しいいびきで、呼吸の乱れが1回あり、頻度グラフは1分あたり41回でピーク、いびきシグナルは293回、1分あたり24.4回" loading="lazy" width="600" height="1304">
                             </picture>
-                            <figcaption>エピソードカードの頻度グラフと、波形の下にリアルタイムで表示される1分あたりのいびき。</figcaption>
+                            <figcaption>エピソードのページにある頻度グラフ。</figcaption>
                         </figure>
                         <p>音量の読み取り値は dB SPL で、アプリは最大105 dBまで測ります。音量メーターのように読んでください。エピソードごとにピークと平均の両方が付きます。これが重要なのは、大きな音が1回だけあった長いエピソードと、最後まで大きいままだった短いエピソードが別物だからです。<a href="/ja/support/how-detection-works#decibels">検出の仕組み</a>がデシベルの尺度を扱っています。</p>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/ja/shot-episodes.webp" type="image/webp">
-                                    <img src="/support/img/shot-episodes.png" alt="Snore Timeline エピソードリスト" loading="lazy" width="600" height="1170">
+                                    <source srcset="/support/img/ios/ja/shot-episodes.webp" type="image/webp">
+                                    <img src="/support/img/ios/ja/shot-episodes.webp" alt="いびきエピソードの一覧。「激しいいびき」「はっきり聞こえるいびき」というタイトルのカードに時刻、長さ、ピーク音量が表示され、それぞれに再生ボタンが付いている" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:69.7%;width:96.0%;height:24.5%"></span>
+                                <span class="magnify-region" style="left:4.0%;top:50.9%;width:92.0%;height:13.6%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> 拡大表示</span>
                                 <picture>
-                                    <source srcset="/support/img/ja/shot-episode-card.webp" type="image/webp">
-                                    <img src="/support/img/shot-episode-card.png" alt="開始・終了時刻、継続時間、ピーク・平均デシベル値、いびきシグナルタグが表示されたエピソードカード" loading="lazy" width="1000" height="498">
+                                    <source srcset="/support/img/ios/ja/shot-episode-card.webp" type="image/webp">
+                                    <img src="/support/img/ios/ja/shot-episode-card.webp" alt="「はっきり聞こえるいびき」というタイトルのエピソードカード。午前8時28分、24秒、ピーク59 dB、再生ボタンと波形" loading="lazy" width="1000" height="322">
                                 </picture>
-                                <figcaption>各エピソードには継続時間、ピークと平均のdB値、イベントタグ、そして「軽いいびき、複数回の無音あり」といったわかりやすい説明が出ます。</figcaption>
+                                <figcaption>各カードには、「軽いいびき」のような短いタイトル、開始時刻、長さ、ピークの dB、あえぎや咳、呼吸の乱れの有無が表示されます。タップすると、平均値と詳しいサマリーを見られます。</figcaption>
                             </div>
                         </figure>
-                        <p>エピソードは音声そのものとも結び付いています。タイムライン上のどのエピソードをタップしても録音のその部分が再生され、睡眠中の音が聞き取りやすいように音声強調がかかります。やり方は<a href="/ja/support/timeline-and-playback#playback">タイムラインと再生</a>が示しています。</p>
+                        <p>エピソードは音声そのものとも結び付いています。エピソードカードの再生ボタンをタップすると録音のその部分が再生され、睡眠中の音が聞き取りやすいように音声強調がかかります。やり方は<a href="/ja/support/timeline-and-playback#playback">タイムラインと再生</a>で説明しています。</p>
                     </div>
 
                     <div class="privacy-section" id="descriptions">
@@ -242,16 +242,16 @@
                         <p>各エピソードのわかりやすい説明は、アプリが測る3つのことから組み立てられています。その語彙を知れば、どんな説明も読み解けます。</p>
                         <p><strong>音量帯域</strong>はデシベル値を言葉に変換します：</p>
                         <ul>
-                            <li><strong>微かな</strong>：40dB未満</li>
+                            <li><strong>微か</strong>：40dB未満</li>
                             <li><strong>軽い</strong>：40〜48dB</li>
                             <li><strong>聞こえる</strong>：48〜56dB</li>
                             <li><strong>激しい</strong>：56dB以上</li>
                         </ul>
-                        <p><strong>リズムパターン</strong>はシグナル間の間隔を表します：</p>
+                        <p><strong>リズムの規則性</strong>は、5分以上のエピソードのページに表示され、シグナル間の間隔を表します：</p>
                         <ul>
                             <li><strong>リズミカル</strong>：いびき間隔が一定</li>
                             <li><strong>規則的</strong>：タイミングにわずかなばらつきあり</li>
-                            <li><strong>断続的</strong>：まばらで途切れがちな活動</li>
+                            <li><strong>断続的</strong>：止まったり始まったりする、または間隔が不規則なシグナル</li>
                         </ul>
                         <p><strong>傾向</strong>は向きを示します。エピソードの中でいびきが大きくなったのか、弱まったのか、変わらなかったのか。</p>
                         <p>つまり「20分以上の激しいいびき」という説明は、そのエピソードの音量が56dB以上の帯に入り、20分の目盛りを越えたという意味です。どの言葉も、エピソード自身の数値で確かめられる数字に対応しています。</p>
@@ -259,7 +259,7 @@
 
                     <div class="privacy-section" id="event-types">
                         <h2>エピソードとイベントのタイプ</h2>
-                        <p>アプリが分類するのはいびきだけではありません。エピソードにはタイプのラベルが付くので、一夜をざっと見て、見たい部分へ飛べます。タイプは4種類あります。</p>
+                        <p>アプリが分類するのはいびきだけではありません。エピソードのタイトルを見れば、何が含まれていたかがわかります。「絞り込みと並べ替え」を使うと、見たい種類だけを表示できます。種類は次のように分かれています。</p>
                         <ul>
                             <li><strong>呼吸系</strong>：いびき、あえぎ、咳、呼吸の乱れ。</li>
                             <li><strong>寝言</strong>：睡眠中に検出された発話。</li>
@@ -271,7 +271,7 @@
                         <p>「大きな音」ラベルが思ったより多いなら、たいてい理由は部屋にあります。背景ノイズが、いびき分類器の頼りにしている呼吸パターンを覆ってしまい、部屋が静かなときでも約45 dBを超えると、より多くの音がいびきエピソードではなく「大きな音」シグナルとして記録されます。扇風機、ホワイトノイズマシン、空調、つけっぱなしのテレビを減らすと、アプリはいびきをより正確に分類できます。まず何を静かにすべきかは<a href="/ja/support/how-detection-works#background-noise">背景ノイズ</a>が扱っています。</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">ヒント</span>
-                            <p>昨夜何回いびきをかいたか知りたいですか。その夜を開いて、一夜の合計とエピソードリストを見てください。各エピソードには自分のシグナル数が出ていて、あえぎと咳はいびきの隣で別に数えられています。</p>
+                            <p>昨夜何回いびきをかいたか知りたいですか。その夜を開いて、一夜の合計とエピソードリストを見てください。エピソードをタップすると、そのエピソードのシグナル数がわかります。あえぎと咳は別に数えられています。</p>
                         </div>
                         <p>一つ頭に置いておいてください。Snore Timeline が分析するのは音声だけです。エピソード数やイベントラベルは、ご自身の把握のため、あるいは医師のところへ持っていくためのもので、アプリは睡眠時無呼吸症候群もその他どんな状態も診断しません。</p>
                     </div>
@@ -320,12 +320,13 @@
                     <li><a href="/ja/support/faq">よくある質問</a></li>
                     <li><a href="/ja/blog/">ガイド</a></li>
                     <li><a href="/ja/support/contact">お問い合わせ</a></li>
+                    <li><a href="/ja/tip">寄付する</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

@@ -86,6 +86,133 @@
 }());
 
 // ============================================
+// HERO STEPS (text beside the phone)
+// ============================================
+// Slides are <img> (held for STEP_MS) or muted <video> (held until they end).
+(function initHeroSteps() {
+    const root = document.getElementById('hero-steps');
+    if (!root) return;
+
+    const STEP_MS = 5000;
+    const phone = root.querySelector('.ht-phone');
+    const win = root.querySelector('.ht-window');
+    const pause = root.querySelector('.ht-pause');
+    const slides = [...root.querySelectorAll('.ht-slide')];
+    const steps = [...root.querySelectorAll('.ht-step')];
+    const dots = [...root.querySelectorAll('.ht-dot')];
+    let current = 0;
+    let timer = 0;
+    let wanted = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let inView = true;
+
+    // Restarts the current step's clock, or stops it when paused, off screen or in a hidden tab.
+    function run() {
+        clearTimeout(timer);
+        const playing = wanted && inView && !document.hidden;
+        const slide = slides[current];
+        root.classList.remove('is-playing');
+        void root.offsetWidth; // restart the progress line with the timer
+        root.classList.toggle('is-playing', playing);
+        pause.setAttribute('aria-label', wanted ? pause.dataset.pause : pause.dataset.play);
+        slides.forEach((s) => { if (s.tagName === 'VIDEO' && (s !== slide || !playing)) s.pause(); });
+        if (!playing) return;
+        if (slide.tagName === 'VIDEO') {
+            const left = (slide.duration || STEP_MS / 1000) - slide.currentTime;
+            root.style.setProperty('--ht-time', left + 's');
+            const after = slides[(current + 1) % slides.length];
+            if (after.tagName === 'VIDEO') after.preload = 'auto';
+            const p = slide.play();
+            // Autoplay refused (Low Power Mode): treat it as a still.
+            if (p && p.catch) p.catch(() => { if (slides[current] === slide && !timer) timer = setTimeout(next, STEP_MS); });
+            timer = 0;
+        } else {
+            root.style.setProperty('--ht-time', STEP_MS + 'ms');
+            timer = setTimeout(next, STEP_MS);
+        }
+    }
+
+    function show(i) {
+        current = (i + slides.length) % slides.length;
+        slides.forEach((s, n) => {
+            s.classList.toggle('is-on', n === current);
+            if (n === current && s.tagName === 'VIDEO') s.currentTime = 0;
+        });
+        steps.forEach((s, n) => {
+            s.classList.toggle('is-on', n === current);
+            s.firstElementChild.setAttribute('aria-current', String(n === current));
+        });
+        dots.forEach((d, n) => d.classList.toggle('is-on', n === current));
+        phone.style.setProperty('--focus', slides[current].style.getPropertyValue('--focus'));
+        run();
+    }
+    const next = () => show(current + 1);
+
+    steps.forEach((s, n) => s.firstElementChild.addEventListener('click', () => show(n)));
+    dots.forEach((d, n) => d.addEventListener('click', () => show(n)));
+    slides.forEach((s) => s.addEventListener('ended', next));
+    pause.addEventListener('click', () => { wanted = !wanted; run(); });
+
+    let startX = 0;
+    let startY = 0;
+    win.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; startY = e.touches[0].clientY; }, { passive: true });
+    win.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - startX;
+        const dy = e.changedTouches[0].clientY - startY;
+        if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) return;
+        show(current + ((dx < 0) !== (document.dir === 'rtl') ? 1 : -1));
+    }, { passive: true });
+
+    document.addEventListener('visibilitychange', run);
+    if ('IntersectionObserver' in window) {
+        new IntersectionObserver((entries) => {
+            const seen = entries[entries.length - 1].isIntersecting;
+            if (seen !== inView) { inView = seen; run(); }
+        }).observe(win);
+    }
+
+    // Hand-drawn loops and arrows over the clips. A slide's data-marks lists
+    // [from, to, x, y, width, height, side]: seconds, then the spot's centre and size
+    // in percent of the screen's width and height, then where the arrow comes from.
+    const RATIO = 1748 / 804;
+    const svg = root.querySelector('.ht-marks');
+    const marks = slides.map((s) => JSON.parse(s.dataset.marks || '[]'));
+    let shown = null;
+    function sketch([, , x, y, w, h, side]) {
+        const cy = y * RATIO;
+        const rx = w / 2;
+        const ry = h * RATIO / 2;
+        // One and a bit turns with a drifting radius, so it reads as a pen stroke.
+        const pts = [];
+        for (let a = -2.5; a <= 4.4; a += 0.23) {
+            const k = 1 + (a + 2.5) * 0.013;
+            pts.push([x + Math.cos(a) * rx * k, cy + Math.sin(a) * ry * k * (1 + 0.03 * Math.sin(2 * a))]);
+        }
+        let d = `M${pts[0]}`;
+        for (let i = 1; i < pts.length - 1; i++) {
+            d += ` Q${pts[i]} ${(pts[i][0] + pts[i + 1][0]) / 2},${(pts[i][1] + pts[i + 1][1]) / 2}`;
+        }
+        svg.children[0].setAttribute('d', d);
+        const s = side === 'l' ? -1 : 1;
+        const tip = x + s * (rx * 1.1 + 1.5);
+        svg.children[1].setAttribute('d', side
+            ? `M${tip + s * 15},${cy + 15} Q${tip + s * 13},${cy + 2} ${tip},${cy} M${tip + s * 5},${cy - 4} L${tip},${cy} L${tip + s * 5.5},${cy + 4.5}` : '');
+    }
+    function follow() {
+        const slide = slides[current];
+        const at = slide.currentTime || 0;
+        const mark = marks[current].find((m) => at >= m[0] && at < m[1]) || null;
+        if (mark !== shown) {
+            shown = mark;
+            svg.classList.remove('is-on');
+            if (mark) { sketch(mark); void svg.getBoundingClientRect(); svg.classList.add('is-on'); }
+        }
+        requestAnimationFrame(follow);
+    }
+    show(0);
+    if (svg) follow();
+}());
+
+// ============================================
 // HERO VIDEO DELAYED START
 // ============================================
 (function initVideoResume() {
@@ -112,6 +239,8 @@
             // Skip clips in closed panels (the homepage goal how-tos), which play only when picked.
             // Lazy clips that haven't loaded yet start themselves when scrolled to.
             if (v.getAttribute('loading') === 'lazy' && v.readyState === 0) return;
+            // The hero steps start and stop their own clips.
+            if (v.classList.contains('ht-slide')) return;
             if (v.paused && !v.hasAttribute('controls') && !v.closest('[hidden]')) attempt(v);
         });
     }

@@ -9,7 +9,7 @@
     <!-- Primary Meta Tags -->
     <title>呼吸の乱れ - Snore Timeline サポート</title>
     <meta name="title" content="呼吸の乱れ - Snore Timeline サポート">
-    <meta name="description" content="Snore Timeline が音声から呼吸の一時停止を検出する仕組み：3つの検出条件、タイムラインマーカー、1時間あたりの指標。医療診断ではありません。">
+    <meta name="description" content="睡眠検査施設の音声で学習したデバイス上のモデルで、Snore Timeline が呼吸の乱れを見つける仕組み：精度、区分、カード、タイムライン。医療診断ではありません。">
     <meta name="robots" content="index, follow">
 
     <!-- Theme Color for Mobile Browsers -->
@@ -22,7 +22,7 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://snoretimeline.com/ja/support/breathing-disruptions">
     <meta property="og:title" content="呼吸の乱れ - Snore Timeline サポート">
-    <meta property="og:description" content="Snore Timeline が音声から呼吸の一時停止を検出する仕組み：3つの検出条件、タイムラインマーカー、1時間あたりの指標。医療診断ではありません。">
+    <meta property="og:description" content="睡眠検査施設の音声で学習したデバイス上のモデルで、Snore Timeline が呼吸の乱れを見つける仕組み：精度、区分、カード、タイムライン。医療診断ではありません。">
     <meta property="og:image" content="https://snoretimeline.com/app-screenshot.png">
     <meta property="og:site_name" content="Snore Timeline">
 
@@ -30,7 +30,7 @@
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://snoretimeline.com/ja/support/breathing-disruptions">
     <meta property="twitter:title" content="呼吸の乱れ - Snore Timeline サポート">
-    <meta property="twitter:description" content="Snore Timeline が音声から呼吸の一時停止を検出する仕組み：3つの検出条件、タイムラインマーカー、1時間あたりの指標。医療診断ではありません。">
+    <meta property="twitter:description" content="睡眠検査施設の音声で学習したデバイス上のモデルで、Snore Timeline が呼吸の乱れを見つける仕組み：精度、区分、カード、タイムライン。医療診断ではありません。">
     <meta property="twitter:image" content="https://snoretimeline.com/app-screenshot.png">
 
     <!-- Favicons -->
@@ -60,13 +60,13 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Snore Timelineにおける呼吸の乱れの検出",
-      "description": "Snore Timeline が音声から呼吸の一時停止を検出する仕組み：3つの検出条件、タイムラインマーカー、1時間あたりの指標。医療診断ではありません。",
+      "description": "睡眠検査施設の音声で学習したデバイス上のモデルで、Snore Timeline が呼吸の乱れを見つける仕組み：精度、区分、カード、タイムライン。医療診断ではありません。",
       "url": "https://snoretimeline.com/ja/support/breathing-disruptions",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-09-27",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-31",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/ja/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/ja/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/ja/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/ja/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -105,8 +105,8 @@
                 <header class="support-header">
                     <span class="support-eyebrow">結果について</span>
                     <h1 class="privacy-title">呼吸の乱れの検出</h1>
-                    <p class="privacy-updated">アプリが何を聴いているか、グレーブルーのマーカーの意味、数値の読み方について。</p>
-                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 公開日 <time datetime="2026-06-13">2026年6月13日</time> &middot; 更新日 <time datetime="2026-09-27">2026年9月27日</time></p>
+                    <p class="privacy-updated">アプリが何を聴いているか、どのくらい正確か、数値をどう読むか。</p>
+                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 公開日 <time datetime="2026-06-13">2026年6月13日</time> &middot; 更新日 <time datetime="2026-12-31">2026年12月31日</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -114,128 +114,148 @@
                         <summary>このページの内容</summary>
                         <ul>
                             <li><a href="#what-is-a-disruption">呼吸の乱れとは？</a></li>
-                            <li><a href="#detection-conditions">3つの検出条件</a></li>
-                            <li><a href="#timeline-markers">タイムライン上のマーカー</a></li>
-                            <li><a href="#metrics">サマリーの指標</a></li>
+                            <li><a href="#detection-conditions">アプリが乱れを見つける仕組み</a></li>
+                            <li><a href="#accuracy">どのくらい正確か</a></li>
+                            <li><a href="#metrics">数値の読み方</a></li>
+                            <li><a href="#card">カードに表示される内容</a></li>
+                            <li><a href="#compare-watch">Apple Watchと比較</a></li>
+                            <li><a href="#timeline-markers">タイムラインでの表示</a></li>
+                            <li><a href="#older-nights">アップデート前の夜</a></li>
                             <li><a href="#gasps">あえぎと呼吸の乱れの違い</a></li>
                             <li><a href="#cpap">CPAPを使う夜と静かな呼吸の方</a></li>
                             <li><a href="#medical-disclaimer">医療上の免責事項</a></li>
                         </ul>
                     </details>
 
-                    <p class="privacy-intro">Snore Timeline はスマートフォンのマイクを通して呼吸の停止を聞き取ります。安定した呼吸がしばらく無音になり、そのあと回復音で破られるのを聞き取ると、呼吸の乱れとして記録します。このページでは、各フラグの背景にある正確な条件、乱れがタイムラインとサマリーにどう出るか、そして音だけではわからないことを扱います。</p>
+                    <p class="privacy-intro">Snore Timeline は、気道が閉じて空気が通らなくなる瞬間を音から探します。睡眠検査施設の録音で学習した検出モデルがスマートフォン上で動き、その一つひとつに「呼吸の乱れ」として印を付けます。このページでは、モデルが何を聴いているか、どのくらい正確か、カードとタイムラインの読み方、そして音だけではわからないことを扱います。</p>
 
                     <div class="privacy-section" id="what-is-a-disruption">
                         <h2>呼吸の乱れとは？</h2>
-                        <p>呼吸の乱れとは、音の中の特定のパターンです。聞こえる呼吸、それから長い無音、それから回復音。このパターンは睡眠中に少しのあいだ呼吸が止まったことを意味しうるので、アプリはいびきにまとめてしまわず、独自のイベントタイプを与えています。</p>
-                        <p>各乱れはタイムスタンプ、無音の長さ、回復呼吸の強さとともに記録されます。アプリは無音の長さで一つひとつを評価もします。12秒未満は軽度、12〜20秒は中等度、20秒超は重度です。夜間サマリーはその夜の最長の停止を独自の評価つきで取り上げるので、乱れの少ない夜でも長いイベントはやはり目立ちます。</p>
+                        <p>呼吸の乱れとは、気道が閉じて肺に空気がほとんど、またはまったく届かなくなる時間のことで、通常は10〜20秒続きます。その間も胸は呼吸しようとし続けます。やがて気道が開いて呼吸が戻り、そのときに鼻を鳴らす音、あえぎ、深い呼吸を伴うことがよくあります。</p>
+                        <p>アプリが見つける乱れの多くは無音で、全体の約70%を占めます。気道が閉じている間はいびきが止まり、そのあとまた始まります。残りは、ふさがった気道に逆らって息をしようとする間も、いびきやむせる音が続きます。一覧では、それぞれの乱れがどちらの種類だったかがわかります。</p>
                     </div>
 
                     <div class="privacy-section" id="detection-conditions">
-                        <h2>3つの検出条件</h2>
-                    <figure class="support-diagram" aria-label="図：呼吸音、続いて無音の停止、その後より大きな回復呼吸">
-                        <svg viewBox="0 0 600 200" role="img" xmlns="http://www.w3.org/2000/svg">
-<line class="dgm-grid" x1="20" y1="120" x2="580" y2="120"/>
-<path class="dgm-accent" stroke-width="2" stroke-linecap="round" d="M30 120 Q45 104 60 120 T90 120 T120 120 T150 120 T180 120 T206 120"/>
-<path class="dgm-accent" stroke-width="2" stroke-linecap="round" d="M206 120 L398 120"/>
-<path class="dgm-accent" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M398 120 L430 46 L452 120 Q467 110 482 120 T512 120 T542 120 T570 120"/>
-<line class="dgm-grid" x1="206" y1="40" x2="206" y2="148" stroke-dasharray="4 4"/>
-<line class="dgm-grid" x1="398" y1="40" x2="398" y2="148" stroke-dasharray="4 4"/>
-<path class="dgm-ctx" d="M446 120 L462 120 M446 46 L462 46 M454 120 L454 46"/>
-<text class="dgm-label-strong" x="470" y="87">大きな音</text>
-<text class="dgm-label" x="34" y="172">1 · 聞こえる呼吸音</text>
-<text class="dgm-label-sm" x="34" y="186">最低1分間</text>
-<text class="dgm-label" x="246" y="172">2 · 無音</text>
-<text class="dgm-label-sm" x="246" y="186">10秒以上</text>
-<text class="dgm-label" x="420" y="172">3 · 回復呼吸</text>
-<text class="dgm-label-sm" x="420" y="186">無音より大きな音</text>
-</svg>
-                        <figcaption>乱れを検出するには3つの条件をすべて順番に満たす必要があります。1分間の聞こえる呼吸音、10秒以上の無音、そして大きないびき、あえぎ、呼吸など、無音を破る回復音。</figcaption>
-                    </figure>
-                        <p>アプリは次の3つが順番に起きたときだけ、乱れのフラグを立てます。</p>
+                        <h2>アプリが乱れを見つける仕組み</h2>
+                        <p>モデルは、睡眠検査施設で録った数百時間の録音から学習しました。これらの夜は、鼻に付けたセンサーが呼吸のふさがった瞬間を正確に示していたので、その瞬間がマイクにどう聞こえるかを学べました。</p>
+                        <figure class="support-diagram" aria-label="図：アプリは5分ごとに11分間の音声を調べる。ブロックの前の4分間、5分間のブロック、その後の2分間">
+                            <svg viewBox="0 0 600 170" role="img" xmlns="http://www.w3.org/2000/svg"> <line class="dgm-grid" x1="20" y1="80" x2="580" y2="80"/> <rect class="dgm-ctx" x="40" y="58" width="160" height="44" rx="6" fill="none"/> <rect class="dgm-accent-fill" x="200" y="58" width="200" height="44" rx="6" opacity="0.35"/> <rect class="dgm-ctx" x="400" y="58" width="80" height="44" rx="6" fill="none"/> <path class="dgm-accent" stroke-width="2" stroke-linecap="round" d="M48 80 Q58 66 68 80 T88 80 T108 80 T128 80 T148 80 T168 80 T192 80 M208 80 Q218 64 228 80 T248 80 T268 80 L320 80 L330 52 L340 80 Q350 66 360 80 T380 80 T396 80 M408 80 Q418 66 428 80 T448 80 T472 80"/> <text class="dgm-label-strong" x="300" y="44" text-anchor="middle">印を付ける5分間のブロック</text> <text class="dgm-label" x="120" y="126" text-anchor="middle">前の4分間</text> <text class="dgm-label" x="300" y="126" text-anchor="middle">5分間</text> <text class="dgm-label" x="440" y="126" text-anchor="middle">後の2分間</text> <text class="dgm-label-sm" x="260" y="150" text-anchor="middle">ブロックの前後の数分間が、モデルの判断材料になります</text> </svg>
+                            <figcaption>モデルは5分ごとに、11分間の区間を調べます。新しい5分間のブロックと、その前後の数分間です。</figcaption>
+                        </figure>
                         <ol>
-                            <li><strong>ベースラインの呼吸音。</strong>アプリは無音の前に少なくとも1分間、呼吸を聞き取らなければなりません。5秒の窓を12個チェックし、そのうち少なくとも11個で呼吸を必要とします。これはそもそも呼吸が聞こえるだけの大きさだったことを示し、だからこそ続く無音に意味が生まれます。このチェックがなければ、呼吸が一度も拾われなかった人の静かな時間帯は、本物の停止とまったく同じに見えてしまいます。</li>
-                            <li><strong>長い無音。</strong>10秒以上の完全な無音。それより短いものは決して該当せず、呼吸と呼吸のあいだの普通の間が除外されます。</li>
-                            <li><strong>回復音。</strong>無音は回復音で終わらなければなりません。あえぎ、鼻息、突然の大きな呼吸など、無音をはっきりと破る音です。これは呼吸がある程度の勢いで戻ってきたことを確認するもので、寝返りでスマートフォンから離れただけではないことを示します。</li>
+                            <li><strong>呼吸音を聴きます。</strong>1秒に4回、音の高さ、規則正しさ、大きさを読み取ります。完全な無音である必要はないので、いびきが続いている乱れや、むせている乱れも捉えられます。</li>
+                            <li><strong>前後の数分間も聴きます。</strong>1秒ごとに、その前後数分間の音声と合わせて判断します。直前のいびき、呼吸の停止やいきみ、呼吸が再開するときの鼻を鳴らす音やあえぎです。</li>
+                            <li><strong>8秒以上の区間に印を付けます。</strong>対象は、気道がふさがったように聞こえる区間です。数秒しか離れていない2つの印は1つと数えます。</li>
+                            <li><strong>眠っている時間だけを数えます。</strong>アプリ自身の睡眠ステージを使い、前後5分以内にいびきがある区間だけを対象にします。いびきから離れた静かな区間には印を付けません。</li>
                         </ol>
-                        <svg viewBox="0 0 680 180" role="img" aria-labelledby="disruption-diagram-title" style="width:100%; height:auto; display:block; margin:var(--spacing-md) 0; background:var(--color-bg-light); border:1px solid var(--color-border); border-radius:var(--radius-md);">
-                            <title id="disruption-diagram-title">3条件の順序を示す図：規則的な呼吸波、次に10秒以上の無音期間、最後に高い回復スパイク。</title>
-                            <line x1="30" y1="110" x2="650" y2="110" stroke="var(--color-border)" stroke-width="2"/>
-                            <!-- Phase 1: baseline breathing -->
-                            <path d="M 40 110 Q 52 80 64 110 Q 76 80 88 110 Q 100 80 112 110 Q 124 80 136 110 Q 148 80 160 110 Q 172 80 184 110 Q 196 80 208 110 Q 220 80 232 110" fill="none" stroke="var(--color-primary)" stroke-width="3" stroke-linecap="round"/>
-                            <!-- Phase 2: silence -->
-                            <line x1="232" y1="110" x2="440" y2="110" stroke="var(--color-text-secondary)" stroke-width="3" stroke-dasharray="6 6"/>
-                            <!-- Phase 3: recovery spike -->
-                            <path d="M 440 110 L 458 30 L 476 110 Q 488 90 500 110 Q 512 88 524 110 Q 536 86 548 110" fill="none" stroke="var(--color-secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                            <!-- Labels -->
-                            <text x="136" y="145" text-anchor="middle" fill="var(--color-text)" font-size="14" font-weight="600">1. 呼吸音</text>
-                            <text x="136" y="164" text-anchor="middle" fill="var(--color-text-secondary)" font-size="12">&#8805; 1分間聞こえる</text>
-                            <text x="336" y="145" text-anchor="middle" fill="var(--color-text)" font-size="14" font-weight="600">2. 無音</text>
-                            <text x="336" y="164" text-anchor="middle" fill="var(--color-text-secondary)" font-size="12">&#8805; 10秒間</text>
-                            <text x="494" y="145" text-anchor="middle" fill="var(--color-text)" font-size="14" font-weight="600">3. 回復</text>
-                            <text x="494" y="164" text-anchor="middle" fill="var(--color-text-secondary)" font-size="12">無音を破る</text>
-                        </svg>
-                        <p>この厳しさは意図的です。それぞれの条件が別々の誤検知を除外します。ベースラインは呼吸が聞こえない人を除外し、10秒の下限は普通の間を除外し、回復の要件は寝返りでスマートフォンから離れたことによる無音を除外します。トレードオフは一方向にしか働きません。アプリが間違えるときは、イベントを見落とす形で間違えるのであって、でっち上げることはありません。<a href="#cpap">静かな呼吸の方についてのセクション</a>では、それが回数にどう効くかを扱っています。<a href="/ja/support/how-detection-works#decibels">検出の仕組み</a>では、3つ目の条件の背後にあるデシベル測定を説明しています。</p>
+                        <p>モデルは5分間のブロック単位で動くので、印が出るのは乱れの2〜7分後です。最初の結果が出るまでには約11分の録音が必要です。カードは夜のあいだも更新されるので、録音を止める前でも確認できます。処理はすべてスマートフォン上で行われ、音声が外に出ることはありません。</p>
                     </div>
 
-                    <div class="privacy-section" id="timeline-markers">
-                        <h2>タイムライン上のマーカー</h2>
-                        <p>呼吸の乱れはタイムライン上に落ち着いたグレーブルーのマーカーとして出ます。この色はいびきのエピソードの表示を邪魔せずに目に入るので、一晩全体をざっと見てまとまりに気づけます。夜のある一区間に積み上がった乱れは、同じ回数が均等にばらけている場合とは別のことを意味します。</p>
-                        <p>夜間サマリーで呼吸の乱れをタップすると、タイムライン上のその瞬間へ飛んで<a href="/ja/support/timeline-and-playback#playback">それを聴く</a>こともできます。無音があえぎで途切れる音を実際に聴くと、数字を読むのとは受け止め方がまるで違います。医師に聞いてもらう価値があるのも、この音声です。</p>
-                        <figure class="feature-magnify">
-                            <div class="feature-magnify-phone">
-                                <picture>
-                                    <source srcset="/support/img/ja/shot-breathing-markers.webp" type="image/webp">
-                                    <img src="/support/img/shot-breathing-markers.png" alt="呼吸の乱れ画面" loading="lazy" width="600" height="1207">
-                                </picture>
-                                <span class="magnify-region" style="left:0.0%;top:7.4%;width:100.0%;height:24.4%"></span>
-                            </div>
-                            <div class="magnify-detail">
-                                <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> 拡大表示</span>
-                                <picture>
-                                    <source srcset="/support/img/ja/shot-breathing-wave.webp" type="image/webp">
-                                    <img src="/support/img/shot-breathing-wave.png" alt="グレーブルーの呼吸の乱れシグナルの凡例が表示された拡大波形" loading="lazy" width="900" height="442">
-                                </picture>
-                                <figcaption>グレーブルーのマーカーは、アプリが呼吸の乱れを聞き取った場所を示しています。</figcaption>
-                            </div>
-                        </figure>
+                    <div class="privacy-section" id="accuracy">
+                        <h2>どのくらい正確か</h2>
+                        <p><strong>印が付いていれば、ほぼ例外なく本物の乱れです。印がない場合、そこからわかることはほとんどありません。</strong>アプリは兆候がはっきりしているときだけ乱れに印を付けるので、間違いは少なく、見逃しは多くなります。</p>
+                        <p>アプリの検出器を、睡眠検査施設の録音で検証しました。この録音では、気道がふさがった時点を鼻のセンサーが示しています。結果は、その人の睡眠時無呼吸症候群の重さによって変わります。</p>
+                        <div role="region" aria-labelledby="cap-dis-accuracy" tabindex="0" class="cmp-table-wrap">
+                        <table class="cmp-table cmp-table--fit">
+                            <caption id="cap-dis-accuracy">睡眠検査施設の録音での検出結果。</caption>
+                            <thead><tr><th scope="col">結果</th><th scope="col">71人（多くは重度の睡眠時無呼吸症候群）</th><th scope="col">13人（軽めの睡眠時無呼吸症候群）</th></tr></thead>
+                            <tbody>
+                                <tr><td>実際の閉塞と一致した印</td><td>99%</td><td>約94%</td></tr>
+                                <tr><td>アプリが見つけた完全な閉塞</td><td>約60%</td><td>約20%</td></tr>
+                                <tr><td>アプリが見つけた部分的な閉塞</td><td>約10%</td><td>約4%</td></tr>
+                            </tbody>
+                        </table>
+                        </div>
+                        <p>完全な閉塞では、空気がほとんど通りません。部分的な閉塞では、気道が閉じきらずに狭くなります。</p>
+                        <ul>
+                            <li><strong>表示される数値は最小値と考えてください。</strong>1つ目のグループでは、睡眠検査で数えた乱れは通常、アプリの約3倍でした。症状が軽い人では、差がさらに広がります。</li>
+                            <li><strong>数値が低くても、睡眠時無呼吸症候群ではないとは言えません。</strong>軽いほうのグループには、検査で完全な閉塞が57回あったのに、アプリの印が1つも付かなかった人がいました。</li>
+                            <li><strong>呼吸が静かだと、乱れは見つかりにくくなります。</strong>スマートフォンが拾えない音には、アプリは印を付けられません。</li>
+                        </ul>
+                        <p>録音に使われたのは検査施設のマイクです。ベッドサイドテーブルに置いたスマートフォンと睡眠検査の比較はまだ行っていないので、実際の結果は異なる場合があります。1夜だけの数値より、多くの夜にわたる傾向のほうが参考になります。</p>
                     </div>
 
                     <div class="privacy-section" id="metrics">
-                        <h2>サマリーの指標</h2>
-                        <p><strong>1時間あたりの乱れ回数</strong>が主要な指標です。アプリは見つけた乱れの回数を睡眠時間で割り、結果を評価します。1時間あたり1回未満は「最小限」、1〜3回は「軽度」、3〜5回は「要注意」、5回超は「顕著」です。各レベルには短いサマリーと色が付きます。アプリは聞こえたものしか数えられないので、低い数字でも気にかける価値がありますし、高い割合は医師に相談する価値があります。この割合は医療上のスコアではありません。</p>
-                        <p><strong>回復呼吸の強さ</strong>は+16 dBのようなデシベル値で出ます。回復音がその直前の無音より16デシベル大きかった、という意味です。数字が大きいほど力強い回復を示し、体が空気の流れを取り戻すのにより多く働いた可能性を示唆します。サマリーにはその夜のいちばん強い回復が出ます。</p>
-                        <p><strong>夜間評価</strong>には少なくとも2時間の睡眠が要ります。録音がそれより短かった場合、またはアプリが評価に必要なだけの呼吸を聞き取れなかった場合、その夜の評価は隠れたままになります。スマートフォンを近くに置いて一晩録音すれば、評価に必要なデータがそろいます。</p>
-                        <p>サマリーには以下も表示される場合があります：</p>
+                        <h2>数値の読み方</h2>
+                        <p>中心となる数値は、睡眠<strong>1時間あたりの乱れ回数</strong>です。カードはこれを4つの区分で評価します。</p>
+                        <div role="region" aria-labelledby="cap-dis-bands" tabindex="0" class="cmp-table-wrap">
+                        <table class="cmp-table">
+                            <caption id="cap-dis-bands">呼吸の乱れの区分（睡眠1時間あたりの乱れ回数）。</caption>
+                            <thead><tr><th scope="col">区分</th><th scope="col">1時間あたり</th></tr></thead>
+                            <tbody>
+                                <tr><td>低</td><td>5回未満</td></tr>
+                                <tr><td>軽度</td><td>5〜15回</td></tr>
+                                <tr><td>中程度</td><td>15〜30回</td></tr>
+                                <tr><td>高</td><td>30回以上</td></tr>
+                            </tbody>
+                        </table>
+                        </div>
+                        <p>過去2週間に5夜以上の記録があると、カードは今夜をいつもの夜とも比べ、多い、少ない、ほぼ同じのどれかを示します。カードの表示には30分以上の睡眠が必要です。</p>
+                    </div>
+
+                    <div class="privacy-section" id="card">
+                        <h2>カードに表示される内容</h2>
+                        <p>呼吸の乱れカードは、夜間サマリーの<a href="/ja/support/snore-score">いびきスコア</a>の下にあります。いびきスコアのカードで<strong>詳細を見る</strong>をタップすると開きます。回数と区分の下には次の項目があります。</p>
                         <ul>
-                            <li><strong>平均呼吸数</strong>（1分あたりの呼吸回数。成人の正常範囲である12〜20回が参考として表示されます）</li>
-                            <li><strong>平均いびき強度</strong>（デシベル単位）</li>
-                            <li><strong>最長の停止時間</strong>（その夜の最長の停止時間と重症度評価）</li>
-                            <li><strong>あえぎ</strong>（総回数と1時間あたりの回数）</li>
-                            <li><strong>血中酸素</strong>。それを記録する<a href="/ja/support/apple-watch#biometrics">Apple Watch</a>をペアリングしている場合、夜間に血中酸素が95%を下回っていた時間の割合と最低値</li>
+                            <li><strong>乱れのグループ。</strong>互いに2分以内に起きた乱れのまとまりです。合計数と、最も長いグループが表示されます。</li>
+                            <li><strong>乱れていた時間。</strong>睡眠のうち、呼吸の乱れが占めた割合です。</li>
+                            <li><strong>典型的な長さ</strong>と最長の長さ。長さごとの内訳も、8〜15秒、15〜25秒、25〜40秒、40秒以上に分けて表示されます。</li>
+                            <li><strong>夜間の推移。</strong>15分ごとの棒グラフです。Apple Watch を着けていた場合は、レム睡眠に網掛けが付きます。棒をタップすると、その時間帯の乱れだけを表示して再生できます。</li>
+                            <li><strong>一覧。</strong>それぞれの乱れは「14秒間の無音、その後あえぎ」や「11秒間のむせるようないびき」のように表示されます。兆候が最も強いものには<strong>完全な気道閉塞の可能性が高い</strong>というラベルが付きます。15秒以上無音だったもの、または無音のあと大きな呼吸やあえぎで終わったものです。再生をタップすると音を聴け、タイムラインのその瞬間に移動することもできます。</li>
+                            <li><strong>レム睡眠。</strong>Apple Watch のレム睡眠が20分以上あると、乱れが夢を見る睡眠に集中していたか、一晩に散らばっていたかを表示します。</li>
+                            <li><strong>血中酸素ウェルネス。</strong><a href="/ja/support/apple-watch#biometrics">Apple Watch</a>が記録していれば、最低値と平均値を表示します。</li>
                         </ul>
-                        <p>呼吸の乱れは<a href="/ja/support/sleep-score#sleep-factors">睡眠スコア</a>にも流れ込みます。いびきと乱れは、睡眠時間、深い睡眠とレム睡眠、効率、覚醒回数とともに、スコアを引き下げうる要因に入っています。呼吸セクションは乱れの活動の詳細ビューで、スコアは全体像です。乱れの回数は<a href="/ja/support/sleep-score#weekly-trends">週間サマリー</a>や要因比較カードにも出ます。アプリの呼吸セクションにある「どのように機能しますか？」ボタンは、検出とその限界の完全な説明を開きます。</p>
+                        <p>カードの下にある「呼吸の乱れはどのように検出されますか？」ボタンをタップすると、アプリ内で詳しい説明が開きます。</p>
+                    </div>
+
+                    <div class="privacy-section" id="compare-watch">
+                        <h2>Apple Watchと比較</h2>
+                        <p>Apple Watch Series 9 以降、Ultra 2 以降、SE 3 は、Apple が「呼吸の乱れ」（Breathing Disturbances）と呼ぶ値を毎晩記録します。お使いのウォッチが対応していれば、Snore Timeline の呼吸の乱れカードの下に<strong>Apple Watchと比較</strong>カードが出て、その値を Snore Timeline の値と並べて表示します。</p>
+                        <ul>
+                            <li><strong>その夜の1時間あたりの回数が2つ。</strong>1つはウォッチ、もう1つは録音によるものです。</li>
+                            <li><strong>一言の判定</strong>：Snore Timeline も一致、回数が多め、回数が少なめのどれかです。</li>
+                            <li><strong>直近30夜のグラフ。</strong>夜をタップすると、その夜の2つの数値が表示されます。</li>
+                        </ul>
+                        <p>2つの数値は違っていて当然です。ウォッチは手首のわずかな動きを測り、Snore Timeline はいびきや呼吸音が途切れるのを聴いています。ぴったり一致することより、同じ夜に両方が上がることのほうが参考になります。</p>
+                        <p>ウォッチの値がヘルスケアに届くのは起床の数時間後なので、朝はカードに<strong>待機中</strong>と表示されることがあります。カードが見当たらない場合は、設定の「ヘルスケア」で<strong>履歴を再インポート</strong>をタップし、新しいデータの種類を許可してください。</p>
+                    </div>
+
+                    <div class="privacy-section" id="timeline-markers">
+                        <h2>タイムラインでの表示</h2>
+                        <p>乱れは、どの拡大レベルでも波形上に淡い紫色の帯で表示されるので、一晩をざっと見渡してグループを見つけられます。いびきのグラフの下にある<strong>呼吸の乱れ</strong>をタップし、矢印で1つずつ進めると、気道が完全にふさがっていた可能性が高いか、気流が止まっていた時間、呼吸が再開したときの音、最も近い血中酸素ウェルネスの値と睡眠ステージがわかります。<a href="/ja/support/timeline-and-playback#playback">音で聴く</a>と、数字を読むのとは受ける印象が違います。医師に見せる価値があるのも、この音声があるからです。</p>
+                        <figure class="support-figure support-figure--card">
+                            <picture>
+                                <source srcset="/support/img/ios/ja/shot-disruption-detail.webp" type="image/webp">
+                                <img src="/support/img/ios/ja/shot-disruption-detail.webp" alt="午前2時38分55秒の乱れ（2件中1件目）。気流がふさがれた時間は12秒、大きく鼻を鳴らす音で呼吸が再開、浅い睡眠、最も近い血中酸素ウェルネスは3分後の92%" loading="lazy" width="1000" height="403">
+                            </picture>
+                            <figcaption>1つの乱れの表示。矢印で次の乱れに進めます。</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="privacy-section" id="older-nights">
+                        <h2>アップデート前の夜</h2>
+                        <p>以前の検出器は、長い無音のあとにあえぎが続いた場合だけを数えていたため、見つかる乱れははるかに少数でした。アップデート前に録音した夜は、以前の回数と以前のカードのまま残り、「以前の検出器で記録された夜です」と表示されます。音声が残っていないので、調べ直すことはできません。新しい夜では数値が大きく上がるはずです。以前の検出器が少なく数えていたためで、呼吸が悪化したわけではありません。最近の夜は最近の夜どうしで比べ、古い夜とは比べないでください。<a href="/ja/support/android">Android アプリ</a>も新しいモデルを使っています。</p>
                     </div>
 
                     <div class="privacy-section" id="gasps">
                         <h2>あえぎと呼吸の乱れの違い</h2>
-                        <p>アプリはあえぎを呼吸の乱れとは別に数えており、この違いは意味を持ちます。あえぎは1つの音、突然の力強い吸気で、停止のあとに続くこともあり、体が空気を求めてもがいているしるしでありうるものです。呼吸の乱れは、ベースラインの呼吸、10秒以上の無音の空白、回復音という3部構成のパターン全体です。あえぎはその周りのパターンなしに起こりうるので、2つの回数は一致しないことがあります。あえぎは合計と1時間あたりの回数で報告されます。乱れは1時間あたりで報告されます。どちらも夜間サマリーにそれぞれの項目として出ますし、<a href="/ja/support/episodes-and-events#event-types">エピソードとイベント</a>ではあえぎを他のイベントタイプと一緒に扱っています。</p>
+                        <p>あえぎは、急に強く息を吸い込む1つの音です。アプリは今も、タイムライン上に独立したイベントとして記録します。呼吸の乱れは、気道がふさがっていた区間全体を指します。乱れがあえぎ、咳、大きく鼻を鳴らす音、大きな呼吸で終わると、一覧にその音の名前が出るので、どのあえぎが閉塞のあとに起きたかがわかります。あえぎとほかのイベントの種類については、<a href="/ja/support/episodes-and-events#event-types">エピソードとイベント</a>で扱っています。</p>
+                        <p>呼吸の乱れは<a href="/ja/support/sleep-score#sleep-factors">睡眠スコア</a>にも反映され、<a href="/ja/support/sleep-score#weekly-trends">トレンド</a>と睡眠要因の比較にも表示されます。トレンドのカードは1時間あたりの回数をグラフにし、完全にふさがっていた可能性が高い回数、続いた長さ、グループになった頻度の内訳も示します。</p>
                     </div>
 
                     <div class="privacy-section" id="cpap">
                         <h2>CPAPを使う夜と静かな呼吸の方</h2>
-                        <p>検出は音に頼っているので、呼吸と回復音の両方が聞き取れるかどうかにかかっています。静かな呼吸、音の小さいCPAP機器、遠すぎるスマートフォンは、どれも信頼性を下げますし、静かな乱れは記録されないことがあります。最初の条件を思い出してください。アプリは停止を見張り始める前に、丸1分の安定した聞こえる呼吸を必要とします。呼吸が一晩中ほとんど聞こえないままだと、ベースラインは決して形成されず、アプリは数え足りないかイベントを見落とします。</p>
-                        <p>回数は低めに出ると考えてください。聞くだけでは次のものを見落とします。</p>
+                        <p>検出は音に頼っているので、呼吸音が聞こえることが前提です。モデルは、近くにいびきがない区間も対象から外します。呼吸が静かな場合、CPAP マスクでいびきが出ない場合、スマートフォンが遠すぎる場合は、印が少なくなることがあります。音だけでは次のものを捉えられません。</p>
                         <ul>
-                            <li>マイクが拾えなかった静かな乱れ</li>
-                            <li>呼吸の努力がないイベント。聞こえる音がないからです</li>
-                            <li>聞こえる回復音なしに終わるイベント</li>
-                            <li>扇風機、ホワイトノイズマシン、空調といった背景音の下に埋もれたもの</li>
+                            <li>気道が閉じきらずに狭くなる、部分的な閉塞</li>
+                            <li>呼吸が静かな人の乱れ。聞き取れる音がほとんどないからです</li>
+                            <li>扇風機、空気清浄機、ホワイトノイズに埋もれた音</li>
+                            <li>乱れのたびに酸素がどれだけ下がったか、どの姿勢で寝ていたか</li>
                         </ul>
-                        <p>この検出は、睡眠ステージの推定に使ったのと同じ睡眠検査の録音57件（<a href="https://doi.org/10.1038/s41597-021-00977-w" rel="noopener noreferrer">PSG-Audio</a>）と照合しました。検査室で判定されるイベントには、低呼吸や、音をまったく立てない静かな無呼吸も含まれるため、この検出で捉えられるのはその一部にすぎません。また、このアプリは臨床的な検証を受けていません。この回数は控えめな推定として扱い、夜ごとのトレンドを追うのに使ってください。数週間にわたって上がる、あるいは下がる割合のほうが、どの一晩の合計よりも多くを語ります。</p>
+                        <p>モデルの学習と検証には、睡眠検査施設の録音データ <a href="https://doi.org/10.1038/s41597-021-00977-w" rel="noopener noreferrer">PSG-Audio</a> を使いました。アプリは臨床的な検証を受けていません。</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">ヒント</span>
-                            <p>乱れを捉える可能性をいちばん高めるには、スマートフォンを30〜60cmほど離して置き、部屋を静かに保ってください。<a href="/ja/support/getting-started#placement">設置ガイド</a>でセッティングを扱っています。</p>
+                            <p>スマートフォンは枕や毛布の下ではなく、頭に近いベッドサイドテーブルに置き、音の大きい扇風機やホワイトノイズはできれば止めてください。Apple Watch を着けると、睡眠ステージと血中酸素ウェルネスも加わります。Android では、これらのデータをヘルスコネクトと共有するウォッチやリングを着けてください。<a href="/ja/support/getting-started#placement">設置ガイド</a>でセッティングを扱っています。</p>
                         </div>
                     </div>
 
@@ -251,6 +271,7 @@
                     <div class="related-pages">
                         <h2>関連ページ</h2>
                         <ul>
+                            <li><a href="/ja/support/snore-score">いびきスコア</a></li>
                             <li><a href="/ja/support/doctor-ready-data">ガイド：医師への持参データ</a></li>
                             <li><a href="/ja/support/how-detection-works">音声検出の仕組み</a></li>
                             <li><a href="/ja/support/episodes-and-events">エピソードとイベント</a></li>
@@ -292,12 +313,13 @@
                     <li><a href="/ja/support/faq">よくある質問</a></li>
                     <li><a href="/ja/blog/">ガイド</a></li>
                     <li><a href="/ja/support/contact">お問い合わせ</a></li>
+                    <li><a href="/ja/tip">寄付する</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

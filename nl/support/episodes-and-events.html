@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/nl/support/episodes-and-events",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-10-30",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/nl/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/nl/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/nl/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/nl/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">Jouw resultaten</span>
                     <h1 class="privacy-title">Episodes, Signalen &amp; gebeurtenissen</h1>
                     <p class="privacy-updated">Hoe afzonderlijke snurkgeluiden worden omgezet in de episodes die je elke ochtend bekijkt.</p>
-                    <p class="article-meta">Door <a href="/nl/about">Menelik Tucker</a> &middot; Gepubliceerd <time datetime="2026-06-13">13 juni 2026</time> &middot; Bijgewerkt <time datetime="2026-10-30">30 oktober 2026</time></p>
+                    <p class="article-meta">Door <a href="/nl/about">Menelik Tucker</a> &middot; Gepubliceerd <time datetime="2026-06-13">13 juni 2026</time> &middot; Bijgewerkt <time datetime="2026-12-28">28 december 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -127,7 +127,7 @@
                         <h2>Signalen vs. episodes</h2>
                         <p>Elke keer dat Snore Timeline een snurk hoort, telt het één <strong>snurksignaal</strong>. Een signaal is de kleinste eenheid die de app bijhoudt, één gedetecteerde snurk. Meer signalen, meer gesnurk.</p>
                         <p>Een <strong>episode</strong> is een groep signalen die kort na elkaar zijn opgetreden. Een periode van af-en-aan snurken rond 2 uur 's nachts verschijnt als één episode met tientallen signalen erin, en dat vertelt je hoe lang het doorging en hoe dicht het zat.</p>
-                        <p>Je kunt beide lagen ook tijdens de nacht zien. Terwijl de opname loopt, toont de Live Activiteit twee lopende tellingen, het <strong>episodeaantal</strong> naast een golfvormicoon en de <strong>signaaltelling</strong> naast een maanpictogram. Ze geven je een ruw idee van hoe de nacht verloopt. De volledige uitsplitsing staat de volgende ochtend in de app. Zie <a href="/nl/support/siri-and-shortcuts#live-activity">Live Activiteit</a> voor het instellen.</p>
+                        <p>Je kunt het aantal episodes ook 's nachts volgen. Tijdens het opnemen kan de Live Activity laten zien hoeveel <strong>episodes</strong> de app tot nu toe heeft gevonden, bijvoorbeeld "12 snurkepisodes". Dat geeft je een ruw idee van hoe de nacht verloopt. De volledige uitsplitsing staat de volgende ochtend in de app. Bij <a href="/nl/support/siri-and-shortcuts#live-activity">Live Activity</a> lees je hoe je dit instelt.</p>
                     </div>
 
                     <div class="privacy-section" id="grouping">
@@ -188,10 +188,10 @@
                             </svg>
                             <figcaption>Een pauze van 20 seconden blijft binnen een episode. 30 seconden stilte splitst hem in tweeën.</figcaption>
                         </figure>
-                        <p>Stille momenten binnen een episode gaan ook niet verloren. Een stille periode langer dan 10 seconden binnen een episode wordt bijgehouden als een <strong>significante pauze</strong>, zodat je de onderbrekingen ziet zonder dat de episode uit elkaar valt.</p>
+                        <p>Stille momenten binnen een episode gaan ook niet verloren. Is het binnen een episode langer dan 10 seconden stil, dan telt dat als een <strong>stille pauze</strong>. Op de pagina van de episode zie je hoeveel het er waren en hoelang de langste duurde.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tip</span>
-                            <p>Een significante pauze is niet hetzelfde als een ademhalingsonderbreking. De app markeert een onderbreking alleen wanneer hoorbare ademhaling in de minuut ervoor plaatsmaakt voor 10 of meer seconden volledige stilte, en daarna een snurksignaal die stilte doorbreekt. <a href="/nl/support/breathing-disruptions#detection-conditions">Ademhalingsonderbrekingen</a> zet alle voorwaarden op een rij.</p>
+                            <p>Een stille pauze is niet hetzelfde als een ademhalingsonderbreking. Een onderbreking is een periode van 8 seconden of langer die volgens het detectiemodel van de app klinkt als een geblokkeerde luchtweg, stil of niet. Op <a href="/nl/support/breathing-disruptions#detection-conditions">Ademhalingsonderbrekingen</a> lees je hoe het model dat bepaalt.</p>
                         </div>
                     </div>
 
@@ -204,37 +204,37 @@
                             <li><strong>Piekvolume</strong>: het luidste moment, in decibel.</li>
                             <li><strong>Gemiddeld volume</strong>: het algemene geluidsniveau.</li>
                             <li><strong>Gebeurtenisoverzicht</strong>: aantallen snurken, naar adem happen, hoesten en praten in de slaap.</li>
-                            <li><strong>Snurken per minuut</strong>: de snurkfrequentie van de episode, getoond naast de volumewaarden bij snurkepisodes van langer dan een minuut.</li>
-                            <li><strong>Begrijpelijke samenvatting</strong>: iets als "Zwaar snurken gedurende meer dan 20 minuten, met een ademhalingsonderbreking".</li>
-                            <li><strong>Achtergrondgeluid kamer</strong> en <strong>Detectiedrempel</strong>, bij episodes met Hard geluid: het gelijkmatige achtergrondniveau van de kamer die nacht, en het niveau dat het geluid moest overschrijden. <a href="/nl/support/how-detection-works#loud-sound-detection">Detectie van luide geluiden</a> legt beide uit.</li>
+                            <li><strong>Signalen per minuut</strong>: hoe vaak de geluiden kwamen, bij episodes van langer dan een minuut.</li>
+                            <li><strong>Begrijpelijke samenvatting</strong>: iets als "Zwaar gesnurk langer dan 20 minuten, met één ademhalingsonderbreking".</li>
+                            <li><strong>Achtergrondgeluid kamer</strong> en <strong>Detectiedrempel</strong>, bij episodes met Luid geluid: het gelijkmatige achtergrondniveau van de kamer die nacht, en het niveau dat het geluid moest overschrijden. <a href="/nl/support/how-detection-works#loud-sound-detection">Detectie van luide geluiden</a> legt beide uit.</li>
                         </ul>
-                        <p>Snurkepisodes van langer dan ongeveer vijf minuten ruilen de kleine golfvormstrook in voor een <strong>frequentiegrafiek</strong>. Dat is een lijn die het aantal snurken per minuut over de episode volgt, met de drukste en de rustigste minuut gelabeld, en eventuele ademhalingsonderbrekingen getekend als gearceerde banden op hun echte plek en breedte. Tik ergens op de grafiek om het afspelen vanaf dat moment te starten, en een afspeelkop loopt mee langs de lijn terwijl de audio speelt. In plaats van "deze episode was slecht" krijg je "hij piekte op 37 snurken per minuut, vlak voor die onderbreking".</p>
+                        <p>Tik op een episode om de pagina ervan te openen. Bij een snurkepisode van langer dan vijf minuten zie je daar een <strong>frequentiegrafiek</strong> in plaats van de golfvorm. Dat is een lijn die het aantal snurkgeluiden per minuut over de episode volgt, met de drukste en de rustigste minuut gelabeld. Ademhalingsonderbrekingen staan erin als gearceerde banden op hun echte plek en breedte. Tik ergens op de grafiek om vanaf dat moment af te spelen. Een afspeelkop loopt mee langs de lijn terwijl de audio speelt. In plaats van "deze episode was slecht" krijg je "hij piekte op 37 snurkgeluiden per minuut, vlak voor die onderbreking".</p>
                         <figure class="support-figure support-figure--phone">
                             <picture>
-                                <source srcset="/support/img/nl/shot-rate-charts.webp" type="image/webp">
-                                <img src="/support/img/shot-rate-charts.png" alt="Een episodekaart met een frequentiegrafiek van snurken per minuut die piekt op 28 snurken per minuut" loading="lazy" width="603" height="1311">
+                                <source srcset="/support/img/ios/nl/shot-rate-charts.webp" type="image/webp">
+                                <img src="/support/img/ios/nl/shot-rate-charts.webp" alt="De pagina van een episode: Zwaar gesnurk langer dan 10 minuten, met een ademhalingsonderbreking, een frequentiegrafiek die piekt op 41 snurkgeluiden per minuut, 293 snurksignalen en 24,4 signalen per minuut" loading="lazy" width="600" height="1304">
                             </picture>
-                            <figcaption>Frequentiegrafieken op de episodekaarten, en de live weergave van snurken/min onder de golfvorm.</figcaption>
+                            <figcaption>De frequentiegrafiek op de pagina van een episode.</figcaption>
                         </figure>
                         <p>Volumemetingen staan in dB SPL, en de app meet tot 105 dB. Lees het als een volumemeter. Elke episode krijgt zowel een piek als een gemiddelde, en dat doet ertoe, want een lange episode met één luide uitbarsting is iets anders dan een korte die de hele weg luid bleef. <a href="/nl/support/how-detection-works#decibels">Hoe Detectie Werkt</a> behandelt de decibelschaal.</p>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/nl/shot-episodes.webp" type="image/webp">
-                                    <img src="/support/img/shot-episodes.png" alt="Episodelijst van Snore Timeline" loading="lazy" width="600" height="1170">
+                                    <source srcset="/support/img/ios/nl/shot-episodes.webp" type="image/webp">
+                                    <img src="/support/img/ios/nl/shot-episodes.webp" alt="De lijst Snurkepisodes: kaarten met de titels Zwaar gesnurk en Hoorbaar gesnurk, met hun tijd, duur en piekluidheid, elk met een afspeelknop" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:69.7%;width:96.0%;height:24.5%"></span>
+                                <span class="magnify-region" style="left:4.0%;top:50.9%;width:92.0%;height:13.6%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Ingezoomd</span>
                                 <picture>
-                                    <source srcset="/support/img/nl/shot-episode-card.webp" type="image/webp">
-                                    <img src="/support/img/shot-episode-card.png" alt="Een episodekaart met begin- en eindtijd, duur, piek- en gemiddeld decibel, en een tag voor Snurksignalen" loading="lazy" width="1000" height="498">
+                                    <source srcset="/support/img/ios/nl/shot-episode-card.webp" type="image/webp">
+                                    <img src="/support/img/ios/nl/shot-episode-card.webp" alt="Een episodekaart met de titel Hoorbaar gesnurk: 8:28 uur, 24 seconden, piek van 59 dB, een afspeelknop en de golfvorm" loading="lazy" width="1000" height="322">
                                 </picture>
-                                <figcaption>Elke episode toont zijn duur, piek- en gemiddeld dB, gebeurtenistags en een begrijpelijke samenvatting zoals &#8220;Licht snurken, met meerdere stille perioden.&#8221;</figcaption>
+                                <figcaption>Elke kaart toont een korte titel zoals &#8220;Zacht gesnurk&#8221;, de begintijd, de duur, de piek in dB en eventueel naar adem happen, hoesten of ademhalingsonderbrekingen. Tik erop voor het gemiddelde en het volledige overzicht.</figcaption>
                             </div>
                         </figure>
-                        <p>Episodes hangen ook aan de audio vast. Tik op een episode op de tijdlijn om dat deel van je opname af te spelen, met geluidsverbetering zodat de slaapgeluiden beter hoorbaar zijn. <a href="/nl/support/timeline-and-playback#playback">Tijdlijn &amp; afspelen</a> laat zien hoe.</p>
+                        <p>Episodes zijn ook aan de audio gekoppeld. Tik op de afspeelknop op de kaart van een episode om dat deel van je opname af te spelen, met geluidsverbetering zodat de slaapgeluiden beter hoorbaar zijn. <a href="/nl/support/timeline-and-playback#playback">Tijdlijn &amp; afspelen</a> laat zien hoe.</p>
                     </div>
 
                     <div class="privacy-section" id="descriptions">
@@ -243,35 +243,35 @@
                         <p><strong>Volumebanden</strong> vertalen decibelwaarden naar woorden:</p>
                         <ul>
                             <li><strong>Zeer zacht</strong>: onder 40 dB</li>
-                            <li><strong>Licht</strong>: 40 tot 48 dB</li>
+                            <li><strong>Zacht</strong>: 40 tot 48 dB</li>
                             <li><strong>Hoorbaar</strong>: 48 tot 56 dB</li>
                             <li><strong>Zwaar</strong>: 56 dB en hoger</li>
                         </ul>
-                        <p><strong>Ritmepatronen</strong> beschrijven de tussenruimte tussen signalen:</p>
+                        <p><strong>Ritmeconsistentie</strong>, op de pagina van elke episode van vijf minuten of langer, beschrijft de tijd tussen de signalen:</p>
                         <ul>
                             <li><strong>Ritmisch</strong>: consistente intervallen tussen snurken</li>
                             <li><strong>Regelmatig</strong>: kleine variaties in timing</li>
-                            <li><strong>Onregelmatig</strong>: afwisselend stoppen en starten</li>
+                            <li><strong>Met pauzes</strong>: signalen die stopten en weer begonnen, of met ongelijke tussenpozen kwamen</li>
                         </ul>
                         <p><strong>Trends</strong> geven de richting, of het snurken luider werd, wegzakte of gelijk bleef in de loop van de episode.</p>
-                        <p>Dus een samenvatting als "Zwaar snurken gedurende meer dan 20 minuten" betekent dat het volume van de episode in de band van 56+ dB viel en dat hij voorbij de 20 minuten liep. Elk woord verwijst naar een getal dat je in de eigen statistieken van de episode kunt nakijken.</p>
+                        <p>Dus een samenvatting als "Zwaar gesnurk langer dan 20 minuten" betekent dat het volume van de episode in de band van 56+ dB viel en dat hij voorbij de 20 minuten liep. Elk woord verwijst naar een getal dat je in de eigen statistieken van de episode kunt nakijken.</p>
                     </div>
 
                     <div class="privacy-section" id="event-types">
                         <h2>Types episodes en gebeurtenissen</h2>
-                        <p>Snurken is niet het enige wat de app classificeert, en episodes dragen een typelabel zodat je de nacht kunt scannen en naar de delen kunt springen die je wilt. Er zijn vier types:</p>
+                        <p>Snurken is niet het enige wat de app herkent, en in de titel van elke episode staat wat erin zat. Met Filteren en sorteren toon je alleen de soorten die je wilt. De app deelt ze zo in:</p>
                         <ul>
                             <li><strong>Ademhaling</strong>: snurken, naar adem happen, hoesten en ademhalingsonderbrekingen.</li>
                             <li><strong>Praten in de slaap</strong>: spraak gedetecteerd tijdens de slaap.</li>
-                            <li><strong>Hard geluid</strong>: geïsoleerde harde geluiden, vaak uit de omgeving.</li>
+                            <li><strong>Luid geluid</strong>: geïsoleerde harde geluiden, vaak uit de omgeving.</li>
                             <li><strong>Gemengd</strong>: ademhalingsgeluiden en praten in de slaap samen.</li>
                         </ul>
                         <p>Een episode waar uiteindelijk geen geclassificeerde geluiden in zitten wordt weergegeven als een <strong>stille periode</strong>.</p>
                         <p>Binnen ademhalingsepisodes krijgen naar adem happen en hoesten elk een eigen teller naast de hoofdtelling voor snurken, zodat je kunt zien waar elke episode uit bestond in plaats van één op een hoop gegooid totaal. <a href="/nl/support/how-detection-works#sound-types">Hoe Detectie Werkt</a> beschrijft hoe de classificator ze uit elkaar houdt.</p>
-                        <p>Als je meer labels voor Hard geluid ziet dan je zou verwachten, is de kamer meestal de reden. Achtergrondgeluid dekt de ademhalingspatronen af waar de snurkclassificator op steunt, en zodra een kamer in rust boven ongeveer 45 dB zit, worden meer geluiden vastgelegd als Hard geluid-signalen in plaats van snurkepisodes. Minderen met ventilatoren, witte-ruis-apparaten, ventilatie en een tv die aan blijft staan helpt de app om snurken nauwkeuriger te classificeren. <a href="/nl/support/how-detection-works#background-noise">Achtergrondgeluid</a> behandelt wat je het eerst kunt aanpakken.</p>
+                        <p>Als je meer labels voor Luid geluid ziet dan je zou verwachten, is de kamer meestal de reden. Achtergrondgeluid dekt de ademhalingspatronen af waar de snurkclassificator op steunt, en zodra een kamer in rust boven ongeveer 45 dB zit, worden meer geluiden vastgelegd als Luid geluid-signalen in plaats van snurkepisodes. Minderen met ventilatoren, witte-ruis-apparaten, ventilatie en een tv die aan blijft staan helpt de app om snurken nauwkeuriger te classificeren. <a href="/nl/support/how-detection-works#background-noise">Achtergrondgeluid</a> behandelt wat je het eerst kunt aanpakken.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tip</span>
-                            <p>Wil je weten hoe vaak je gisternacht hebt gesnurkt? Open die nacht en bekijk de totalen per nacht en de episodelijst. Elke episode toont zijn eigen signaaltelling, met naar adem happen en hoesten apart geteld naast het snurken.</p>
+                            <p>Wil je weten hoe vaak je afgelopen nacht hebt gesnurkt? Open die nacht en bekijk de totalen per nacht en de episodelijst. Tik op een episode voor het aantal signalen daarvan, met naar adem happen en hoesten apart geteld.</p>
                         </div>
                         <p>Eén ding om in gedachten te houden. Snore Timeline analyseert alleen audio. Episodeaantallen en gebeurtenislabels zijn voor je eigen inzicht, of om mee te nemen naar een arts, en de app stelt geen diagnose van slaapapneu of welke andere aandoening dan ook.</p>
                     </div>
@@ -320,12 +320,13 @@
                     <li><a href="/nl/support/faq">FAQ</a></li>
                     <li><a href="/nl/blog/">Gidsen</a></li>
                     <li><a href="/nl/support/contact">Contact</a></li>
+                    <li><a href="/nl/tip">Doneren</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Alle rechten voorbehouden.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

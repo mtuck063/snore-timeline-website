@@ -1,0 +1,25 @@
+name = "snore-timeline-votes"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+
+# Served at https://votes.snoretimeline.com. Cloudflare creates the DNS record
+# on deploy; the website's own records are untouched.
+workers_dev = false
+routes = [
+  { pattern = "votes.snoretimeline.com", custom_domain = true }
+]
+
+# Vote totals and shared prompts. The id isn't a secret.
+# New tables: `npx wrangler d1 migrations apply snore-timeline-votes --remote`.
+[[d1_databases]]
+binding = "DB"
+database_name = "snore-timeline-votes"
+database_id = "db8c6443-cd1e-4746-84af-036ed57c2715"
+migrations_dir = "migrations"
+
+[vars]
+ALLOWED_ORIGIN = "https://snoretimeline.com"
+
+# No request logs.
+[observability]
+enabled = false

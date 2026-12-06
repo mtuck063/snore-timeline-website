@@ -82,9 +82,9 @@
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Forside", "item": "https://snoretimeline.com/da/"},
-        {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://snoretimeline.com/da/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "Søvnapps uden abonnement (2026)", "item": "https://snoretimeline.com/da/blog/sleep-tracker-no-subscription"}
+        { "@type": "ListItem", "position": 1, "name": "Forside", "item": "https://snoretimeline.com/da/" },
+        { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://snoretimeline.com/da/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Søvnapps uden abonnement (2026)", "item": "https://snoretimeline.com/da/blog/sleep-tracker-no-subscription" }
       ]
     }
     </script>
@@ -95,14 +95,14 @@
       "headline": "Søvnapps uden abonnement (2026)",
       "description": "Fem søvnapps til iPhone, der er gratis eller koster én gang, hvad hver kræver, og hvilke ringe og ure der sender søvn til Apple Health uden medlemskab.",
       "url": "https://snoretimeline.com/da/blog/sleep-tracker-no-subscription",
-      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://snoretimeline.com/da/blog/sleep-tracker-no-subscription"},
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://snoretimeline.com/da/blog/sleep-tracker-no-subscription" },
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-11-08",
       "dateModified": "2026-11-08",
       "articleSection": "Compare",
       "inLanguage": "da",
-      "author": {"@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about"},
-      "publisher": {"@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": {"@type": "ImageObject", "url": "https://snoretimeline.com/logo.png"}},
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/da/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/da/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/da/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/da/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } },
       "citation": [
         {"@type": "CreativeWork", "name": "Snore Timeline on the App Store", "url": "https://apps.apple.com/us/app/id6751759381"},
         {"@type": "CreativeWork", "name": "AutoSleep on the App Store", "url": "https://apps.apple.com/us/app/id1164801111"},
@@ -138,20 +138,55 @@
         {"@type": "CreativeWork", "name": "How to access your HRV data on Apple Health", "url": "https://www.ultrahuman.com/blog/how-to-access-your-hrv-data-on-apple-health/"},
         {"@type": "CreativeWork", "name": "Galaxy Watch and iPhone compatibility", "url": "https://www.samsung.com/us/support/answer/ANS10004668/"}
       ],
-      "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"]}
+      "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"] }
     }
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "Findes der en søvnapp helt uden abonnement og uden køb?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Snore Timeline har ingen køb i appen af nogen art, og Apples indbyggede app Sundhed koster intet, hvis du ejer et Apple Watch. Sammenligningstabellen dækker mulighederne med engangskøb."}},
-        {"@type": "Question", "name": "Kan en gratis app læse min Oura-ring uden medlemskab?", "acceptedAnswer": {"@type": "Answer", "text": "Ikke på en Gen3 eller Ring 4, fordi Oura kun sender data til Apple Health for aktive medlemmer. En Gen2-ring synkroniserer uden, og tabellen over wearables dækker de andre mærker."}},
-        {"@type": "Question", "name": "Måler Snore Timeline søvn automatisk?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, med et ur eller en ring: nætter, de skriver til Apple Health, dukker op i appen af sig selv. En automatisering i Genveje kan starte lydoptagelsen ved sengetid."}},
-        {"@type": "Question", "name": "Kan jeg måle søvn gratis uden et Apple Watch?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, med en telefonapp, der lytter eller mærker bevægelse ved sengen. Snore Timeline anslår stadier ud fra lyden af din vejrtrækning; måling uden ur dækker placering og opsætning."}},
-        {"@type": "Question", "name": "Hvilken app uden abonnement optager snorken?", "acceptedAnswer": {"@type": "Answer", "text": "Af de fem her er det kun Snore Timeline, der optager lyd. Snorkeapps uden abonnement sammenligner de egentlige snorkeoptagere efter pris."}}
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "Findes der en søvnapp helt uden abonnement og uden køb?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Ja. Snore Timeline har ingen køb i appen af nogen art, og Apples indbyggede app Sundhed koster intet, hvis du ejer et Apple Watch. Sammenligningstabellen dækker mulighederne med engangskøb."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Kan en gratis app læse min Oura-ring uden medlemskab?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Ikke på en Gen3 eller Ring 4, fordi Oura kun sender data til Apple Health for aktive medlemmer. En Gen2-ring synkroniserer uden, og tabellen over wearables dækker de andre mærker."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Måler Snore Timeline søvn automatisk?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Ja, med et ur eller en ring: nætter, de skriver til Apple Health, dukker op i appen af sig selv. En automatisering i Genveje kan starte lydoptagelsen ved sengetid."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Kan jeg måle søvn gratis uden et Apple Watch?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Ja, med en telefonapp, der lytter eller mærker bevægelse ved sengen. Snore Timeline anslår stadier ud fra lyden af din vejrtrækning; måling uden ur dækker placering og opsætning."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Hvilken app uden abonnement optager snorken?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Af de fem her er det kun Snore Timeline, der optager lyd. Snorkeapps uden abonnement sammenligner de egentlige snorkeoptagere efter pris."
+                      }
+                }
+          ]
     }
     </script>
 </head>
@@ -274,18 +309,18 @@
                                     <tr><th scope="col">Wearable</th><th scope="col">Medlemskab</th><th scope="col">Gratis uden det</th><th scope="col">Søvn når gratis frem til Apple Health</th></tr>
                                 </thead>
                                 <tbody>
-                                    <tr><th scope="row">Apple Watch</th><td>Intet</td><td>Alt</td><td>Ja, inklusive HRV</td></tr>
+                                    <tr><th scope="row">Apple Watch</th><td>Intet</td><td>Alt</td><td>Ja, inklusive pulsvariation (HRV)</td></tr>
                                     <tr><th scope="row">Oura Gen3, Ring 4</th><td>Valgfrit, 5,99 $/md. eller 69,99 $/år</td><td>Kun tre daglige scorer</td><td>Nej, kræver medlemskab</td></tr>
                                     <tr><th scope="row">WHOOP</th><td>Påkrævet, 199 $ til 359 $/år</td><td>Intet nyt efter prøveperioden</td><td>Nej, den holder op med at indsamle data</td></tr>
-                                    <tr><th scope="row">Google Health (Fitbit)</th><td>Valgfrit, 9,99 $/md.</td><td>Søvnscore, stadier, parathed</td><td>Ja, stadier, puls, SpO2; ingen HRV</td></tr>
-                                    <tr><th scope="row">Garmin</th><td>Valgfrit, 69,99 $/år</td><td>Alle eksisterende funktioner</td><td>Ja, søvn og puls; ingen HRV</td></tr>
+                                    <tr><th scope="row">Google Health (Fitbit)</th><td>Valgfrit, 9,99 $/md.</td><td>Søvnscore, stadier, parathed</td><td>Ja, stadier, puls, SpO2; ingen pulsvariation</td></tr>
+                                    <tr><th scope="row">Garmin</th><td>Valgfrit, 69,99 $/år</td><td>Alle eksisterende funktioner</td><td>Ja, søvn og puls; ingen pulsvariation</td></tr>
                                     <tr><th scope="row">Withings</th><td>Valgfrit, 99,99 $/år</td><td>Dine målinger i dens app</td><td>Ja ved tilmelding før 13. okt. 2026; Nej efter</td></tr>
                                     <tr><th scope="row">Polar</th><td>Valgfrit, 8,99 $/md.</td><td>Hele Polar Flow</td><td>Ja, kun søvntider</td></tr>
-                                    <tr><th scope="row">Ultrahuman</th><td>Intet</td><td>Data fra ring og app</td><td>Uklart; producenten nævner HRV og temperatur</td></tr>
+                                    <tr><th scope="row">Ultrahuman</th><td>Intet</td><td>Data fra ring og app</td><td>Uklart; producenten nævner pulsvariation og temperatur</td></tr>
                                 </tbody>
                             </table>
                         </div>
-                        <p>Min app læser det, der kommer frem, og bygger sin restitutionsscore ud fra det. Et Apple Watch sender HRV og de andre vitale værdier. Garmin og Google Health sender ingen HRV, så scoren kører på de vitale værdier, de faktisk sender, og Polar sender kun søvntider.</p>
+                        <p>Min app læser det, der kommer frem, og bygger sin restitutionsscore ud fra det. Et Apple Watch sender pulsvariation og de andre vitale værdier. Garmin og Google Health sender ingen pulsvariation, så scoren kører på de vitale værdier, de faktisk sender, og Polar sender kun søvntider.</p>
                         <p>Nætter, din wearable skriver til Apple Health, dukker op i appen uden en optagelse. Data fra dagen, som aktivitet, belastning og parathed, bliver i producentens app. Åbn Garmin Connect om morgenen, for den sender kun data, mens den er åben. Samsungs Galaxy Watch4 og nyere virker slet ikke med en iPhone <a href="#sources">[33]</a>.</p>
                     </div>
 
@@ -295,7 +330,7 @@
                         <h3 id="app-snore-timeline">Snore Timeline</h3>
                         <p>Den optager natten gennem mikrofonen i iPhonen eller AirPods, anslår søvnstadier ud fra din vejrtrækning og lægger snorken og søvntale på en tidslinje, du kan afspille. Den har en gratis Apple Watch-app, <a href="/da/support/wake-up-alarm">Smart vækkealarm</a> og Snorkeprik.</p>
                         <ul>
-                            <li><strong>Gratis version:</strong> alt, også lyd fra hele natten og CSV-eksport til Filer.</li>
+                            <li><strong>Gratis version:</strong> alt, også lyd fra hele natten og CSV-eksport til Arkiver.</li>
                             <li><strong>Pris:</strong> ingen. Intet abonnement og ingen køb i appen <a href="#sources">[1]</a>.</li>
                             <li><strong>Privatlivsetiket:</strong> Data Not Collected.</li>
                             <li><strong>Anmeldelser:</strong> 40 af 41 anmeldelser i den amerikanske App Store (nov. 2025 til okt. 2026) giver 5 stjerner. 22 roser, at den er gratis uden reklamer og abonnement, 19 handler om snorken, 12 kalder den nem at bruge, og 6 nævner søvntale.</li>
@@ -303,7 +338,7 @@
                         </ul>
 
                         <h3 id="app-autosleep">AutoSleep</h3>
-                        <p>AutoSleep måler søvn fra Apple Watch, uden at du skal trykke på en knap, og dens smarte alarm vækker dig med lydløse prikker inden for et vindue på op til 28 minutter <a href="#sources">[11]</a>.</p>
+                        <p>AutoSleep måler søvn fra Apple Watch, uden at du skal trykke på en knap, og dens smarte alarm vækker dig med lydløse prik inden for et vindue på op til 28 minutter <a href="#sources">[11]</a>.</p>
                         <ul>
                             <li><strong>Gratis version:</strong> ingen. Det er en betalt app.</li>
                             <li><strong>Pris:</strong> engangskøb, 9,99 $, ingen køb i appen <a href="#sources">[2]</a>. Kræver et Apple Watch Series 4 eller nyere.</li>
@@ -511,6 +546,7 @@
                     <li><a href="/da/support/faq">FAQ</a></li>
                     <li><a href="/da/blog/">Guides</a></li>
                     <li><a href="/da/support/contact">Kontakt</a></li>
+                    <li><a href="/da/tip">Donér</a></li>
                 </ul>
             </div>
         </div>

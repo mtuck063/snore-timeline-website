@@ -1,6 +1,6 @@
 # Snore Timeline
 
-> Snore Timeline is a free iOS app that records, detects, and visualizes nighttime snoring, breathing pauses, and sleep stages on an interactive timeline. All audio analysis happens on-device. No accounts, no cloud uploads, no tracking, no subscription.
+> Snore Timeline is a free iPhone and Android app that records, detects, and visualizes nighttime snoring, breathing pauses, and sleep stages on an interactive timeline. All audio analysis happens on-device. No accounts, no cloud uploads, no tracking, no subscription.
 
 - Live site: https://snoretimeline.com
 - App Store: https://apps.apple.com/app/apple-store/id6751759381
@@ -15,7 +15,7 @@
 
 The interactive timeline that reveals every snoring episode, breathing pause, and sleep sound throughout your night.
 
-Free on iOS. No subscription. 100% Private. Real-time Detection.
+Free on iPhone and Android. No subscription. 100% Private. Real-time Detection.
 
 ## Features
 
@@ -25,7 +25,7 @@ Free on iOS. No subscription. 100% Private. Real-time Detection.
 
 **03. Review Episodes** — Consecutive snores are grouped into episodes. See duration, snore count, and plain-English summaries like "12 snores over 3 minutes."
 
-**04. Hear It Yourself** — Tap any moment on the timeline to hear enhanced audio. Confirm what happened with your own ears.
+**04. Hear It Yourself** — Tap the play button on any episode, or any point on the snoring chart, to hear enhanced audio. Confirm what happened with your own ears.
 
 **05. Track Your Progress** — Compare nights and weeks. Export detailed CSV reports and audio files to share with your doctor or track improvements over time.
 
@@ -57,10 +57,10 @@ Estimated from audio analysis. Not a medical device.
 You can export the entire night's audio as a single file, or bulk download all your snoring episodes at once. Exported files are saved to your iPhone's Files app under On My iPhone > Snore Timeline, organized into Recordings (full night) and Snoring Episodes (individual clips).
 
 ### Can I delete the audio but keep my history?
-Yes. In Settings, turn on Storage Limit and pick a cap between 1 GB and 8 GB. Once your recordings pass it, the app clears the oldest nights first. With Keep History switched on, only the playback goes. Your episodes, sleep analysis, and timeline stay, so weekly trends keep working for nights you can no longer hear. To reclaim space right away, set a low cap and tap Over Limit - Tap to Clean Up in Settings. Episode-Only Storage takes a different route: after each night it drops the quiet stretches and keeps the segments with detected episodes, so files shrink while every episode stays playable. Deleting a single night from Settings removes that date's audio and data together.
+Yes. In Settings, turn on Storage Limit and pick a cap between 1 GB and 8 GB. Once your recordings pass it, the app clears the oldest nights first. With Keep History switched on, only the playback goes. Your episodes, sleep analysis, and timeline stay, so your trends keep working for nights you can no longer hear. To reclaim space right away, set a low cap, then tap Clean Up in the "Over your storage limit" banner under Settings > Storage. Episode-Only Storage takes a different route: after each night it drops the quiet stretches and keeps the segments with detected episodes, so files shrink while every episode stays playable. Deleting a single night from Settings removes that date's audio and data together.
 
 ### Can I share my recordings with others?
-Yes. Recordings are saved to your Files app and can also be shared via the share sheet (AirDrop, Messages, email, ChatGPT, and more). To share the full night, go to that night and tap the download icon at the top of the Snoring Episodes list to open Export Report. Turn on Include audio, choose Full-night recording, tap Generate Export, then Share Export. To share an individual episode, tap the download icon on the episode card.
+Yes. Recordings are saved to your Files app and can also be shared via the share sheet (AirDrop, Messages, email, ChatGPT, and more). To share the full night, open that night, tap the share button at the top, choose Spreadsheets, turn on Audio and pick Full night, then tap Export. The share sheet opens when the file is ready. Android has the same steps. To share an individual episode, tap it to open its page, then tap Save audio to Files (Save audio on Android) and Share audio.
 
 ### Where should I place my phone while recording?
 For snoring detection, 3–4 feet works well. For breathing disruption detection, place the phone 1–2 feet away — breathing must be clearly audible. Ideal placement is on a nightstand near your bed, plugged in.
@@ -72,7 +72,7 @@ Unlike apps that sample audio periodically, Snore Timeline captures and analyzes
 No. The app is free with no subscription. All features are included: breathing disruption detection, episode grouping, nightly summaries, sleep stages, and data export.
 
 ### Does it detect breathing pauses?
-Yes. On iPhone, an on-device model trained on sleep-lab recordings marks stretches of 8 seconds or more that sound like a blocked airway, silent or not, and shows each one on the timeline. In sleep-lab testing on people who snore, a mark was right 99% of the time, and the app found about 60% of full blockages, so treat the count as a minimum. This is audio analysis only, not a medical device.
+Yes. An on-device model trained on sleep-lab recordings marks stretches of 8 seconds or more that sound like a blocked airway, silent or not, and shows each one on the timeline. In sleep-lab testing on people who mostly had severe sleep apnea, a mark was right 99% of the time, and the app found about 60% of full blockages. In milder cases it found about 20%, so treat the count as a minimum. This is audio analysis only, not a medical device.
 
 ### How accurate is the snoring detection?
 The app uses Apple's sound classification technology to analyze audio continuously in real time. Detection starts immediately, no calibration needed. All processing happens on-device.
@@ -105,7 +105,7 @@ The settings exist to save storage. Use **High Fidelity** (~25 MB/hour) for the 
 The app analyzes breathing regularity through your phone's microphone. After ~15 minutes it establishes your personal breathing baseline, then classifies periods into Awake, Light Sleep, Deep Sleep, and REM using research-backed thresholds. A fifth label, Silence, covers stretches where breathing is too soft to resolve into a stage with no sign of wakefulness — because the app collects audio only, very quiet breathers (or masking noise like a fan) can be inaudible; rather than guessing, the app credits these stretches as restful sleep that counts toward total sleep time. Steady, regular breathing suggests deep sleep; irregular patterns indicate REM. The algorithm is time-aware, accounting for the natural progression of sleep stages through the night.
 
 ### How accurate are the sleep stage estimates?
-Estimates are based on published research into breathing regularity and sleep stages. They have not been validated against polysomnography and should be treated as estimates, not diagnoses. Research using similar audio-based methods has achieved ~70% accuracy when validated against polysomnography.
+Estimates are based on published research into breathing regularity and sleep stages. They have not been clinically validated and should be treated as estimates, not diagnoses. Research using similar audio-based methods has achieved ~70% accuracy when validated against polysomnography.
 
 Research references:
 - Schumann et al., 2010 — Aging Effects on Cardiac and Respiratory Dynamics in Healthy Subjects across Sleep Stages: https://pmc.ncbi.nlm.nih.gov/articles/PMC2894436/
@@ -169,13 +169,13 @@ Six zoom levels, from most detailed to widest:
 Tip: hold the zoom button to jump fully in or out.
 
 ### The real-time view
-The closest zoom draws sound as one continuous shape rather than bars, and the app opens it the moment a recording starts. A dashed line marks the room's measured noise floor, and the wave grows out from that baseline rather than from zero, so quiet breathing stays visible in a silent bedroom and in a room with a fan running. Each swell has a translucent outer shape tracing the peak and a denser bright center showing how much of that slice held sound: the fullest swells are the ones worth playing. Color names the signal, matching the bars (rose for snoring, cream for sleep talking, pale purple for breathing disruptions, cyan for a gasp, green for a cough), and apricot marks a sound the app counted without naming. The wave brightens about a second before a label can appear, so a bright apricot swell often means the app heard something it could not classify. While recording, the wave stops at the center line and never draws ahead of it. The decibel readout reports the instantaneous level at this zoom instead of a window average.
+The closest zoom draws sound as one continuous shape rather than bars, and the app opens it the moment a recording starts. A dashed line marks the room's measured noise floor, and the wave grows out from that baseline rather than from zero, so quiet breathing stays visible in a silent bedroom and in a room with a fan running. Each swell has a translucent outer shape tracing the peak and a denser bright center showing how much of that slice held sound: the fullest swells are the ones worth playing. Color names the signal, matching the bars (rose for snoring, cream for sleep talking, pale purple for breathing disruptions, lilac for a gasp, yellow for a cough), and apricot marks a sound the app counted without naming. The wave brightens about a second before a label can appear, so a bright apricot swell often means the app heard something it could not classify. While recording, the wave stops at the center line and never draws ahead of it. The decibel readout reports the instantaneous level at this zoom instead of a window average.
 
 ### Post-recording zoom
 When recording stops, the timeline zooms to fit the session: under about 2.5 minutes stays on the real-time view, under 20 minutes lands on 1-second bars, under 100 minutes on 5-second bars, and a full night opens at the 1-minute view.
 
 ### Navigating between nights
-Swipe left or right on the Nightly Summary screen. The same gesture on the Weekly Summary screen moves between weeks.
+Swipe left or right on the Nightly Summary screen.
 
 ### Calendar view
 Jump to any recorded night. Nights are marked with dots: rose for recorded audio, mint for synced watch sleep data.
@@ -189,13 +189,16 @@ Every nightly summary opens with a chart of the night's snoring, headed by the s
 ### Awakening and nudge drill-downs
 Tap Awake in the chart's stage key and a pager steps through every awakening of the night, naming its time and length and writing out how far into the night it came, how hard you were snoring beforehand against your usual rate, and how quickly the snoring returned. On nights with Snore Nudge, a key row counts the nudges; tapping it marks each one on the chart and pages through them with a verdict and the same plain-language reading. The timeline follows either pager, so any moment can be played back.
 
-### Weekly Summary
-Trends across multiple nights:
+### Trends
+Open it with the Trends tab at the bottom. It charts your nights over the last 7, 30 or 90 nights, 6 months, a calendar month or year, all nights, or dates you choose, and compares each range with the one before it.
 
-- Episode count trends
-- Average volumes
-- Total recording time
-- Week-over-week comparisons
+- Snoring: time, how often, Snore Score and loudness
+- Sleep factors: nights with and without each factor, from 3 nights of each
+- Breathing disruptions: rate per hour, how many were likely fully blocked, and longest, with the Apple Watch's own Breathing Disturbances on supported watches
+- Sleep schedule, time asleep with sleep debt, sleep score and awakenings
+- Vitals, deep and REM sleep, sleep talking, loud sounds, and nights to revisit
+
+Tap a point to compare that night with your usual, then open it. On iOS 18 or later, touch and hold, then drag across a chart to zoom in. Details: https://snoretimeline.com/support/sleep-score#weekly-trends
 
 ## Episodes & Events
 
@@ -219,21 +222,21 @@ Each episode shows duration, snore count, peak volume, average volume, event bre
 A stretch, usually 10 to 20 seconds, where your airway closes and little or no air reaches your lungs. Then the airway opens and breathing comes back, often with a snort, a gasp or a deep breath. About 70% of the disruptions the app finds are silent. In the rest, snoring or choking carries on against the blocked airway.
 
 ### How are they detected?
-On iPhone, a detection model runs on the phone. It learned from hundreds of hours of sleep-lab recordings, where sensors at the nose showed when breathing was blocked. No audio leaves the phone.
+A detection model runs on the phone, on iPhone and Android. It learned from hundreds of hours of sleep-lab recordings, where sensors at the nose showed when breathing was blocked. No audio leaves the phone.
 
 1. **Breathing sounds:** four times a second it reads the pitch, regularity and loudness of the sound
 2. **The minutes around each moment:** it judges every second with several minutes of audio on either side
 3. **8 seconds or more:** it marks stretches that sound like a blocked airway; two marks a few seconds apart count as one
 4. **Asleep and near snoring:** it counts only time asleep, and only stretches with snoring within 5 minutes either side
 
-The model works in 5-minute blocks, so a mark shows up 2 to 7 minutes after it happens, and the card updates during the night. The Android app still uses the earlier rule: audible breathing, then 10+ seconds of silence, then a recovery sound.
+The model works in 5-minute blocks, so a mark shows up 2 to 7 minutes after it happens, and the card updates during the night.
 
 ### How accurate it is
-From sleep-lab testing on people who snore or breathe loud enough for the phone to hear:
+A mark is almost always real. A missing mark tells you little. From sleep-lab testing:
 
-- When it marks a disruption, it's right 99% of the time
-- It finds about 60% of full blockages, but few partial ones
-- A sleep study found about 3 times as many (closer to 1.5 times for people whose airway mostly closes fully), so treat the count as a minimum
+- 71 people, most with severe sleep apnea: a mark was right 99% of the time, and the app found about 60% of full blockages and 10% of partial ones
+- 13 people with milder sleep apnea: a mark was right about 94% of the time, and the app found about 20% of full blockages and 4% of partial ones
+- In the first group, a sleep study found about 3 times as many (closer to 1.5 times for people whose airway mostly closes fully). The gap is wider in milder cases, so treat the count as a minimum
 - It misses more in quiet breathers
 
 The model was trained and tested on PSG-Audio sleep-lab recordings. The app has not been clinically validated.
@@ -264,7 +267,7 @@ One number from 0 to 100 for how much you snored. Every night starts at 100 and 
 - **Snore Rate** takes away up to 30 points: time in nonstop snoring, 10 or more snores a minute for 3 minutes or more (all gone at three quarters of your sleep)
 
 ### Where you'll see it
-Under the snoring chart in the nightly summary, a Snore Score card in the Weekly Summary, sleep factor comparisons (3+ nights each side, 5+ point difference), the Tonight recap when the score is low or moved 10+ points, and a Snore Score column in Nightly Summaries.csv. A night with no snoring shows "No snoring" and counts as 100 in the weekly average. Under 30 minutes of sleep gets no score.
+Under the snoring chart in the nightly summary, the Score view of the Snoring card in Trends, sleep factor comparisons (3+ nights each side), the Tonight recap when the score is low or moved 10+ points, and a Snore Score column in Nightly Summaries.csv. A night with no snoring shows "No snoring" and counts as 100 in your averages. Under 30 minutes of sleep gets no score, unless a watch or ring logged 30 minutes or more and the phone recorded at least 75% of it. Naps are left out.
 
 ## Sleep Stages
 
@@ -282,12 +285,12 @@ The app analyzes regularity and variance of breathing patterns. After ~15 minute
 The algorithm also considers breathing rate, snoring patterns, and time of night. Deep sleep typically occurs early; REM increases toward morning.
 
 ### Understanding the hypnogram
-A chart showing progression through stages. Each colored band represents 5 minutes:
+A chart showing progression through stages. Each color is a stage, and a longer bar means more time in that stage:
 
 - Orange — Awake
 - Cyan — Light Sleep
 - Indigo — Deep Sleep
-- Pink/Cyan — REM Sleep
+- Pink — REM Sleep
 
 ### Stage distribution
 A typical night might show:
@@ -300,7 +303,7 @@ A typical night might show:
 These vary by age, health, stress, and other factors.
 
 ### How accurate are sleep stage estimates?
-Based on published research into breathing regularity and sleep stages. Research using similar audio-based methods has achieved ~70% accuracy against polysomnography. The app has not been validated against polysomnography. Treat results as estimates, not diagnoses.
+Based on published research into breathing regularity and sleep stages. Research using similar audio-based methods has achieved ~70% accuracy against polysomnography. The app has not been clinically validated. Treat results as estimates, not diagnoses.
 
 ### Why no sleep stages detected?
 Possible causes:
@@ -315,20 +318,33 @@ Possible causes:
 - Orphanides et al., 2024: https://pmc.ncbi.nlm.nih.gov/articles/PMC11327063/
 - Sleep Stage Classification from Heart-Rate Variability: https://pmc.ncbi.nlm.nih.gov/articles/PMC9241996/
 
+## Naps
+
+During the day, tap Start Nap on today's page. It shows until 3 hours before your usual bedtime, or 8 PM if the app doesn't know it yet. Pick 20, 30 (default), 45 or 90 minutes, a time up to about 3 hours away, or no timer. An alarm rings at the end with your wake-up sound; stop it from the lock screen or the Apple Watch app. The nap card shows time asleep, stages, snoring, and progress toward your sleep goal. Naps count in time asleep, the sleep bank and the duration part of the Sleep Score. They stay out of the Snore Score, breathing disruptions and the night's stages. Details: https://snoretimeline.com/support/naps
+
+## Move to a new iPhone
+
+On the old iPhone: Settings > Move to a New iPhone > Make Backup, then send the file with AirDrop. On the new iPhone: the same screen > Choose Backup File > Restore, then keep the app open while it restores. Restoring replaces what is on that iPhone, and you can undo it for 14 days. Details: https://snoretimeline.com/support/export-and-sharing#new-iphone
+
 ## Audio Playback & Export
 
 ### Listening to recordings
 Tap any episode or moment on the timeline to play that portion. The app includes audio enhancement to make sleep sounds easier to hear.
 
 ### Downloading episode audio
-Tap the download button on any episode to save the clip to the Files app. The app combines all relevant audio segments into a single file.
+Tap an episode to open its page, then tap Save audio to Files (Save audio on Android) at the bottom. The app combines all relevant audio segments into a single file.
 
 ### Where to find downloads
 - Files > On My iPhone > Snore Timeline > Recordings — full night recordings
 - Files > On My iPhone > Snore Timeline > Snoring Episodes — individual episode clips and CSV exports
 
 ### Exporting data
-Two CSV files per night:
+Open a night, tap the share button at the top, and pick this night, 7 days, 30 days, all time or your own dates. Spreadsheets makes one ZIP with a CSV per category: nightly summary, sleep stages, detected events and watch biometrics. File for AI chats makes one text file with your nights, sleep factors and notes, plus instructions for the AI. Prompts: https://snoretimeline.com/support/analyze-with-ai
+The Export Night action in Apple's Shortcuts app can save 1 to 90 nights to a folder on a schedule. Android has an Export last night shortcut that automation apps can run. Steps: https://snoretimeline.com/support/automate-exports
+Doctor report makes a PDF of up to 90 nights for a doctor, with up to 5 optional audio clips. On iPhone it is a file type on the export sheet. On Android it is a row on the Export page. Steps: https://snoretimeline.com/support/doctor-ready-data
+On Android, exports go to Downloads > SnoreTimeline Reports and episode clips to Downloads > Snoring Episodes. Details: https://snoretimeline.com/support/android
+
+Each night's own audio folder also holds two CSV files:
 
 **Nightly Summary.csv** — overall statistics:
 - Total recording time and date
@@ -353,18 +369,18 @@ CSV files open in Excel, Numbers, Google Sheets, or any spreadsheet app.
 
 ### Recording quality options
 
-**Basic (Snore-Focused) — ~8 MB/hour**
+**Basic — ~8 MB/hour**
 - Compresses recordings to focus on frequencies below 4,000 Hz
 - Optimized for snoring sounds (50 Hz–3 kHz)
 - Smallest file size
 - Quieter sounds may be less detailed
 
-**Standard (Clear Audio) — ~15 MB/hour**
+**Standard — ~15 MB/hour**
 - Captures up to 8,000 Hz (full speech range)
 - Balance of quality and storage
 - Better for distinguishing snores from other sounds
 
-**High Fidelity (Full Detail) — ~25 MB/hour**
+**High Fidelity — ~25 MB/hour**
 - Records full audible spectrum up to 24,000 Hz
 - Preserves all detail including room acoustics
 - Most storage
@@ -431,7 +447,7 @@ The detection model needs to hear you. Common reasons for few or no marks:
 Snore Timeline reads sleep stages and vitals from Apple Health, so any watch, ring, or band whose app writes sleep to Apple Health works. Both sides need permission:
 
 - In the device's own app, turn on its Apple Health connection and allow it to write Sleep (plus heart rate, HRV, and blood oxygen for vitals)
-- In Snore Timeline, Settings > Health Integration > Apple Health, then approve the iOS permission sheet
+- In Snore Timeline, Settings > Apple Health, turn it on, then approve the iOS permission sheet
 - Open the device's app in the morning so it syncs to Apple Health
 - In the night's Sleep Insights card, tap View Breakdown and pick the device at the top to see its stages next to the recording
 - Device not listed in the Health app under Browse > Sleep > Data Sources & Access: it isn't writing sleep to Health, so fix that in the device's app
@@ -452,7 +468,7 @@ No. No analytics, no tracking, no accounts.
 Delete recordings from within the app's timeline, or uninstall the app to remove everything.
 
 ### Can I share my data?
-Yes. Use the export feature to save recordings and CSV reports, then share via email, messaging, cloud storage, etc.
+Yes. Make a PDF doctor report of up to 90 nights, with up to 5 audio clips. You can also export recordings and CSV reports, then share via email, messaging, cloud storage, etc.
 
 For full details, see the Privacy Policy.
 
@@ -463,6 +479,28 @@ For full details, see the Privacy Policy.
 Source: https://snoretimeline.com/blog/
 
 Comparison and how-to pages. Every claim on these pages links to a source. App Store privacy labels, prices and ratings were re-checked on 27 September 2026 (US store) and are developer self-declarations.
+
+## How to Prepare for a Sleep Study: Checklist and What to Bring
+Source: https://snoretimeline.com/blog/prepare-for-a-sleep-study
+
+Start two weeks ahead: keep a sleep diary and write down your medicines and symptoms. On the day, skip naps and alcohol, stop caffeine at noon, and wash your hair without adding products. If your clinic’s instructions differ, follow those. A snoring app can show the doctor your usual nights, but keep it off during the test unless the clinic says yes.
+
+- Two weeks before: start a sleep diary and ask the doctor about each medicine you take.
+- Test day: no naps, alcohol, hair products or lotion, and no caffeine after noon.
+- Test night: turn your own recording off unless the clinic agrees to it. Some home tests need your phone for themselves.
+- Snoring app: record in the weeks before, then bring a one- or two-page report.
+- Negative home test: it can’t rule out sleep apnea if you still have symptoms. Ask about a lab study.
+
+## Best App to Test a Snoring Remedy (2026): 5 Apps Compared
+Source: https://snoretimeline.com/blog/best-app-to-test-snoring-remedy
+
+To test a snoring remedy for free, use Snore Timeline. You tag the nights you used the remedy, and after 3 nights with it and 3 without, the app compares your snoring, breathing disruptions and sleep. I make Snore Timeline, so weigh that. SnoreLab is the main alternative: tagging is free, but the Trends page that compares remedies needs Premium.
+
+- Free comparison: Snore Timeline is the only one of these five that compares your nights without charging.
+- Pay once: AutoSnore costs $4.99 and compares nights from the last 28 days.
+- Sleep, not snoring: Sleep Cycle and Pillow compare your sleep quality, and only in their paid versions.
+- Test length: record at least 4 nights with the remedy and 4 without. One night can mislead you.
+- One at a time: if you start two remedies in the same week, you won’t know which one helped.
 
 ## Do Nasal Strips Work for Snoring? How to Test Strips and Dilators
 Source: https://snoretimeline.com/blog/do-nasal-strips-work-for-snoring
@@ -478,7 +516,7 @@ Yes, for some people. Nasal strips and dilators that sit inside your nostrils wi
 ## How to Record Yourself Sleeping on iPhone: 3 Ways Compared
 Source: https://snoretimeline.com/blog/how-to-record-yourself-sleeping-iphone
 
-Yes. An iPhone can record you sleeping three ways: Voice Memos, a Camera video, or a sleep recorder app that labels what it hears. For a whole night, use a sleep recorder. Apple doesn’t say how long Voice Memos or video can record or how much battery a night takes, and neither one marks the moments worth hearing. I make Snore Timeline, which keeps recording with the screen locked, labels snoring, sleep talking and gasps on a timeline, and uses about 3 to 5% of your battery an hour.
+Yes. An iPhone can record you sleeping three ways: Voice Memos, a Camera video, or a sleep recorder app that labels what it hears. For a whole night, use a sleep recorder. Apple doesn’t say how long Voice Memos or video can record or how much battery a night takes, and neither one marks the moments worth hearing. I make Snore Timeline, which keeps recording with the screen locked, labels snoring, sleep talking and gasps on a timeline, and uses about 5 to 7% of your battery an hour.
 
 - Three ways: Voice Memos and the Camera come with the iPhone. A sleep recorder app also labels the sounds, so you can jump straight to them.
 - Voice Memos: recording stops if another app starts playing audio [1]. Skip Silence skips the quiet parts when you play it back [2].
@@ -548,19 +586,19 @@ Sometimes. Mouth tape can cut snoring if you snore with your mouth open and brea
 ## Which Snoring Apps Collect Your Data?
 Source: https://snoretimeline.com/blog/snoring-app-privacy-labels
 
-Four of the 14 snoring and sleep apps I checked show “Data Not Collected” on the App Store, as declared on 1 November 2026, and they’re Snore Timeline, AutoSnore, SnoreClock and Somnio+. Snore Timeline is the only one of the 14 with both that label and no purchases of any kind. The other eight declare data linked to your identity: SnoreLab, Sleep Cycle, Pillow, ShutEye, BetterSleep, SleepScore, Snollo and Snore Control, with four of them (SnoreLab, Sleep Cycle, ShutEye and BetterSleep) also declaring data used to track you. Developers write these labels themselves. Check again on install day.
+Four of the 15 snoring and sleep apps I checked show “Data Not Collected” on the App Store, as declared on 1 November 2026 (29 December for Moonap), and they’re Snore Timeline, AutoSnore, SnoreClock and Somnio+. Snore Timeline is the only one of the 15 with both that label and no purchases of any kind. Another eight declare data linked to your identity: SnoreLab, Sleep Cycle, Pillow, ShutEye, BetterSleep, SleepScore, Snollo and Snore Control, with four of them (SnoreLab, Sleep Cycle, ShutEye and BetterSleep) also declaring data used to track you. Developers write these labels themselves. Check again on install day.
 
-- Four of the 14 apps declare Data Not Collected. They’re Snore Timeline, AutoSnore, SnoreClock and Somnio+.
-- Snore Timeline is the only one of the 14 with Data Not Collected and no purchases. The rest charge. AutoSnore costs $4.99 once and SnoreClock $9.99 once, while Somnio+ sells weekly and annual subscriptions.
+- Four of the 15 apps declare Data Not Collected. They’re Snore Timeline, AutoSnore, SnoreClock and Somnio+.
+- Snore Timeline is the only one of the 15 with Data Not Collected and no purchases. The rest charge. AutoSnore costs $4.99 once and SnoreClock $9.99 once, while Somnio+ sells weekly and annual subscriptions.
 - Eight apps declare data linked to your identity. Four of those also declare Data Used to Track You.
 - Four apps declare Audio Data. SnoreLab marks it as linked to you, while ShutEye, Koala Nap and Snore Recorder - Sleep Monitor mark it as not linked.
 - Apple states that developers self-report these labels. They can change them at any time, without an app update.
-- Privacy policies of the ten data-collecting apps were my second source. None says the company sells data for money. One says its ad-network use counts as a sale or share under California law, and four don’t mention selling personal data at all. The four Data Not Collected apps weren’t part of that read.
+- Privacy policies of the eleven data-collecting apps were my second source. None says the company sells data for money. One says its ad-network use counts as a sale or share under California law, and five don’t mention selling personal data at all. The four Data Not Collected apps weren’t part of that read.
 
 ## Snore Timeline vs SnoreLab: Privacy, Price and Recording
 Source: https://snoretimeline.com/blog/snore-timeline-vs-snorelab
 
-Snore Timeline has no subscription and no in-app purchases, and its App Store privacy label reads Data Not Collected. SnoreLab has a limited free tier, sells Premium for $5.99 to $59.99 on the App Store, and declares data in all three label tiers, including Usage Data used to track you. My app records the whole night and puts every sound, sleep talking included, on a zoomable timeline, then gives the night a 0 to 100 sleep score with snoring as one factor. It also estimates your sleep stages from the recording itself, so you don’t need a wearable or Apple Health, while SnoreLab’s sleep phases come from an Apple Watch through Apple Health. SnoreLab’s Snore Score is a single snoring intensity number where higher means more snoring, and Premium adds breathing metrics. Snore Timeline has a Snore Score too, free, where higher means less snoring.
+Snore Timeline has no subscription and no in-app purchases, and its App Store privacy label reads Data Not Collected. SnoreLab has a limited free tier, sells Premium for $5.99 to $59.99 on the App Store, and declares data in all three label tiers, including Identifiers and Usage Data used to track you. My app records the whole night and puts every sound, sleep talking included, on a zoomable timeline, then gives the night a 0 to 100 sleep score with snoring as one factor. It also estimates your sleep stages from the recording itself, so you don’t need a wearable or Apple Health, while SnoreLab’s sleep phases come from an Apple Watch through Apple Health. SnoreLab’s Snore Score is a single snoring intensity number where higher means more snoring, and Premium adds breathing metrics. Snore Timeline has a Snore Score too, free, where higher means less snoring.
 
 - On price , Snore Timeline charges nothing and sells nothing, while SnoreLab’s free version can’t run on 2 consecutive days once you’re past your first 5 sessions, per its FAQ.
 - The privacy labels differ. As declared on the App Store on 1 November 2026, Snore Timeline’s says Data Not Collected, and SnoreLab’s lists data used to track you, data linked to you and data not linked to you.
@@ -596,15 +634,15 @@ Pillow suits someone who wears an Apple Watch every night and wants a polished t
 ## Snore Timeline vs ShutEye: Snore Tracking, Sounds, and Privacy
 Source: https://snoretimeline.com/blog/snore-timeline-vs-shuteye
 
-Snore Timeline has no subscription and no in-app purchases, and its App Store privacy label reads Data Not Collected. ShutEye sells Premium for $9.99 to $59.99 on the App Store and declares Identifiers as data used to track you. ShutEye is built to help you fall asleep, with sleep sounds, bedtime stories and guided meditation next to a sleep tracker that saves clips of your snoring. My app records the whole night, puts every snore on a zoomable timeline you can replay, and exports CSV files and the full-night audio at no cost. Both apps estimate sleep stages from the phone with no wearable, and Snore Timeline draws them under your snoring on the same chart. It also has its own Apple Watch app, and ShutEye doesn't.
+Snore Timeline has no subscription and no in-app purchases, and its App Store privacy label reads Data Not Collected. ShutEye sells Premium for $9.99 to $69.99 on the App Store and declares Identifiers as data used to track you. ShutEye is built to help you fall asleep, with sleep sounds, bedtime stories and guided meditation next to a sleep tracker that saves clips of your snoring. My app records the whole night, puts every snore on a zoomable timeline you can replay, and exports CSV files and the full-night audio at no cost. Both apps estimate sleep stages from the phone with no wearable, and Snore Timeline draws them under your snoring on the same chart. It also has its own Apple Watch app, and ShutEye doesn't.
 
-- On price , Snore Timeline charges nothing and sells nothing. ShutEye's App Store listing shows in-app purchases from $9.99 (1-Month Premium) to $59.99 (1-Year ShutEye Premium), and its FAQ puts advanced sleep tracking and personalized insights behind a premium plan.
+- On price , Snore Timeline charges nothing and sells nothing. ShutEye's App Store listing shows in-app purchases from $9.99 (1-Month Premium) to $69.99 (ShutEye Annual VIP), and its FAQ puts advanced sleep tracking and personalized insights behind a premium plan.
 - The privacy labels differ. As declared on the App Store on 1 November 2026, Snore Timeline's says Data Not Collected, and ShutEye's lists Identifiers under Data Used to Track You.
 - ShutEye's strengths are 350,000 ratings at 4.8 and a sleep sound library with more than 70 sounds, custom mixes, bedtime stories, meditation and CBT-i programs, per its help center. Snore Timeline has no sound library.
 - For audio , ShutEye keeps clips of the sounds it detects so you can replay and share them, while Snore Timeline records the whole night, plays back any moment, and exports it.
 - For sleep stages , neither app needs a wearable. ShutEye uses the phone's microphone and motion sensors. Snore Timeline estimates stages from audio alone, draws them under your snoring, and keeps stages from Apple Watch, Oura, Garmin, Whoop and Ultrahuman as separate timelines you can compare.
 - On breathing , both apps work from audio, and they do not diagnose sleep apnea. ShutEye gives a sleep apnea risk assessment, while Snore Timeline flags stretches of 8 seconds or more that sound like a blocked airway, using an on-device model trained on sleep-lab recordings.
-- On Apple Watch , Snore Timeline has its own app with live heart rate and HRV, wrist taps when you snore and for the alarm, and a stop button. ShutEye has no Watch app and reads Watch data through Apple Health, per its FAQ.
+- On Apple Watch , Snore Timeline has its own app with live heart rate, wrist taps when you snore and for the alarm, and a stop button. ShutEye has no Watch app and reads Watch data through Apple Health, per its FAQ.
 
 ## Snore Timeline vs BetterSleep: Sleep Recorder, Sounds, Privacy
 Source: https://snoretimeline.com/blog/snore-timeline-vs-bettersleep
@@ -616,7 +654,7 @@ Snore Timeline has no subscription and no in-app purchases, and its App Store pr
 - BetterSleep’s strengths are 391,000 ratings at 4.7, an Editors’ Choice badge, and a library of more than 300 sounds and music tracks, more than 250 meditations and more than 100 SleepTales. Snore Timeline has no sound library.
 - For audio , BetterSleep’s recorder keeps 5 to 7 second clips for 20 days, plays them only on Premium, and can’t download them, per its help center. Snore Timeline records the whole night, plays back any moment, and exports it.
 - For sleep stages , both apps work from the microphone with no wearable. Snore Timeline draws its stages under your snoring and keeps stages from Apple Watch, Oura, Garmin, Whoop and Ultrahuman as separate timelines you can compare.
-- On Apple Watch , Snore Timeline’s app shows live heart rate and HRV, taps you for nudges and alarms, and stops a recording. BetterSleep’s help center describes its Watch app as mainly a mixer, controller and remote for the phone app.
+- On Apple Watch , Snore Timeline’s app shows live heart rate, taps you for nudges and alarms, and stops a recording. BetterSleep’s help center describes its Watch app as mainly a mixer, controller and remote for the phone app.
 
 ## SnoreLab Alternatives: 9 Snore Trackers on Price and Privacy
 Source: https://snoretimeline.com/blog/snorelab-alternatives
@@ -624,7 +662,7 @@ Source: https://snoretimeline.com/blog/snorelab-alternatives
 SnoreLab has 58K ratings at 4.7 and a Snore Score built for testing remedies, so if you don't mind paying for Premium, it's still a strong pick. Snore Timeline has a free Snore Score too, where higher means less snoring. Not everyone wants to. Snore Timeline (no subscription, no in-app purchases, Data Not Collected label), AutoSnore ($4.99 once) and SnoreClock ($9.99 once) all record the whole night with no paywall. Snore Timeline also gives each night a 0 to 100 sleep score, compares nights tagged with a remedy against nights without, and estimates sleep stages from the recording alone, while SnoreLab's sleep phases come from an Apple Watch. Pillow and Snollo add Apple Watch sleep data, while ShutEye and BetterSleep pair a snore recorder with big sleep-sound libraries and charge a subscription for it.
 
 - According to the SnoreLab FAQ, the free version runs any night for your first 5 sessions and then can't run on 2 consecutive days.
-- SnoreLab Premium runs $5.99 to $59.99 on the App Store, and the app's label puts Usage Data under Data Used to Track You.
+- SnoreLab Premium runs $5.99 to $59.99 on the App Store, and the app's label puts Identifiers and Usage Data under Data Used to Track You.
 - Snore Timeline, AutoSnore and SnoreClock are the three of the nine that declare Data Not Collected on the App Store, and only Snore Timeline also has no purchase of any kind.
 - Pillow, ShutEye, Sleep Cycle, BetterSleep and Snollo all sell subscriptions, and every one of them declares data linked to your identity.
 - SnoreLab has no snore alarm, no smart alarm and no Apple Watch app, and its FAQ says to disconnect Bluetooth audio devices. Snore Timeline nudges you when you snore, wakes you in light sleep, has a Watch app and records through AirPods.
@@ -644,7 +682,7 @@ If you're leaving Sleep Cycle but still want snore tracking, the options are Sno
 ## Best Free Snoring Apps for iPhone: What Each Free Tier Includes
 Source: https://snoretimeline.com/blog/best-free-snoring-apps-iphone
 
-Here, "best" means what you can do without paying. Two apps, Snore Timeline and Snore Recorder - Sleep Monitor, list no in-app purchases, and of those two only Snore Timeline declares Data Not Collected. Snore Timeline records the whole night and includes playback, export, a 0 to 100 sleep score, remedy tracking, Snore Nudge and a Smart Wake Up Alarm in the free download. It also estimates your sleep stages from the recording alone, so you don't need a wearable. SnoreLab's free version records and plays back part of each night, then after five sessions stops you from running it two nights in a row. Sleep Cycle, Pillow and BetterSleep put snore detection or recording playback behind Premium.
+Here, "best" means what you can do without paying. Snore Timeline is the only app here with no in-app purchases, and its label reads Data Not Collected. It records the whole night and includes playback, export, a 0 to 100 sleep score, remedy tracking, Snore Nudge and a Smart Wake Up Alarm in the free download. It also estimates your sleep stages from the recording alone, so you don't need a wearable. SnoreLab's free version records and plays back part of each night, then after five sessions stops you from running it two nights in a row. Sleep Cycle, Pillow and BetterSleep put snore detection or recording playback behind Premium.
 
 - Of the 14 snoring apps I track, Snore Timeline is the only one that pairs a Data Not Collected label with no purchases of any kind.
 - Once you're past your first 5 sessions, SnoreLab's free version can't run on 2 consecutive days, per its FAQ, and it limits how many recordings you can play per night.
@@ -656,9 +694,9 @@ Here, "best" means what you can do without paying. Two apps, Snore Timeline and 
 ## Snoring Apps With No Subscription: 14 Apps Sorted by Cost
 Source: https://snoretimeline.com/blog/snoring-app-no-subscription
 
-Of the 14 snore and sleep apps I checked, two, Snore Timeline and Snore Recorder - Sleep Monitor, have nothing to buy at all, while AutoSnore ($4.99) and SnoreClock ($9.99) charge once at download and sell nothing inside the app. The other ten sell subscription plans as in-app purchases, and of all 14, Snore Timeline is the only one with no purchases of any kind and a Data Not Collected privacy label. Its free download covers what other apps sell: full-night audio and export, sleep stages estimated from the recording with no wearable, a sleep score, remedy tracking, Snore Nudge and a Smart Wake Up Alarm.
+Of the 14 snore and sleep apps I checked, only Snore Timeline has nothing to buy at all, and its privacy label reads Data Not Collected. AutoSnore ($4.99) and SnoreClock ($9.99) charge once at download and sell nothing inside the app. The other eleven sell subscription plans as in-app purchases. Snore Timeline’s free download covers what other apps sell: full-night audio and export, sleep stages estimated from the recording with no wearable, a sleep score, remedy tracking, Snore Nudge and a Smart Wake Up Alarm.
 
-- Snore Timeline and Snore Recorder - Sleep Monitor list no price on the App Store. No in-app purchases either.
+- Snore Timeline has no price on the App Store and no in-app purchases. It’s the only one of the 14 with nothing to buy.
 - AutoSnore costs $4.99 and SnoreClock $9.99. Neither sells anything in the app. Both carry a Data Not Collected label.
 - SnoreLab’s listing includes an item called “SnoreLab Premium One-time Purchase” at $7.99, and neither the listing nor SnoreLab’s FAQ says what it unlocks or for how long.
 - Snore Control lists “Full Version” at $31.99 beside monthly and yearly plans, and nowhere on the listing is the term of that $31.99 item stated.
@@ -693,7 +731,7 @@ Install a snore recorder such as Snore Timeline, plug the iPhone in, and turn on
 ## Snoring Apps That Flag Breathing Pauses and Their Limits
 Source: https://snoretimeline.com/blog/snoring-app-that-detects-breathing-pauses
 
-Some snoring apps flag possible breathing pauses by listening for a stretch of silence that ends in a gasp or a loud breath. No app can diagnose sleep apnea. That takes a sleep study, read by a clinician. Snore Timeline flags breathing disruptions with an on-device model trained on sleep-lab recordings, which marks stretches of 8 seconds or more that sound like a blocked airway, silent or not. In sleep-lab testing on people who snore, a mark was right 99% of the time, and the app found about 60% of full blockages, so treat the count as a minimum. Each flag is something to show a doctor.
+Some snoring apps flag possible breathing pauses by listening for a stretch of silence that ends in a gasp or a loud breath. No app can diagnose sleep apnea. That takes a sleep study, read by a clinician. Snore Timeline flags breathing disruptions with an on-device model trained on sleep-lab recordings, which marks stretches of 8 seconds or more that sound like a blocked airway, silent or not. In sleep-lab testing on people who mostly had severe sleep apnea, a mark was right 99% of the time, and the app found about 60% of full blockages. In milder cases it found about 20%, so treat the count as a minimum. Each flag is something to show a doctor.
 
 - Snore Timeline, SnoreLab Premium and Somnio+ all describe audio-based breathing features. Each one says it's not a medical device.
 - A phone microphone hears sound. It can't measure airflow, blood oxygen, chest effort or brain waves. Those are the signals a sleep study records.
@@ -709,7 +747,7 @@ A sleep talking recorder app listens through your phone's microphone all night, 
 - Sleep talking, or somniloquy, is a parasomnia. According to the Sleep Foundation, up to 66% of people have experienced it at least once.
 - The American Academy of Sleep Medicine calls sleep talking benign by itself, and it advises seeing a provider if it grows more frequent, starts later in life, or comes with limb movements or daytime sleepiness.
 - Snore Timeline gives speech its own episode type and marks it in cream on the timeline. Run Loud Sound Detection alongside it, since that switch is off by default and it catches the whispers and mumbling too faint or garbled for the classifier.
-- Snore Timeline can also transcribe your sleep talking. A speech model on the iPhone turns each clip into text, so the audio never leaves the phone, and it's free like the rest of the app. None of the other sixteen apps in this guide mention transcription in their App Store listings.
+- Snore Timeline can also transcribe your sleep talking. A speech model on the phone turns each clip into text, so the audio never leaves the phone, and it's free like the rest of the app. None of the other sixteen apps in this guide mention transcription in their App Store listings.
 - Snore Timeline's Standard tier records up to 8,000 Hz. That's the full range of everyday speech. Basic favors frequencies below 4,000 Hz, and words can come out muffled.
 - Fourteen other apps say in their App Store listings that they record or detect sleep talking. Three are snoring and sleep apps I've compared before (BetterSleep, Pillow and Snore Recorder - Sleep Monitor), and eleven came from searching the App Store for sleep talk and sleep recorder apps, from the dedicated Sleep Talk Recorder and Dream Talk Recorder to trackers like Sleep Cycle and ShutEye. SnoreLab doesn't detect it, and its FAQ says sounds that aren't snoring show up as gray bars. SleepWatch's listing doesn't say it does either.
 - Snore Timeline keeps the whole night's audio and exports it at no cost. SnoreLab's full-night recording is Premium, and Pillow, BetterSleep, Sleep Talk Recorder and Dream Talk Recorder keep clips of detected events rather than the whole night. SnoreClock records the whole night too, for $9.99 up front. SnoreClock and Sleep Talking Recorder declare Data Not Collected, like Snore Timeline.
@@ -732,7 +770,7 @@ A teeth grinding recorder app listens through your phone's microphone overnight 
 
 - About 8% of young to middle-aged adults grind their teeth in sleep, according to the American Academy of Sleep Medicine, and many find out only when a bed partner hears it [1] .
 - A microphone catches grinding, not clenching. Sleep labs pair jaw muscle sensors with audio and video, and a 2026 review notes that home devices without audio can't tell grinding from clenching [5] .
-- Snore Timeline doesn't label grinding. Loud Sound Detection, which is off until you turn it on, saves any sound above a volume threshold as an episode. On iPhone the Automatic threshold sits just above your room's measured background noise and re-measures every minute.
+- Snore Timeline doesn't label grinding. Loud Sound Detection, which is off until you turn it on, saves any sound above a volume threshold as an episode. The Automatic threshold sits just above your room's measured background noise and re-measures every minute.
 - Three of the seven apps declare Data Not Collected on the App Store: Snore Timeline, Bruxa and SnoreLess [6] [9] . Of those, Snore Timeline and SnoreLess have no purchases at all.
 - GrindMute, Sleep Island and SleepyNight sell subscriptions [7] [10] [11] . Do I Snore or Grind lists no purchases, and its last update was in March 2019 [8] .
 
@@ -826,21 +864,21 @@ Put a phone on the snorer’s side of the bed, one to two feet from their head, 
 - Placement: the phone hears whoever is closest, so put it on the snorer’s side.
 - Gasping: a silent pause that ends in a choke or gasp is a sign of sleep apnea, and worth taking to a doctor [1] .
 
-## App Store privacy labels, 14 snoring and sleep apps (US store, 27 September 2026)
+## App Store privacy labels, 14 snoring and sleep apps (US store, 27 September 2026; SnoreLab, ShutEye, Snollo and Snore Recorder - Sleep Monitor: 29 December 2026)
 
 | App | Rating (count) | Data Used to Track You | Data Linked to You | Data Not Linked to You | Purchases |
 |---|---|---|---|---|---|
 | Snore Timeline | 4.9 (214) | Data Not Collected | Data Not Collected | Data Not Collected | None |
-| SnoreLab | 4.7 (57K) | Usage Data | Health & Fitness, Contact Info, User Content, Identifiers (User ID) | Identifiers (Device ID), Usage Data (Product Interaction), Diagnostics | from $5.99 to $59.99 (subscriptions) |
+| SnoreLab | 4.7 (58K) | Identifiers, Usage Data | Health & Fitness, Contact Info, User Content, Identifiers (User ID, Device ID) | Usage Data (Product Interaction), Diagnostics | from $5.99 to $59.99 (subscriptions) |
 | Sleep Cycle | 4.7 (30K) | Identifiers | Health & Fitness, Purchases, Location, Contact Info, Identifiers (Device ID, User ID), Usage Data, Diagnostics | None declared | from $2.99 to $57.99 (subscriptions) |
 | Pillow | 4.4 (96K) | None declared | Identifiers (Device ID), Usage Data, Diagnostics | Purchases, Location, User Content, Identifiers (User ID) | from $19.99 to $59.99 (subscriptions) |
-| ShutEye | 4.8 (350K) | Identifiers | Identifiers (Device ID, User ID) | Health & Fitness, User Content, Usage Data, Diagnostics | from $9.99 to $69.99 (subscriptions) |
+| ShutEye | 4.8 (351K) | Identifiers | Health & Fitness (Fitness), Identifiers (Device ID, User ID) | Health & Fitness (Health), User Content, Usage Data, Diagnostics | from $9.99 to $69.99 (subscriptions) |
 | BetterSleep | 4.7 (391K) | Purchases, Identifiers, Usage Data, Other Data | Purchases (Purchase History), Contact Info, User Content, Identifiers (Device ID, User ID), Usage Data (Other Usage Data, Product Interaction), Diagnostics (Crash Data), Other Data (Other Data Types) | Location, Diagnostics (Performance Data) | from $11.99 to $99.99 (subscriptions) |
 | SleepScore | 4.4 (7.5K) | None declared | Health & Fitness, Purchases, Location, Contact Info, Identifiers, Usage Data, Other Data | Diagnostics | from $9.99 to $59.99 (subscriptions) |
-| Snollo | 2.9 (14) | None declared | Health & Fitness, Purchases, Location, Contact Info, User Content, Identifiers | Usage Data, Diagnostics | from $5.99 to $39.99 (subscriptions) |
+| Snollo | 3.8 (28) | None declared | Purchases, Identifiers, Usage Data, Diagnostics | None declared | from $5.99 to $39.99 (subscriptions) |
 | Koala Nap | 4.4 (342) | None declared | None declared | User Content, Diagnostics | from $6.99 to $39.99 (subscriptions) |
 | Snore Control | 4.4 (608) | None declared | User Content | Usage Data, Diagnostics | from $0.99 to $31.99 (subscriptions) |
-| Snore Recorder - Sleep Monitor | 4.5 (4.2K) | None declared | None declared | User Content, Usage Data | None |
+| Snore Recorder - Sleep Monitor | 4.5 (4.4K) | None declared | None declared | User Content, Usage Data | from $3.99 to $9.99 (subscriptions) |
 | AutoSnore | 4.3 (1.3K) | Data Not Collected | Data Not Collected | Data Not Collected | $4.99 one-time |
 | SnoreClock | 4.6 (60) | Data Not Collected | Data Not Collected | Data Not Collected | $9.99 one-time |
 | Somnio+ | 3.8 (16) | Data Not Collected | Data Not Collected | Data Not Collected | from $4.99 to $29.99 (subscriptions) |

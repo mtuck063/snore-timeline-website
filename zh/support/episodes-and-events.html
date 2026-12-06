@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/zh/support/episodes-and-events",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-10-30",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/zh/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/zh/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/zh/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/zh/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">您的结果</span>
                     <h1 class="privacy-title">片段、信号与事件</h1>
                     <p class="privacy-updated">单个鼾声如何转化为您每天早晨查看的片段。</p>
-                    <p class="article-meta">作者 <a href="/zh/about">Menelik Tucker</a> &middot; 发布于 <time datetime="2026-06-13">2026年6月13日</time> &middot; 更新于 <time datetime="2026-10-30">2026年10月30日</time></p>
+                    <p class="article-meta">作者 <a href="/zh/about">Menelik Tucker</a> &middot; 发布于 <time datetime="2026-06-13">2026年6月13日</time> &middot; 更新于 <time datetime="2026-12-28">2026年12月28日</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -127,7 +127,7 @@
                         <h2>信号与片段</h2>
                         <p>每当 Snore Timeline 听到一次鼾声，它就数一个<strong>鼾声信号</strong>。信号是应用跟踪的最小单元，一次检测到的鼾声。信号越多，打鼾越多。</p>
                         <p><strong>片段</strong>是一组彼此相近发生的信号。凌晨2点前后断断续续的打鼾，会显示为一个装着数十个信号的片段，它告诉您这事持续了多久、有多密集。</p>
-                        <p>这两层在夜里也能看到。录音时，实时动态会显示两个跑动的计数，波形图标旁的<strong>片段数量</strong>和月亮图标旁的<strong>信号计数</strong>。它们让您对这一夜的走向有个大致感觉。完整的分解在次日早晨的应用里。设置方法请参阅<a href="/zh/support/siri-and-shortcuts#live-activity">实时动态</a>。</p>
+                        <p>夜里也能看到片段的数量。录音时，实时活动可以显示应用到目前为止找到了多少个<strong>片段</strong>，例如“12 个打鼾片段”。它让您对这一夜的走向有个大致感觉。完整的分解在次日早晨的应用里。设置方法请参阅<a href="/zh/support/siri-and-shortcuts#live-activity">实时活动</a>。</p>
                     </div>
 
                     <div class="privacy-section" id="grouping">
@@ -188,10 +188,10 @@
                             </svg>
                             <figcaption>20秒的空隙留在片段之内。30秒的静默把它切成两半。</figcaption>
                         </figure>
-                        <p>片段内的安静时刻也不会丢。片段里超过10秒的安静段会被记为<strong>显著间歇</strong>，让您看得见这些停顿，片段却不会散架。</p>
+                        <p>片段内的安静时刻也不会丢。片段里超过10秒的安静段会被记为<strong>安静停顿</strong>。片段页面会显示一共有几次，以及最长的一次有多久。</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">提示</span>
-                            <p>显著间歇和呼吸中断不是一回事。只有当前一分钟里听得见的呼吸让位给10秒或更长的完全静默，随后一个鼾声信号打破它时，应用才会标记为呼吸中断。<a href="/zh/support/breathing-disruptions#detection-conditions">呼吸中断</a>页面摆出了全部判定条件。</p>
+                            <p>安静停顿和呼吸中断不是一回事。呼吸中断是指 8 秒或更长、被应用的检测模型判断为听起来像气道受阻的一段时间，不论是否无声。<a href="/zh/support/breathing-disruptions#detection-conditions">呼吸中断</a>页面讲解模型如何判断。</p>
                         </div>
                     </div>
 
@@ -204,54 +204,54 @@
                             <li><strong>峰值音量</strong>：最响的瞬间，以分贝表示。</li>
                             <li><strong>平均音量</strong>：整体响度水平。</li>
                             <li><strong>事件分布</strong>：打鼾、喘息、咳嗽和梦话的各项计数。</li>
-                            <li><strong>每分钟鼾声</strong>：该片段的打鼾速率，在超过一分钟的打鼾片段上显示在音量统计旁边。</li>
+                            <li><strong>每分钟信号数</strong>：声音出现得有多频繁，超过一分钟的片段才会显示。</li>
                             <li><strong>通俗摘要</strong>：类似"严重鼾声，持续超过20分钟，伴有一次呼吸中断"这样的话。</li>
                             <li><strong>环境底噪</strong>和<strong>检测阈值</strong>（巨大声响片段）：当晚房间稳定的背景音量，以及声音必须越过的音量。<a href="/zh/support/how-detection-works#loud-sound-detection">巨大声响检测</a>对两者都有说明。</li>
                         </ul>
-                        <p>时长超过约五分钟的打鼾片段，会把小小的波形条换成一张<strong>速率图</strong>。那是一条曲线，描出整个片段里每分钟的打鼾次数，标出最密集和最安静的那一分钟，并把呼吸中断按真实位置和宽度画成阴影带。点一下图上任意位置就能从那一刻开始回放，播放时还有一个播放头沿曲线走。您拿到的不是"这个片段很糟"，而是"它在那次中断之前冲到了每分钟 37 次"。</p>
+                        <p>点击一个片段即可打开它的页面。如果是超过五分钟的打鼾片段，页面上会用<strong>打鼾频率图</strong>代替波形。那是一条曲线，描出整个片段里每分钟的打鼾次数，标出最密集和最安静的那一分钟，并把呼吸中断按真实位置和宽度画成阴影带。点一下图上任意位置就能从那一刻开始回放，播放时还有一个播放头沿曲线走。您拿到的不是“这个片段很糟”，而是“它在那次中断之前冲到了每分钟 37 次”。</p>
                         <figure class="support-figure support-figure--phone">
                             <picture>
-                                <source srcset="/support/img/zh/shot-rate-charts.webp" type="image/webp">
-                                <img src="/support/img/shot-rate-charts.png" alt="带有每分钟鼾声速率图的片段卡片，图表峰值达到每分钟 28 次打鼾" loading="lazy" width="603" height="1311">
+                                <source srcset="/support/img/ios/zh/shot-rate-charts.webp" type="image/webp">
+                                <img src="/support/img/ios/zh/shot-rate-charts.webp" alt="片段页面：严重鼾声，持续超过 10 分钟，伴有一次呼吸中断；打鼾频率图峰值为每分钟 41 次鼾声，共 293 次鼾声信号，每分钟 24.4 次信号" loading="lazy" width="600" height="1304">
                             </picture>
-                            <figcaption>片段卡片上的速率图，以及波形下方实时的每分钟鼾声读数。</figcaption>
+                            <figcaption>片段页面上的打鼾频率图。</figcaption>
                         </figure>
                         <p>音量读数用 dB SPL，应用最高测到 105 dB。把它当音量表来读。每个片段都会拿到一个峰值和一个平均值，这很要紧，因为只响了一次的长片段和自始至终都响的短片段是两码事。<a href="/zh/support/how-detection-works#decibels">声音检测原理</a>讲了分贝刻度。</p>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/zh/shot-episodes.webp" type="image/webp">
-                                    <img src="/support/img/shot-episodes.png" alt="Snore Timeline 片段列表" loading="lazy" width="600" height="1170">
+                                    <source srcset="/support/img/ios/zh/shot-episodes.webp" type="image/webp">
+                                    <img src="/support/img/ios/zh/shot-episodes.webp" alt="“鼾声片段”列表：标题为“严重鼾声”和“明显鼾声”的卡片，各有时间、时长和峰值响度，并带有播放按钮" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:69.7%;width:96.0%;height:24.5%"></span>
+                                <span class="magnify-region" style="left:4.0%;top:50.9%;width:92.0%;height:13.6%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> 放大查看</span>
                                 <picture>
-                                    <source srcset="/support/img/zh/shot-episode-card.webp" type="image/webp">
-                                    <img src="/support/img/shot-episode-card.png" alt="片段卡片，显示开始和结束时间、时长、峰值和平均分贝，以及鼾声信号标签" loading="lazy" width="1000" height="498">
+                                    <source srcset="/support/img/ios/zh/shot-episode-card.webp" type="image/webp">
+                                    <img src="/support/img/ios/zh/shot-episode-card.webp" alt="标题为“明显鼾声”的片段卡片：上午 8:28、24 秒、峰值 59 dB，附有播放按钮和波形" loading="lazy" width="1000" height="322">
                                 </picture>
-                                <figcaption>每个片段会显示时长、峰值和平均分贝、事件标签，以及一句通俗摘要，例如"轻微鼾声，伴有多次安静期。"</figcaption>
+                                <figcaption>每张卡片都有一个简短标题，例如“轻微鼾声”，还有开始时间、时长、峰值分贝，以及其中的喘息、咳嗽或呼吸中断。点击卡片可查看平均值和完整摘要。</figcaption>
                             </div>
                         </figure>
-                        <p>片段也和音频本身绑在一起。点击时间轴上的任意片段，就能播放录音的那一部分，并有音频增强让睡眠声音更容易听清。<a href="/zh/support/timeline-and-playback#playback">时间轴与回放</a>讲了怎么做。</p>
+                        <p>片段也和音频本身绑在一起。点击任意片段卡片上的播放按钮，就能播放录音的那一部分，并有音频增强让睡眠声音更容易听清。<a href="/zh/support/timeline-and-playback#playback">时间轴与回放</a>讲了怎么做。</p>
                     </div>
 
                     <div class="privacy-section" id="descriptions">
                         <h2>描述如何生成</h2>
                         <p>每个片段上的通俗摘要由应用测量的三样东西搭成。一旦知道这套词汇，任何描述您都能解读。</p>
-                        <p><strong>音量等级</strong>将分贝值转化为文字：</p>
+                        <p><strong>响度等级</strong>将分贝值转化为文字：</p>
                         <ul>
                             <li><strong>微弱</strong>：低于 40 dB</li>
                             <li><strong>轻微</strong>：40 至 48 dB</li>
                             <li><strong>明显</strong>：48 至 56 dB</li>
                             <li><strong>严重</strong>：56 dB 及以上</li>
                         </ul>
-                        <p><strong>节律模式</strong>描述信号之间的间距：</p>
+                        <p><strong>节奏一致性</strong>描述信号之间的间距，显示在五分钟或更长片段的页面上：</p>
                         <ul>
                             <li><strong>有节律</strong>：鼾声之间间隔一致</li>
                             <li><strong>规律</strong>：时间上有轻微变化</li>
-                            <li><strong>间歇</strong>：时停时起</li>
+                            <li><strong>间歇</strong>：信号时停时起，或间隔不均匀</li>
                         </ul>
                         <p><strong>趋势</strong>给出走向，也就是鼾声在这个片段里是变响了、减弱了，还是一直没变。</p>
                         <p>所以像"严重鼾声，持续超过20分钟"这样的摘要，意思是该片段的音量落在 56 dB 以上的档位，而且它跑过了20分钟这条线。每个字都能对回片段自身指标里可以查证的数字。</p>
@@ -259,7 +259,7 @@
 
                     <div class="privacy-section" id="event-types">
                         <h2>片段和事件类型</h2>
-                        <p>应用分类的不只是打鼾，片段还带有类型标签，让您扫一遍整晚，跳到想看的部分。共有四种类型：</p>
+                        <p>应用分类的不只是打鼾，每个片段的标题都会写明里面有什么。用“过滤与排序”可以只显示您想看的类型。应用是这样分组的：</p>
                         <ul>
                             <li><strong>呼吸类</strong>：打鼾、喘息、咳嗽和呼吸中断。</li>
                             <li><strong>梦话</strong>：睡眠中检测到的语音。</li>
@@ -271,7 +271,7 @@
                         <p>如果您看到的巨大声响标签比预想的多，原因通常是房间。背景噪音盖住了鼾声分类器所倚仗的呼吸模式，房间在安静状态下一旦超过约 45 dB，就有更多声音被记成巨大声响信号而不是打鼾片段。少开风扇、白噪音机、暖通空调和一直开着的电视，有助于应用更准确地分类打鼾。<a href="/zh/support/how-detection-works#background-noise">背景噪音</a>讲了该先安静下来的是什么。</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">提示</span>
-                            <p>想知道昨晚打鼾了多少次？打开那一晚，看每晚总计和片段列表。每个片段显示各自的信号计数，喘息和咳嗽在鼾声旁边单独计数。</p>
+                            <p>想知道昨晚打鼾了多少次？打开那一晚，看每晚总计和片段列表。点击一个片段可查看它自己的信号计数，喘息和咳嗽单独计数。</p>
                         </div>
                         <p>有一件事要记住。Snore Timeline 只分析音频。片段数量和事件标签是给您自己看的，或者带去给医生看的，应用不诊断睡眠呼吸暂停或任何其他状况。</p>
                     </div>
@@ -320,12 +320,13 @@
                     <li><a href="/zh/support/faq">常见问题</a></li>
                     <li><a href="/zh/blog/">指南</a></li>
                     <li><a href="/zh/support/contact">联系我们</a></li>
+                    <li><a href="/zh/tip">捐赠</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. 保留所有权利。</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

@@ -7,6 +7,7 @@ exclude:
   - support/_design-guide.md
   - tools
   - contact-worker
+  - votes-worker
 # Dot-folders are skipped by Jekyll unless listed. Universal links need this one.
 include:
   - .well-known

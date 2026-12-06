@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/sv/support/troubleshooting",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-09-09",
-      "dateModified": "2026-11-07",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-30",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/sv/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/sv/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/sv/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/sv/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">Hjälp</span>
                     <h1 class="privacy-title">Felsökning</h1>
                     <p class="privacy-updated">Varför det hände och hur du åtgärdar det.</p>
-                    <p class="article-meta">Av <a href="/sv/about">Menelik Tucker</a> &middot; Publicerad <time datetime="2026-09-09">9 september 2026</time> &middot; Uppdaterad <time datetime="2026-11-07">7 november 2026</time></p>
+                    <p class="article-meta">Av <a href="/sv/about">Menelik Tucker</a> &middot; Publicerad <time datetime="2026-09-09">9 september 2026</time> &middot; Uppdaterad <time datetime="2026-12-30">30 december 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -114,6 +114,7 @@
                         <summary>På den här sidan</summary>
                         <ul>
                             <li><a href="#stopped-recording">En inspelning avbröts mitt i natten</a></li>
+                            <li><a href="#silent-stretch">En del av natten saknar ljud</a></li>
                             <li><a href="#blank-timeline">Du vaknade till en tom tidslinje</a></li>
                             <li><a href="#focus-setup">Förhindra att samtal och aviseringar stör</a></li>
                             <li><a href="#other-audio">Lyssna på ljud medan du spelar in</a></li>
@@ -131,207 +132,235 @@
                         </ul>
                     </details>
 
-                    <p class="privacy-intro">De flesta inspelningsproblem kokar ner till ett fåtal orsaker. En annan app som tar mikrofonen, ett batteri som tar slut, eller ett lagringsutrymme som fylls. Den här sidan kopplar varje vanligt symptom till orsaken bakom det och till lösningen, så att du vet vad du ska ändra innan nästa natt.</p>
+                    <p class="privacy-intro">Hitta ditt problem i listan nedan. Varje avsnitt börjar med lösningen och förklarar sedan orsaken. De flesta inspelningar stoppar av en av tre orsaker: ett samtal eller en annan app tog mikrofonen, batteriet tog nästan slut eller lagringsutrymmet på telefonen tog slut.</p>
 
                     <div class="privacy-section" id="stopped-recording">
                         <h2>En inspelning avbröts mitt i natten</h2>
-                        <p>Den vanligaste orsaken är ett avbrott. Ett telefonsamtal, ett systemlarm eller en annan app som tar mikrofonen pausar inspelningen. När det händer visas <strong>Inspelning pausad</strong>, och appen försöker återuppta på egen hand. Den försöker upp till fem gånger med växande väntetider på 1, 3, 7, 12 och 20 sekunder.</p>
-                        <p id="recording-paused">Om återförsöken misslyckas medan telefonen är låst förblir inspelningen pausad och säger det. Låsskärmen, Dynamic Island och widgeten på hemskärmen växlar till <strong>Inspelning pausad</strong> med en knapp för <strong>Återuppta inspelning</strong>. Har du inte återupptagit inspelningen 30 sekunder efter pausen kommer en avisering med ljud: "En annan app avbröt inspelningen. Tryck för att återuppta." Det är en tidskänslig avisering, så Sömnfokus släpper igenom den. Trycker du på något av dem öppnas appen och inspelningen startar om, och att öppna appen själv gör samma sak. Ingenting spelas in medan natten står pausad, så återuppta så snart du märker det. Om appen ändå inte får tillbaka mikrofonen när du är där visar den <strong>Kan inte återuppta inspelning</strong>.</p>
-                        <p>Musik, poddar och meditationsappar kan spela hela natten utan att stoppa inspelningen. <a href="#other-audio">Lyssna på ljud medan du spelar in</a> förklarar hur det fungerar.</p>
-                        <p>Andra orsaker:</p>
+                        <p>Om iPhone-appen visar <strong>Inspelning pausad</strong> trycker du på <strong>Återuppta inspelning</strong>. Knappen finns på låsskärmen, i Dynamic Island och i widgeten på hemskärmen. Du kan också öppna appen. Inget spelas in medan natten är pausad, så återuppta så fort du märker det.</p>
+                        <p>På Android finns det ingen knapp att trycka på. Aviseringen <strong>Inspelning pausad</strong> visar vad som tog mikrofonen, och inspelningen återupptas när mikrofonen är ledig. Om en annan app spelar in stänger du den appen.</p>
+                        <p>Gör så här innan du lägger dig, så att det inte händer igen:</p>
+                        <ol>
+                            <li>Sätt telefonen på laddning.</li>
+                            <li>Lägg den <strong>med skärmen nedåt</strong>, 30 till 60 cm från huvudet. På iPhone-modeller med Alltid på-skärm sparar det batteri och förhindrar <a href="#silent-stretch">tysta partier</a>.</li>
+                            <li>Slå på <strong>Sömnfokus eller Stör ej</strong> så att samtal inte kan ta mikrofonen.</li>
+                            <li>Stäng andra appar som spelar in ljud, till exempel appar för röstmemon.</li>
+                            <li>Kontrollera att du har minst 500 MB ledigt utrymme (100 MB på Android). Har du inte det, se <a href="#storage-full">Lagringsutrymmet fullt</a>.</li>
+                        </ol>
+                        <p>Det här är de vanliga orsakerna:</p>
                         <ul>
-                            <li><strong>Lågenergiläge eller lågt batteri.</strong> Appen håller mikrofonen aktiv hela natten, så om batteriet tar slut kan inspelningen avslutas för tidigt. iOS stänger också bakgrundsappar när strömmen blir låg.</li>
-                            <li><strong>Lagringsutrymmet tar slut under sessionen.</strong> Du ser <strong>Lagring full - inspelning stoppad</strong> när enheten inte har mer utrymme att spara ljud.</li>
-                            <li><strong>En annan app som spelar in</strong>, till exempel en app för röstmemon eller ett samtal, som tar mikrofonen under natten.</li>
+                            <li><strong>Ett telefonsamtal, ett systemalarm eller en annan app</strong> tog mikrofonen.</li>
+                            <li><strong>Batterinivån blev låg.</strong> Vid 10 % stoppar appen inspelningen för att spara ström, om telefonen inte laddas. En banderoll på den natten berättar det. iOS kan också stänga bakgrundsappar när batterinivån är låg.</li>
+                            <li><strong>Lagringsutrymmet på telefonen tog slut.</strong> Du ser <strong>Lagringen är full – inspelningen stoppades</strong>.</li>
                         </ul>
-                        <p>För att minska avbrott mitt i natten:</p>
+                        <p id="recording-paused"><strong>Vad appen gör av sig själv.</strong> När något tar mikrofonen försöker iPhone-appen återuppta inspelningen upp till fem gånger. Den väntar 1, 3, 7, 12 och sedan 20 sekunder mellan försöken, så ett kort avbrott brukar lösa sig av sig självt. Om telefonen är låst och alla fem försöken misslyckas förblir inspelningen pausad. Efter 30 sekunder får du en avisering med ljud: ”En annan app avbröt inspelningen. Tryck för att återuppta.” Sömnfokus släpper igenom den. Om du öppnar appen och den ändå inte får tillbaka mikrofonen visar den <strong>Kan inte återuppta inspelning</strong>. Android-appen fortsätter att försöka hela natten, och väntar tills ett telefonsamtal är slut.</p>
+                        <p>Musik, poddar och meditationsappar kan spela hela natten utan att stoppa inspelningen. Se <a href="#other-audio">Lyssna på ljud medan du spelar in</a>.</p>
+                    </div>
+
+                    <div class="privacy-section" id="silent-stretch">
+                        <h2>En del av natten saknar ljud</h2>
+                        <p>Gör något av det här för att spela in hela natten:</p>
                         <ul>
-                            <li>Håll telefonen <strong>inkopplad</strong> och lägg den <strong>med skärmen nedåt</strong> trettio till sextio centimeter bort. Med skärmen nedåt stängs Always-On Display av på de iPhones som har den, och laddaren skyddar mot ett tidigt batteristopp.</li>
-                            <li>Slå på <strong>Sömn-fokus eller Stör ej</strong> så att samtal och aviseringar inte avbryter sessionen.</li>
-                            <li><strong>Stäng appar som spelar in ljud</strong>, till exempel appar för röstmemon, innan du börjar.</li>
-                            <li>Kontrollera att du har tillräckligt med ledigt utrymme, eller ange en lagringsgräns (se <a href="/sv/support/storage-and-quality#freeing-space">Lagring och ljudkvalitet</a>).</li>
+                            <li><strong>Lägg telefonen med skärmen nedåt.</strong> Skärmen släcks när du lägger ned den, och mikrofonen fortsätter spela in.</li>
+                            <li><strong>Vill du ha skärmen uppåt</strong> öppnar du iPhone-inställningarna &gt; Visning och ljusstyrka och stänger av Alltid på.</li>
                         </ul>
-                        <div class="callout callout--tip">
-                            <span class="callout-label">Tips</span>
-                            <p>Ett kortvarigt avbrott brukar redas ut av de fem återförsöken. Vanorna ovan spelar störst roll för avbrott som drar ut längre än appen kan vänta ut.</p>
-                        </div>
+                        <p>Vissa iPhone-modeller stänger av mikrofonen när iOS släcker Alltid på-skärmen under natten. Inspelningen fortsätter, men den är utan ljud tills du tar upp telefonen. Varar det i 5 minuter eller mer visar en banderoll på den natten tiderna, till exempel ”Tyst från 02:10 till 04:45”.</p>
+                        <p>Appen kan inte återskapa den tysta delen, eftersom mikrofonen aldrig skickade något ljud.</p>
                     </div>
 
                     <div class="privacy-section" id="blank-timeline">
                         <h2>Du vaknade till en tom tidslinje</h2>
-                        <p>En tom tidslinje betyder oftast att inspelningen aldrig fångade upp ljud, eller att den stannade tidigt under natten. Gå igenom dessa kontroller:</p>
+                        <p>En tom tidslinje betyder oftast att appen aldrig fick något ljud, eller att inspelningen stoppade tidigt. Kontrollera det här i ordning:</p>
                         <ol>
-                            <li><strong>Mikrofonbehörighet.</strong> Bekräfta att den är beviljad under iOS Inställningar &gt; Snore Timeline &gt; Mikrofon. Om den är avstängd kan appen inte spela in och visar <strong>Mikrofonen otillgänglig. Kontrollera behörigheterna.</strong></li>
-                            <li><strong>Inspelningsfördröjning.</strong> Inget ljud spelas in under fördröjningsfönstret, som du kan ställa in upp till 180 minuter. Om inspelningen avbröts eller stoppades under den perioden sparas ingenting. Fördröjningen räknas dessutom bara ned efter att du har tryckt på Spela in eller Starta nedräkning. Att bara ställa in den i Inställningar startar aldrig en natt.</li>
-                            <li><strong>Ledigt utrymme.</strong> Appen startar inte om lagringsutrymmet är för lågt och visar <strong>Kan inte spela in – bara (82)MB ledigt</strong>.</li>
-                            <li><strong>En annan app höll mikrofonen.</strong> Om något annat höll mikrofonen hela tiden kan inspelningen ha blockerats från start.</li>
+                            <li><strong>Mikrofonbehörighet.</strong> Om mikrofonknappen visar en överstruken mikrofon trycker du på den. Appen säger <strong>Mikrofonåtkomst krävs</strong>. Tryck på <strong>Öppna Inställningar</strong> och slå på Mikrofon. Reglaget finns också i iPhone-inställningarna &gt; Appar &gt; Snore Timeline.</li>
+                            <li><strong>Inspelningsfördröjning.</strong> Öppna Inställningar &gt; Inspelningsfördröjning och se hur länge den väntar. Inget spelas in under fördröjningen, som kan vara upp till 180 minuter. Om natten tog slut före fördröjningen finns det inget att visa.</li>
+                            <li><strong>Startade natten?</strong> Att ställa in en fördröjning startar ingen inspelning. Nedräkningen börjar när du trycker på Spela in eller <strong>Starta nedräkning nu</strong>.</li>
+                            <li><strong>Ledigt utrymme.</strong> Om du såg ett meddelande som <strong>Kan inte spela in – bara 82MB ledigt</strong> startade inspelningen aldrig. Se <a href="#storage-full">Lagringsutrymmet fullt</a>.</li>
+                            <li><strong>En annan app.</strong> Om en annan app använde mikrofonen stänger du den innan du spelar in igen.</li>
+                            <li><strong>Avstånd.</strong> Ha telefonen 30 till 60 cm från huvudet.</li>
                         </ol>
-                        <p>Placeringen spelar också roll. Håll telefonen trettio till sextio centimeter från huvudet så att den fångar dina ljud tydligt. Titta tillbaka på de statusmeddelanden appen visade, och kontrollera behörigheter och ledigt utrymme innan nästa session. Det kan också vara så enkelt som att du hade en tyst natt med lite att identifiera, vilket är ett helt normalt utfall och inte betyder att något gick fel.</p>
+                        <p>Om allt det här stämmer kan du ha haft en lugn natt med lite att upptäcka.</p>
                     </div>
 
                     <div class="privacy-section" id="focus-setup">
                         <h2>Förhindra att samtal och aviseringar stör</h2>
-                        <p>Telefonsamtal och systemlarm tar över mikrofonen och pausar inspelningen. För att hålla natten ostörd:</p>
+                        <p>Telefonsamtal och systemalarm tar mikrofonen och pausar inspelningen. Slå på <strong>Sömnfokus eller Stör ej</strong> innan du lägger dig, så att samtal och aviseringar är tysta.</p>
                         <ul>
-                            <li>Slå på <strong>Sömn-fokus eller Stör ej</strong> under dina sömntimmar så att samtal och aviseringar förblir tysta och inte tar mikrofonen.</li>
-                            <li>Låt gärna musik, poddar eller sömnljud fortsätta spela. De spelas parallellt med inspelningen, som <a href="#other-audio">nästa avsnitt</a> förklarar.</li>
+                            <li>Du kan låta musik, poddar eller sömnljud fortsätta spela. De spelas samtidigt som inspelningen, som <a href="#other-audio">nästa avsnitt</a> förklarar.</li>
+                            <li>Läggdagspåminnelsen når ändå låsskärmen under Sömnfokus. Den kan inte avbryta en inspelning som redan pågår.</li>
                         </ul>
-                        <p>Om ett avbrott ändå inträffar visar appen <strong>Inspelning pausad</strong> och försöker återuppta upp till fem gånger, så ett kortvarigt brukar redas ut. En paus under inspelningsfördröjningen startar inte om fördröjningen: appen kör klart de minuter som var kvar och börjar sedan spela in. Den valfria inspelningspåminnelsen är markerad som tidskänslig, så den når din låsskärm även under Sömn-fokus. Den uppmanar dig bara att starta en session och avbryter inte en som redan pågår. Sidan <a href="/sv/support/getting-started#through-the-night">Kom igång</a> täcker samma inställningar för en ny installation.</p>
+                        <p>Om ett samtal ändå kommer fram visar appen <strong>Inspelning pausad</strong> och försöker återuppta upp till fem gånger. <a href="/sv/support/getting-started#through-the-night">Kom igång</a> går igenom resten av förberedelserna vid läggdags.</p>
                     </div>
 
                     <div class="privacy-section" id="other-audio">
                         <h2>Lyssna på ljud medan du spelar in</h2>
-                        <p>Du kan somna till musik, en podd, en ljudbok eller en meditationsapp medan Snore Timeline spelar in. Den andra appen fortsätter spela och inspelningen pågår hela natten.</p>
+                        <p>Du kan somna till musik, en podd, en ljudbok eller en meditationsapp. Ljudet fortsätter spela och Snore Timeline fortsätter spela in. Starta ljudet före eller efter att du trycker på Spela in. Du behöver inte gå tillbaka till appen.</p>
                         <ul>
-                            <li><strong>Starta ditt ljud när du vill</strong>, före eller efter att du trycker på spela in. Ungefär 2 sekunder efter att en annan app börjar spela justerar Snore Timeline sin inspelning i bakgrunden, utan att du behöver gå tillbaka till appen. När det andra ljudet slutar växlar den tillbaka 20 sekunder senare.</li>
-                            <li><strong>Genom telefonens högtalare</strong> spelar den andra appen på sin vanliga volym. Mikrofonen hör den också, så appen korrigerar sina ljudnivåmätningar medan telefonen spelar upp ljud, och den räknar jämnt ljud som musik eller regn som bakgrundsljud i stället för snarkning. Ett tystare rum ger ändå renare resultat.</li>
-                            <li><strong>Genom AirPods eller hörlurar</strong> väljer du <strong>iPhone-mikrofon</strong> i Inställningar så att hörlurarna behåller full ljudkvalitet. iOS kan sänka den andra appen något, eftersom Snore Timeline stannar i sitt mest exakta inspelningsläge när ljudet inte kommer ur telefonen. <a href="#bluetooth">Bluetooth och AirPods</a> berättar mer om inställningen Mikrofon.</li>
+                            <li><strong>Om du använder telefonens högtalare</strong> spelar den andra appen på sin vanliga volym. Mikrofonen hör den också, så appen korrigerar sina ljudnivåmätningar och räknar jämnt ljud som musik eller regn som bakgrundsljud. Ett tystare rum ger ändå renare resultat.</li>
+                            <li><strong>Om du använder AirPods eller hörlurar</strong> öppnar du Inställningar &gt; <strong>Mikrofon</strong> och väljer <strong>iPhone-mikrofon</strong>. Då behåller hörlurarna full ljudkvalitet. iOS kan sänka den andra appen något. Se <a href="#bluetooth">Bluetooth och AirPods</a>.</li>
                         </ul>
-                        <p>Telefonsamtal och systemlarm pausar fortfarande inspelningen, och appen återupptar den av sig själv efteråt. Några ljudappar kan fortfarande ta mikrofonen när de startar. Händer det pausas inspelningen och du får en knapp för Återuppta inspelning och en avisering, som beskrivs i <a href="#recording-paused">En inspelning avbröts mitt i natten</a>.</p>
+                        <p>Appen anpassar inspelningen ungefär 2 sekunder efter att annat ljud startar, och växlar tillbaka 20 sekunder efter att det slutar.</p>
+                        <p>Några ljudappar kan fortfarande ta mikrofonen när de startar. Händer det pausas inspelningen och du får en avisering (på iPhone även knappen <strong>Återuppta inspelning</strong>). Se <a href="#recording-paused">Vad appen gör av sig själv</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="mic-busy">
                         <h2>Statusmeddelanden förklarade</h2>
-                        <p>Snore Timeline visar korta statusmeddelanden så att du vet vad som pågår:</p>
-                        <ul>
-                            <li><strong>Inspelning pausad</strong>: ett samtal, ett larm eller en annan app tog över mikrofonen och inspelningen stoppades tillfälligt.</li>
-                            <li><strong>Försöker återuppta inspelningen...</strong> och <strong>Försöker återuppta...</strong>: appen försöker återfå mikrofonen.</li>
-                            <li><strong>Inspelning återupptagen!</strong>: det lyckades.</li>
-                            <li><strong>Kan inte återuppta inspelning</strong>: appen gav upp efter fem försök.</li>
-                            <li><strong>En annan apps ljud blockerade inspelningen</strong>: iOS vägrade starta om mikrofonen medan en annan app spelade upp ljud och Snore Timeline låg i bakgrunden. Inspelningen förblir pausad tills du trycker på <strong>Återuppta inspelning</strong> på låsskärmen, i widgeten eller i aviseringen, eller öppnar appen.</li>
-                            <li><strong>Blockerad av samtal eller ljud</strong>: ett telefonsamtal eller systemljud, till exempel ett larm, använder mikrofonen.</li>
-                            <li><strong>Lagring full - inspelning stoppad</strong> och <strong>Kan inte spela in – bara (82)MB ledigt</strong>: båda pekar på att mer ledigt utrymme behövs.</li>
-                            <li><strong>Bytte till (AirPods, iPhone-mikrofon, Headsetmikrofon)</strong>: din ingångskälla ändrades till den angivna enheten, och inspelningen fortsatte utan avbrott.</li>
-                        </ul>
-                        <p>Folk undrar ibland om inspelningsfördröjningen börjar om när en inspelning avbryts och återupptas. Det gör den inte. Fördröjningen är en engångstimer för insomnande som bara gäller i början av en session. Efter ett avbrott börjar appen fånga upp ljud igen direkt, i stället för att vara tyst under ännu en fördröjningsperiod. Kommer avbrottet under själva fördröjningen fortsätter nedräkningen med den tid som var kvar.</p>
+                        <p>Hitta meddelandet du såg:</p>
+                        <div role="region" aria-labelledby="cap-messages" tabindex="0" class="cmp-table-wrap">
+                            <table class="cmp-table" style="min-width:0">
+                            <caption id="cap-messages">Statusmeddelanden och vad du ska göra.</caption>
+                            <thead><tr><th scope="col">Meddelande</th><th scope="col">Vad du ska göra</th></tr></thead>
+                            <tbody>
+                            <tr><th scope="row">Inspelning pausad</th><td>Ett samtal, ett alarm eller en annan app tog mikrofonen. Om inspelningen inte återupptas av sig själv trycker du på <strong>Återuppta inspelning</strong>.</td></tr>
+                            <tr><th scope="row">Försöker återuppta inspelningen...</th><td>Appen försöker få tillbaka mikrofonen. Vänta några sekunder.</td></tr>
+                            <tr><th scope="row">Försöker återuppta...</th><td>Det första försöket misslyckades och appen försöker igen. Vänta några sekunder.</td></tr>
+                            <tr><th scope="row">Inspelning återupptagen!</th><td>Appen spelar in igen. Du behöver inte göra något.</td></tr>
+                            <tr><th scope="row">Kan inte återuppta inspelning</th><td>Alla fem försöken misslyckades. Avsluta samtalet eller stäng den andra appen och starta sedan en ny inspelning.</td></tr>
+                            <tr><th scope="row">Ljud från en annan app blockerade inspelningen</th><td>iOS ville inte starta om mikrofonen medan en annan app spelade upp ljud. Tryck på <strong>Återuppta inspelning</strong> på låsskärmen, i widgeten eller i aviseringen, eller öppna appen.</td></tr>
+                            <tr><th scope="row">Blockerad av samtal eller ljud</th><td>Ett telefonsamtal eller systemljud, till exempel ett alarm, använder mikrofonen. Avsluta det först.</td></tr>
+                            <tr><th scope="row">Lagringen är full – inspelningen stoppades</th><td>Lagringsutrymmet på telefonen tog slut under natten. <a href="#storage-full">Frigör utrymme</a>.</td></tr>
+                            <tr><th scope="row">Kan inte spela in – bara 82MB ledigt</th><td>Det finns inte tillräckligt med utrymme för att starta. Siffran är det du har kvar. På Android är meddelandet <strong>Inte tillräckligt med lagringsutrymme för att starta inspelningen</strong>. <a href="#storage-full">Frigör utrymme</a>.</td></tr>
+                            <tr><th scope="row">Bytte till AirPods</th><td>Appen spelar nu in via enheten som nämns. Inspelningen stoppades inte.</td></tr>
+                            </tbody>
+                            </table>
+                        </div>
+                        <p><strong>Börjar inspelningsfördröjningen om efter ett avbrott?</strong> Nej. Efter ett avbrott börjar appen spela in igen direkt. Om avbrottet kommer under fördröjningen fortsätter nedräkningen där den stannade.</p>
                     </div>
 
                     <div class="privacy-section" id="bluetooth">
                         <h2>Bluetooth och AirPods</h2>
-                        <p>Snore Timeline fungerar med Bluetooth-ljudenheter, inklusive AirPods. Inställningen <strong>Mikrofon</strong> i Inställningar styr vilken mikrofon som spelar in:</p>
+                        <p>Snore Timeline fungerar med AirPods och andra Bluetooth-enheter. För att välja vilken mikrofon som spelar in öppnar du Inställningar &gt; <strong>Mikrofon</strong>:</p>
                         <ul>
-                            <li><strong>Automatiskt</strong> spelar in via hörlurarnas mikrofon när de är anslutna.</li>
-                            <li><strong>iPhone-mikrofon</strong> spelar in med telefonens inbyggda mikrofon även när hörlurar är anslutna.</li>
+                            <li><strong>iPhone-mikrofon</strong> spelar alltid in med telefonen. Välj den om du somnar till musik eller en podd i AirPods. De behåller full ljudkvalitet hela natten.</li>
+                            <li><strong>Automatiskt</strong> spelar in via hörlurarna när de är anslutna. AirPods växlar då till samtalsljud med lägre kvalitet medan du lyssnar.</li>
                         </ul>
-                        <p><strong>Somnar du till musik eller en podcast i AirPods?</strong> Välj iPhone-mikrofon. Telefonens inbyggda mikrofon sköter inspelningen och dina AirPods behåller sin ljudanslutning i full kvalitet hela natten. På Automatiskt spelar AirPods egen mikrofon in, vilket tvingar dem till samtalsläge med lägre kvalitet medan du lyssnar.</p>
-                        <p>Om din ingångskälla ändras under natten, mellan den inbyggda mikrofonen, kabelanslutna hörlurar eller en Bluetooth-mikrofon, visar appen <strong>Bytte till (AirPods, iPhone-mikrofon, Headsetmikrofon)</strong> och inspelningen går vidare utan att stanna.</p>
-                        <p>Två saker att tänka på när du spelar in via Bluetooth-öronsnäckor:</p>
+                        <p>Jag rekommenderar iPhone-mikrofon, med telefonen med skärmen nedåt 30 till 60 cm från huvudet. Detekteringen är anpassad för den placeringen, och där hör den din andning bäst.</p>
+                        <p>Om du spelar in via öronsnäckor:</p>
                         <ul>
-                            <li><strong>Bluetooth-öronsnäckor drar sitt eget batteri</strong> och kan koppla från när det är slut, vilket ändrar ingångskällan.</li>
-                            <li><strong>AirPods sitter i eller nära öronen</strong>, vilket ändrar hur högt och tydligt ljuden kommer fram jämfört med telefonmikrofonen.</li>
+                            <li><strong>Batteriet i dem kan ta slut.</strong> När de kopplas från fortsätter inspelningen med telefonens mikrofon, och du ser ett meddelande som <strong>Bytte till iPhone-mikrofon</strong>.</li>
+                            <li><strong>Dina ljud får en annan ljudnivå.</strong> AirPods sitter i öronen, så deras värden går inte att jämföra med telefonens.</li>
                         </ul>
-                        <p>För de mest konsekventa resultaten under hela natten lägger du telefonen med skärmen nedåt trettio till sextio centimeter bort och låter den inbyggda mikrofonen sköta inspelningen. Det är den placering identifieringen är anpassad för, och den ger den jämnaste andningsfångsten.</p>
                     </div>
 
                     <div class="privacy-section" id="battery">
                         <h2>Batteri och laddning</h2>
-                        <p>Att spela in hela natten förbrukar batteri, eftersom mikrofonen är aktiv medan du sover. På många iPhones är skärmen den största faktorn:</p>
+                        <p>Sätt telefonen på laddning och lägg den med skärmen nedåt. Mikrofonen är på hela natten, så inspelningen drar batteri.</p>
                         <ul>
-                            <li><strong>Med skärmen nedåt halveras förbrukningen.</strong> En iPhone med Always-On Display som ligger med skärmen uppåt över natten kan förbruka ungefär dubbelt så mycket batteri som en som ligger med skärmen nedåt, eftersom det läget stänger av displayen.</li>
-                            <li><strong>Att ladda under inspelning går bra.</strong> Appen fortsätter spela in i bakgrunden med skärmen låst oavsett om telefonen är inkopplad eller inte, så att ladda under natten håller helt enkelt batteriet fullt.</li>
+                            <li><strong>Med skärmen nedåt</strong> stängs skärmen av. En iPhone med Alltid på-skärm kan dra ungefär dubbelt så mycket batteri under natten om den ligger med skärmen uppåt. Skärmen nedåt förhindrar också <a href="#silent-stretch">tysta partier</a>.</li>
+                            <li><strong>Laddning</strong> påverkar inte inspelningen. Appen spelar in med skärmen låst oavsett om telefonen laddas eller inte.</li>
+                            <li><strong>Med en lång kabel</strong> kan telefonen laddas och ändå ligga 30 till 60 cm från huvudet.</li>
                         </ul>
-                        <p>Använd en kabel som når ditt nattduksbord så att telefonen kan ligga trettio till sextio centimeter bort medan den laddas. Fick du ingen inspelning alls, snarare än ett tidigt stopp, kontrollera också mikrofonbehörighet och ledigt utrymme, eftersom endera kan hindra inspelningen från att starta.</p>
+                        <p>Om inspelningen aldrig startade är det troligen inte batteriets fel. Se <a href="#blank-timeline">Du vaknade till en tom tidslinje</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="storage-full">
                         <h2>Lagringsutrymmet fullt</h2>
-                        <p>Snore Timeline behöver ledigt utrymme för att spara ljud. I början av en session visar för lite utrymme <strong>Kan inte spela in – bara (82)MB ledigt</strong> och sessionen startar inte. Tar utrymmet slut mitt i en session visas <strong>Lagring full - inspelning stoppad</strong>. Appen behöver ungefär 500 MB ledigt för att komma igång.</p>
-                        <p>För att förhindra det:</p>
-                        <ul>
-                            <li>Ange en <strong>lagringsgräns</strong> (1, 2, 4 eller 8 GB) så att appen tar bort ljud från de äldsta nätterna när gränsen nås.</li>
-                            <li>Slå på <strong>Behåll historik</strong> så att bara ljudfilerna tas bort och episoder, sömnanalys och tidslinjens historik finns kvar.</li>
-                            <li>Slå på <strong>Lagring enbart för episoder</strong> för att ta bort tysta delar och bara behålla segmenten med identifierade episoder.</li>
-                            <li>Sänk ljudkvaliteten för att minska filstorlekarna och frigör allmänt lagringsutrymme på din iPhone.</li>
-                        </ul>
-                        <p><a href="/sv/support/storage-and-quality#freeing-space">Lagring och ljudkvalitet</a> går igenom var och en av dessa inställningar.</p>
+                        <p>En inspelning behöver ungefär 500 MB ledigt utrymme för att starta på iPhone och 100 MB på Android. Finns inte det visar iPhone-appen ett meddelande som <strong>Kan inte spela in – bara 82MB ledigt</strong>. Tar utrymmet slut under natten ser du <strong>Lagringen är full – inspelningen stoppades</strong>.</p>
+                        <p>Frigör utrymme direkt genom att radera appar, bilder eller videor som du inte behöver från din iPhone.</p>
+                        <p>För att det inte ska hända igen öppnar du Inställningar &gt; <strong>Lagring</strong> i Snore Timeline:</p>
+                        <ol>
+                            <li>Slå på <strong>Lagringsgräns</strong> och välj 1, 2, 4 eller 8 GB. När du når gränsen rensar appen dina äldsta nätter.</li>
+                            <li>Slå på <strong>Behåll historik</strong>, som visas under gränsen. Det är av från början. När det är på raderar appen bara ljud. När det är av raderar appen också episoderna och sömnanalysen för de nätterna.</li>
+                            <li>Slå på <strong>Lagring enbart för episoder</strong> för att bara behålla de delar av natten som har episoder.</li>
+                        </ol>
+                        <p>Du kan också välja en lägre <strong>Ljudkvalitet</strong> i Inställningar så att varje inspelning tar mindre plats. <a href="/sv/support/storage-and-quality#freeing-space">Lagring och ljudkvalitet</a> förklarar varje inställning.</p>
                     </div>
 
                     <div class="privacy-section" id="detection-off">
                         <h2>Identifieringen verkar felaktig</h2>
-                        <p>Snore Timeline identifierar hosta som en egen kategori, vid sidan av snarkning och flämtningar, så en hosta märks normalt som hosta. Identifieringen bygger på akustiska mönster och konfidenspoäng, så då och då hamnar ett ljud i fel kategori, särskilt när två ljud överlappar eller sängkläder dämpar det ena. Felklassificeringar är en normal begränsning hos automatisk ljudidentifiering och betyder inte att något är fel med din inspelning.</p>
-                        <p>Om en händelse ser fel ut, spela upp ljudet för det ögonblicket och hör vad som hände. Att höja känsligheten fångar upp fler svaga ljud men släpper in fler falska identifieringar. Att sänka den behåller bara de tydligare och starkare händelserna. <a href="/sv/support/how-detection-works#confidence">Hur identifiering fungerar</a> förklarar konfidenströsklarna bakom varje etikett.</p>
+                        <p>Spela upp ljudet först, så att du vet vad appen hörde. En felaktig etikett då och då är normalt, särskilt när två ljud överlappar eller sängkläder dämpar ett av dem. Det betyder inte att något är fel med inspelningen.</p>
+                        <p>Händer det ofta öppnar du Inställningar &gt; <strong>Snarkning</strong> och ändrar <strong>Snarkkänslighet</strong>:</p>
+                        <ul>
+                            <li><strong>Om appen missar tysta snarkningar</strong> höjer du den. Du kan få fler felaktiga detekteringar.</li>
+                            <li><strong>Om andra ljud märks som snarkning</strong> sänker du den. Appen kan missa en del tysta snarkningar.</li>
+                        </ul>
+                        <p>På Android heter inställningen <strong>Snarksäkerhet</strong>, och reglaget fungerar åt andra hållet. Om appen missar tysta snarkningar flyttar du det mot <strong>Minsta tecken</strong>. Om andra ljud märks som snarkning flyttar du det mot <strong>Säker</strong>. Hosta, flämtningar och snarkning har var sin etikett. <a href="/sv/support/how-detection-works#confidence">Hur detektering fungerar</a> förklarar hur appen väljer etikett.</p>
                     </div>
 
                     <div class="privacy-section" id="nudge-sound">
 
                         <h2>Hör eller känner inte Snarkknuff</h2>
-
-                        <p>Knufftonen spelas genom appens egen ljudmotor, ovanpå inspelningen, och står din iPhones medievolym under hälften höjer appen den till hälften medan tonen spelas. Om den inte når fram till dig:</p>
-
-                        <ul>
-
-                            <li><strong>Kontrollera leveransen.</strong> Om bara Vibration eller Handled är på under <strong>Knuff med</strong> i Inställningar är telefonen tyst med flit. Slå på Ljud.</li>
-
-                            <li><strong>Kontrollera var ljudet går.</strong> Tonen följer inspelningens ljudväg. Spelar du in via AirPods hamnar den i dina AirPods, och en Bluetooth-högtalare som är ansluten till din iPhone kan spela upp den i stället för telefonen. Använd Testa knuff under en pågående inspelning för att höra exakt var den landar och hur högt.</li>
-
-                            <li><strong>Kontrollera volymvarningen.</strong> Säger appen att din iPhones volym är låg när inspelningen startar, höj den innan du lägger dig. Appen höjer den till hälften för varje ton, så allt högre än så får du ställa in själv. Varningen bredvid Testa knuff i Inställningar uppdateras när du ändrar volymen.</li>
-
-                            <li><strong>Kontrollera ringtiden.</strong> Om tonen tar slut innan den har väckt dig tillräckligt för att du ska vända dig, höj <strong>Ringtid</strong> under Snarkknuff i Inställningar. Den går från 2 till 30 sekunder, och standard är 8. Samma längd styr hur länge telefonen vibrerar och hur många gånger klockan knackar.</li>
-
-                        </ul>
-
-                        <p>Om du valde Vibration och telefonen inte vibrerar, kontrollera två iPhone-inställningar: Ljud och haptik &gt; Haptik inställt på <strong>Spela alltid</strong>, och Hjälpmedel &gt; Tryck &gt; Vibration påslaget. En ändring av Vibration gäller från nästa inspelning du startar. För knackningar på handleden, se <a href="#wrist-taps">Knackningar på handleden kommer inte fram</a>.</p>
-                        <p>Tonen är ingen avisering, så varken Sömnfokus eller ljudlägesreglaget tystar den. Sömnfokus kan hålla tillbaka aviseringen Stäng av ljud, men knappen Stäng av ljud i Live Activity fungerar ändå, och tonen tar slut av sig själv när ringtiden har löpt ut. <a href="/sv/support/snore-nudge#delivery">Snarkknuff</a> går igenom leveransalternativen.</p>
-
+                        <p>Öppna Inställningar &gt; <strong>Snarkknuff</strong> och kontrollera det här i ordning:</p>
+                        <ol>
+                            <li><strong>Är Ljud på?</strong> Titta under <strong>Knuff med</strong>. Om bara Vibration eller Handled är på låter din iPhone inte.</li>
+                            <li><strong>Är volymen tillräckligt hög?</strong> Om volymen på din iPhone är under hälften höjer appen den till hälften för varje ton. Behöver du mer höjer du volymen innan du lägger dig. Android-appen ändrar aldrig volymen, så ställ in medievolymen innan du lägger dig.</li>
+                            <li><strong>Är knuffen tillräckligt lång?</strong> Höj <strong>Ringtid</strong>. Den går från 2 till 30 sekunder (0,5 till 30 på Android), och standard är 8. Den styr också hur länge telefonen vibrerar och hur många gånger klockan knackar.</li>
+                            <li><strong>Hörs ljudet någon annanstans?</strong> Starta en inspelning och tryck på <strong>Testa knuff</strong>. Spelar du in via AirPods hörs tonen i dina AirPods. En ansluten Bluetooth-högtalare kan också spela den i stället för telefonen.</li>
+                        </ol>
+                        <p>Om du valde Vibration och telefonen inte vibrerar:</p>
+                        <ol>
+                            <li>Stäng av <strong>Tyst läge</strong>. Det är den vanligaste orsaken.</li>
+                            <li>Välj <strong>Spela alltid</strong> i iPhone-inställningarna &gt; Ljud och haptik &gt; Haptik.</li>
+                            <li>Slå på <strong>Vibrering</strong> i iPhone-inställningarna &gt; Hjälpmedel &gt; Tryck.</li>
+                            <li>Starta en ny inspelning. En ändring av Vibration gäller inte för en inspelning som redan pågår.</li>
+                        </ol>
+                        <p>Sömnfokus och Tyst läge stänger inte av tonen. Sömnfokus kan dölja aviseringen Stoppa knuffen, men knappen <strong>Stoppa knuffen</strong> på låsskärmen fungerar ändå. För knackningar på handleden, se <a href="#wrist-taps">Knackningar på handleden kommer inte fram</a>. Alla sätt att få knuffen finns i <a href="/sv/support/snore-nudge#delivery">Snarkknuff</a>.</p>
                     </div>
 
 
                     <div class="privacy-section" id="wrist-taps">
                         <h2>Knackningar på handleden kommer inte fram</h2>
-                        <p>Snarkknuff och väckarlarmet levererar knackningar på handleden som iPhone-aviseringar, och klockan knackar när den visar en. Tryck på <strong>Testa knuff</strong> i Inställningar, och om ingenting kommer fram trycker du på <strong>Kände du ingenting?</strong> under knappen för en checklista. Den går igenom det här, i den här ordningen:</p>
+                        <p>Snarkknuff och väckningsalarmet skickar knackningar på handleden som iPhone-aviseringar. Klockan knackar när den visar en. Testa genom att öppna Inställningar &gt; <strong>Snarkknuff</strong>, trycka på <strong>Testa knuff</strong> och låsa din iPhone direkt. Så länge telefonen är olåst stannar aviseringen där och klockan får den inte.</p>
+                        <p>Om inget kommer fram kontrollerar du det här i ordning. Appen har samma lista under <strong>Kände du ingenting?</strong></p>
                         <ol>
-                            <li><strong>Lås din iPhone direkt efter testet.</strong> Aviseringar stannar på din iPhone medan den är upplåst, så klockan får dem aldrig.</li>
-                            <li><strong>Släpp igenom aviseringarna.</strong> Under Inställningar på iPhone &gt; Notiser &gt; Snore Timeline slår du på Tillåt notiser, Ljud, Tidskänsliga notiser, Låsskärm, Notiscenter och Banderoller, och ställer in Visa förhandsvisningar på Alltid.</li>
-                            <li><strong>På en Apple Watch:</strong> öppna Min klocka &gt; Notiser i Watch-appen på din iPhone, scrolla till listan med appar och slå på Snore Timeline. Bär klockan och lås upp den, med Handledsavkänning på. Ställ in Inställningar &gt; Ljud och haptik &gt; Haptik på klockan till Förval eller Tydlig.</li>
-                            <li><strong>På en annan klocka:</strong> tillåt Snore Timeline i klockans egen app och låt den appen köra i bakgrunden, stäng av klockans Stör ej och sömnläge på natten, och slå på Dela systemnotiser för klockan under Inställningar &gt; Bluetooth på din iPhone. <a href="/sv/support/snore-nudge#other-watches">Knackningar på handleden från andra klockor</a> har stegen för varje märke.</li>
-                            <li><strong>Kontrollera fokus på din iPhone.</strong> Stäng av Sömn och Stör ej, eller tillåt Snore Timeline i dem.</li>
+                            <li><strong>Notiser på iPhone.</strong> Öppna iPhone-inställningarna &gt; Notiser &gt; Snore Timeline. Slå på Tillåt notiser, Ljud och Tidskänsliga notiser. Markera Låsskärm under Notiser. Om din klocka inte är en Apple Watch markerar du även Notiscenter och ställer in Visa förhandsvisningar på Alltid.</li>
+                            <li><strong>Notiser på Apple Watch.</strong> Öppna Min klocka &gt; Notiser i Watch-appen på din iPhone, scrolla till listan med appar och slå på Snore Timeline.</li>
+                            <li><strong>Haptik på Apple Watch.</strong> Bär klockan, lås upp den och ha Handledsavkänning på. Öppna Inställningar &gt; Ljud och haptik på klockan och kontrollera att haptiken är på. Välj <strong>Tydlig</strong> för bestämdare knackningar.</li>
+                            <li><strong>En annan klocka.</strong> Tillåt Snore Timeline i klockans egen app och låt den appen köra i bakgrunden. Stäng av klockans Stör ej och sömnläge på natten. Slå på Dela systemnotiser för klockan i iPhone-inställningarna &gt; Bluetooth. <a href="/sv/support/snore-nudge#other-watches">Knackningar på handleden från andra klockor</a> har stegen för varje märke.</li>
+                            <li><strong>Fokus på iPhone.</strong> Öppna varje fokusläge du använder på natten, till exempel Sömn eller Stör ej, i iPhone-inställningarna &gt; Fokus. Lägg till Snore Timeline under Tillåtna notiser &gt; Appar.</li>
                         </ol>
-                        <p>Fortfarande inget på en klocka som inte är från Apple? Stäng av Bluetooth och slå på det igen, starta om klockan och testa igen. Fungerar det ändå inte tar du bort klockan i dess app och parkopplar den på nytt.</p>
-                        <p>Om knackningarna kommer fram men du sover igenom dem har <a href="/sv/support/snore-nudge#sleep-through">Om du sover igenom knuffarna</a> lösningarna.</p>
+                        <p>Om en klocka som inte är en Apple Watch ändå inte knackar stänger du av Bluetooth och slår på det igen, startar om klockan och testar på nytt. Hjälper inte det tar du bort klockan i dess egen app och parkopplar den igen.</p>
+                        <p>Om knackningarna kommer fram men du sover igenom dem, se <a href="/sv/support/snore-nudge#sleep-through">Om du sover igenom knuffarna</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="quiet-audio">
                         <h2>Ljudet tystare än väntat</h2>
-                        <p>Ett par saker kan göra att uppspelningen låter tystare eller mer dämpad än du väntat dig:</p>
                         <ul>
-                            <li><strong>Ljudkvalitet.</strong> På Grundläggande (snarkningsfokuserad) kvalitet låter svagare snarkning mer dämpad och mjukare ljud bär mindre detalj, eftersom den inställningen komprimerar inspelningen för att fokusera på de lägre frekvenser där snarkningen ligger. Byter du till Standard eller Hög kvalitet i Inställningar får du mer detalj och klarhet.</li>
-                            <li><strong>Mikrofonavstånd.</strong> Ju längre din telefon sitter från dig, desto svagare blir inspelningen. Håll den ungefär trettio till sextio centimeter bort med mikrofonen obehindrad.</li>
+                            <li><strong>Flytta telefonen närmare.</strong> Ha den 30 till 60 cm från huvudet och täck inte över mikrofonen.</li>
+                            <li><strong>Höj kvaliteten.</strong> Öppna Inställningar &gt; <strong>Ljudkvalitet</strong> och välj Standard eller Hög kvalitet. Grundläggande ger mindre filer, men tysta snarkningar låter dämpade. Ändringen gäller från nästa inspelning.</li>
                         </ul>
-                        <p>En sak till om att starta en session. Siri eller en widget kan inte starta inspelning om en session redan pågår (du ser <strong>En inspelning pågår redan</strong>), om lagringsutrymmet är för lågt eller om mikrofonåtkomsten är avstängd. <a href="/sv/support/siri-and-shortcuts#siri">Siri, Genvägar och widgetar</a> täcker dessa startvillkor.</p>
+                        <p>Om Siri eller en widget inte startar en inspelning, se <a href="/sv/support/siri-and-shortcuts#why-it-fails">När Siri eller en widget inte startar</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="wearable-data">
                         <h2>Data från ditt wearable syns inte</h2>
-                        <p>Snore Timeline läser sömnstadier och vitala värden från Apple Health. Saknas din Oura, Whoop, Garmin eller annan enhet beror det nästan alltid på att datan aldrig nådde Hälsa eller att appen inte får läsa den. Hitta det du ser och gör så här:</p>
+                        <p>På iPhone läser Snore Timeline sömnfaser och vitala värden från Apple Health. Om data från en Oura, Whoop, Garmin eller annan enhet saknas har enheten antingen inte skickat dem till Hälsa, eller så får Snore Timeline inte läsa dem. Hitta det du ser:</p>
                         <ul>
-                            <li><strong>Natten visar ”Anslut Apple Hälsa”.</strong> Apple Health är avstängt i Snore Timeline. Tryck på uppmaningen, eller slå på <strong>Apple Health</strong> i Inställningar under Hälsointegration, och godkänn behörighetsdialogen.</li>
-                            <li><strong>Natten säger att enhetens sömn synkroniseras.</strong> Enheten har registrerat din sömn, men dess app har inte skickat de färdiga sömnstadierna än. Öppna enhetens app så synkroniseras den direkt. Natten fylls i av sig själv när datan kommer fram.</li>
-                            <li><strong>Din enhet dyker aldrig upp.</strong> Öppna Hälsa-appen och gå till Bläddra, sedan Sömn och sedan Datakällor och åtkomst. Står inte enhetens app med där skriver den inte sömn till Hälsa. Slå på kopplingen till Apple Health i den appens egna inställningar. Står den med kontrollerar du att Snore Timeline får läsa Sömn: tryck på din profilbild i Hälsa-appen, sedan Appar och sedan Snore Timeline.</li>
-                            <li><strong>Hela natten visas som lätt sömn.</strong> Enheten skrev ”Sover” till Hälsa utan att dela upp tiden i stadier. Snore Timeline räknar den tiden som lätt sömn. Vissa enheter skickar bara stadier när en inställning i deras app är påslagen, så kontrollera appens alternativ för Apple Health.</li>
-                            <li><strong>Stadierna syns men inte hjärtfrekvens eller HRV.</strong> Vitala värden har egna behörigheter. Tillåt dem i enhetens app och för Snore Timeline i Hälsa-appen.</li>
-                            <li><strong>Äldre nätter saknas.</strong> Tryck på <strong>Importera historik igen</strong> i Inställningar under Apple Health. Den hämtar nätter upp till 2 år bakåt från alla källor och fyller luckorna utan att skriva över något.</li>
+                            <li><strong>Natten visar ”Anslut Apple Health”.</strong> Tryck på texten, eller öppna Inställningar &gt; <strong>Apple Health</strong> och slå på det. Tillåt sedan datatyperna i behörighetsdialogen.</li>
+                            <li><strong>Natten säger att enhetens sömn synkroniseras.</strong> Öppna enhetens egen app så att den skickar de färdiga sömnfaserna. Sedan fylls natten i av sig själv.</li>
+                            <li><strong>Din enhet dyker aldrig upp.</strong> Öppna Hälsa-appen och gå till Bläddra &gt; Sömn &gt; Datakällor och åtkomst. Om enhetens app inte finns med slår du på kopplingen till Apple Health i den appens inställningar. Om den finns med trycker du på din profilbild i Hälsa-appen, sedan Appar &gt; Snore Timeline, och tillåter Sömn.</li>
+                            <li><strong>Hela natten visas som lätt sömn.</strong> Enheten skickade ”Sover” utan faser, och Snore Timeline räknar det som lätt sömn. Leta efter ett alternativ för sömnfaser i enhetens app. Om en annan klocka, ring eller ett armband registrerade faser den natten använder sömnpoängen dem.</li>
+                            <li><strong>Faserna syns men inte puls eller HFV.</strong> De har egna behörigheter. Tillåt dem i enhetens app, och tillåt Snore Timeline att läsa dem i Hälsa-appen.</li>
+                            <li><strong>Äldre nätter saknas.</strong> Öppna Inställningar &gt; Apple Health och tryck på <strong>Importera historik igen</strong>. Då hämtas nätter upp till 2 år bakåt, luckorna fylls i och de senaste 30 nätterna uppdateras så att de stämmer med Apple Health.</li>
                         </ul>
-                        <p>Fortfarande inget efter en hel natt? Tryck på <strong>Skicka feedback</strong> i Inställningar, eller använd <a href="/sv/support/contact">kontaktformuläret</a>, och ange vilken enhetsmodell du har. Alla steg för att komma igång finns på sidan <a href="/sv/support/apple-watch#connect-a-wearable">Apple Watch och Hälsa</a>.</p>
-                        <p><strong>På Android</strong> läser appen via Health Connect i stället. Kontrollera att Health Connect är installerat och att <strong>Google Health Connect</strong> är påslaget i Inställningar under Integrationer, att enhetens app skriver sömn och mätvärden till Health Connect, och att Snore Timeline har läsbehörighet i Health Connects appbehörigheter. En aktivitetsmätare som rapporterar sömn utan stadier visar natten som Sömn, utan uppdelning i djup sömn och REM. För äldre nätter, tryck på <strong>Importera igen</strong> i Inställningar. <a href="/sv/support/android#health-connect">Android-sidan</a> har detaljerna.</p>
+                        <p><strong>På Android</strong> läser appen från Health Connect. Kontrollera det här i ordning:</p>
+                        <ol>
+                            <li>Öppna Inställningar &gt; <strong>Health Connect</strong> i Snore Timeline och kontrollera att det är på. Om Health Connect inte är installerat tar reglaget dig till Google Play.</li>
+                            <li>Slå på kopplingen till Health Connect för sömn och vitala värden i enhetens egen app.</li>
+                            <li>Tillåt Snore Timeline att läsa dem i appbehörigheterna i Health Connect.</li>
+                            <li>Om äldre nätter saknas trycker du på <strong>Importera historik igen</strong> på sidan Health Connect i Inställningar.</li>
+                        </ol>
+                        <p>Om din enhet skickar sömn utan faser visar Android natten som Sömntid, utan djupsömn eller REM. Se <a href="/sv/support/android#health-connect">Android-sidan</a>.</p>
+                        <p>Om data fortfarande saknas efter en hel natt trycker du på <strong>Skicka feedback</strong> i Inställningar och berättar vilken enhetsmodell du har. Bifoga diagnostikrapporten, som visar mig vad appen tog emot. Du kan också använda <a href="/sv/support/contact">kontaktformuläret</a>, men det kan inte bifoga rapporten när du öppnar det härifrån. Alla steg för att komma igång finns i <a href="/sv/support/apple-watch#connect-a-wearable">Anslut klocka, ring eller armband</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="zero-kb-download">
                         <h2>En nedladdad episod sparades som en fil på 0 kB</h2>
-                        <p>Äldre versioner kunde spara en tom fil när du laddade ned en episod som spelats in med kvaliteten Grundläggande eller Standard eller via en Bluetooth-mikrofon. Den aktuella versionen exporterar dem korrekt. En nedladdning som misslyckas raderar nu sin ofullständiga fil, ett tryck på det röda krysset försöker igen, och en nedladdning fortsätter en kort stund om du byter app.</p>
-                        <p>Tomma filer som sparats av en äldre version ligger kvar i appen Filer tills du raderar dem. Ladda ned episoden igen så ersätter den nya filen den tomma.</p>
+                        <p>Uppdatera appen och ladda sedan ned episoden igen. Den nya filen ersätter den tomma.</p>
+                        <p>Äldre versioner kunde spara en tom fil om du spelade in med kvaliteten Grundläggande eller Standard, eller via en Bluetooth-mikrofon. Tomma filer ligger kvar i appen Filer tills du ersätter eller raderar dem.</p>
+                        <p>Om en nedladdning misslyckas nu raderar appen den ofullständiga filen. Tryck på det röda krysset för att försöka igen.</p>
                     </div>
 
                     <div class="privacy-section" id="restart">
                         <h2>Starta om appen</h2>
-                        <p>När appen krånglar, tvångsstäng den och öppna den igen:</p>
+                        <p>Om du spelar in stoppar du inspelningen först. Den avslutas när du stänger appen på det här sättet. Gör sedan så här:</p>
                         <ol>
-                            <li>Svep uppåt från skärmens nederkant och pausa i mitten för att öppna Appväxlaren. På äldre iPhones med Home-knapp, dubbeltryck på Home istället.</li>
-                            <li>Svep upp på Snore Timeline-kortet för att stänga det.</li>
-                            <li>Tryck på ikonen på din hemskärm för att starta om appen och starta sedan en ny inspelning.</li>
+                            <li>Svep uppåt från skärmens nederkant och stanna i mitten. Om din iPhone har en hemknapp dubbeltrycker du på den i stället.</li>
+                            <li>Svep uppåt på Snore Timeline-kortet.</li>
+                            <li>Öppna Snore Timeline från hemskärmen.</li>
                         </ol>
                         <div class="callout callout--tip">
                             <span class="callout-label">Fortfarande fast?</span>
-                            <p>Om ett problem inte försvinner, hör av dig via <a href="/sv/support/contact">supportsidan</a>. Ta med din <strong>telefonmodell och iOS-version</strong>, <strong>vad du gjorde</strong> när det hände och <strong>eventuella felmeddelanden</strong> du såg. Med de tre uppgifterna brukar jag kunna återskapa problemet snabbt.</p>
+                            <p>Skicka ett meddelande till mig från <a href="/sv/support/contact">kontaktsidan</a>. Berätta vilken <strong>telefonmodell och iOS- eller Android-version</strong> du har, <strong>vad du gjorde</strong> och <strong>vilka meddelanden du såg</strong>. Med de uppgifterna kan jag oftast hitta problemet snabbt.</p>
                         </div>
                     </div>
 
@@ -366,7 +395,7 @@
                     <li><a href="/sv/support/how-detection-works">Hur identifiering fungerar</a></li>
                     <li><a href="/sv/support/timeline-and-playback">Tidslinje och uppspelning</a></li>
                     <li><a href="/sv/support/breathing-disruptions">Andningsstörningar</a></li>
-                    <li><a href="/sv/support/sleep-stages">Sömnstadier</a></li>
+                    <li><a href="/sv/support/sleep-stages">Sömnfaser</a></li>
                 </ul>
             </div>
             <div class="support-footer-col">
@@ -379,12 +408,13 @@
                     <li><a href="/sv/support/faq">Vanliga frågor</a></li>
                     <li><a href="/sv/blog/">Guider</a></li>
                     <li><a href="/sv/support/contact">Kontakt</a></li>
+                    <li><a href="/sv/tip">Donera</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Alla rättigheter förbehållna.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

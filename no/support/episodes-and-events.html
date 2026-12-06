@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/no/support/episodes-and-events",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-10-30",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/no/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/no/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/no/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/no/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">Resultatene dine</span>
                     <h1 class="privacy-title">Episoder, signaler &amp; hendelser</h1>
                     <p class="privacy-updated">Hvordan enkeltlyder fra snorking blir til episodene du gjennomgår hver morgen.</p>
-                    <p class="article-meta">Av <a href="/no/about">Menelik Tucker</a> &middot; Publisert <time datetime="2026-06-13">13. juni 2026</time> &middot; Oppdatert <time datetime="2026-10-30">30. oktober 2026</time></p>
+                    <p class="article-meta">Av <a href="/no/about">Menelik Tucker</a> &middot; Publisert <time datetime="2026-06-13">13. juni 2026</time> &middot; Oppdatert <time datetime="2026-12-28">28. desember 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -127,7 +127,7 @@
                         <h2>Signaler vs. episoder</h2>
                         <p>Hver gang Snore Timeline hører en snork, teller den ett <strong>snorkesignal</strong>. Et signal er den minste enheten appen sporer, én oppdaget snork. Flere signaler, mer snorking.</p>
                         <p>En <strong>episode</strong> er en gruppe signaler som oppsto tett i tid. En periode med av-og-på snorking rundt klokken 02 vises som én episode som rommer dusinvis av signaler, og det forteller deg hvor lenge det pågikk og hvor tett det var.</p>
-                        <p>Du kan se begge lagene i løpet av natten også. Under opptak viser Live Activity to løpende tellere, <strong>episodetelleren</strong> ved siden av et bølgeformikon og <strong>signaltelleren</strong> ved siden av et måneikon. De gir deg en grov følelse av hvordan natten går. Den fulle gjennomgangen ligger i appen neste morgen. Se <a href="/no/support/siri-and-shortcuts#live-activity">Live Activity</a> for hvordan du setter det opp.</p>
+                        <p>Du kan følge antallet episoder i løpet av natten også. Under opptak kan Live Activity vise hvor mange <strong>episoder</strong> appen har funnet så langt, for eksempel «12 snorkeepisoder». Det gir deg en grov følelse av hvordan natten går. Den fulle gjennomgangen ligger i appen neste morgen. Se <a href="/no/support/siri-and-shortcuts#live-activity">Live Activity</a> for hvordan du setter det opp.</p>
                     </div>
 
                     <div class="privacy-section" id="grouping">
@@ -188,10 +188,10 @@
                             </svg>
                             <figcaption>Et 20-sekunders gap forblir innenfor en episode. 30 sekunders stillhet deler den i to.</figcaption>
                         </figure>
-                        <p>Stille øyeblikk inne i en episode går ikke tapt heller. En stille strekning på mer enn 10 sekunder inne i en episode blir sporet som et <strong>betydelig gap</strong>, slik at du ser pausene uten at episoden faller fra hverandre.</p>
+                        <p>Stille øyeblikk inne i en episode går ikke tapt heller. Et stille parti på mer enn 10 sekunder inne i en episode telles som en <strong>stille pause</strong>. Siden for episoden viser hvor mange det var, og hvor lang den lengste var.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tips</span>
-                            <p>Et betydelig gap er ikke det samme som en pustestans. Appen flagger bare en pustestans når hørbar pust i minuttet før viker for 10 eller flere sekunders fullstendig stillhet, og et snorkesignal så bryter den. <a href="/no/support/breathing-disruptions#detection-conditions">Pustestanser</a> legger fram hele settet med betingelser.</p>
+                            <p>En stille pause er ikke det samme som en pustestans. En pustestans er et parti på 8 sekunder eller mer som appens deteksjonsmodell vurderer at høres ut som en blokkert luftvei, enten det er stille eller ikke. <a href="/no/support/breathing-disruptions#detection-conditions">Pustestanser</a> forklarer hvordan modellen avgjør det.</p>
                         </div>
                     </div>
 
@@ -203,38 +203,38 @@
                             <li><strong>Snorketelling</strong>: det totale antallet snorkesignaler i den.</li>
                             <li><strong>Toppvolum</strong>: det høyeste øyeblikket, i desibel.</li>
                             <li><strong>Gjennomsnittlig volum</strong>: det generelle lydnivået.</li>
-                            <li><strong>Hendelsesfordeling</strong>: antall snorkelyder, gisp, hosting og søvnsnakking.</li>
-                            <li><strong>Snork per minutt</strong>: episodens snorkefrekvens, vist ved siden av volumstatistikken på snorkeepisoder som varer lengre enn ett minutt.</li>
+                            <li><strong>Signalfordeling</strong>: antall snorkelyder, gisp, hosting og søvnsnakking.</li>
+                            <li><strong>Signaler per minutt</strong>: hvor ofte lydene kom, på episoder som varer lengre enn ett minutt.</li>
                             <li><strong>Enkelt sammendrag</strong>: noe sånt som «Kraftig snorking i over 20 minutter, med en pustestans».</li>
-                            <li><strong>Bakgrunnsstøy i rommet</strong> og <strong>Deteksjonsterskel</strong>, på Kraftig lyd-episoder: rommets jevne bakgrunnsnivå den natten, og nivået lyden måtte over. <a href="/no/support/how-detection-works#loud-sound-detection">Deteksjon av høye lyder</a> forklarer begge.</li>
+                            <li><strong>Bakgrunnsstøy i rommet</strong> og <strong>Deteksjonsterskel</strong>, på Høy lyd-episoder: rommets jevne bakgrunnsnivå den natten, og nivået lyden måtte over. <a href="/no/support/how-detection-works#loud-sound-detection">Deteksjon av høye lyder</a> forklarer begge.</li>
                         </ul>
-                        <p>Snorkeepisoder som varer lengre enn omtrent fem minutter bytter den lille bølgeformstripen mot et <strong>frekvensdiagram</strong>. Det er en linje som følger snork per minutt gjennom episoden, med det travleste og det roligste minuttet merket, og eventuelle pustestanser tegnet som skyggelagte felt på sin virkelige plass og bredde. Trykk hvor som helst i diagrammet for å starte avspillingen fra det øyeblikket, og et spillehode følger linjen mens lyden spilles. I stedet for «denne episoden var ille» får du «den toppet på 37 snork i minuttet, rett før den pustestansen».</p>
+                        <p>Trykk på en episode for å åpne siden dens. Er det en snorkeepisode på over fem minutter, viser siden et <strong>frekvensdiagram</strong> i stedet for bølgeformen. Det er en linje som følger snork per minutt gjennom episoden, med det travleste og det roligste minuttet merket, og eventuelle pustestanser tegnet som skyggelagte felt på sin virkelige plass og bredde. Trykk hvor som helst i diagrammet for å starte avspillingen derfra, så følger et spillehode linjen mens lyden spilles. I stedet for «denne episoden var ille» får du «den toppet på 37 snork i minuttet, rett før den pustestansen».</p>
                         <figure class="support-figure support-figure--phone">
                             <picture>
-                                <source srcset="/support/img/no/shot-rate-charts.webp" type="image/webp">
-                                <img src="/support/img/shot-rate-charts.png" alt="Et episodekort med et frekvensdiagram for snork per minutt som topper på 28 snork per minutt" loading="lazy" width="603" height="1311">
+                                <source srcset="/support/img/ios/no/shot-rate-charts.webp" type="image/webp">
+                                <img src="/support/img/ios/no/shot-rate-charts.webp" alt="Siden for en episode: kraftig snorking i over 10 minutter, med en pustestans, et frekvensdiagram som topper på 41 snork i minuttet, 293 snorkesignaler og 24,4 signaler per minutt" loading="lazy" width="600" height="1304">
                             </picture>
-                            <figcaption>Frekvensdiagrammer på episodekortene, og sanntidsavlesningen av snork/min under bølgeformen.</figcaption>
+                            <figcaption>Frekvensdiagrammet på siden for en episode.</figcaption>
                         </figure>
                         <p>Volummålinger er i dB SPL, og appen måler opp til 105 dB. Les det som en volumindikator. Hver episode får både et topptall og et gjennomsnitt, og det betyr noe, for en lang episode med ett høyt utbrudd er noe annet enn en kort som holdt seg høy hele veien. <a href="/no/support/how-detection-works#decibels">Hvordan registrering fungerer</a> dekker desibelskalaen.</p>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/no/shot-episodes.webp" type="image/webp">
-                                    <img src="/support/img/shot-episodes.png" alt="Snore Timeline episodeliste" loading="lazy" width="600" height="1170">
+                                    <source srcset="/support/img/ios/no/shot-episodes.webp" type="image/webp">
+                                    <img src="/support/img/ios/no/shot-episodes.webp" alt="Listen Snorkeepisoder: kort med titlene Kraftig snorking og Hørbar snorking med klokkeslett, varighet og høyeste lydstyrke, hvert med en avspillingsknapp" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:69.7%;width:96.0%;height:24.5%"></span>
+                                <span class="magnify-region" style="left:4.0%;top:50.9%;width:92.0%;height:13.6%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Forstørret</span>
                                 <picture>
-                                    <source srcset="/support/img/no/shot-episode-card.webp" type="image/webp">
-                                    <img src="/support/img/shot-episode-card.png" alt="Et episodekort som viser start- og sluttid, varighet, topp- og gjennomsnittlig desibel, og en Snorkesignaler-etikett" loading="lazy" width="1000" height="498">
+                                    <source srcset="/support/img/ios/no/shot-episode-card.webp" type="image/webp">
+                                    <img src="/support/img/ios/no/shot-episode-card.webp" alt="Et episodekort med tittelen Hørbar snorking: kl. 08:28, 24 sekunder, topp på 59 dB, en avspillingsknapp og bølgeformen" loading="lazy" width="1000" height="322">
                                 </picture>
-                                <figcaption>Hver episode viser varighet, topp- og gjennomsnittlig dB, hendelsesetiketter og et enkelt sammendrag som &#8220;Lett snorking, med flere stille perioder.&#8221;</figcaption>
+                                <figcaption>Hvert kort viser en kort tittel som «Lett snorking», starttidspunktet, varigheten, høyeste dB og eventuelle gisp, host eller pustestanser. Trykk på det for å se gjennomsnittet og hele oppsummeringen.</figcaption>
                             </div>
                         </figure>
-                        <p>Episoder henger sammen med selve lyden også. Trykk på en episode på tidslinjen for å spille av den delen av opptaket, med lydforbedring så søvnlydene er lettere å høre. <a href="/no/support/timeline-and-playback#playback">Tidslinje &amp; avspilling</a> viser hvordan.</p>
+                        <p>Episodene henger også sammen med lyden. Trykk på avspillingsknappen på kortet til en episode for å spille av den delen av opptaket, med lydforbedring så søvnlydene er lettere å høre. <a href="/no/support/timeline-and-playback#playback">Tidslinje og avspilling</a> viser hvordan.</p>
                     </div>
 
                     <div class="privacy-section" id="descriptions">
@@ -247,11 +247,11 @@
                             <li><strong>Hørbar</strong>: 48 til 56 dB</li>
                             <li><strong>Kraftig</strong>: 56 dB og over</li>
                         </ul>
-                        <p><strong>Rytmemønstre</strong> beskriver avstanden mellom signaler:</p>
+                        <p><strong>Rytmekonsistens</strong>, på siden for alle episoder på fem minutter eller mer, beskriver avstanden mellom signalene:</p>
                         <ul>
                             <li><strong>Rytmisk</strong>: jevne intervaller mellom snorkene</li>
                             <li><strong>Regelmessig</strong>: mindre variasjoner i timing</li>
-                            <li><strong>Periodevis</strong>: stoppende og startende aktivitet</li>
+                            <li><strong>Med pauser</strong>: signaler som stoppet og startet, eller kom med ujevne mellomrom</li>
                         </ul>
                         <p><strong>Trender</strong> gir retningen, om snorkingen ble høyere, roet seg ned eller holdt seg stabil gjennom episoden.</p>
                         <p>Så et sammendrag som «Kraftig snorking i over 20 minutter» betyr at episodens volum havnet i 56+ dB-båndet, og at den varte forbi 20-minuttersmerket. Hvert ord peker tilbake på et tall du kan sjekke i episodens egne målinger.</p>
@@ -259,19 +259,19 @@
 
                     <div class="privacy-section" id="event-types">
                         <h2>Episode- og hendelsestyper</h2>
-                        <p>Snorking er ikke det eneste appen klassifiserer, og episoder bærer en typeetikett slik at du kan skanne natten og hoppe til de delene du vil ha tak i. Det finnes fire typer:</p>
+                        <p>Snorking er ikke det eneste appen klassifiserer, og tittelen på hver episode sier hva den inneholdt. Med Filtrer og sorter kan du vise bare de typene du vil se. Appen grupperer dem slik:</p>
                         <ul>
                             <li><strong>Respiratorisk</strong>: snorking, gisp, hosting og pustestanser.</li>
                             <li><strong>Søvnsnakking</strong>: tale registrert under søvn.</li>
-                            <li><strong>Kraftig lyd</strong>: isolerte høye lyder, ofte fra omgivelsene dine.</li>
+                            <li><strong>Høy lyd</strong>: isolerte høye lyder, ofte fra omgivelsene dine.</li>
                             <li><strong>Blandet</strong>: respiratoriske lyder og søvnsnakking sammen.</li>
                         </ul>
                         <p>En episode som ender uten noen klassifiserte lyder i seg vises som en <strong>stille periode</strong>.</p>
                         <p>Inne i respiratoriske episoder får gisp og hosting egne tellere ved siden av den vanlige snorketellingen, slik at du kan se hva hver episode besto av i stedet for én sammenslått total. <a href="/no/support/how-detection-works#sound-types">Hvordan registrering fungerer</a> beskriver hvordan klassifikatoren skiller dem fra hverandre.</p>
-                        <p>Hvis du ser flere Kraftig lyd-etiketter enn du ville forvente, er rommet som regel grunnen. Bakgrunnsstøy dekker over pustemønstrene snorkeklassifikatoren lener seg på, og så snart et rom ligger over omtrent 45 dB i ro, blir flere lyder ført som Kraftig lyd-signaler i stedet for snorkeepisoder. Å kutte ned på vifter, hvitstøymaskiner, ventilasjon og en TV som står på hjelper appen å klassifisere snorking mer nøyaktig. <a href="/no/support/how-detection-works#background-noise">Bakgrunnsstøy</a> dekker hva du bør dempe først.</p>
+                        <p>Hvis du ser flere Høy lyd-etiketter enn du ville forvente, er rommet som regel grunnen. Bakgrunnsstøy dekker over pustemønstrene snorkeklassifikatoren lener seg på, og så snart et rom ligger over omtrent 45 dB i ro, blir flere lyder ført som Høy lyd-signaler i stedet for snorkeepisoder. Å kutte ned på vifter, hvitstøymaskiner, ventilasjon og en TV som står på hjelper appen å klassifisere snorking mer nøyaktig. <a href="/no/support/how-detection-works#background-noise">Bakgrunnsstøy</a> dekker hva du bør dempe først.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tips</span>
-                            <p>Lurer du på hvor mange ganger du snorket i natt? Åpne den natten og sjekk totaltallene per natt og episodelisten. Hver episode viser sitt eget signaltall, med gisp og hosting telt for seg ved siden av snorkingen.</p>
+                            <p>Lurer du på hvor mange ganger du snorket i natt? Åpne den natten og sjekk totaltallene og episodelisten. Trykk på en episode for å se signaltallet for den, med gisp og host telt for seg.</p>
                         </div>
                         <p>Én ting er verdt å huske. Snore Timeline analyserer bare lyd. Episodetall og hendelsesetiketter er for din egen innsikt, eller til å ta med til en lege, og appen diagnostiserer verken søvnapné eller noen annen tilstand.</p>
                     </div>
@@ -320,12 +320,13 @@
                     <li><a href="/no/support/faq">FAQ</a></li>
                     <li><a href="/no/blog/">Guider</a></li>
                     <li><a href="/no/support/contact">Kontakt</a></li>
+                    <li><a href="/no/tip">Doner</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Alle rettigheter forbeholdt.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="ja">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="text-scale" content="scale">
+
+    <!-- Primary Meta Tags -->
+    <title>いびきについてChatGPT、Claude、Geminiに質問する - Snore Timeline サポート</title>
+    <meta name="title" content="いびきについてChatGPT、Claude、Geminiに質問する - Snore Timeline サポート">
+    <meta name="description" content="いびきと睡眠のデータを、ChatGPT、Claude、Geminiに渡せる1つのファイルに書き出す方法。コピーして使えるプロンプト、注目するポイント、回答の確かめ方も紹介します。">
+    <meta name="robots" content="index, follow">
+
+    <!-- Theme Color for Mobile Browsers -->
+    <meta name="theme-color" content="#0F1419">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://snoretimeline.com/ja/support/analyze-with-ai">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://snoretimeline.com/ja/support/analyze-with-ai">
+    <meta property="og:title" content="いびきについてChatGPT、Claude、Geminiに質問する - Snore Timeline サポート">
+    <meta property="og:description" content="いびきと睡眠のデータを、ChatGPT、Claude、Geminiに渡せる1つのファイルに書き出す方法。コピーして使えるプロンプト、注目するポイント、回答の確かめ方も紹介します。">
+    <meta property="og:image" content="https://snoretimeline.com/app-screenshot.png">
+    <meta property="og:site_name" content="Snore Timeline">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://snoretimeline.com/ja/support/analyze-with-ai">
+    <meta property="twitter:title" content="いびきについてChatGPT、Claude、Geminiに質問する - Snore Timeline サポート">
+    <meta property="twitter:description" content="いびきと睡眠のデータを、ChatGPT、Claude、Geminiに渡せる1つのファイルに書き出す方法。コピーして使えるプロンプト、注目するポイント、回答の確かめ方も紹介します。">
+    <meta property="twitter:image" content="https://snoretimeline.com/app-screenshot.png">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/styles.css">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "サポート",
+          "item": "https://snoretimeline.com/ja/support/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AIに質問",
+          "item": "https://snoretimeline.com/ja/support/analyze-with-ai"
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "いびきと睡眠のデータについてAIに質問する",
+      "description": "いびきと睡眠のデータを、ChatGPT、Claude、Geminiに渡せる1つのファイルに書き出す方法。コピーして使えるプロンプト、注目するポイント、回答の確かめ方も紹介します。",
+      "url": "https://snoretimeline.com/ja/support/analyze-with-ai",
+      "image": "https://snoretimeline.com/app-screenshot.png",
+      "datePublished": "2026-12-28",
+      "dateModified": "2027-01-01",
+      "author": {
+        "@type": "Person",
+        "@id": "https://snoretimeline.com/ja/about#person",
+        "name": "Menelik Tucker",
+        "url": "https://snoretimeline.com/ja/about"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://snoretimeline.com/ja/#organization",
+        "name": "Snore Timeline",
+        "url": "https://snoretimeline.com/ja/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://snoretimeline.com/logo.png"
+        }
+      }
+    }
+    </script>
+</head>
+<body data-support-page="analyze-with-ai" data-group="help">
+    <a class="skip-link" href="#main">本文へスキップ</a>
+    <!-- Support header -->
+    <header class="support-topbar">
+        <div class="support-topbar-inner">
+            <a href="/ja/" class="support-topbar-brand">
+                <img src="/logo.png" alt="Snore Timeline ロゴ">
+                <span>Snore Timeline</span>
+            </a>
+            <span class="support-topbar-eyebrow">サポート</span>
+            <span class="support-topbar-spacer"></span>
+            <a href="/ja/support/contact" class="home-topbar-link">お問い合わせ</a>
+            <a href="https://apps.apple.com/app/apple-store/id6751759381?pt=126594410&ct=Marketing%20Website&mt=8" class="support-topbar-cta" target="_blank" rel="noopener noreferrer">アプリを開く
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+        </div>
+        <svg class="support-topbar-wave" viewBox="0 0 1200 6" preserveAspectRatio="none" aria-hidden="true"><path d="M0 3 Q15 0 30 3 T60 3 T90 3 T120 3 T150 3 T180 3 T210 3 T240 3 T270 3 T300 3 T330 3 T360 3 T390 3 T420 3 T450 3 T480 3 T510 3 T540 3 T570 3 T600 3 T630 3 T660 3 T690 3 T720 3 T750 3 T780 3 T810 3 T840 3 T870 3 T900 3 T930 3 T960 3 T990 3 T1020 3 T1050 3 T1080 3 T1110 3 T1140 3 T1170 3 T1200 3" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+    </header>
+
+    <section class="support-page">
+        <div class="support-layout">
+            <aside class="support-sidebar">
+                <nav class="support-nav"></nav>
+            </aside>
+
+            <main class="support-main" id="main" tabindex="-1">
+                <nav class="breadcrumb" aria-label="パンくずリスト">
+                    <a href="/ja/support/">サポート</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">AIに質問</span>
+                </nav>
+
+                <header class="support-header">
+                    <span class="support-eyebrow">ガイド</span>
+                    <h1 class="privacy-title">いびきと睡眠についてAIに質問する</h1>
+                    <p class="privacy-updated">ChatGPT、Claude、Geminiに夜のデータを渡して、役に立つ答えを引き出しましょう。</p>
+                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 公開日 <time datetime="2026-12-30">2026年12月30日</time></p>
+                </header>
+
+                <div class="privacy-content">
+                    <details class="toc-box">
+                        <summary>このページの内容</summary>
+                        <ul>
+                            <li><a href="#make-the-file">ファイルを作る</a></li>
+                            <li><a href="#which-app">どのAIアプリを使うか</a></li>
+                            <li><a href="#what-to-ask">何を聞くか</a></li>
+                            <li><a href="#check-the-answer">回答を確かめる</a></li>
+                            <li><a href="#oximeter">パルスオキシメーターのデータを加える</a></li>
+                            <li><a href="#privacy">共有される内容</a></li>
+                            <li><a href="#share-a-prompt">役に立ったプロンプトを教える</a></li>
+                        </ul>
+                    </details>
+
+                    <p class="privacy-intro">ChatGPT、Claude、Geminiは、夜ごとのデータを読んで質問に答えてくれます。いちばんいびきをかくのは何時ごろか。口テープは効いたのか。Snore Timelineでは、そのためのファイルを作れます。中身は自分のデータと、AIがやりがちな間違いを防ぐ指示です。このページでは、ファイルの作り方、聞き方、そして良い回答と悪い回答の見分け方を説明します。</p>
+
+                    <div class="callout callout--medical">
+                        <span class="callout-label">診断ではありません</span>
+                        <p>Snore Timelineは医療機器ではなく、AIチャットは医師ではありません。回答は、傾向をつかんだり質問を準備したりするために使ってください。睡眠中に呼吸が止まる、息苦しくて目が覚める、一日中ぐったりしている。そんなときは、AIが何と言おうと医師に相談してください。</p>
+                    </div>
+
+                    <div class="privacy-section" id="make-the-file">
+                        <h2>ファイルを作る</h2>
+                        <ol class="export-steps">
+                            <li>Snore Timelineで夜の画面を開き、上部の<strong>共有ボタン</strong>をタップします。設定を開いて<strong>エクスポート</strong>をタップしてもかまいません。</li>
+                            <li><strong>ファイルの種類</strong>で<strong>AIチャット用ファイル</strong>をタップします。</li>
+                            <li>期間を選びます。たいていの質問には<strong>30日間</strong>が向いています。</li>
+                            <li><strong>エクスポート</strong>をタップします。ファイルができると共有シートが開きます。</li>
+                            <li>共有シートに使いたいAIアプリがあれば、タップします。なければ<strong>“ファイル”に保存</strong>（Android では<strong>保存</strong>）をタップし、AIアプリを開いて、チャットにファイルを添付します。</li>
+                        </ol>
+                        <figure class="support-figure support-figure--phone support-figure--video">
+                            <div class="support-video-frame">
+                                <video loading="lazy" src="/support/video/en/export-ai.mp4?v=1" poster="/support/video/en/export-ai.webp?v=1" width="720" height="1566" muted loop playsinline autoplay preload="metadata" aria-label="動画：夜の画面で共有ボタンをタップし、「AIチャット用ファイル」を選んで30日間分をエクスポートし、共有シートを開くところ"></video>
+                            </div>
+                            <figcaption>夜の画面から、共有できるファイルができるまで。</figcaption>
+                        </figure>
+                        <p>できあがるのは、日付が名前に入ったテキストファイル1つです。1晩が1行で、睡眠といびきの数値、呼吸の乱れ、睡眠要因、メモが入っています。ウォッチやリングを着けていれば、心拍数と血中酸素ウェルネスも入り、iPhone では HRV も加わります。さらに2つの表で、いびきをかいた時間帯と呼吸の乱れがあった時間帯がわかります。</p>
+                        <p>私の11か月分のデータは68 KBでした。たいていの写真より小さいサイズです。</p>
+                        <div class="callout callout--tip">
+                            <span class="callout-label">ヒント</span>
+                            <p>エクスポートする前に、<a href="/ja/support/sleep-score#sleep-factors">睡眠要因</a>のタグを付けておきましょう。タグがなくてもAIは夜の様子を説明できますが、何が良くしたのか、悪くしたのかは答えられません。</p>
+                        </div>
+                    </div>
+
+                    <div class="privacy-section" id="which-app">
+                        <h2>どのAIアプリを使うか</h2>
+                        <p>3つのどれでもファイルを読めますし、始めるだけなら無料プランで足ります。違うのは上限です。</p>
+                        <div role="region" aria-labelledby="cap-limits" tabindex="0" class="cmp-table-wrap">
+                            <table class="cmp-table">
+                                <caption id="cap-limits">各社のヘルプページに載っているアップロードの上限（2026年12月28日確認）。</caption>
+                                <thead>
+                                    <tr><th scope="col">アプリ</th><th scope="col">無料プラン</th><th scope="col">Snore TimelineのZIPを読めるか</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><th scope="row"><a href="https://help.openai.com/en/articles/8555545" target="_blank" rel="noopener noreferrer">ChatGPT</a></th><td>1日3件まで</td><td>記載なし</td></tr>
+                                    <tr><th scope="row"><a href="https://support.claude.com/en/articles/8241126" target="_blank" rel="noopener noreferrer">Claude</a></th><td>1つのチャットにつき20ファイルまで</td><td>記載なし</td></tr>
+                                    <tr><th scope="row"><a href="https://support.google.com/gemini/answer/14903178" target="_blank" rel="noopener noreferrer">Gemini</a></th><td>1つのプロンプトにつき10ファイルまで</td><td>可。ただし中のファイルは10個までで、音声は不可</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p>音声は渡さなくてかまいません。一晩分の音声はこれらのアプリの上限を超えますし、AIが音からいびきや呼吸を判断できるという確かな根拠も、私は見つけられていません。</p>
+                    </div>
+
+                    <div class="privacy-section" id="what-to-ask">
+                        <h2>何を聞くか</h2>
+                        <p>プロンプトをコピーし、［ ］の中を書き換えて、ファイルと一緒に送ります。そのあと、役に立ったかどうかをここの親指のボタンで教えてください。</p>
+
+                        <h3>全体像をつかむ</h3>
+                        <div class="prompt" data-vote="overview"><p>これらの夜のデータを要約してください。特に目立つ3晩はどれで、ほかの夜と何が違いましたか？</p></div>
+                        <p>目立つ夜に共通するものを探しましょう。就寝が遅かった、同じ睡眠要因のタグが付いている、などです。録音が短い夜も目立ちますが、あまり参考になりません。</p>
+
+                        <h3>悪化の原因を探す</h3>
+                        <div class="prompt" data-vote="sleep-factors"><p>睡眠要因ごとに、その要因がある夜とない夜を比べてください。録音1時間あたりのいびき（分）、いびきスコア、1時間あたりの呼吸の乱れ（回）を使ってください。それぞれのグループの晩数と、ばらつきの大きさも示してください。</p></div>
+                        <p>どちらのグループにも、少なくとも7晩は欲しいところです。これは私の経験則です。グループの差が、普段の夜ごとの変動より大きいことも確かめてください。</p>
+
+                        <h3>対策の効果を試す</h3>
+                        <div class="prompt" data-vote="test-a-fix"><p>［12月1日］から［口テープ］を始めました。始める前と後の夜を比べてください。同じ時期にほかに変わったことがあれば、すべて挙げてください。</p></div>
+                        <p>回答は後半から先に読んでください。同じ月にお酒の量も減っていたら、口テープのおかげとは言えません。公平な試し方は<a href="/ja/support/test-a-remedy">いびき対策を試す</a>で説明しています。</p>
+
+                        <h3>いちばんひどい時間帯を知る</h3>
+                        <div class="prompt" data-vote="worst-hours"><p>いびきがいちばん多いのは何時ごろで、呼吸の乱れはいつ起きていますか？その傾向はほとんどの夜に共通していますか、それとも数晩だけの影響ですか？</p></div>
+                        <p>目立つ時間帯があれば、その前に何があったかを見てみましょう。遅い夕食やお酒にタグを付けているなら、あった夜となかった夜でその時間帯を比べるようAIに頼んでください。</p>
+
+                        <h3>診察の準備をする</h3>
+                        <div class="prompt" data-vote="doctor"><p>医師に見せる1ページのまとめを書いてください。対象の期間、普段の夜の様子、いちばんひどかった夜、医師に聞きたい質問を3つ入れてください。ファイルにある事実だけを使ってください。</p></div>
+                        <p>印刷する前に、書かれた数値をすべてアプリと照らし合わせてください。AI を使わずに、アプリで<a href="/ja/support/doctor-ready-data#building-a-report">PDF の医師向けレポート</a>を作ることもできます。ほかに何を持っていくかは<a href="/ja/support/doctor-ready-data">医師向けデータの準備ガイド</a>にあります。</p>
+                        <p>もっと良いプロンプトを使っていますか？<a href="#share-a-prompt">教えてもらえれば</a>、ここに追加するかもしれません。</p>
+                    </div>
+
+                    <div class="privacy-section" id="check-the-answer">
+                        <h2>回答を確かめる</h2>
+                        <p>AIチャットは計算を間違えることがあり、それでも自信満々に答えます。結果をもとに何かを決める前に、こう聞いてください。</p>
+                        <div class="prompt" data-vote="recheck"><p>回答の中で特に重要な数値を2つ選び、計算し直してください。使った行も見せてください。</p></div>
+                        <p>次に、そのうち2晩をSnore Timelineで開いて見比べます。よくある間違いは次のとおりです。</p>
+                        <ul>
+                            <li><strong>晩数が少なすぎる。</strong>「お酒を飲むといびきが2倍になる」と言われても、お酒のタグが2晩だけならほとんど意味がありません。</li>
+                            <li><strong>空欄をゼロとして読む。</strong>空欄は、その夜アプリが測定しなかったという意味です。</li>
+                            <li><strong>検出器のバージョンが混ざっている。</strong>ファイルには、夜ごとに呼吸の乱れの検出器がv1かv2かが書かれています。新しい検出器のほうがずっと多く見つけるので、切り替わりで数が跳ね上がっても、呼吸が変わったわけではありません。</li>
+                            <li><strong>呼吸の乱れをAHIと呼ぶ。</strong>AHIは睡眠検査で出す数値です。アプリは聞こえたものだけを数えるので、その回数は最小値です。</li>
+                            <li><strong>わずかな音量の差を取り上げる。</strong>スマートフォンの置き場所が変われば、デシベル値も変わります。</li>
+                        </ul>
+                        <p>これらの注意はすべてファイルの冒頭に書いてあります。それでも長いチャットではAIが忘れることがあるので、そのときはもう一度伝えてください。</p>
+                    </div>
+
+                    <div class="privacy-section" id="oximeter">
+                        <h2>パルスオキシメーターのデータを加える</h2>
+                        <p>一晩中記録してCSVを書き出せるパルスオキシメーターを着けていれば、酸素の低下とアプリが聞き取った音を比べられます。これには正確な時刻が必要ですが、AIチャット用ファイルには入っていません。代わりにスプレッドシートをエクスポートします：</p>
+                        <ol>
+                            <li>調べたい夜を開き、<strong>共有ボタン</strong>をタップします。</li>
+                            <li><strong>この夜</strong>を選び、次に<strong>スプレッドシート</strong>を選びます。<strong>検出されたイベント</strong>以外をすべてオフにします。</li>
+                            <li><strong>エクスポート</strong>をタップし、ZIPを保存します。iPhone では「ファイル」アプリ、Android では「ダウンロード」にあるので、タップして開きます。</li>
+                            <li><strong>検出されたイベント.csv</strong>とパルスオキシメーターのCSVを、同じチャットに添付します。</li>
+                        </ol>
+                        <div class="prompt" data-vote="oximeter"><p>片方のファイルは、夜間に検出された音と時刻の一覧です。もう片方は私のパルスオキシメーターのデータです。まず、2つの時計が合っているか確認してください。次に、呼吸の乱れのあと60秒以内に酸素の値が3ポイント以上下がった箇所をすべて、両方の時刻と一緒に挙げてください。</p></div>
+                        <p>どの低下も同じ秒数だけ早い、または遅い場合は、2つの時計が合っていません。ずれの秒数をAIに伝えて、もう一度聞いてください。</p>
+                    </div>
+
+                    <div class="privacy-section" id="privacy">
+                        <h2>共有される内容</h2>
+                        <p>Snore TimelineがAIの会社に何かを送ることはありません。ファイルは共有するまでiPhoneの中にあり、共有したあとはその会社のプライバシー規約が適用されます。</p>
+                        <p>相手の会社には、メモも含めてファイルの中身がすべて渡ります。ほかの人のことを書いているなら、先に読み返してください。ウォッチの名前からは持ち主の名前を省くので、「由美のApple Watch」は「Apple Watch」になります。スプレッドシートには元の名前がそのまま残ります。</p>
+                        <p>アップロードする前に、AIアプリの設定で、プライバシーやデータ管理の項目を確認してください。ほとんどのアプリには、チャットをAIの学習に使わせない設定があります。</p>
+                    </div>
+
+                    <div class="privacy-section" id="share-a-prompt">
+                        <h2>役に立ったプロンプトを教える</h2>
+                        <p>睡眠について役に立つことがわかったプロンプトがあれば、送ってください。すべて私が読み、特に良いものはこのページに載せて、いびきに悩むほかの人も使えるようにします。</p>
+                        <form class="prompt prompt--share" id="prompt-form" novalidate hidden>
+                            <label for="prompt-text">プロンプト</label>
+                            <textarea id="prompt-text" name="prompt" rows="4" maxlength="4500" required aria-required="true" placeholder="いびきがいちばん静かだった夜、私は普段と何を変えていましたか？"></textarea>
+                            <label for="prompt-name">お名前（掲載を希望する場合）</label>
+                            <input id="prompt-name" name="credit" type="text" maxlength="80" autocomplete="given-name" placeholder="任意">
+                            <!-- Honeypot: hidden from people, filled by bots. -->
+                            <div class="contact-trap" aria-hidden="true">
+                                <label for="prompt-website">Website</label>
+                                <input id="prompt-website" name="website" type="text" tabindex="-1" autocomplete="off">
+                            </div>
+                            <button type="submit">プロンプトを送る</button>
+                            <p class="contact-status" id="prompt-status" role="status" aria-live="polite"></p>
+                        </form>
+                        <noscript><p><a href="/ja/support/contact">お問い合わせページから送る</a></p></noscript>
+                        <p>保存するのは、プロンプト、日付、そして入力した場合はお名前です。人に知られたくない健康情報は書かないでください。AIの回答も貼り付けないでください。</p>
+                    </div>
+
+                    <div class="related-pages">
+                        <h2>関連ページ</h2>
+                        <ul>
+                            <li><a href="/ja/support/automate-exports">ガイド：エクスポートを自動化する</a></li>
+                            <li><a href="/ja/support/export-and-sharing">エクスポートと共有</a></li>
+                            <li><a href="/ja/support/test-a-remedy">ガイド：いびき対策を試す</a></li>
+                            <li><a href="/ja/support/doctor-ready-data">ガイド：医師向けデータの準備</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <nav class="support-pager" id="support-pager" aria-label="その他のサポートページ"></nav>
+            </main>
+        </div>
+    </section>
+
+    <!-- Support footer -->
+    <footer class="support-footer">
+        <div class="support-footer-inner">
+            <div class="support-footer-col">
+                <a href="/ja/" class="support-footer-brand"><img src="/logo.png" alt="">Snore Timeline</a>
+                <p>いびき・呼吸・睡眠を録音・可視化・理解する。すべてデバイス上で完結します。</p>
+                <p><a href="/ja/support/">サポート</a> &middot; <a href="/ja/privacy">プライバシー</a></p>
+            </div>
+            <div class="support-footer-col">
+                <h2>詳しく知る</h2>
+                <ul>
+                    <li><a href="/ja/support/getting-started">はじめに</a></li>
+                    <li><a href="/ja/support/how-detection-works">検出の仕組み</a></li>
+                    <li><a href="/ja/support/timeline-and-playback">タイムラインと再生</a></li>
+                    <li><a href="/ja/support/breathing-disruptions">呼吸の乱れ</a></li>
+                    <li><a href="/ja/support/sleep-stages">睡眠ステージ</a></li>
+                </ul>
+            </div>
+            <div class="support-footer-col">
+                <h2>その他</h2>
+                <ul>
+                    <li><a href="/ja/support/apple-watch">Apple Watch とヘルスケア</a></li>
+                    <li><a href="/ja/support/export-and-sharing">エクスポートと共有</a></li>
+                    <li><a href="/ja/support/troubleshooting">トラブルシューティング</a></li>
+                    <li><a href="/ja/support/android">Android</a></li>
+                    <li><a href="/ja/support/faq">よくある質問</a></li>
+                    <li><a href="/ja/blog/">ガイド</a></li>
+                    <li><a href="/ja/support/contact">お問い合わせ</a></li>
+                    <li><a href="/ja/tip">寄付する</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
+    </footer>
+
+    <script src="/support/support-nav.js?v=13"></script>
+    <script src="/support/prompt-votes.js?v=2" data-like="このプロンプトを高く評価" data-dislike="このプロンプトを低く評価" data-like-count="このプロンプトを高く評価（現在{n}件）" data-dislike-count="このプロンプトを低く評価（現在{n}件）" defer></script>
+    <script>
+    document.querySelectorAll('.prompt:not(form)').forEach(function (box) {
+        if (!navigator.clipboard) return;
+        var b = document.createElement('button');
+        b.type = 'button'; b.textContent = "コピー"; b.setAttribute('aria-live', 'polite');
+        b.addEventListener('click', function () {
+            navigator.clipboard.writeText(box.querySelector('p').textContent.trim()).then(function () {
+                b.textContent = "コピーしました"; setTimeout(function () { b.textContent = "コピー"; }, 2000);
+            });
+        });
+        box.appendChild(b);
+    });
+
+    // Shared prompts are saved by the votes Worker (votes-worker/).
+    (function () {
+        var form = document.getElementById('prompt-form');
+        var status = document.getElementById('prompt-status');
+        var text = form.elements.prompt;
+        var send = form.querySelector('button');
+        form.hidden = false;
+
+        function show(message, kind) {
+            status.textContent = message;
+            status.className = 'contact-status' + (kind ? ' contact-status--' + kind : '');
+        }
+        text.addEventListener('input', function () {
+            text.removeAttribute('aria-invalid');
+            text.removeAttribute('aria-describedby');
+        });
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var prompt = text.value.trim();
+            var name = form.elements.credit.value.trim();
+            if (prompt.length < 2) {
+                show("先にプロンプトを入力するか貼り付けてください。", 'error');
+                text.setAttribute('aria-invalid', 'true');
+                text.setAttribute('aria-describedby', 'prompt-status');
+                text.focus();
+                return;
+            }
+            send.disabled = true;
+            show("送信中…");
+            fetch('https://votes.snoretimeline.com/prompts', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    prompt: prompt,
+                    credit: name,
+                    website: form.elements.website.value
+                })
+            }).then(function (res) {
+                return res.json().catch(function () { return { ok: false }; });
+            }).then(function (data) {
+                if (data.ok) {
+                    form.reset();
+                    show("送信しました。教えてくれてありがとうございます。", 'ok');
+                } else {
+                    show("送信できませんでした。1分ほど待ってもう一度試すか、support@snoretimeline.com までご連絡ください。", 'error');
+                }
+            }).catch(function () {
+                show("接続されていません。ネットワークを確認して、もう一度お試しください。", 'error');
+            }).then(function () {
+                send.disabled = false;
+            });
+        });
+    })();
+    </script>
+</body>
+</html>

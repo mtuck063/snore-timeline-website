@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/tr/support/troubleshooting",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-09-09",
-      "dateModified": "2026-11-07",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-30",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/tr/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/tr/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/tr/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/tr/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">Yardım</span>
                     <h1 class="privacy-title">Sorun Giderme</h1>
                     <p class="privacy-updated">Neden oldu ve nasıl düzeltilir.</p>
-                    <p class="article-meta">Yazar: <a href="/tr/about">Menelik Tucker</a> &middot; Yayın tarihi: <time datetime="2026-09-09">9 Eylül 2026</time> &middot; Güncelleme: <time datetime="2026-11-07">7 Kasım 2026</time></p>
+                    <p class="article-meta">Yazar: <a href="/tr/about">Menelik Tucker</a> &middot; Yayın tarihi: <time datetime="2026-09-09">9 Eylül 2026</time> &middot; Güncelleme: <time datetime="2026-12-30">30 Aralık 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -114,6 +114,7 @@
                         <summary>Bu sayfada</summary>
                         <ul>
                             <li><a href="#stopped-recording">Kayıt gece yarısı durdu</a></li>
+                            <li><a href="#silent-stretch">Gecenizin bir kısmında ses yok</a></li>
                             <li><a href="#blank-timeline">Boş bir zaman çizelgesiyle uyandınız</a></li>
                             <li><a href="#focus-setup">Arama ve uyarıların kesintiye uğramasını durdurun</a></li>
                             <li><a href="#other-audio">Kayıt sırasında ses dinlemek</a></li>
@@ -131,207 +132,235 @@
                         </ul>
                     </details>
 
-                    <p class="privacy-intro">Kayıt sorunlarının çoğu birkaç nedene iner. Başka bir uygulamanın mikrofonu kapması, pilin bitmesi ya da depolamanın dolması. Bu sayfa her yaygın belirtiyi arkasındaki nedenle ve çözümüyle eşleştirir, böylece bir sonraki geceden önce neyi değiştireceğinizi bilirsiniz.</p>
+                    <p class="privacy-intro">Aşağıdaki listeden sorununuzu bulun. Her bölüm önce çözümü, sonra nedenini verir. Kayıtların çoğu üç nedenden biriyle durur: bir arama ya da başka bir uygulama mikrofonu almıştır, pil azalmıştır veya telefonda yer kalmamıştır.</p>
 
                     <div class="privacy-section" id="stopped-recording">
                         <h2>Kayıt gece yarısı durdu</h2>
-                        <p>En yaygın neden bir kesintidir. Bir telefon araması, bir sistem alarmı ya da mikrofonu alan başka bir uygulama kaydı duraklatır. Bu olduğunda <strong>Kayıt duraklatıldı</strong> mesajını görürsünüz ve uygulama kendi başına devam etmeye çalışır. 1, 3, 7, 12 ve 20 saniyelik büyüyen bekleme süreleriyle beş kez yeniden dener.</p>
-                        <p id="recording-paused">Bu denemeler telefonunuz kilitliyken başarısız olursa kayıt duraklatılmış olarak kalır ve bunu size bildirir. Kilit Ekranı, Dinamik Ada ve ana ekran widget'ı bir <strong>Kayda devam et</strong> düğmesiyle birlikte <strong>Kayıt duraklatıldı</strong> durumuna geçer. Duraklamadan 30 saniye sonra hâlâ devam ettirmediyseniz sesli bir bildirim gelir: "Başka bir uygulama kaydı kesintiye uğrattı. Devam etmek için dokunun." Bu, zaman duyarlı bir bildirimdir, bu yüzden Uyku Odağı onu geçirir. Bunlardan herhangi birine dokunmak uygulamayı açar ve kaydı yeniden başlatır; uygulamayı kendiniz açmak da aynı işi görür. Gece duraklatılmış kaldığı sürece hiçbir şey kaydedilmez, bu yüzden fark eder etmez devam ettirin. Siz başındayken de uygulama mikrofonu geri alamazsa <strong>Kayıt devam ettirilemedi</strong> mesajını gösterir.</p>
-                        <p>Müzik, podcast ve meditasyon uygulamaları kaydı durdurmadan bütün gece çalabilir. Bunun nasıl çalıştığını <a href="#other-audio">Kayıt sırasında ses dinlemek</a> anlatır.</p>
-                        <p>Diğer nedenler:</p>
+                        <p>iPhone'da uygulama <strong>Kayıt duraklatıldı</strong> yazısını gösteriyorsa <strong>Kayda devam et</strong>'e dokunun. Düğme Kilit Ekranı'nda, Dynamic Island'da ve ana ekran widget'ında bulunur. Uygulamayı da açabilirsiniz. Gece duraklatılmışken hiçbir şey kaydedilmez, bu yüzden fark eder etmez devam ettirin.</p>
+                        <p>Android'de dokunacağınız bir düğme yoktur. <strong>Kayıt duraklatıldı</strong> bildirimi mikrofonu neyin aldığını söyler ve mikrofon boşalınca kayıt devam eder. Başka bir uygulama kayıt yapıyorsa o uygulamayı kapatın.</p>
+                        <p>Bunun yeniden olmaması için yatmadan önce şunları yapın:</p>
+                        <ol>
+                            <li>Telefonu prize takın.</li>
+                            <li>Telefonu başınızdan 30-60 cm uzağa, <strong>yüzü aşağı</strong> koyun. Hep Açık Ekran'ı olan iPhone'larda bu, pil tasarrufu sağlar ve <a href="#silent-stretch">sessiz bölümleri</a> önler.</li>
+                            <li>Aramalar mikrofonu alamasın diye <strong>Uyku Odağı veya Rahatsız Etme</strong> modunu açın.</li>
+                            <li>Sesli not uygulamaları gibi ses kaydeden diğer uygulamaları kapatın.</li>
+                            <li>En az 500 MB (Android'de 100 MB) boş alanınız olduğunu kontrol edin. Yoksa <a href="#storage-full">Depolama doldu</a> bölümüne bakın.</li>
+                        </ol>
+                        <p>Olağan nedenler şunlardır:</p>
                         <ul>
-                            <li><strong>Düşük Güç Modu veya düşük pil.</strong> Uygulama mikrofonu tüm gece açık tutar, dolayısıyla pil biterse kayıt erken sona erebilir. iOS ayrıca güç azaldığında arka plandaki uygulamaları kapatır.</li>
-                            <li><strong>Oturum ortasında depolama dolması.</strong> Cihazda ses kaydetmek için yer kalmadığında <strong>Depolama dolu - kayıt durduruldu</strong> mesajını görürsünüz.</li>
-                            <li><strong>Kayıt yapan başka bir uygulama</strong>, örneğin bir sesli not uygulaması ya da bir arama, gece boyunca mikrofonu almış olabilir.</li>
+                            <li><strong>Bir telefon araması, bir sistem alarmı ya da başka bir uygulama</strong> mikrofonu aldı.</li>
+                            <li><strong>Pil azaldı.</strong> Telefon şarjda değilken pil %10'a inerse uygulama güç tasarrufu için kaydı durdurur. O gecede görünen bir uyarı bunu size bildirir. iOS da güç azaldığında arka plandaki uygulamaları kapatabilir.</li>
+                            <li><strong>Telefonda yer kalmadı.</strong> <strong>Depolama dolu - kayıt durduruldu</strong> mesajını görürsünüz.</li>
                         </ul>
-                        <p>Gece yarısı durmalarını azaltmak için:</p>
+                        <p id="recording-paused"><strong>Uygulama kendi başına ne yapar.</strong> Bir şey mikrofonu aldığında iPhone uygulaması kayda devam etmeyi en fazla beş kez dener. Denemeler arasında 1, 3, 7, 12 ve son olarak 20 saniye bekler, bu yüzden kısa bir kesinti genellikle kendiliğinden düzelir. Telefonunuz kilitliyse ve beş deneme de başarısız olursa kayıt duraklatılmış kalır. 30 saniye sonra sesli bir bildirim alırsınız: "Başka bir uygulama kaydı kesintiye uğrattı. Devam etmek için dokunun." Uyku Odağı bu bildirimi engellemez. Uygulamayı açtığınızda da mikrofonu alamazsa <strong>Kayıt devam ettirilemedi</strong> mesajını gösterir. Android uygulaması gece boyunca denemeyi sürdürür, telefon aramalarında ise aramanın bitmesini bekler.</p>
+                        <p>Müzik, podcast ve meditasyon uygulamaları kaydı durdurmadan bütün gece çalabilir. Bkz. <a href="#other-audio">Kayıt sırasında ses dinlemek</a>.</p>
+                    </div>
+
+                    <div class="privacy-section" id="silent-stretch">
+                        <h2>Gecenizin bir kısmında ses yok</h2>
+                        <p>Bütün geceyi kaydetmek için şunlardan birini yapın:</p>
                         <ul>
-                            <li>Telefonu <strong>prize takılı</strong> tutun ve başınızdan otuz ila altmış santimetre uzağa <strong>yüzü aşağı</strong> koyun. Yüzü aşağı çevirmek, bunu destekleyen iPhone'larda Her Zaman Açık Ekranı kapatır, prize takılı olmak ise erken pil kesilmesine karşı korur.</li>
-                            <li>Aramalar ve uyarıların oturumu kesintiye uğratmaması için uyku saatlerinizde <strong>Uyku Odağı veya Rahatsız Etme</strong> modunu açın.</li>
-                            <li>Başlamadan önce sesli not uygulamaları gibi <strong>ses kaydeden uygulamaları kapatın</strong>.</li>
-                            <li>Yeterli boş alan olduğunu doğrulayın ya da bir Depolama Limiti belirleyin (bkz. <a href="/tr/support/storage-and-quality#freeing-space">Depolama ve Ses Kalitesi</a>).</li>
+                            <li><strong>Telefonunuzu ekranı aşağı bakacak şekilde koyun.</strong> Telefonu koyduğunuzda ekran kararır ve mikrofon kaydetmeye devam eder.</li>
+                            <li><strong>Ekranın yukarı bakmasını istiyorsanız</strong> iPhone'da Ayarlar &gt; Ekran ve Parlaklık bölümünü açın ve Hep Açık Ekran'ı kapatın.</li>
                         </ul>
-                        <div class="callout callout--tip">
-                            <span class="callout-label">İpucu</span>
-                            <p>Kısa bir kesinti genellikle beş devam denemesiyle toparlanır. Yukarıdaki alışkanlıklar en çok, uygulamanın bekleyebileceğinden daha uzun süren kesintilerde işe yarar.</p>
-                        </div>
+                        <p>Bazı iPhone'lar, iOS gece Hep Açık Ekran'ı kapattığında mikrofonu keser. Kayıt sürer ama siz telefonu elinize alana kadar ses içermez. Bu 5 dakika veya daha uzun sürerse o gecedeki bir uyarı saatleri verir, örneğin "02:10 - 04:45 arası sessiz".</p>
+                        <p>Uygulama sessiz kısmı geri getiremez, çünkü mikrofon hiç ses göndermemiştir.</p>
                     </div>
 
                     <div class="privacy-section" id="blank-timeline">
                         <h2>Boş bir zaman çizelgesiyle uyandınız</h2>
-                        <p>Boş bir zaman çizelgesi genellikle kaydın hiç ses yakalamadığı ya da gecenin başında durduğu anlamına gelir. Şu kontrolleri yapın:</p>
+                        <p>Boş bir zaman çizelgesi genellikle uygulamaya hiç ses gelmediği ya da kaydın erken durduğu anlamına gelir. Sırayla şunları kontrol edin:</p>
                         <ol>
-                            <li><strong>Mikrofon izni.</strong> iOS Ayarlar &gt; Snore Timeline &gt; Mikrofon altında iznin verildiğini doğrulayın. Kapalıysa uygulama kayıt yapamaz ve <strong>Mikrofon kullanılamıyor. Lütfen izinleri kontrol edin.</strong> mesajını gösterir.</li>
-                            <li><strong>Kayıt Gecikmesi.</strong> Gecikme süresi boyunca ses kaydedilmez; bu süreyi 180 dakikaya kadar ayarlayabilirsiniz. Kayıt bu süre içinde kesintiye uğrar ya da durursa hiçbir şey kaydedilmez. Gecikme ayrıca yalnızca Kaydet'e ya da Geri Sayımı Başlat'a dokunduktan sonra geri sayar. Gecikmeyi yalnızca Ayarlar'da ayarlamak hiçbir zaman bir geceyi başlatmaz.</li>
-                            <li><strong>Boş alan.</strong> Depolama çok düşükse uygulama başlamaz ve <strong>Kayıt yapılamıyor - yalnızca (82)MB boş</strong> mesajını gösterir.</li>
-                            <li><strong>Başka bir uygulama mikrofonu tuttu.</strong> Başka bir şey mikrofonu sürekli elinde tuttuysa kayıt en başından engellenmiş olabilir.</li>
+                            <li><strong>Mikrofon izni.</strong> Mikrofon düğmesinde üstü çizili bir mikrofon görünüyorsa ona dokunun. Uygulama <strong>Mikrofon erişimi gereklidir</strong> der. <strong>Ayarlar'ı aç</strong>'a dokunun ve Mikrofon'u açın. Aynı anahtarı iPhone'da Ayarlar &gt; Uygulamalar &gt; Snore Timeline altında da bulabilirsiniz.</li>
+                            <li><strong>Kayıt gecikmesi.</strong> Ayarlar &gt; Kayıt gecikmesi'ni açın ve ne kadar beklediğine bakın. Gecikme sırasında hiçbir şey kaydedilmez ve bu süre 180 dakikaya kadar çıkabilir. Gece, gecikme dolmadan bittiyse gösterilecek bir şey yoktur.</li>
+                            <li><strong>Gece başladı mı?</strong> Gecikme ayarlamak kaydı başlatmaz. Geri sayım, Kaydet'e ya da <strong>Geri sayımı şimdi başlat</strong>'a dokunduğunuzda başlar.</li>
+                            <li><strong>Boş alan.</strong> <strong>Kayıt yapılamıyor - yalnızca 82MB boş</strong> gibi bir mesaj gördüyseniz kayıt hiç başlamamıştır. Bkz. <a href="#storage-full">Depolama doldu</a>.</li>
+                            <li><strong>Başka bir uygulama.</strong> Mikrofonu başka bir uygulama kullanıyorduysa yeniden kayıt yapmadan önce onu kapatın.</li>
+                            <li><strong>Mesafe.</strong> Telefonu başınızdan 30-60 cm uzakta tutun.</li>
                         </ol>
-                        <p>Yerleştirme de önemli. Telefonu başınızdan otuz ila altmış santimetre uzakta tutun, böylece seslerinizi net alır. Uygulamanın gösterdiği durum mesajlarına geri bakın, sonra bir sonraki oturumdan önce izinleri ve boş alanı kontrol edin. Algılanacak çok az şeyin olduğu sessiz bir gece de geçirmiş olabilirsiniz, ki bu tamamen normal bir sonuçtur ve bir şeyin ters gittiği anlamına gelmez.</p>
+                        <p>Bunların hepsi yolundaysa algılanacak pek ses olmayan sakin bir gece geçirmiş olabilirsiniz.</p>
                     </div>
 
                     <div class="privacy-section" id="focus-setup">
                         <h2>Arama ve uyarıların kesintiye uğramasını durdurun</h2>
-                        <p>Telefon aramaları ve sistem alarmları mikrofonu devralır ve kaydı duraklatır. Geceyi temiz tutmak için:</p>
+                        <p>Telefon aramaları ve sistem alarmları mikrofonu alır ve kaydı duraklatır. Aramalar ve bildirimler sessiz kalsın diye yatmadan önce <strong>Uyku Odağı veya Rahatsız Etme</strong> modunu açın.</p>
                         <ul>
-                            <li>Aramalar ve bildirimlerin sessiz kalması ve mikrofonu ele geçirmemesi için uyku saatlerinizde <strong>Uyku Odağı veya Rahatsız Etme</strong> modunu açın.</li>
-                            <li>İsterseniz müziğiniz, podcast'iniz ya da uyku sesleriniz çalmaya devam etsin. <a href="#other-audio">Sonraki bölümde</a> anlatıldığı gibi kayıtla birlikte çalarlar.</li>
+                            <li>Müzik, podcast ya da uyku seslerini açık bırakabilirsiniz. <a href="#other-audio">Sonraki bölümde</a> anlatıldığı gibi kayıtla birlikte çalarlar.</li>
+                            <li>Yatma zamanı hatırlatıcınız Uyku Odağı sırasında da Kilit Ekranı'na ulaşır. Süren bir kaydı kesintiye uğratamaz.</li>
                         </ul>
-                        <p>Yine de bir kesinti olursa uygulama <strong>Kayıt duraklatıldı</strong> mesajını gösterir ve beş kez devam etmeye çalışır, dolayısıyla kısa olanlar genellikle toparlanır. Kayıt Gecikmesi sırasındaki bir duraklama gecikmeyi baştan başlatmaz: uygulama kalan dakikaları tamamlar, ardından kayda başlar. İsteğe bağlı yatma zamanı kayıt hatırlatıcısı zamana duyarlı olarak işaretlidir, bu yüzden Uyku Odağı sırasında da kilit ekranınıza ulaşır. Yalnızca bir oturum başlatmanız için uyarır, hâlihazırda çalışan bir oturumu kesmez. <a href="/tr/support/getting-started#through-the-night">Başlarken</a> sayfası, yeni bir kurulum için aynı ayarı anlatır.</p>
+                        <p>Bir arama yine de gelirse uygulama <strong>Kayıt duraklatıldı</strong> yazısını gösterir ve kayda devam etmeyi en fazla beş kez dener. Yatma vakti hazırlığının geri kalanını <a href="/tr/support/getting-started#through-the-night">Başlarken</a> sayfasında bulabilirsiniz.</p>
                     </div>
 
                     <div class="privacy-section" id="other-audio">
                         <h2>Kayıt sırasında ses dinlemek</h2>
-                        <p>Snore Timeline kayıt yaparken müzik, podcast, sesli kitap ya da bir meditasyon uygulaması dinleyerek uykuya dalabilirsiniz. Diğer uygulama çalmaya devam eder ve kayıt bütün gece sürer.</p>
+                        <p>Müzik, podcast, sesli kitap ya da bir meditasyon uygulaması dinleyerek uykuya dalabilirsiniz. O çalmaya, Snore Timeline da kaydetmeye devam eder. Dinleyeceğiniz sesi Kaydet'e dokunmadan önce de sonra da başlatabilirsiniz. Uygulamaya geri dönmeniz gerekmez.</p>
                         <ul>
-                            <li><strong>Sesinizi istediğiniz zaman başlatın</strong>, kayda dokunmadan önce ya da sonra. Başka bir uygulama çalmaya başladıktan yaklaşık 2 saniye sonra Snore Timeline kaydını arka planda ayarlar; uygulamaya geri dönmeniz gerekmez. Diğer ses durduğunda 20 saniye sonra eski hâline döner.</li>
-                            <li><strong>Telefon hoparlöründen</strong> çalarken diğer uygulama normal ses düzeyinde çalar. Mikrofon da onu duyar, bu yüzden uygulama telefon ses çalarken ses yüksekliği ölçümlerini düzeltir ve müzik ya da yağmur gibi sabit sesleri horlama yerine arka plan gürültüsü olarak izler. Daha sessiz bir oda yine de daha temiz sonuç verir.</li>
-                            <li><strong>AirPods ya da kulaklıkla</strong> dinlerken kulaklığın tam kaliteli sesi koruması için Ayarlar'da <strong>iPhone Mikrofonu</strong>'nu seçin. iOS diğer uygulamanın sesini biraz kısabilir, çünkü ses telefondan çıkmadığında Snore Timeline en doğru kayıt modunda kalır. Mikrofon ayarı hakkında daha fazlası <a href="#bluetooth">Bluetooth ve AirPods</a> bölümünde.</li>
+                            <li><strong>Telefonun hoparlörünü kullanıyorsanız</strong> diğer uygulama normal ses düzeyinde çalar. Mikrofon da onu duyar, bu yüzden uygulama ses yüksekliği ölçümlerini düzeltir ve müzik ya da yağmur gibi sabit sesleri arka plan gürültüsü sayar. Daha sessiz bir oda yine de daha temiz sonuç verir.</li>
+                            <li><strong>AirPods ya da kulaklık kullanıyorsanız</strong> Ayarlar &gt; <strong>Mikrofon</strong>'u açın ve <strong>iPhone Mikrofonu</strong>'nu seçin. Böylece kulaklığınız tam kaliteli sesi korur. iOS diğer uygulamanın sesini biraz kısabilir. Bkz. <a href="#bluetooth">Bluetooth ve AirPods</a>.</li>
                         </ul>
-                        <p>Telefon aramaları ve sistem alarmları kaydı yine duraklatır ve uygulama ardından kendi başına devam eder. Birkaç ses uygulaması başladığında mikrofonu yine de alabilir. Bu olursa kayıt duraklar ve bir Kayda devam et düğmesi ile bir bildirim alırsınız; bunu <a href="#recording-paused">Kayıt gece yarısı durdu</a> bölümü anlatır.</p>
+                        <p>Uygulama, başka bir ses başladıktan yaklaşık 2 saniye sonra kaydını ona göre ayarlar. Ses durduktan 20 saniye sonra da eski hâline döner.</p>
+                        <p>Birkaç ses uygulaması başladığında mikrofonu yine de alabilir. Bu olursa kayıt duraklar ve bir bildirim alırsınız; iPhone'da bir <strong>Kayda devam et</strong> düğmesi de görünür. Bkz. <a href="#recording-paused">Uygulama kendi başına ne yapar</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="mic-busy">
                         <h2>Durum mesajlarının açıklaması</h2>
-                        <p>Snore Timeline, neler olup bittiğini bilmeniz için kısa durum mesajları gösterir:</p>
-                        <ul>
-                            <li><strong>Kayıt duraklatıldı</strong>: başka bir uygulama veya arama sesi devraldı ve kayıt geçici olarak durdu.</li>
-                            <li><strong>Kayıt devam ettirilmeye çalışılıyor...</strong> ve <strong>Devam ettirme yeniden deneniyor...</strong>: uygulama mikrofonu geri almaya çalışıyor.</li>
-                            <li><strong>Kayıt devam etti!</strong>: başarılı oldu.</li>
-                            <li><strong>Kayıt devam ettirilemedi</strong>: beş denemeden sonra vazgeçildi.</li>
-                            <li><strong>Başka bir uygulamanın sesi kaydı engelledi</strong>: Snore Timeline arka plandayken iOS, başka bir uygulamanın çaldığı sesin üzerine mikrofonu yeniden başlatmayı reddetti. Kayıt, siz Kilit Ekranı'nda, widget'ta ya da bildirimde <strong>Kayda devam et</strong>'e dokunana veya uygulamayı açana kadar duraklatılmış kalır.</li>
-                            <li><strong>Arama veya ses tarafından engellendi</strong>: bir telefon araması veya alarm gibi sistem sesi mikrofonu kullanıyor.</li>
-                            <li><strong>Depolama dolu - kayıt durduruldu</strong> ve <strong>Kayıt yapılamıyor - yalnızca (82)MB boş</strong>: her ikisi de daha fazla boş alana ihtiyaç duyulduğuna işaret eder.</li>
-                            <li><strong>(AirPods, iPhone Mikrofonu, Kulaklık Mikrofonu) öğesine geçildi</strong>: girişiniz adı geçen cihaza değişti ve kayıt durmadan devam etti.</li>
-                        </ul>
-                        <p>Kayıt kesintiye uğrayıp devam ettiğinde Kayıt Gecikmesi'nin baştan başlayıp başlamadığı arada sorulur. Başlamaz. Gecikme, yalnızca bir oturumun başında uygulanan tek seferlik bir uykuya dalma zamanlayıcısıdır. Kesintiden sonra uygulama, bir gecikme süresi daha sessiz kalmak yerine hemen ses yakalamaya başlar. Kesinti gecikmenin kendisi sırasında gelirse geri sayım kalan süreyle devam eder.</p>
+                        <p>Gördüğünüz mesajı bulun:</p>
+                        <div role="region" aria-labelledby="cap-messages" tabindex="0" class="cmp-table-wrap">
+                            <table class="cmp-table" style="min-width:0">
+                            <caption id="cap-messages">Durum mesajları ve yapmanız gerekenler.</caption>
+                            <thead><tr><th scope="col">Mesaj</th><th scope="col">Ne yapmalı</th></tr></thead>
+                            <tbody>
+                            <tr><th scope="row">Kayıt duraklatıldı</th><td>Bir arama, bir alarm ya da başka bir uygulama mikrofonu aldı. Kayıt kendiliğinden devam etmezse <strong>Kayda devam et</strong>'e dokunun.</td></tr>
+                            <tr><th scope="row">Kayıt devam ettiriliyor...</th><td>Uygulama mikrofonu geri almaya çalışıyor. Birkaç saniye bekleyin.</td></tr>
+                            <tr><th scope="row">Devam ettirme yeniden deneniyor...</th><td>İlk deneme başarısız oldu ve uygulama yeniden deniyor. Birkaç saniye bekleyin.</td></tr>
+                            <tr><th scope="row">Kayıt devam etti!</th><td>Uygulama yeniden kaydediyor. Bir şey yapmanız gerekmez.</td></tr>
+                            <tr><th scope="row">Kayıt devam ettirilemedi</th><td>Beş denemenin hepsi başarısız oldu. Aramayı bitirin ya da diğer uygulamayı kapatın, sonra yeni bir kayıt başlatın.</td></tr>
+                            <tr><th scope="row">Başka bir uygulamanın sesi kaydı engelledi</th><td>Başka bir uygulama ses çalarken iOS mikrofonu yeniden başlatmadı. Kilit Ekranı'nda, widget'ta ya da bildirimde <strong>Kayda devam et</strong>'e dokunun veya uygulamayı açın.</td></tr>
+                            <tr><th scope="row">Arama veya ses tarafından engellendi</th><td>Bir telefon araması ya da alarm gibi bir sistem sesi mikrofonu kullanıyor. Önce onu bitirin.</td></tr>
+                            <tr><th scope="row">Depolama dolu - kayıt durduruldu</th><td>Gece telefonda yer kalmadı. <a href="#storage-full">Yer açın</a>.</td></tr>
+                            <tr><th scope="row">Kayıt yapılamıyor - yalnızca 82MB boş</th><td>Başlamak için yeterli yer yok. Mesajdaki sayı, kalan alanınızı gösterir. Android'deki mesaj <strong>Kaydı başlatmak için yeterli depolama alanı yok</strong> şeklindedir. <a href="#storage-full">Yer açın</a>.</td></tr>
+                            <tr><th scope="row">AirPods cihazına geçildi</th><td>Uygulama artık mesajda adı geçen cihazla kaydediyor. Kayıt durmadı.</td></tr>
+                            </tbody>
+                            </table>
+                        </div>
+                        <p><strong>Kayıt gecikmesi bir kesintiden sonra baştan başlar mı?</strong> Hayır. Kesintiden sonra uygulama hemen yeniden kaydetmeye başlar. Kesinti gecikme sırasında gelirse geri sayım kaldığı yerden devam eder.</p>
                     </div>
 
                     <div class="privacy-section" id="bluetooth">
                         <h2>Bluetooth ve AirPods</h2>
-                        <p>Snore Timeline, AirPods dahil Bluetooth ses cihazlarıyla çalışır. Ayarlar'daki <strong>Mikrofon</strong> ayarı hangi mikrofonun kayıt yapacağını belirler:</p>
+                        <p>Snore Timeline, AirPods ve diğer Bluetooth cihazlarla çalışır. Hangi mikrofonun kayıt yapacağını seçmek için Ayarlar &gt; <strong>Mikrofon</strong>'u açın:</p>
                         <ul>
-                            <li><strong>Otomatik</strong>, kulaklıklarınız bağlı olduğunda onların mikrofonuyla kayıt yapar.</li>
-                            <li><strong>iPhone Mikrofonu</strong>, kulaklıklar bağlıyken bile telefonun yerleşik mikrofonuyla kayıt yapar.</li>
+                            <li><strong>iPhone Mikrofonu</strong> her zaman telefonla kaydeder. AirPods'ta müzik ya da podcast dinleyerek uykuya dalıyorsanız bunu seçin. AirPods bütün gece tam kaliteli sesi korur.</li>
+                            <li><strong>Otomatik</strong>, kulaklığınız bağlı olduğunda onunla kaydeder. Bu durumda AirPods, siz dinlerken daha düşük kaliteli arama sesine geçer.</li>
                         </ul>
-                        <p><strong>AirPods'ta müzik ya da podcast dinleyerek mi uykuya dalıyorsunuz?</strong> iPhone Mikrofonu'nu seçin. Telefonun yerleşik mikrofonu kaydı üstlenir, AirPods'unuz da tüm gece ses bağlantısını tam kalitede korur. Otomatik'te AirPods'un kendi mikrofonu kayıt yapar, bu da siz dinlerken onları düşük kaliteli görüşme moduna sokar.</p>
-                        <p>Gece boyunca girişiniz değişirse, yerleşik mikrofon, kablolu kulaklık veya Bluetooth mikrofon arasında, uygulama <strong>(AirPods, iPhone Mikrofonu, Kulaklık Mikrofonu) öğesine geçildi</strong> mesajını gösterir ve kayıt durmadan sürer.</p>
-                        <p>Bluetooth kulaklıklarla kayıt yaparken akılda tutulacak iki şey:</p>
+                        <p>Benim önerim iPhone Mikrofonu ve başınızdan 30-60 cm uzakta, yüzü aşağı duran bir telefon. Algılama bu konuma göre ayarlanmıştır ve nefesinizi en iyi orada duyar.</p>
+                        <p>Kulak içi kulaklıkla kayıt yapıyorsanız:</p>
                         <ul>
-                            <li><strong>Bluetooth kulaklıklar kendi pillerini tüketir</strong> ve pil bittiğinde bağlantısı kesilebilir, bu da girişi değiştirir.</li>
-                            <li><strong>AirPods kulaklarınızın içinde ya da yanında durur</strong>, bu da seslerin telefon mikrofonuna kıyasla ne kadar yüksek ve net geldiğini değiştirir.</li>
+                            <li><strong>Pilleri bitebilir.</strong> Bağlantıları kesildiğinde kayıt telefonun mikrofonuyla devam eder ve <strong>iPhone Mikrofonu cihazına geçildi</strong> gibi bir mesaj görürsünüz.</li>
+                            <li><strong>Seslerinizin yüksekliği farklı ölçülür.</strong> AirPods kulağınızda durur, bu yüzden ölçümleri telefonunkilerle karşılaştırılamaz.</li>
                         </ul>
-                        <p>Gece boyunca en tutarlı sonuçlar için telefonu yüzü aşağı, başınızdan otuz ila altmış santimetre uzağa koyun ve kaydı yerleşik mikrofon yapsın. Algılama bu yerleşim için ayarlanmıştır ve en istikrarlı nefes yakalamayı verir.</p>
                     </div>
 
                     <div class="privacy-section" id="battery">
                         <h2>Pil ve şarj</h2>
-                        <p>Gece boyunca kayıt yapmak pil kullanır; siz uyurken mikrofon aktif kalır. Pek çok iPhone'da ekran en büyük faktördür:</p>
+                        <p>Telefonu prize takın ve yüzü aşağı koyun. Mikrofon bütün gece açık kalır, yani kayıt pil harcar.</p>
                         <ul>
-                            <li><strong>Yüzü aşağı koymak tüketimi yarıya indirir.</strong> Her Zaman Açık Ekrana sahip bir iPhone gece boyunca yüzü yukarı bırakıldığında, yüzü aşağı bırakılan bir iPhone'un yaklaşık iki katı pil kullanabilir, çünkü yüzü aşağı çevirmek ekranı kapatır.</li>
-                            <li><strong>Kayıt yaparken şarj etmek sorun değil.</strong> Uygulama, telefon prize takılı olsun ya da olmasın ekran kilitliyken arka planda kayda devam eder, dolayısıyla gece boyunca şarj etmek sadece pili dolu tutar.</li>
+                            <li><strong>Yüzü aşağı</strong> koymak ekranı kapatır. Hep Açık Ekran'ı olan bir iPhone, yüzü yukarı durduğunda gece boyunca yaklaşık iki kat pil harcayabilir. Yüzü aşağı koymak <a href="#silent-stretch">sessiz bölümleri</a> de önler.</li>
+                            <li><strong>Şarj etmek</strong> kaydı etkilemez. Telefon prize takılı olsun ya da olmasın, uygulama ekran kilitliyken kaydeder.</li>
+                            <li><strong>Uzun bir kablo</strong> sayesinde telefon şarj olurken başınızdan 30-60 cm uzakta durabilir.</li>
                         </ul>
-                        <p>Telefon şarj olurken başınızdan otuz ila altmış santimetre uzakta kalabilsin diye komodininize ulaşan bir kablo kullanın. Erken durma değil de hiç kayıt olmaması söz konusuysa, mikrofon iznini ve boş alanı da kontrol edin, çünkü ikisi de kaydın başlamasını engelleyebilir.</p>
+                        <p>Kayıt hiç başlamadıysa neden büyük olasılıkla pil değildir. Bkz. <a href="#blank-timeline">Boş bir zaman çizelgesiyle uyandınız</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="storage-full">
                         <h2>Depolama doldu</h2>
-                        <p>Snore Timeline ses kaydetmek için boş alana ihtiyaç duyar. Bir oturumun başında alan çok azsa <strong>Kayıt yapılamıyor - yalnızca (82)MB boş</strong> mesajını gösterir ve oturum başlamaz. Oturum ortasında alan biterse <strong>Depolama dolu - kayıt durduruldu</strong> mesajını görürsünüz. Uygulamanın başlaması için yaklaşık 500 MB boş alan gerekir.</p>
-                        <p>Önlemek için:</p>
-                        <ul>
-                            <li>Limite ulaşıldığında uygulamanın en eski gecelerin sesini silmesi için bir <strong>Depolama Limiti</strong> (1, 2, 4 veya 8 GB) belirleyin.</li>
-                            <li>Yalnızca ses dosyalarının silinmesi, epizotların, uyku analizinin ve zaman çizelgesi geçmişinin kalması için <strong>Geçmişi sakla</strong> seçeneğini açın.</li>
-                            <li>Sessiz bölümleri kaldırmak ve yalnızca algılanan epizotların bulunduğu segmentleri saklamak için <strong>Yalnızca epizot depolama</strong> seçeneğini açın.</li>
-                            <li>Dosya boyutlarını küçültmek için ses kalitesini düşürün ve iPhone'unuzdaki genel depolamayı boşaltın.</li>
-                        </ul>
-                        <p><a href="/tr/support/storage-and-quality#freeing-space">Depolama ve Ses Kalitesi</a> sayfası bu ayarların her birini tek tek gezer.</p>
+                        <p>Bir kaydın başlaması için iPhone'da yaklaşık 500 MB, Android'de 100 MB boş alan gerekir. Yeterli yer yoksa iPhone uygulamasında <strong>Kayıt yapılamıyor - yalnızca 82MB boş</strong> gibi bir mesaj görürsünüz. Gece yer biterse <strong>Depolama dolu - kayıt durduruldu</strong> mesajını görürsünüz.</p>
+                        <p>Hemen yer açmak için iPhone'unuzdan gerek duymadığınız uygulamaları, fotoğrafları veya videoları silin.</p>
+                        <p>Bunun yeniden olmaması için Snore Timeline'da Ayarlar &gt; <strong>Depolama</strong>'yı açın:</p>
+                        <ol>
+                            <li><strong>Depolama limiti</strong>'ni açın ve 1, 2, 4 veya 8 GB seçin. Limite ulaştığınızda uygulama en eski gecelerinizi temizler.</li>
+                            <li>Limitin altında görünen <strong>Geçmişi sakla</strong>'yı açın. Başlangıçta kapalıdır. Açıkken uygulama yalnızca sesi siler. Kapalıyken o gecelerin epizotlarını ve uyku analizini de siler.</li>
+                            <li>Gecenin yalnızca epizot içeren bölümlerini saklamak için <strong>Yalnızca epizot depolama</strong>'yı açın.</li>
+                        </ol>
+                        <p>Kayıtların daha az yer kaplaması için Ayarlar'da daha düşük bir <strong>Ses kalitesi</strong> de seçebilirsiniz. <a href="/tr/support/storage-and-quality#freeing-space">Depolama ve Ses Kalitesi</a> sayfası her ayarı açıklar.</p>
                     </div>
 
                     <div class="privacy-section" id="detection-off">
                         <h2>Algılama yanlış görünüyor</h2>
-                        <p>Snore Timeline öksürükleri, horlama ve ani nefes alımlarının yanında kendi kategorisi olarak algılar, bu yüzden bir öksürük normalde öksürük olarak etiketlenir. Algılama akustik örüntüler ve güven puanları üzerinden çalışır, bu yüzden ara sıra bir ses yanlış kategoriye düşer, özellikle iki ses üst üste bindiğinde ya da yatak örtüsü birini bastırdığında. Yanlış sınıflandırmalar otomatik ses algılamanın normal bir sınırıdır ve kaydınızda bir sorun olduğu anlamına gelmez.</p>
-                        <p>Bir olay yanlış görünüyorsa o anın sesini geri oynatın ve ne olduğunu duyun. Hassasiyeti artırmak daha fazla zayıf sesi yakalar ama daha fazla yanlış algılamayı da içeri alır. Düşürmek yalnızca daha net ve daha yüksek olayları bırakır. <a href="/tr/support/how-detection-works#confidence">Algılama Nasıl Çalışır</a> sayfası her etiketin arkasındaki güven eşiklerini açıklar.</p>
+                        <p>Önce sesi oynatın, böylece uygulamanın ne duyduğunu bilirsiniz. Ara sıra yanlış bir etiket normaldir, özellikle iki ses üst üste bindiğinde ya da yorgan sesi boğduğunda. Bu, kaydınızda bir sorun olduğu anlamına gelmez.</p>
+                        <p>Bu sık oluyorsa Ayarlar &gt; <strong>Horlama</strong>'yı açın ve <strong>Horlama hassasiyeti</strong>'ni değiştirin:</p>
+                        <ul>
+                            <li><strong>Uygulama hafif horlamaları kaçırıyorsa</strong> hassasiyeti artırın. Daha fazla yanlış algılama olabilir.</li>
+                            <li><strong>Başka sesler horlama olarak etiketleniyorsa</strong> hassasiyeti azaltın. Uygulama bazı hafif horlamaları kaçırabilir.</li>
+                        </ul>
+                        <p>Android'de bu ayarın adı <strong>Horlama kesinliği</strong>'dir ve kaydırıcı ters yönde çalışır. Uygulama sessiz horlamaları kaçırıyorsa kaydırıcıyı <strong>En ufak belirti</strong>'ye doğru götürün. Başka sesler horlama olarak etiketleniyorsa <strong>Kesin</strong>'e doğru götürün. Öksürük, ani nefes alımı ve horlamanın her birinin kendi etiketi vardır. Uygulamanın etiketi nasıl seçtiğini <a href="/tr/support/how-detection-works#confidence">Algılama Nasıl Çalışır</a> sayfası açıklar.</p>
                     </div>
 
                     <div class="privacy-section" id="nudge-sound">
 
                         <h2>Horlama dürtmesi duyulmuyor ya da hissedilmiyor</h2>
-
-                        <p>Dürtme sesi, uygulamanın kendi ses motoru üzerinden, kaydın üstüne çalar ve iPhone'unuzun medya sesi yarının altındaysa uygulama ses çalarken onu yarıya çıkarır. Yine de size ulaşmıyorsa:</p>
-
-                        <ul>
-
-                            <li><strong>İletim şeklini kontrol edin.</strong> Ayarlar'da <strong>Dürtme şekli</strong> altında yalnızca Titreşim ya da Bilek açıksa iPhone kasten sessiz kalır. Ses'i açın.</li>
-
-                            <li><strong>Sesin nereye gittiğini kontrol edin.</strong> Ses, kaydın ses yolunu izler. AirPods ile kayıt yapmak sesi AirPods'a verir, iPhone'unuza bağlı bir Bluetooth hoparlör de sesi telefon yerine çalabilir. Tam olarak nereye ve ne kadar yüksek düştüğünü duymak için kayıt sırasında Dürtmeyi dene'yi kullanın.</li>
-
-                            <li><strong>Ses düzeyi uyarısını kontrol edin.</strong> Kayıt başlarken uygulama iPhone sesinizin kısık olduğunu söylüyorsa, yatmadan önce yükseltin. Uygulama her ses için düzeyi yarıya çıkarır, bundan daha yüksek bir ses size kalmış. Ayarlar'da Dürtmeyi dene'nin yanındaki uyarı, sesi değiştirdikçe güncellenir.</li>
-
-                            <li><strong>Çalma süresini kontrol edin.</strong> Ses, sizi yan dönecek kadar uyandırmadan bitiyorsa Ayarlar'da Horlama dürtmesi altındaki <strong>Çalma süresi</strong>'ni artırın. Süre 2 ile 30 saniye arasındadır ve varsayılanı 8'dir. Aynı süre telefonun ne kadar titreşeceğini ve saatinizin kaç kez dokunacağını da belirler.</li>
-
-                        </ul>
-
-                        <p>Titreşim'i seçtiyseniz ve telefon titremiyorsa iki iPhone ayarını kontrol edin: Sesler ve Dokunuş &gt; Dokunuş ayarı <strong>Her Zaman Çal</strong> olmalı ve Erişilebilirlik &gt; Dokunma &gt; Titreşim açık olmalı. Titreşim'de yapılan bir değişiklik başlattığınız bir sonraki kayıttan itibaren geçerli olur. Bilek dokunuşları için <a href="#wrist-taps">Bilek dokunuşları gelmiyor</a> bölümüne bakın.</p>
-                        <p>Ses bir bildirim değildir, bu yüzden Uyku Odağı ve sessiz anahtarı onu susturmaz. Uyku Odağı Sesi durdur bildirimini tutabilir, ama Canlı Etkinlik'teki Sesi durdur düğmesi yine çalışır ve ses, çalma süresi dolunca kendiliğinden biter. İletim seçeneklerini <a href="/tr/support/snore-nudge#delivery">Horlama dürtmesi</a> ele alıyor.</p>
-
+                        <p>Ayarlar &gt; <strong>Horlama dürtmesi</strong>'ni açın ve sırayla şunları kontrol edin:</p>
+                        <ol>
+                            <li><strong>Ses açık mı?</strong> <strong>Dürtme şekli</strong> altına bakın. Yalnızca Titreşim ya da Bilek açıksa iPhone ses çıkarmaz.</li>
+                            <li><strong>Ses düzeyi yeterince yüksek mi?</strong> iPhone'unuzun sesi yarının altındaysa uygulama her dürtme sesi için onu yarıya çıkarır. Daha yüksek olmasını istiyorsanız yatmadan önce sesi açın. Android uygulaması ses düzeyinizi hiç değiştirmez, bu yüzden medya sesini yatmadan önce ayarlayın.</li>
+                            <li><strong>Dürtme yeterince uzun mu?</strong> <strong>Çalma süresi</strong>'ni artırın. Süre 2 ile 30 saniye (Android'de 0,5 ile 30) arasındadır, varsayılanı 8'dir. Telefonun ne kadar titreşeceğini ve saatinizin kaç kez dokunacağını da bu süre belirler.</li>
+                            <li><strong>Ses başka bir yerden mi çıkıyor?</strong> Bir kayıt başlatın ve <strong>Dürtmeyi dene</strong>'ye dokunun. AirPods ile kayıt yapıyorsanız ses AirPods'ta çalar. Bağlı bir Bluetooth hoparlör de sesi telefon yerine çalabilir.</li>
+                        </ol>
+                        <p>Titreşim'i seçtiyseniz ve telefon titreşmiyorsa:</p>
+                        <ol>
+                            <li><strong>Sessiz Mod</strong>'u kapatın. Neden genellikle budur.</li>
+                            <li>iPhone'da Ayarlar &gt; Sesler ve Dokunuş &gt; Dokunuşlar bölümünde <strong>Her Zaman Oynat</strong>'ı seçin.</li>
+                            <li>iPhone'da Ayarlar &gt; Erişilebilirlik &gt; Dokunma bölümünde <strong>Titreşim</strong>'i açın.</li>
+                            <li>Yeni bir kayıt başlatın. Titreşim'de yaptığınız değişiklik, süren bir kayda uygulanmaz.</li>
+                        </ol>
+                        <p>Uyku Odağı ve Sessiz Mod dürtme sesini kapatmaz. Uyku Odağı, Dürtmeyi durdur bildirimini gizleyebilir ama Kilit Ekranı'ndaki <strong>Dürtmeyi durdur</strong> düğmesi yine çalışır. Bilek dokunuşları için <a href="#wrist-taps">Bilek dokunuşları gelmiyor</a> bölümüne bakın. Tüm dürtme şekilleri için <a href="/tr/support/snore-nudge#delivery">Horlama dürtmesi</a> sayfasına bakın.</p>
                     </div>
 
 
                     <div class="privacy-section" id="wrist-taps">
                         <h2>Bilek dokunuşları gelmiyor</h2>
-                        <p>Horlama dürtmesi ve uyanma alarmı bilek dokunuşlarını iPhone bildirimleri olarak iletir; saatiniz bir bildirimi gösterdiğinde dokunur. Ayarlar'da <strong>Dürtmeyi dene</strong>'ye dokunun; bir şey gelmezse bir kontrol listesi için altındaki <strong>Hiçbir şey hissetmediniz mi?</strong> seçeneğine dokunun. Liste şunları bu sırayla ele alır:</p>
+                        <p>Horlama dürtmesi ve uyandırma alarmı bilek dokunuşlarını iPhone bildirimi olarak gönderir. Saatiniz bir bildirimi gösterdiğinde bileğinize dokunur. Denemek için Ayarlar &gt; <strong>Horlama dürtmesi</strong>'ni açın, <strong>Dürtmeyi dene</strong>'ye dokunun ve iPhone'unuzu hemen kilitleyin. iPhone'un kilidi açıkken bildirim telefonda kalır ve saate gitmez.</p>
+                        <p>Hiçbir şey gelmezse sırayla şunları kontrol edin. Uygulamada aynı liste <strong>Hiçbir şey hissetmediniz mi?</strong> altında bulunur.</p>
                         <ol>
-                            <li><strong>Testten hemen sonra iPhone'unuzu kilitleyin.</strong> iPhone kilitli değilken bildirimler iPhone'da kalır, bu yüzden saat onları hiç almaz.</li>
-                            <li><strong>Bildirimlerin geçmesine izin verin.</strong> iPhone'da Ayarlar &gt; Bildirimler &gt; Snore Timeline'da Bildirimlere İzin Ver, Sesler, Zamana Duyarlı Bildirimler, Kilitli Ekran, Bildirim Merkezi ve Afişler'i açın ve Önizlemeleri Göster'i Her Zaman olarak ayarlayın.</li>
-                            <li><strong>Apple Watch'ta:</strong> iPhone'unuzdaki Watch uygulamasında Saatim &gt; Bildirimler'i açın, uygulama listesine kaydırın ve Snore Timeline'ı açın. Saati takın ve Bilek Algılama açıkken kilidini açın. Saatte Ayarlar &gt; Sesler ve Dokunuş &gt; Dokunuş'u Varsayılan ya da Dikkat Çekici olarak ayarlayın.</li>
-                            <li><strong>Başka bir saatte:</strong> saatin kendi uygulamasında Snore Timeline'a izin verin ve o uygulamayı arka planda çalışır tutun, saatin Rahatsız Etmeyin ve uyku modunu gece kapatın ve iPhone Ayarlar &gt; Bluetooth altında saat için Sistem Bildirimlerini Paylaş'ı açın. Her marka için adımlar <a href="/tr/support/snore-nudge#other-watches">Diğer saatlerde bilek dokunuşları</a> bölümünde.</li>
-                            <li><strong>iPhone'unuzun Odak ayarını kontrol edin.</strong> Uyku ve Rahatsız Etme'yi kapatın ya da bunlarda Snore Timeline'a izin verin.</li>
+                            <li><strong>iPhone bildirimleri.</strong> iPhone'da Ayarlar &gt; Bildirimler &gt; Snore Timeline'ı açın. Bildirimlere İzin Ver, Sesler ve Zamana Duyarlı Bildirimler'i açın. Uyarılar altında Kilitli Ekran'ı seçin. Saatiniz Apple Watch değilse Bildirim Merkezi'ni de seçin ve Önizlemeleri Göster'i Her Zaman olarak ayarlayın.</li>
+                            <li><strong>Apple Watch bildirimleri.</strong> iPhone'unuzdaki Watch uygulamasında Saatim &gt; Bildirimler'i açın, uygulama listesine kaydırın ve Snore Timeline'ı açın.</li>
+                            <li><strong>Apple Watch dokunuşları.</strong> Saati takın, kilidini açın ve Bilek Algılama'yı açık tutun. Saatte Ayarlar &gt; Ses ve Dokunuş'u açın ve dokunuşların açık olduğunu kontrol edin. Daha kuvvetli dokunuşlar için <strong>Dikkat Çekici</strong> ayarını açın.</li>
+                            <li><strong>Başka bir saat.</strong> Saatin kendi uygulamasında Snore Timeline'a izin verin ve o uygulamayı arka planda açık tutun. Saatin Rahatsız Etmeyin ve uyku modunu gece kapatın. iPhone'da Ayarlar &gt; Bluetooth altında saat için Sistem Bildirimlerini Paylaş'ı açın. Her marka için adımlar <a href="/tr/support/snore-nudge#other-watches">Diğer saatlerde bilek dokunuşları</a> bölümünde.</li>
+                            <li><strong>iPhone Odak modu.</strong> iPhone'da Ayarlar &gt; Odak'ı açın. Uyku veya Rahatsız Etme gibi, gece kullandığınız her Odak modunu açın. İzin Verilen Bildirimler &gt; Uygulamalar bölümüne Snore Timeline'ı ekleyin.</li>
                         </ol>
-                        <p>Apple dışı bir saatte hâlâ bir şey yok mu? Bluetooth'u kapatıp açın, saati yeniden başlatın ve tekrar test edin. Bu da işe yaramazsa saati kendi uygulamasından kaldırın ve yeniden eşleyin.</p>
-                        <p>Dokunuşlar geliyor ama uyurken kaçırıyorsanız çözümler <a href="/tr/support/snore-nudge#sleep-through">Dürtmelere rağmen uyumaya devam ediyorsanız</a> bölümünde.</p>
+                        <p>Apple Watch olmayan bir saat hâlâ dokunmuyorsa Bluetooth'u kapatıp açın, saati yeniden başlatın ve tekrar deneyin. Bu da işe yaramazsa saati kendi uygulamasından kaldırın ve yeniden eşleyin.</p>
+                        <p>Dokunuşlar geliyor ama siz uyumaya devam ediyorsanız <a href="/tr/support/snore-nudge#sleep-through">Dürtmelere rağmen uyumaya devam ediyorsanız</a> bölümüne bakın.</p>
                     </div>
 
                     <div class="privacy-section" id="quiet-audio">
                         <h2>Ses beklenenden daha sessiz</h2>
-                        <p>Birkaç şey oynatmayı beklediğinizden daha sessiz veya daha donuk duyurabilir:</p>
                         <ul>
-                            <li><strong>Ses kalitesi.</strong> Temel (Horlama Odaklı) kalitede, daha sessiz horlamalar daha donuk duyulur ve yumuşak sesler daha az ayrıntı taşır, çünkü bu ayar kaydı sıkıştırıp horlamanın bulunduğu düşük frekanslara odaklanır. Ayarlar'dan Standart ya da Yüksek Kaliteye geçmek size daha fazla ayrıntı ve netlik verir.</li>
-                            <li><strong>Mikrofon mesafesi.</strong> Telefonunuz sizden ne kadar uzakta durursa kayıt o kadar zayıf olur. Mikrofon engellenmemiş şekilde yaklaşık otuz ila altmış santimetre uzakta tutun.</li>
+                            <li><strong>Telefonu yaklaştırın.</strong> Başınızdan 30-60 cm uzakta tutun ve mikrofonun üstünü örtmeyin.</li>
+                            <li><strong>Kaliteyi yükseltin.</strong> Ayarlar &gt; <strong>Ses kalitesi</strong>'ni açın ve Standart ya da Yüksek kalite'yi seçin. Temel daha küçük dosyalar oluşturur ama hafif horlamalar boğuk duyulur. Değişiklik bir sonraki kaydınızda geçerli olur.</li>
                         </ul>
-                        <p>Oturum başlatma hakkında bir not daha. Zaten çalışan bir oturum varsa (<strong>Kayıt zaten devam ediyor</strong> mesajını görürsünüz), depolama çok düşükse ya da mikrofon erişimi kapalıysa Siri ya da bir widget kaydı başlatamaz. <a href="/tr/support/siri-and-shortcuts#siri">Siri, Kısayollar ve Widget'lar</a> sayfası bu başlatma koşullarını anlatır.</p>
+                        <p>Siri veya bir widget kayıt başlatmıyorsa <a href="/tr/support/siri-and-shortcuts#why-it-fails">Siri veya widget başlatılamadığında</a> bölümüne bakın.</p>
                     </div>
 
                     <div class="privacy-section" id="wearable-data">
                         <h2>Giyilebilir cihaz verileri görünmüyor</h2>
-                        <p>Snore Timeline uyku evrelerini ve vital değerleri Apple Sağlık'tan okur. Oura, Whoop, Garmin ya da başka bir cihazın verisi eksikse nedeni neredeyse her zaman aynıdır: veriler Sağlık'a hiç ulaşmamıştır ya da uygulamanın onları okuma izni yoktur. Gördüğünüz duruma uyan çözümü bulun:</p>
+                        <p>iPhone'da Snore Timeline uyku evrelerini ve yaşamsal değerleri Apple Health'ten okur. Oura, Whoop, Garmin ya da başka bir cihazın verisi eksikse ya cihaz veriyi Sağlık'a göndermemiştir ya da Snore Timeline'ın onu okuma izni yoktur. Gördüğünüz durumu bulun:</p>
                         <ul>
-                            <li><strong>Gecede "Apple Sağlık'ı bağla" yazıyor.</strong> Snore Timeline'da Apple Sağlık kapalı. Bu uyarıya dokunun ya da Ayarlar'da Sağlık entegrasyonu altındaki <strong>Apple Sağlık</strong> anahtarını açın ve izinler sayfasını onaylayın.</li>
-                            <li><strong>Gecede cihazınızın uykusunun eşitlendiği yazıyor.</strong> Cihaz sizi kaydetti ama uygulaması tamamlanmış uyku evrelerini henüz göndermedi. Hemen eşitlemek için cihazın uygulamasını açın. Veriler gelince gece kendiliğinden dolar.</li>
-                            <li><strong>Cihazınız hiç görünmüyor.</strong> Sağlık uygulamasını açın ve sırasıyla Göz At, Uyku, Veri Kaynakları ve Erişim'e gidin. Cihazınızın uygulaması orada yoksa Sağlık'a uyku verisi yazmıyor demektir. O uygulamanın kendi ayarlarından Apple Sağlık bağlantısını açın. Listedeyse Snore Timeline'ın Uyku verisini okuma izni olduğunu kontrol edin: Sağlık uygulamasında profil resminize, ardından Uygulamalar'a, sonra Snore Timeline'a dokunun.</li>
-                            <li><strong>Gecenin tamamı hafif uyku olarak görünüyor.</strong> Cihazınız Sağlık'a evrelere ayırmadan yalnızca "Uykuda" yazmış. Snore Timeline bu süreyi hafif uyku sayar. Bazı cihazlar evreleri yalnızca uygulamalarındaki bir ayar açıkken gönderir, bu yüzden cihazın Apple Sağlık seçeneklerine bakın.</li>
-                            <li><strong>Evreler görünüyor ama kalp atış hızı ya da HRV görünmüyor.</strong> Vital değerler ayrı izinler gerektirir. Bunlara cihazınızın uygulamasında, Snore Timeline için de Sağlık uygulamasında izin verin.</li>
-                            <li><strong>Eski geceler eksik.</strong> Ayarlar'da Apple Sağlık bölümündeki <strong>Geçmişi yeniden içe aktar</strong> seçeneğine dokunun. Tüm kaynaklardan 2 yıla kadar geriye giderek geceleri çeker ve hiçbir şeyin üzerine yazmadan boşlukları doldurur.</li>
+                            <li><strong>Gecede "Apple Health'i bağla" yazıyor.</strong> Bu yazıya dokunun ya da Ayarlar &gt; <strong>Apple Health</strong>'i açın ve anahtarı açık duruma getirin. Sonra izin sayfasında veri türlerine izin verin.</li>
+                            <li><strong>Gecede cihazınızın uykusunun eşzamanlandığı yazıyor.</strong> Tamamlanmış uyku evrelerini göndermesi için cihazın kendi uygulamasını açın. Ardından gece kendiliğinden dolar.</li>
+                            <li><strong>Cihazınız hiç görünmüyor.</strong> Sağlık uygulamasını açın ve Göz At &gt; Uyku &gt; Veri Kaynakları ve Erişim'e gidin. Cihazınızın uygulaması listede yoksa o uygulamanın ayarlarından Apple Health bağlantısını açın. Listedeyse Sağlık uygulamasında profil resminize, ardından Uygulamalar &gt; Snore Timeline'a dokunun ve Uyku verisine izin verin.</li>
+                            <li><strong>Gecenin tamamı hafif uyku olarak görünüyor.</strong> Cihazınız evre bilgisi olmadan yalnızca "uykuda" bilgisini göndermiş, Snore Timeline da bunu hafif uyku sayar. Cihazınızın uygulamasında bir uyku evreleri seçeneği arayın. O gece başka bir saat, yüzük veya bileklik evre kaydettiyse uyku puanınız onları kullanır.</li>
+                            <li><strong>Evreler görünüyor ama kalp atış hızı ya da KAHD görünmüyor.</strong> Bunların kendi izinleri vardır. Cihazınızın uygulamasında bunlara izin verin, Sağlık uygulamasında da Snore Timeline'ın bunları okumasına izin verin.</li>
+                            <li><strong>Eski geceler eksik.</strong> Ayarlar &gt; Apple Health'i açın ve <strong>Geçmişi yeniden içe aktar</strong>'a dokunun. Uygulama 2 yıla kadar geriye giden geceleri getirir, boşlukları doldurur ve son 30 geceyi Apple Health ile eşleşecek şekilde günceller.</li>
                         </ul>
-                        <p>Tam bir geceden sonra hâlâ bir şey yok mu? Ayarlar'da <strong>Geri bildirim gönder</strong> seçeneğine dokunun ya da <a href="/tr/support/contact">iletişim formunu</a> kullanın ve cihazınızın modelini belirtin. Kurulum adımlarının tamamı <a href="/tr/support/apple-watch#connect-a-wearable">Apple Watch &amp; Sağlık</a> sayfasında.</p>
-                        <p><strong>Android'de</strong> uygulama bunun yerine Health Connect üzerinden okur. Health Connect'in yüklü olduğunu, Ayarlar'da Entegrasyonlar altında <strong>Google Health Connect</strong>'in açık olduğunu, cihazınızın uygulamasının uyku ve vital değerleri Health Connect'e yazdığını ve Snore Timeline'ın Health Connect uygulama izinlerinde okuma erişimine sahip olduğunu kontrol edin. Uykuyu evresiz raporlayan bir takip cihazı geceyi, derin veya REM ayrımı olmadan Uyku olarak gösterir. Eski geceler için Ayarlar'da <strong>Yeniden içe aktar</strong>'a dokunun. Ayrıntılar <a href="/tr/support/android#health-connect">Android sayfasında</a>.</p>
+                        <p><strong>Android'de</strong> uygulama verileri Health Connect'ten okur. Sırayla şunları kontrol edin:</p>
+                        <ol>
+                            <li>Snore Timeline'da Ayarlar &gt; <strong>Health Connect</strong>'i açın ve açık olduğunu kontrol edin. Health Connect yüklü değilse anahtar sizi Google Play'e götürür.</li>
+                            <li>Cihazınızın uygulamasında uyku ve yaşamsal değerler için Health Connect bağlantısını açın.</li>
+                            <li>Health Connect'in uygulama izinlerinde Snore Timeline'ın bunları okumasına izin verin.</li>
+                            <li>Eski geceler eksikse Ayarlar'daki Health Connect sayfasında <strong>Geçmişi yeniden içe aktar</strong>'a dokunun.</li>
+                        </ol>
+                        <p>Takip cihazınız uykuyu evresiz gönderiyorsa Android geceyi derin veya REM olmadan Uyku olarak gösterir. Bkz. <a href="/tr/support/android#health-connect">Android sayfası</a>.</p>
+                        <p>Tam bir geceden sonra veriler hâlâ eksikse Ayarlar'da <strong>Geri bildirim gönder</strong>'e dokunun ve bana cihazınızın modelini yazın. Tanılama raporunu da ekleyin; uygulamaya ne ulaştığını bana o gösterir. <a href="/tr/support/contact">İletişim formunu</a> da kullanabilirsiniz ama formu buradan açtığınızda rapor eklenemez. Kurulumun tamamı için <a href="/tr/support/apple-watch#connect-a-wearable">Saatinizi, yüzüğünüzü veya bilekliğinizi bağlayın</a> bölümüne bakın.</p>
                     </div>
 
                     <div class="privacy-section" id="zero-kb-download">
                         <h2>Bir epizot indirmesi 0 KB dosya olarak kaydedildi</h2>
-                        <p>Eski sürümler, Temel ya da Standart kalitede veya bir Bluetooth mikrofonla kaydedilmiş bir epizodu indirdiğinizde boş bir dosya kaydedebiliyordu. Güncel sürüm bunları doğru şekilde dışa aktarır. Artık başarısız olan bir indirme yarım kalan dosyasını siler, kırmızı X'e dokunmak indirmeyi yeniden dener ve uygulama değiştirdiğinizde indirme kısa bir süre devam eder.</p>
-                        <p>Eski bir sürümün kaydettiği boş dosyalar siz silene kadar Dosyalar uygulamasında kalır. Epizodu yeniden indirin; yeni dosya boş olanın yerini alır.</p>
+                        <p>Uygulamayı güncelleyin, sonra epizodu yeniden indirin. Yeni dosya boş olanın yerini alır.</p>
+                        <p>Eski sürümler, Temel ya da Standart kalitede veya bir Bluetooth mikrofonla kayıt yaptıysanız boş bir dosya kaydedebiliyordu. Boş dosyalar, siz yenisiyle değiştirene ya da silene kadar Dosyalar uygulamasında kalır.</p>
+                        <p>Artık bir indirme başarısız olursa uygulama yarım kalan dosyayı siler. Yeniden denemek için kırmızı X'e dokunun.</p>
                     </div>
 
                     <div class="privacy-section" id="restart">
                         <h2>Uygulamayı yeniden başlatın</h2>
-                        <p>Uygulama huysuzlanıyorsa zorla kapatın ve yeniden açın:</p>
+                        <p>Kayıt yapıyorsanız önce kaydı durdurun. Uygulamayı bu şekilde kapatmak kaydı sonlandırır. Sonra:</p>
                         <ol>
-                            <li>Ekranın altından yukarı kaydırın ve ortada duraksatarak Uygulama Değiştiriciyi açın. Ana düğmesi olan eski iPhone'larda bunun yerine Ana düğmeye çift dokunun.</li>
-                            <li>Kapatmak için Snore Timeline kartını yukarı kaydırın.</li>
-                            <li>Yeniden başlatmak için Ana Ekranınızdaki simgeye dokunun, ardından yeni bir kayıt başlatın.</li>
+                            <li>Ekranın altından yukarı kaydırın ve ortada durun. iPhone'unuzda Ana düğme varsa bunun yerine ona çift basın.</li>
+                            <li>Snore Timeline kartını yukarı kaydırın.</li>
+                            <li>Snore Timeline'ı Ana Ekranınızdan açın.</li>
                         </ol>
                         <div class="callout callout--tip">
                             <span class="callout-label">Hâlâ takıldınız mı?</span>
-                            <p>Bir sorun bir türlü geçmiyorsa <a href="/tr/support/contact">destek merkezinden</a> yazın. <strong>Telefon modelinizi ve iOS sürümünüzü</strong>, sorun olduğunda <strong>ne yaptığınızı</strong> ve gördüğünüz <strong>hata mesajlarını</strong> belirtin. Bu üç ayrıntıyla sorunu genellikle hızlıca yeniden oluşturabiliyorum.</p>
+                            <p><a href="/tr/support/contact">İletişim sayfasından</a> bana yazın. <strong>Telefonunuzun modelini ve iOS veya Android sürümünü</strong>, <strong>ne yaptığınızı</strong> ve <strong>gördüğünüz mesajları</strong> belirtin. Bunlarla sorunu genellikle hızlıca bulabiliyorum.</p>
                         </div>
                     </div>
 
@@ -340,7 +369,7 @@
                         <ul>
                             <li><a href="/tr/support/getting-started#through-the-night">Gece Boyunca Güvenilir Kayıt</a></li>
                             <li><a href="/tr/support/storage-and-quality">Depolama ve Ses Kalitesi</a></li>
-                            <li><a href="/tr/support/siri-and-shortcuts">Siri, Kısayollar ve Widget'lar</a></li>
+                            <li><a href="/tr/support/siri-and-shortcuts">Siri, Kestirmeler ve Widget'lar</a></li>
                             <li><a href="/tr/support/apple-watch#other-wearables">Oura, Whoop, Garmin ve Diğer Giyilebilir Cihazlar</a></li>
                         </ul>
                     </div>
@@ -356,7 +385,7 @@
         <div class="support-footer-inner">
             <div class="support-footer-col">
                 <a href="/tr/" class="support-footer-brand"><img src="/logo.png" alt="">Snore Timeline</a>
-                <p>Horlamanızı, nefinizi ve uykunuzu kaydedin, görün ve anlayın; tümü cihazınızda.</p>
+                <p>Horlamanızı, nefesinizi ve uykunuzu kaydedin, görün ve anlayın; tümü cihazınızda.</p>
                 <p><a href="/tr/support/">Destek</a> &middot; <a href="/tr/privacy">Gizlilik</a></p>
             </div>
             <div class="support-footer-col">
@@ -379,12 +408,13 @@
                     <li><a href="/tr/support/faq">SSS</a></li>
                     <li><a href="/tr/blog/">Rehberler</a></li>
                     <li><a href="/tr/support/contact">İletişim</a></li>
+                    <li><a href="/tr/tip">Bağış yap</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Tüm hakları saklıdır.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

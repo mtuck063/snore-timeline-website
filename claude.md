@@ -150,7 +150,7 @@ Uses `clamp()` for responsive spacing:
 2. See What Happened - AI-powered detection
 3. Review Episodes - Grouped snoring metrics
 4. Hear It Yourself - Audio playback with enhancement
-5. Track Your Progress - Weekly comparisons & export
+5. Track Your Progress - Trends & export
 6. Your Data, Your Device - Privacy emphasis
 
 **Display**: Static cards (no animations) for immediate visibility
@@ -278,6 +278,7 @@ Uses `clamp()` for responsive spacing:
 - The GitHub Pages A and `www` records MUST stay **DNS only** (grey cloud). Proxying them breaks GitHub's HTTPS certificate renewal
 - Email Routing forwards `support@snoretimeline.com` to the developer's Gmail
 - `contact-worker/` is the Worker behind `support/contact.html`, served at `contact.snoretimeline.com`. Deploy with `npx wrangler deploy` from that folder; the destination address is the `DESTINATION` secret, never in this repo
+- `votes-worker/` counts likes and dislikes for the prompts on `support/analyze-with-ai.html` (buttons: `support/prompt-votes.js`), served at `votes.snoretimeline.com` with a D1 database. It stores vote totals and the prompts sent from the "Share a prompt" card on the same page. A new prompt needs a `data-vote` id on the page and in the Worker's `PROMPTS` list, then a deploy. Read shared prompts in the Cloudflare dashboard (D1 > snore-timeline-votes > `shared_prompts`), or from that folder: `npx wrangler d1 execute snore-timeline-votes --remote --command "SELECT * FROM shared_prompts ORDER BY id DESC"`
 - CNAME file in repo tells GitHub Pages which domain to serve
 
 ### DNS Configuration

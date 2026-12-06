@@ -4692,6 +4692,92 @@ body[data-group] { background-color: #0E1116; }
 .callout--tip { border-left-color: var(--grp-help); }
 .callout--tip .callout-label { color: var(--grp-help); }
 
+/* ---------- Prompts to copy, and code (support guides) ---------- */
+.prompt {
+    background: var(--sup-surface);
+    border: 1px solid var(--sup-line);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin: 1rem 0 1.25rem;
+}
+.support-page .prompt p { margin: 0; color: var(--sup-ink); }
+.prompt button {
+    margin-top: 0.75rem;
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent);
+    background: none;
+    border: 1px solid var(--sup-line-strong);
+    border-radius: 8px;
+    cursor: pointer;
+}
+.prompt button:hover { border-color: var(--accent); }
+.prompt-votes { float: right; display: inline-flex; gap: 0.5rem; }
+.prompt::after { content: ""; display: block; clear: both; }
+.prompt-votes button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-width: 44px;
+    padding: 0.5rem 0.7rem;
+    color: var(--sup-ink-2);
+    font-variant-numeric: tabular-nums;
+}
+.prompt-votes button span:empty { display: none; }
+.prompt-votes button[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+.prompt-votes button[aria-pressed="true"] path { fill: currentColor; fill-opacity: 0.25; }
+/* The "Share a prompt that worked" card: a prompt card you write in. */
+.prompt--share[hidden] { display: none; }
+.prompt--share label { display: block; font-size: 0.9rem; font-weight: 600; color: var(--sup-ink-2); }
+.prompt--share textarea,
+.prompt--share input[type="text"] {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    margin: 0.4rem 0 1rem;
+    padding: 0.7rem 0.85rem;
+    font: inherit;
+    font-size: 1rem;
+    line-height: 1.55;
+    color: var(--sup-ink);
+    background: var(--sup-surface-2);
+    border: 1px solid var(--sup-line);
+    border-radius: 8px;
+}
+.prompt--share textarea { resize: vertical; min-height: 7.5rem; }
+.prompt--share .contact-trap input { min-height: 0; margin: 0; }
+.prompt--share ::placeholder { color: var(--sup-ink-3); opacity: 1; }
+.prompt--share textarea:focus,
+.prompt--share input:focus { outline: none; border-color: var(--accent); }
+.prompt--share [aria-invalid="true"] { border-color: var(--grp-recording); }
+.prompt--share button { margin-top: 0; color: #14181F; background: var(--accent); border-color: var(--accent); }
+.prompt--share button:hover { filter: brightness(1.08); }
+.prompt--share button:disabled { opacity: 0.6; cursor: default; }
+.support-page .prompt--share .contact-status { margin-top: 0.6rem; color: var(--sup-ink-2); }
+.support-page .prompt--share .contact-status:empty { min-height: 0; margin: 0; }
+.support-page .prompt--share .contact-status--ok { color: var(--grp-help); }
+.support-page .prompt--share .contact-status--error { color: var(--grp-recording); }
+.prompt button:focus-visible,
+.code-block:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.code-block {
+    background: var(--sup-surface-2);
+    border: 1px solid var(--sup-line);
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin: 1rem 0 1.25rem;
+    overflow-x: auto;
+    font-family: var(--sup-mono);
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--sup-ink);
+}
+.code-block code { background: none; border: 0; padding: 0; font: inherit; color: inherit; white-space: pre; }
+
 /* ---------- On-this-page TOC ---------- */
 .toc-box {
     background: var(--sup-surface);
@@ -4740,6 +4826,8 @@ body[data-group] { background-color: #0E1116; }
     border: 1px solid var(--sup-line-strong);
     box-shadow: 0 26px 54px -26px rgba(0,0,0,0.75);
 }
+.support-figure--banner img { max-width: min(420px, 100%); }
+.support-figure--setting img { max-width: min(320px, 100%); border-radius: 14px; }
 .support-figure--phone picture {
     display: block;
     width: fit-content;
@@ -4759,6 +4847,23 @@ body[data-group] { background-color: #0E1116; }
     border: 0;
     background: #000;
 }
+/* Three phone screenshots side by side. On a small screen the row scrolls sideways. */
+.figure-row {
+    display: flex;
+    gap: 1.25rem;
+    margin: 1.75rem 0;
+    padding-bottom: 0.75rem;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+}
+.figure-row .support-figure {
+    flex: 1 0 210px;
+    margin: 0;
+    scroll-snap-align: start;
+}
+.figure-row .support-figure--phone picture { max-width: 100%; padding: 7px; border-radius: 32px; }
+.figure-row .support-figure--phone img { max-width: 100%; border-radius: 25px; }
+.figure-row figcaption { text-align: center; }
 /* How-to videos: the same device bezel as the phone screenshots */
 .support-video-frame {
     display: block;
@@ -5689,12 +5794,12 @@ body[data-group] { background-color: #0E1116; }
 }
 .app-tour-clip {
     display: block; width: 100%; height: auto;
-    aspect-ratio: 720 / 1404;
+    aspect-ratio: 720 / 1566;
     /* fill, never cover. Until metadata loads, a replaced element's intrinsic size
        is the CSS default 300x150, and cover scales against that: max(290/300,
        566/150) = 3.77x, cropping 74% of the width. That's the zoomed tour clip
        after an app-switch. The box aspect here already matches the media exactly
-       (720/1404), so fill paints identically and has no intrinsic size to get
+       (720/1566), so fill paints identically and has no intrinsic size to get
        wrong. Do NOT pair this with load() on the element, which resets it and
        leaves nothing painted but this background. */
     object-fit: fill;
@@ -6602,7 +6707,7 @@ body[data-blog-page] .support-page { overflow-x: clip; }
 .cmp-table th,
 .cmp-table td {
     padding: 0.65rem 0.9rem;
-    text-align: left;
+    text-align: start;
     vertical-align: top;
     border-bottom: 1px solid var(--sup-line);
     min-width: 9rem;
@@ -6622,13 +6727,13 @@ body[data-blog-page] .support-page { overflow-x: clip; }
 .cmp-table th:first-child,
 .cmp-table td:first-child {
     position: sticky;
-    left: 0;
+    inset-inline-start: 0;
     z-index: 1;
     background: var(--sup-surface);
     color: var(--sup-ink);
     font-weight: 600;
     min-width: 8.5rem;
-    border-right: 1px solid var(--sup-line);
+    border-inline-end: 1px solid var(--sup-line);
 }
 .cmp-table thead th:first-child { z-index: 3; background: var(--sup-surface-2); }
 .cmp-table tr.is-us td,
@@ -6639,13 +6744,20 @@ body[data-blog-page] .support-page { overflow-x: clip; }
 .cmp-table tr.is-us td { color: var(--sup-ink); }
 .cmp-table caption {
     caption-side: bottom;
-    text-align: left;
+    text-align: start;
     padding: 0.6rem 0.9rem;
     font-size: 0.8rem;
     color: var(--sup-ink-3);
     border-top: 1px solid var(--sup-line);
 }
 .cmp-table a { color: var(--accent); }
+/* Short tables: headings wrap so every column fits a phone */
+.cmp-table--fit th,
+.cmp-table--fit td,
+.cmp-table--fit th:first-child,
+.cmp-table--fit td:first-child { min-width: 0; }
+@media (max-width: 480px) { .cmp-table--fit th, .cmp-table--fit td { padding-inline: 0.55rem; -webkit-hyphens: auto; hyphens: auto; } }
+.cmp-table--fit thead th { white-space: normal; vertical-align: bottom; }
 
 /* App Store-style privacy label cards */
 .label-cards {
@@ -7574,3 +7686,153 @@ body { overflow-wrap: break-word; }
 .app-store-badge { max-width: 100%; }
 .app-store-badge * { min-width: 0; white-space: normal; }
 .reviews a, .rv-week a { overflow-wrap: anywhere; }
+
+/* ==========================================================================
+   HOMEPAGE HERO: steps beside the phone (English homepage; the translated
+   ones still use .hero-content and the hero-tour video)
+   ========================================================================== */
+.ht {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 316px minmax(0, 290px);
+    gap: clamp(2rem, 4vw, 3.5rem);
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+.hero-title.ht-title { font-size: clamp(2.1rem, 3.4vw, 3.1rem); color: var(--color-text); text-wrap: balance; }
+.hero-subtitle.ht-sub { color: var(--color-text-secondary); opacity: 1; }
+@property --fade-top { syntax: '<length>'; inherits: false; initial-value: 0px; }
+@property --fade-bottom { syntax: '<length>'; inherits: false; initial-value: 0px; }
+.ht-phone { aspect-ratio: auto; padding: 8px; transition: transform 0.7s cubic-bezier(0.3, 0.7, 0.2, 1); }
+/* The screen keeps the pictures' own shape, or object-fit trims their side margins. */
+.ht-phone .phone-screen { height: auto; aspect-ratio: 804 / 1748; }
+.ht-phone .phone-island { top: 1.5%; height: 4.1%; min-height: 0; width: 30%; box-shadow: none; }
+.ht-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity 0.45s ease;
+}
+.ht-slide.is-on { opacity: 1; }
+/* The loop and arrow draw themselves over the clip. */
+.ht-marks {
+    position: absolute;
+    inset: 8px;
+    width: calc(100% - 16px);
+    height: calc(100% - 16px);
+    overflow: visible;
+    pointer-events: none;
+    z-index: 5;
+    transform: translateZ(2px); /* the screen sits 1px forward */
+    fill: none;
+    stroke: #FFD166;
+    stroke-width: 1.15;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.6));
+}
+.ht-marks path { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.ht-marks.is-on { opacity: 1; }
+.ht-marks.is-on path { animation: ht-draw 0.6s ease-out forwards; }
+.ht-marks.is-on path + path { animation-duration: 0.35s; animation-delay: 0.45s; }
+@keyframes ht-draw { to { stroke-dashoffset: 0; } }
+
+.ht-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.ht-step button {
+    display: block;
+    width: 100%;
+    padding: 0.8rem 0 0.8rem 1.1rem;
+    border: 0;
+    border-inline-start: 2px solid var(--color-border);
+    background: none;
+    color: var(--color-text-secondary);
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+    position: relative;
+}
+.ht-step button:hover .ht-step-title { color: var(--color-text); }
+.ht-step button:focus-visible, .ht-bar button:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 3px; border-radius: 4px; }
+.ht-step-title { display: block; font-size: 1.06rem; font-weight: 600; line-height: 1.35; transition: color 0.3s ease; }
+.ht-step-text { display: none; font-size: 0.95rem; line-height: 1.5; margin-top: 0.3rem; min-height: 3em; }
+.ht-step.is-on .ht-step-title { color: var(--color-text); font-size: 1.2rem; }
+.ht-step.is-on .ht-step-text { display: block; }
+.ht-step button::before {
+    content: '';
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: -2px;
+    width: 2px;
+    background: var(--color-text);
+    transform: scaleY(0);
+    transform-origin: top;
+}
+.ht-step.is-on button::before { transform: scaleY(1); }
+.ht.is-playing .ht-step.is-on button::before { animation: ht-progress var(--ht-time, 5s) linear; }
+@keyframes ht-progress { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+
+.ht-bar { display: flex; align-items: center; margin-top: 0.5rem; }
+.ht-dots { display: none; }
+.ht-bar button { border: 0; background: none; padding: 0; cursor: pointer; color: var(--color-text-secondary); }
+.ht-pause { width: 44px; height: 44px; display: grid; place-items: center; }
+.ht-pause:hover { color: var(--color-text); }
+.ht-pause svg { width: 20px; height: 20px; }
+.ht.is-playing .ht-i-play, .ht:not(.is-playing) .ht-i-pause { display: none; }
+
+@media (max-width: 1100px) {
+    .ht { grid-template-columns: minmax(0, 1fr) 300px; row-gap: 1.5rem; }
+    .ht-window { grid-column: 2; grid-row: 1 / 3; }
+    .ht-side { grid-column: 1; grid-row: 2; }
+    .ht-text { align-self: end; }
+    .ht-side { align-self: start; }
+}
+@media (max-width: 768px) {
+    /* Headline, store button, caption, then a window onto the phone. */
+    .ht { display: flex; flex-direction: column; align-items: stretch; gap: 0; text-align: center; }
+    .ht-text, .ht-side { display: contents; }
+    .ht-title { order: 1; }
+    .hero-title.ht-title { font-size: 2rem; margin-bottom: 0.6rem; }
+    .ht-sub { order: 2; }
+    .hero-subtitle.ht-sub { font-size: 1rem; line-height: 1.5; letter-spacing: 0.01em; margin: 0 auto 1rem; }
+    .ht .hero-buttons { order: 3; }
+    .ht-steps { order: 4; margin-top: 1.25rem; }
+    /* One end of the phone is always whole. The other end fades, so the cut reads as "there's more". */
+    .ht-window {
+        --fade-top: 0px;
+        --fade-bottom: 80px;
+        order: 5; margin-top: 0.9rem; height: 392px; overflow: hidden;
+        -webkit-mask-image: linear-gradient(to bottom, transparent, #000 var(--fade-top), #000 calc(100% - var(--fade-bottom)), transparent);
+        mask-image: linear-gradient(to bottom, transparent, #000 var(--fade-top), #000 calc(100% - var(--fade-bottom)), transparent);
+        transition: --fade-top 0.7s ease, --fade-bottom 0.7s ease;
+    }
+    .ht-window:has(.ht-slide.is-on[style*="-40%"]) { --fade-top: 80px; --fade-bottom: 0px; }
+    .ht-bar { order: 6; justify-content: center; margin-top: 0.25rem; }
+    .ht .hero-rating { order: 7; margin-top: 0.75rem; }
+    .ht .hero-trust-badges { order: 8; margin-top: 0.75rem; }
+
+    .ht-phone { width: min(300px, 100%); margin: 0 auto; transform: translateY(var(--focus, 0%)); }
+    /* Every caption shares one cell, so the tallest sets the height and nothing jumps. */
+    .ht-step { grid-area: 1 / 1; visibility: hidden; opacity: 0; transition: opacity 0.35s ease; }
+    .ht-step.is-on { visibility: visible; opacity: 1; }
+    .ht-step button { border: 0; padding: 0; text-align: center; }
+    .ht-step button::before { display: none; }
+    .ht-step .ht-step-text { display: block; max-width: 32ch; margin-inline: auto; }
+    .ht-step .ht-step-title { font-size: 1.2rem; }
+    .ht-dots { display: flex; }
+    .ht-bar .ht-dot { padding: 18px 8px; }
+    .ht-dot::after { content: ''; display: block; width: 8px; height: 8px; border-radius: 4px; background: var(--color-border); transition: width 0.3s ease, background 0.3s ease; }
+    .ht-dot.is-on::after { width: 22px; background: var(--color-text); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .ht.is-playing .ht-step.is-on button::before { animation: none; }
+}
+
+/* Arabic letters join, so tracking pulls words apart; the monospaced label font has no Arabic either */
+html[lang="ar"] * { letter-spacing: normal !important; }
+html[lang="ar"] [class*="eyebrow"] { font-family: inherit; }

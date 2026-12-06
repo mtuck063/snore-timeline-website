@@ -64,7 +64,7 @@
       "url": "https://snoretimeline.com/support/sleep-stages",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-07-21",
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-28",
       "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
       "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
@@ -104,7 +104,7 @@
                     <span class="support-eyebrow">Your results</span>
                     <h1 class="privacy-title">Sleep Stages from Audio</h1>
                     <p class="privacy-updated">How your breathing sounds become stage estimates, and how to read them.</p>
-                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-07-21">21 Jul 2026</time> &middot; Updated <time datetime="2026-11-14">14 Nov 2026</time></p>
+                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-07-21">21 Jul 2026</time> &middot; Updated <time datetime="2026-12-28">28 Dec 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -126,6 +126,12 @@
 
                     <p class="privacy-intro">Snore Timeline estimates which sleep stage you were in at each point of the night. Awake, Light Sleep, Deep Sleep, or REM, plus a fifth label called Silence for stretches where it couldn't hear anything at all. The estimates come from your breathing sounds alone, picked up by the same microphone that does the snore detection. This page goes through the signals behind each stage, how to read the hypnogram in your nightly summary, and what the estimates can and can't tell you.</p>
 
+                    <div class="callout">
+                        <span class="callout-label">New to Snore Timeline?</span>
+                        <p>Snore Timeline is a free app that records your snoring and sleep talking overnight and puts each sound on a timeline you can tap to play. It has no ads, no subscription, and no account, and your recordings stay on your phone.</p>
+                        <p>Get it on the <a href="https://apps.apple.com/app/apple-store/id6751759381?pt=126594410&ct=Marketing%20Website&mt=8" target="_blank" rel="noopener noreferrer">App Store</a> or <a href="https://play.google.com/store/apps/details?id=com.meneliktucker.snoretimeline" target="_blank" rel="noopener noreferrer">Google Play</a>, or read the guide to <a href="/blog/sleep-talking-recorder-app">recording sleep talking</a>.</p>
+                    </div>
+
                     <div class="privacy-section" id="how-it-works">
                         <h2>How stage estimation works</h2>
                         <p>Your breathing changes as you move through the stages of sleep, and you can hear the difference. The app looks at how regular your breathing is and how much it varies, using the same recording it already uses for snore detection and <a href="/support/breathing-disruptions">breathing disruption detection</a>. There's nothing extra to set up.</p>
@@ -145,9 +151,9 @@
                         <p>Each stage leaves its own fingerprint in your breathing:</p>
                         <ul>
                             <li><strong>Deep Sleep</strong>: steady, regular breathing with low variance. This is the restorative stage, and it has the most metronome-like rhythm of any of them. You get most of it early in the night, especially in the first 90 minutes and the first few hours.</li>
-                            <li><strong>REM Sleep</strong>: irregular breathing with high variance. REM is dream sleep. It tends to start around 40 to 50 minutes after you fall asleep and builds toward morning, which is why cutting a night short costs you more REM than anything else.</li>
+                            <li><strong>REM Sleep</strong>: irregular breathing with high variance. REM is dream sleep. It tends to start about 90 minutes after you fall asleep and builds toward morning, which is why cutting a night short costs you more REM than anything else.</li>
                             <li><strong>Light Sleep</strong>: moderate regularity, somewhere between the other two. Light Sleep is the transition stage and the easiest to wake from.</li>
-                            <li><strong>Awake</strong>: movement, sounds, or breathing that doesn't fit with sleep. The app also flags a long silence as a possible awakening when other signals back it up.</li>
+                            <li><strong>Awake</strong>: movement, talking, or breathing that doesn't fit with sleep. The app also flags a long silence as a possible awakening when other signals back it up.</li>
                         </ul>
                         <p>Deep Sleep sits at one end of the regularity scale and REM at the other, so the app wants to see consistently low variance before it calls a period Deep Sleep, and it drops out of Deep Sleep as soon as variance climbs. The <a href="/support/how-detection-works#sound-types">sound classification</a> running alongside adds the snore and movement context.</p>
                     </div>
@@ -162,7 +168,7 @@
                         <h2>Respiratory rate and breathing regularity</h2>
                         <p>Two breathing measurements feed the stage model, and both show up in your results:</p>
                         <ul>
-                            <li><strong>Respiratory rate</strong> is shown in breaths per minute (bpm), worked out from the time between the breaths the app hears. A typical adult range during sleep is 12 to 20 bpm. The app takes a reading every few minutes and shows your average. It sets a personal baseline after roughly the first 10 to 15 minutes of detected sleep, using the middle of those early readings so one stray value can't throw it off. Readings are kept within a plausible range of roughly 6 to 25 bpm, which filters out junk spikes while still allowing the higher rates you can hit during REM or a brief arousal.</li>
+                            <li><strong>Respiratory rate</strong> is shown in breaths per minute (breaths/min), worked out from the time between the breaths the app hears. A typical adult range during sleep is 12 to 20 bpm. The app takes a reading every few minutes and shows your average. It sets a personal baseline after roughly the first 10 to 15 minutes of detected sleep, using the middle of those early readings so one stray value can't throw it off. Readings are kept within a plausible range of roughly 6 to 25 bpm, which filters out junk spikes while still allowing the higher rates you can hit during REM or a brief arousal.</li>
                             <li><strong>Breathing regularity</strong> is how consistent the rhythm between your breaths is, on a scale from irregular to steady. Long stretches of very steady breathing point toward Deep Sleep. A shift into more irregular breathing can mean REM.</li>
                         </ul>
                         <p>Both are estimates from audio, for your own insight. If your respiratory rate is well outside the normal range, bring it to a doctor instead of trying to diagnose yourself.</p>
@@ -170,13 +176,13 @@
 
                     <div class="privacy-section" id="wearables">
                         <h2>Does the app use Apple Watch data?</h2>
-                        <p>Yes, when it's there. If a wearable like Apple Watch reports sleep stages for the night, Snore Timeline uses the watch's Deep and REM percentages for your sleep score instead of its own audio estimates. A wearable measures those stages better than audio can, so the app defers to it. Without a wearable, it falls back to the breathing and movement estimates. The <a href="/support/apple-watch#biometrics">Apple Watch</a> page covers what the watch adds, and on Android the stages arrive through <a href="/support/android#health-connect">Health Connect</a>.</p>
+                        <p>Yes, when it's there. If a wearable like Apple Watch reports sleep stages for the night, Snore Timeline uses the watch's Deep and REM percentages for your sleep score instead of its own audio estimates. A wearable measures those stages better than audio can, so the app defers to it. If you wear more than one, deep and REM both come from the same device, and any that logged no stages that night are skipped. Without a wearable, it falls back to the breathing and movement estimates. The <a href="/support/apple-watch#biometrics">Apple Watch</a> page covers what the watch adds, and on Android the stages arrive through <a href="/support/android#health-connect">Health Connect</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="hypnogram">
                         <h2>Reading the hypnogram</h2>
                     <figure class="support-diagram" aria-label="Diagram: a hypnogram stepping between Awake, REM, Light, Deep, and Silence across a night">
-                        <svg viewBox="0 0 600 240" role="img" xmlns="http://www.w3.org/2000/svg">
+                        <svg viewBox="0 0 600 226" role="img" xmlns="http://www.w3.org/2000/svg">
 <line class="dgm-grid" x1="120" y1="44" x2="580" y2="44"/>
 <text class="dgm-label" x="14" y="48" style="fill:#EC9A4D">Awake</text>
 <line class="dgm-grid" x1="120" y1="80" x2="580" y2="80"/>
@@ -208,42 +214,41 @@
 <line x1="560" y1="44" x2="580" y2="44" stroke="#EC9A4D" stroke-width="5" stroke-linecap="round"/>
 <text class="dgm-label-sm" x="120" y="216">11 PM</text>
 <text class="dgm-label-sm" x="580" y="216" text-anchor="end">6 AM</text>
-<text class="dgm-label" x="350" y="232" text-anchor="middle">each block is about 5 minutes</text>
 </svg>
-                        <figcaption>A hypnogram steps between stages across the night. Each colored block is about five minutes.</figcaption>
+                        <figcaption>A hypnogram steps between stages across the night. The longer the bar, the more time you spent in that stage.</figcaption>
                     </figure>
-                        <p>The hypnogram in your nightly summary charts how you moved through the stages over the night. Each colored band is 5 minutes in a given stage:</p>
+                        <p>The hypnogram charts how you moved through the stages over the night. To see it, tap <strong>View Breakdown</strong> on the Sleep Score card. Each color is a stage:</p>
                         <ul>
                             <li><strong>Orange</strong>: Awake periods</li>
                             <li><strong>Cyan (light blue)</strong>: Light Sleep</li>
                             <li><strong>Indigo (deep blue)</strong>: Deep Sleep</li>
-                            <li><strong>Pink/Cyan</strong>: REM Sleep</li>
+                            <li><strong>Pink</strong>: REM Sleep</li>
                             <li><strong>Mint (soft green)</strong>: Silence, shown only on nights it occurs</li>
                         </ul>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/shot-hypnogram-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-hypnogram-full.png" alt="Nightly summary with the sleep-stage hypnogram" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/shot-hypnogram-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/shot-hypnogram-full.png" alt="The Sleep Score page: a score of 84, 6 hours 59 minutes asleep, and the hypnogram" loading="lazy" width="600" height="1305">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:45.5%;width:96.0%;height:27.1%"></span>
+                                <span class="magnify-region" style="left:1.9%;top:25.2%;width:96.1%;height:28.9%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Zoomed in</span>
                                 <picture>
-                                    <source srcset="/support/img/shot-hypnogram.webp" type="image/webp">
-                                    <img src="/support/img/shot-hypnogram.png" alt="Hypnogram showing Awake, REM, Light, Deep, and Silence across the night with stage percentages" loading="lazy" width="1000" height="567">
+                                    <source srcset="/support/img/ios/shot-hypnogram.webp" type="image/webp">
+                                    <img src="/support/img/ios/shot-hypnogram.png" alt="Hypnogram showing Awake, REM, Light, Deep and Silence across the night, with the time and percentage for each" loading="lazy" width="1000" height="653">
                                 </picture>
-                                <figcaption>The hypnogram charts your stages in 5-minute bands across the night.</figcaption>
+                                <figcaption>The hypnogram charts your stages across the night.</figcaption>
                             </div>
                         </figure>
                         <p>Read it left to right and you can count how many full sleep cycles you went through, see when you got the most Deep Sleep, and spot where REM landed. Tap any block and a pill shows that stage's full time range, like "Light &middot; 3:50am &ndash; 4:15am", and the <a href="/support/timeline-and-playback#reading-the-waveform">timeline</a> moves to that moment so you can check whether your snoring episodes line up with a particular stage. Scrub the timeline afterward and the hypnogram's selection line follows.</p>
-                        <p>On nights where a wearable synced sleep data but you didn't record audio, the timeline strip draws your heart rate as bars, tinted by stage in the same colors, and the status bar reads out the stage and your vitals under the center line, like "Light &middot; 57 bpm &middot; 13 br/min &middot; SpO2 96%". Recorded nights keep the plain waveform.</p>
+                        <p>On nights where a wearable synced sleep data but you didn't record audio, the timeline strip draws your heart rate as bars, tinted by stage in the same colors, and the player shows the stage and heart rate at the line, like "Light &middot; 57 bpm". Open the player to see your other vitals. Recorded nights keep the plain waveform.</p>
                     </div>
 
                     <div class="privacy-section" id="distribution">
                         <h2>Typical stage distribution</h2>
-                        <p>The nightly summary also shows what percentage of the night you spent in each stage. The stage key under the snoring chart and the Sleep Stages card print the same figures. On a watch night with gaps in the staging, they can add up to a little under 100%. A typical night might look something like:</p>
+                        <p>You can also see what percentage of the night you spent in each stage. Tap <strong>Sleep stages</strong> under the snoring chart, or open the Sleep Score page. On a watch night with gaps in the staging, they can add up to a little under 100%. A typical night might look something like:</p>
                         <ul>
                             <li>45% Light Sleep</li>
                             <li>20% Deep Sleep</li>
@@ -260,7 +265,7 @@
                         <p>A few things push accuracy up or down. Longer recordings help, because several hours of sleep gives the app more complete cycles to look at. A noisy room, a bed partner, pets, or sleeping far from the microphone all make your breathing harder to detect, and the estimates get worse with it.</p>
                         <div class="callout callout--medical">
                             <span class="callout-label">Medical note</span>
-                            <p>These are estimates from audio analysis. They aren't clinical measurements. Clinical sleep staging uses brain waves, eye movement, and muscle activity, none of which audio can capture. Snore Timeline hasn't been validated against polysomnography and can't diagnose sleep apnea or any sleep disorder. Treat the stage breakdown as a general guide, and talk to a healthcare professional if you have concerns about your sleep.</p>
+                            <p>These are estimates from audio analysis. They aren't clinical measurements. Clinical sleep staging uses brain waves, eye movement, and muscle activity, none of which audio can capture. Snore Timeline hasn't been clinically validated and can't diagnose sleep apnea or any sleep disorder. Treat the stage breakdown as a general guide, and talk to a healthcare professional if you have concerns about your sleep.</p>
                         </div>
                     </div>
 
@@ -334,12 +339,13 @@
                     <li><a href="/support/faq">FAQ</a></li>
                     <li><a href="/blog/">Guides</a></li>
                     <li><a href="/support/contact">Contact</a></li>
+                    <li><a href="/tip">Donate</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/fr/support/episodes-and-events",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-10-30",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/fr/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/fr/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/fr/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/fr/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">Vos résultats</span>
                     <h1 class="privacy-title">Épisodes, signaux et événements</h1>
                     <p class="privacy-updated">Comment les sons de ronflement individuels deviennent les épisodes que vous consultez chaque matin.</p>
-                    <p class="article-meta">Par <a href="/fr/about">Menelik Tucker</a> &middot; Publié le <time datetime="2026-06-13">13 juin 2026</time> &middot; Mis à jour le <time datetime="2026-10-30">30 oct. 2026</time></p>
+                    <p class="article-meta">Par <a href="/fr/about">Menelik Tucker</a> &middot; Publié le <time datetime="2026-06-13">13 juin 2026</time> &middot; Mis à jour le <time datetime="2026-12-28">28 déc. 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -127,7 +127,7 @@
                         <h2>Signaux et épisodes</h2>
                         <p>Chaque fois que Snore Timeline entend un ronflement, il compte un <strong>signal de ronflement</strong>. Un signal est la plus petite unité que l'app suit, un ronflement détecté. Plus de signaux, plus de ronflement.</p>
                         <p>Un <strong>épisode</strong> est un groupe de signaux qui se sont produits à proximité. Une période de ronflement intermittent vers 2 h du matin apparaît comme un seul épisode contenant des dizaines de signaux, ce qui vous dit combien de temps cela a duré et à quel point c'était dense.</p>
-                        <p>Vous pouvez aussi voir les deux niveaux pendant la nuit. Lors de l'enregistrement, l'activité en direct affiche deux compteurs en marche, le <strong>nombre d'épisodes</strong> à côté d'une icône de forme d'onde et le <strong>nombre de signaux</strong> à côté d'une icône de lune. Ils vous donnent une idée approximative du déroulement de la nuit. Le détail complet est dans l'app le lendemain matin. Consultez <a href="/fr/support/siri-and-shortcuts#live-activity">Activité en direct</a> pour savoir comment la configurer.</p>
+                        <p>Vous pouvez aussi suivre le nombre d'épisodes pendant la nuit. Lors de l'enregistrement, l'activité en direct peut afficher combien d'<strong>épisodes</strong> l'app a repérés jusqu'ici, par exemple « 12 épisodes de ronflement ». Cela vous donne une idée approximative du déroulement de la nuit. Le détail complet est dans l'app le lendemain matin. Consultez <a href="/fr/support/siri-and-shortcuts#live-activity">Activité en direct</a> pour savoir comment la configurer.</p>
                     </div>
 
                     <div class="privacy-section" id="grouping">
@@ -188,10 +188,10 @@
                             </svg>
                             <figcaption>Un intervalle de 20 secondes reste dans le même épisode. 30 secondes de silence le coupent en deux.</figcaption>
                         </figure>
-                        <p>Les moments calmes à l'intérieur d'un épisode ne se perdent pas non plus. Un silence de plus de 10 secondes au sein d'un épisode est enregistré comme une <strong>pause significative</strong>, ce qui vous laisse voir les interruptions sans que l'épisode se disloque.</p>
+                        <p>Les moments calmes à l'intérieur d'un épisode ne se perdent pas non plus. Un passage calme de plus de 10 secondes au sein d'un épisode compte comme une <strong>pause silencieuse</strong>. La page de l'épisode indique combien il y en a eu et combien de temps a duré la plus longue.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Conseil</span>
-                            <p>Une pause significative n'est pas la même chose qu'une perturbation respiratoire. L'app ne signale une perturbation que lorsqu'une respiration audible dans la minute précédente laisse place à 10 secondes ou plus de silence complet, puis qu'un signal de ronflement vient le rompre. <a href="/fr/support/breathing-disruptions#detection-conditions">Perturbations respiratoires</a> expose l'ensemble des conditions.</p>
+                            <p>Une pause silencieuse n'est pas la même chose qu'une perturbation respiratoire. Une perturbation est un passage de 8 secondes ou plus qui, selon le modèle de détection de l'app, évoque des voies respiratoires obstruées, silencieux ou non. <a href="/fr/support/breathing-disruptions#detection-conditions">Perturbations respiratoires</a> explique comment le modèle décide.</p>
                         </div>
                     </div>
 
@@ -204,37 +204,37 @@
                             <li><strong>Volume maximal</strong> : le moment le plus fort, en décibels.</li>
                             <li><strong>Volume moyen</strong> : le niveau sonore global.</li>
                             <li><strong>Détail des événements</strong> : nombre de ronflements, halètements, toux et somniloquies.</li>
-                            <li><strong>Ronflements par minute</strong> : le taux de ronflement de l'épisode, affiché à côté des mesures de volume sur les épisodes de ronflement de plus d'une minute.</li>
+                            <li><strong>Signaux par minute</strong> : la fréquence à laquelle les sons sont survenus, sur les épisodes de plus d'une minute.</li>
                             <li><strong>Résumé en langage naturel</strong> : quelque chose comme «&nbsp;Ronflements intenses pendant plus de 20 minutes, avec une perturbation respiratoire&nbsp;».</li>
                             <li><strong>Bruit de fond ambiant</strong> et <strong>Seuil de détection</strong>, sur les épisodes de type Son fort : le niveau de fond régulier de la pièce cette nuit-là, et le niveau que le son devait dépasser. <a href="/fr/support/how-detection-works#loud-sound-detection">Détection des sons forts</a> explique les deux.</li>
                         </ul>
-                        <p>Les épisodes de ronflement de plus de cinq minutes environ échangent la petite bande de forme d'onde contre un <strong>graphique de taux</strong>. C'est une courbe qui trace les ronflements par minute sur toute la durée de l'épisode, avec la minute la plus chargée et la plus calme annotées, et les perturbations respiratoires dessinées en bandes ombrées à leur position et leur largeur réelles. Appuyez n'importe où sur le graphique pour lancer la lecture à partir de cet instant, et une tête de lecture suit la courbe pendant que l'audio défile. Au lieu de «&nbsp;cet épisode était mauvais&nbsp;», vous obtenez «&nbsp;il a culminé à 37 ronflements par minute, juste avant cette perturbation&nbsp;».</p>
+                        <p>Touchez un épisode pour ouvrir sa page. S'il s'agit d'un épisode de ronflement de plus de cinq minutes, la page affiche un <strong>graphique de taux</strong> à la place de la forme d'onde. C'est une courbe qui trace les ronflements par minute sur toute la durée de l'épisode, avec la minute la plus chargée et la plus calme annotées, et les perturbations respiratoires dessinées en bandes ombrées à leur position et leur largeur réelles. Appuyez n'importe où sur le graphique pour lancer la lecture à partir de cet instant, et une tête de lecture suit la courbe pendant que l'audio défile. Au lieu de «&nbsp;cet épisode était mauvais&nbsp;», vous obtenez «&nbsp;il a culminé à 37 ronflements par minute, juste avant cette perturbation&nbsp;».</p>
                         <figure class="support-figure support-figure--phone">
                             <picture>
-                                <source srcset="/support/img/fr/shot-rate-charts.webp" type="image/webp">
-                                <img src="/support/img/shot-rate-charts.png" alt="Une carte d'épisode avec un graphique de ronflements par minute qui culmine à 28 ronflements par minute" loading="lazy" width="603" height="1311">
+                                <source srcset="/support/img/ios/fr/shot-rate-charts.webp" type="image/webp">
+                                <img src="/support/img/ios/fr/shot-rate-charts.webp" alt="La page d'un épisode : ronflements intenses pendant plus de 10 minutes, avec une perturbation respiratoire, un graphique de taux qui culmine à 41 ronflements par minute, 293 signaux de ronflement et 24,4 signaux par minute" loading="lazy" width="600" height="1304">
                             </picture>
-                            <figcaption>Les graphiques de taux sur les cartes d'épisodes, et l'affichage en direct des ronflements/min sous la forme d'onde.</figcaption>
+                            <figcaption>Le graphique de taux sur la page d'un épisode.</figcaption>
                         </figure>
                         <p>Les mesures de volume sont en dB SPL, et l'app mesure jusqu'à 105 dB. Lisez-les comme un indicateur de volume. Chaque épisode reçoit un pic et une moyenne, et cela compte, car un long épisode avec un seul pic sonore est autre chose qu'un épisode court resté fort d'un bout à l'autre. <a href="/fr/support/how-detection-works#decibels">Comment fonctionne la détection</a> couvre l'échelle des décibels.</p>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/fr/shot-episodes.webp" type="image/webp">
-                                    <img src="/support/img/shot-episodes.png" alt="Liste des épisodes Snore Timeline" loading="lazy" width="600" height="1170">
+                                    <source srcset="/support/img/ios/fr/shot-episodes.webp" type="image/webp">
+                                    <img src="/support/img/ios/fr/shot-episodes.webp" alt="La liste Épisodes de ronflement : des cartes intitulées Ronflements intenses et Ronflements audibles avec leur heure, leur durée et leur volume maximal, chacune avec un bouton de lecture" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:69.7%;width:96.0%;height:24.5%"></span>
+                                <span class="magnify-region" style="left:4.0%;top:50.9%;width:92.0%;height:13.6%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Vue agrandie</span>
                                 <picture>
-                                    <source srcset="/support/img/fr/shot-episode-card.webp" type="image/webp">
-                                    <img src="/support/img/shot-episode-card.png" alt="Une carte d'épisode affichant l'heure de début et de fin, la durée, les décibels de crête et moyens, et un badge Signaux de ronflement" loading="lazy" width="1000" height="498">
+                                    <source srcset="/support/img/ios/fr/shot-episode-card.webp" type="image/webp">
+                                    <img src="/support/img/ios/fr/shot-episode-card.webp" alt="Une carte d'épisode intitulée Ronflements audibles : 8:28, 24 secondes, pic de 59 dB, un bouton de lecture et la forme d'onde" loading="lazy" width="1000" height="322">
                                 </picture>
-                                <figcaption>Chaque épisode affiche sa durée, les dB de crête et moyens, les badges d'événements et un résumé en langage naturel comme « Ronflement léger, avec plusieurs silences. »</figcaption>
+                                <figcaption>Chaque carte affiche un titre court comme « Ronflements légers », l'heure de début, la durée, le pic en dB, et les éventuels halètements, toux ou perturbations respiratoires. Touchez-la pour voir la moyenne et le résumé complet.</figcaption>
                             </div>
                         </figure>
-                        <p>Les épisodes sont liés à l'audio aussi. Appuyez sur n'importe quel épisode dans la chronologie pour lire cette portion de votre enregistrement, avec amélioration audio pour que les sons du sommeil s'entendent mieux. <a href="/fr/support/timeline-and-playback#playback">Chronologie et lecture</a> vous montre comment.</p>
+                        <p>Les épisodes sont liés à l'audio aussi. Touchez le bouton de lecture sur la carte d'un épisode pour lire cette portion de votre enregistrement, avec amélioration audio pour que les sons du sommeil s'entendent mieux. <a href="/fr/support/timeline-and-playback#playback">Chronologie et lecture</a> vous montre comment.</p>
                     </div>
 
                     <div class="privacy-section" id="descriptions">
@@ -247,11 +247,11 @@
                             <li><strong>Audible</strong> : 48 à 56 dB</li>
                             <li><strong>Intense</strong> : 56 dB et au-dessus</li>
                         </ul>
-                        <p><strong>Les schémas rythmiques</strong> décrivent l'espacement entre les signaux :</p>
+                        <p><strong>Régularité du rythme</strong>, sur la page de tout épisode de cinq minutes ou plus, décrit l'espacement entre les signaux :</p>
                         <ul>
                             <li><strong>Rythmique</strong> : intervalles réguliers entre les ronflements</li>
                             <li><strong>Régulier</strong> : légères variations dans le rythme</li>
-                            <li><strong>Intermittent</strong> : activité par à-coups</li>
+                            <li><strong>Intermittent</strong> : des signaux qui se sont arrêtés puis ont repris, ou espacés de façon irrégulière</li>
                         </ul>
                         <p><strong>Les tendances</strong> donnent l'évolution, si le ronflement s'est intensifié, s'est atténué ou est resté stable au cours de l'épisode.</p>
                         <p>Donc un résumé comme «&nbsp;Ronflements intenses pendant plus de 20 minutes&nbsp;» signifie que le volume de l'épisode se situait dans la tranche des 56 dB et plus et qu'il a dépassé les 20 minutes. Chaque mot renvoie à un chiffre que vous pouvez vérifier dans les statistiques de l'épisode.</p>
@@ -259,7 +259,7 @@
 
                     <div class="privacy-section" id="event-types">
                         <h2>Types d'épisodes et d'événements</h2>
-                        <p>Le ronflement n'est pas la seule chose que l'app classifie, et les épisodes portent une étiquette de type pour que vous puissiez parcourir la nuit et sauter aux parties qui vous intéressent. Il existe quatre types :</p>
+                        <p>Le ronflement n'est pas la seule chose que l'app classifie, et le titre de chaque épisode indique ce qu'il contient. « Filtrer et trier » vous permet de n'afficher que les types voulus. L'app les regroupe ainsi :</p>
                         <ul>
                             <li><strong>Respiratoire</strong> : ronflements, halètements, toux et perturbations respiratoires.</li>
                             <li><strong>Somniloquie</strong> : paroles détectées pendant le sommeil.</li>
@@ -271,7 +271,7 @@
                         <p>Si vous voyez plus d'étiquettes Son fort que ce à quoi vous vous attendriez, c'est généralement la chambre qui en est la cause. Le bruit de fond recouvre les schémas respiratoires sur lesquels s'appuie le classifieur de ronflements, et dès qu'une pièce dépasse environ 45 dB au repos, davantage de sons sont enregistrés comme signaux Son fort plutôt que comme épisodes de ronflement. Réduire les ventilateurs, les machines à bruit blanc, la climatisation et la télévision laissée allumée aide l'app à classifier les ronflements plus précisément. <a href="/fr/support/how-detection-works#background-noise">Bruit de fond</a> indique ce qu'il faut réduire en priorité.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Conseil</span>
-                            <p>Vous voulez savoir combien de fois vous avez ronflé la nuit dernière ? Ouvrez cette nuit et regardez les totaux de la nuit et la liste des épisodes. Chaque épisode affiche son propre nombre de signaux, avec les halètements et les toux comptés à part, à côté du ronflement.</p>
+                            <p>Vous voulez savoir combien de fois vous avez ronflé la nuit dernière ? Ouvrez cette nuit et regardez les totaux de la nuit et la liste des épisodes. Touchez un épisode pour voir son propre nombre de signaux, avec les halètements et les toux comptés à part.</p>
                         </div>
                         <p>Une chose à garder à l'esprit. Snore Timeline analyse uniquement l'audio. Les compteurs d'épisodes et les étiquettes d'événements sont pour votre propre compréhension, ou pour les apporter à un médecin, et l'app ne diagnostique ni l'apnée du sommeil ni aucune autre affection.</p>
                     </div>
@@ -307,7 +307,7 @@
                     <li><a href="/fr/support/how-detection-works">Comment fonctionne la détection</a></li>
                     <li><a href="/fr/support/timeline-and-playback">Chronologie et lecture</a></li>
                     <li><a href="/fr/support/breathing-disruptions">Perturbations respiratoires</a></li>
-                    <li><a href="/fr/support/sleep-stages">Phases de sommeil</a></li>
+                    <li><a href="/fr/support/sleep-stages">Phases du sommeil</a></li>
                 </ul>
             </div>
             <div class="support-footer-col">
@@ -320,12 +320,13 @@
                     <li><a href="/fr/support/faq">FAQ</a></li>
                     <li><a href="/fr/blog/">Guides</a></li>
                     <li><a href="/fr/support/contact">Contact</a></li>
+                    <li><a href="/fr/tip">Faire un don</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Tous droits réservés.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

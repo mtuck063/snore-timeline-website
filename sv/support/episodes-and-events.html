@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/sv/support/episodes-and-events",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-10-30",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/sv/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/sv/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/sv/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/sv/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">Dina resultat</span>
                     <h1 class="privacy-title">Episoder, signaler &amp; händelser</h1>
                     <p class="privacy-updated">Hur enskilda snarkljud blir de episoder du granskar varje morgon.</p>
-                    <p class="article-meta">Av <a href="/sv/about">Menelik Tucker</a> &middot; Publicerad <time datetime="2026-06-13">13 juni 2026</time> &middot; Uppdaterad <time datetime="2026-10-30">30 oktober 2026</time></p>
+                    <p class="article-meta">Av <a href="/sv/about">Menelik Tucker</a> &middot; Publicerad <time datetime="2026-06-13">13 juni 2026</time> &middot; Uppdaterad <time datetime="2026-12-28">28 december 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -127,7 +127,7 @@
                         <h2>Signaler och episoder</h2>
                         <p>Varje gång Snore Timeline hör en snarkning räknas en <strong>snarksignal</strong>. En signal är den minsta enhet appen spårar, en upptäckt snarkning. Fler signaler, mer snarkande.</p>
                         <p>En <strong>episod</strong> är en grupp signaler som inträffade nära varandra. En stund av periodvis snarkande runt klockan 02:00 visas som en episod som rymmer dussintals signaler, och det berättar hur länge det pågick och hur tätt det var.</p>
-                        <p>Du kan se båda lagren under natten också. Under inspelning visar Live Activity två löpande räknare, <strong>episodräknaren</strong> bredvid en vågformsikon och <strong>signalräknaren</strong> bredvid en månikon. De ger dig en grov känsla för hur natten går. Den fullständiga uppdelningen finns i appen nästa morgon. Se <a href="/sv/support/siri-and-shortcuts#live-activity">Live Activity</a> för hur du ställer in det.</p>
+                        <p>Du kan följa antalet episoder under natten också. Under inspelningen kan Live Activity visa hur många <strong>episoder</strong> appen har hittat hittills, till exempel ”12 snarkepisoder”. Det ger dig en grov känsla för hur natten går. Den fullständiga uppdelningen finns i appen nästa morgon. Se <a href="/sv/support/siri-and-shortcuts#live-activity">Live Activity</a> för hur du ställer in det.</p>
                     </div>
 
                     <div class="privacy-section" id="grouping">
@@ -188,10 +188,10 @@
                             </svg>
                             <figcaption>En paus på 20 sekunder stannar inom en episod. 30 sekunders tystnad delar den i två.</figcaption>
                         </figure>
-                        <p>Tysta stunder inuti en episod går inte heller förlorade. En tyst sträcka längre än 10 sekunder inom en episod spåras som en <strong>betydande paus</strong>, så att du ser pauserna utan att episoden faller isär.</p>
+                        <p>Tysta stunder inuti en episod går inte heller förlorade. En tyst period längre än 10 sekunder inom en episod räknas som en <strong>tyst paus</strong>. Episodens sida visar hur många de var och hur lång den längsta var.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tips</span>
-                            <p>En betydande paus är inte samma sak som en andningsstörning. Appen flaggar bara en störning när hörbar andning under den föregående minuten avlöses av 10 eller fler sekunders fullständig tystnad, och en snarksignal sedan bryter den. <a href="/sv/support/breathing-disruptions#detection-conditions">Andningsstörningar</a> lägger fram hela uppsättningen villkor.</p>
+                            <p>En tyst paus är inte samma sak som en andningsstörning. En störning är en period på 8 sekunder eller mer som appens detekteringsmodell bedömer låter som en blockerad luftväg, tyst eller inte. <a href="/sv/support/breathing-disruptions#detection-conditions">Andningsstörningar</a> förklarar hur modellen avgör det.</p>
                         </div>
                     </div>
 
@@ -204,37 +204,37 @@
                             <li><strong>Högsta volym</strong>: den högsta ljudnivån, i decibel.</li>
                             <li><strong>Genomsnittlig volym</strong>: den övergripande ljudnivån.</li>
                             <li><strong>Händelseuppdelning</strong>: antal snarkljud, flämtningar, hostningar och sömnprat.</li>
-                            <li><strong>Snarkningar per minut</strong>: episodens snarkfrekvens, visad bredvid volymstatistiken på snarkepisoder längre än en minut.</li>
+                            <li><strong>Signaler per minut</strong>: hur ofta ljuden kom, för episoder längre än en minut.</li>
                             <li><strong>Lättläst sammanfattning</strong>: något i stil med "Kraftig snarkning i över 20 minuter, med en andningsstörning".</li>
                             <li><strong>Bakgrundsljud i rummet</strong> och <strong>Detekteringströskel</strong>, på Högt ljud-episoder: rummets jämna bakgrundsnivå den natten, och den nivå ljudet måste passera. <a href="/sv/support/how-detection-works#loud-sound-detection">Detektering av höga ljud</a> förklarar båda.</li>
                         </ul>
-                        <p>Snarkepisoder längre än ungefär fem minuter byter den lilla vågformsremsan mot ett <strong>frekvensdiagram</strong>. Det är en linje som följer snarkningar per minut genom episoden, med den intensivaste och den lugnaste minuten märkta, och eventuella andningsstörningar ritade som skuggade band på sin verkliga plats och bredd. Tryck var som helst i diagrammet för att starta uppspelningen från det ögonblicket, och ett spelhuvud följer linjen medan ljudet spelas. I stället för "den här episoden var dålig" får du "den toppade på 37 snarkningar i minuten, precis före den störningen".</p>
+                        <p>Tryck på en episod för att öppna dess sida. Om det är en snarkepisod längre än fem minuter visar sidan ett <strong>frekvensdiagram</strong> i stället för vågformen. Det är en linje som följer snarkningar per minut genom episoden, med den intensivaste och den lugnaste minuten märkta, och eventuella andningsstörningar ritade som skuggade band på sin verkliga plats och bredd. Tryck var som helst i diagrammet för att starta uppspelningen från det ögonblicket, så följer ett spelhuvud linjen medan ljudet spelas. I stället för ”den här episoden var dålig” får du ”den toppade på 37 snarkningar i minuten, precis före den störningen”.</p>
                         <figure class="support-figure support-figure--phone">
                             <picture>
-                                <source srcset="/support/img/sv/shot-rate-charts.webp" type="image/webp">
-                                <img src="/support/img/shot-rate-charts.png" alt="Ett episodkort med ett frekvensdiagram för snarkningar per minut som toppar på 28 snarkningar per minut" loading="lazy" width="603" height="1311">
+                                <source srcset="/support/img/ios/sv/shot-rate-charts.webp" type="image/webp">
+                                <img src="/support/img/ios/sv/shot-rate-charts.webp" alt="En episods sida: Kraftig snarkning i över 10 minuter, med en andningsstörning, ett frekvensdiagram som toppar på 41 snarkningar per minut, 293 snarksignaler och 24,4 signaler per minut" loading="lazy" width="600" height="1304">
                             </picture>
-                            <figcaption>Frekvensdiagram på episodkorten, och realtidsavläsningen av snarkningar/min under vågformen.</figcaption>
+                            <figcaption>Frekvensdiagrammet på en episods sida.</figcaption>
                         </figure>
                         <p>Volymavläsningar är i dB SPL, och appen mäter upp till 105 dB. Läs det som en volymmätare. Varje episod får både ett toppvärde och ett genomsnitt, och det spelar roll, för en lång episod med ett enda högt utbrott är något annat än en kort som höll sig hög hela vägen. <a href="/sv/support/how-detection-works#decibels">Hur detektering fungerar</a> täcker decibelskalan.</p>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/sv/shot-episodes.webp" type="image/webp">
-                                    <img src="/support/img/shot-episodes.png" alt="Snore Timeline episodlista" loading="lazy" width="600" height="1170">
+                                    <source srcset="/support/img/ios/sv/shot-episodes.webp" type="image/webp">
+                                    <img src="/support/img/ios/sv/shot-episodes.webp" alt="Listan Snarkepisoder: kort med rubrikerna Kraftig snarkning och Hörbar snarkning med klockslag, längd och högsta ljudstyrka, vart och ett med en uppspelningsknapp" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:69.7%;width:96.0%;height:24.5%"></span>
+                                <span class="magnify-region" style="left:4.0%;top:50.9%;width:92.0%;height:13.6%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Inzoomad</span>
                                 <picture>
-                                    <source srcset="/support/img/sv/shot-episode-card.webp" type="image/webp">
-                                    <img src="/support/img/shot-episode-card.png" alt="Ett episodkort som visar start- och sluttid, varaktighet, topp- och genomsnittsdecibel samt en tagg för snarksignaler" loading="lazy" width="1000" height="498">
+                                    <source srcset="/support/img/ios/sv/shot-episode-card.webp" type="image/webp">
+                                    <img src="/support/img/ios/sv/shot-episode-card.webp" alt="Ett episodkort med rubriken Hörbar snarkning: 08:28, 24 sekunder, topp 59 dB, en uppspelningsknapp och vågformen" loading="lazy" width="1000" height="322">
                                 </picture>
-                                <figcaption>Varje episod visar sin varaktighet, topp- och genomsnittlig dB, händelsetaggar och en lättläst sammanfattning som &#8220;Lätt snarkning, med flera tysta perioder.&#8221;</figcaption>
+                                <figcaption>Varje kort visar en kort rubrik som &#8221;Lätt snarkning&#8221;, starttiden, längden, toppvärdet i dB och eventuella flämtningar, hostningar eller andningsstörningar. Tryck på det för genomsnittet och hela sammanfattningen.</figcaption>
                             </div>
                         </figure>
-                        <p>Episoder hänger ihop med själva ljudet också. Tryck på vilken episod som helst i tidslinjen för att spela upp den delen av inspelningen, med ljudförbättring så att sömnljuden hörs bättre. <a href="/sv/support/timeline-and-playback#playback">Tidslinje &amp; uppspelning</a> visar hur.</p>
+                        <p>Episoderna hänger ihop med ljudet också. Tryck på uppspelningsknappen på en episods kort för att spela upp den delen av inspelningen, med ljudförbättring så att sömnljuden hörs bättre. <a href="/sv/support/timeline-and-playback#playback">Tidslinje &amp; uppspelning</a> visar hur.</p>
                     </div>
 
                     <div class="privacy-section" id="descriptions">
@@ -247,11 +247,11 @@
                             <li><strong>Hörbar</strong>: 48 till 56 dB</li>
                             <li><strong>Kraftig</strong>: 56 dB och uppåt</li>
                         </ul>
-                        <p><strong>Rytmmönster</strong> beskriver avståndet mellan signaler:</p>
+                        <p><strong>Rytmkonsistens</strong>, på sidan för alla episoder på fem minuter eller mer, beskriver avståndet mellan signalerna:</p>
                         <ul>
                             <li><strong>Rytmisk</strong>: jämna intervall mellan snarken</li>
                             <li><strong>Regelbunden</strong>: mindre variationer i tajmning</li>
-                            <li><strong>Periodvis</strong>: start-och-stopp-aktivitet</li>
+                            <li><strong>Med pauser</strong>: signaler som kom och gick, eller kom med ojämna mellanrum</li>
                         </ul>
                         <p><strong>Trender</strong> ger riktningen, om snarkandet blev starkare, klingade av eller höll sig stabilt under episodens gång.</p>
                         <p>Så en sammanfattning som "Kraftig snarkning i över 20 minuter" betyder att episodens volym hamnade i 56+ dB-bandet och att den sträckte sig förbi 20-minutersgränsen. Varje ord pekar tillbaka på en siffra du kan kolla i episodens egna mätvärden.</p>
@@ -259,7 +259,7 @@
 
                     <div class="privacy-section" id="event-types">
                         <h2>Episod- och händelsetyper</h2>
-                        <p>Snarkande är inte det enda appen klassificerar, och episoder bär en typetikett så att du kan skanna natten och hoppa till de delar du vill åt. Det finns fyra typer:</p>
+                        <p>Snarkning är inte det enda appen klassificerar, och varje episods rubrik talar om vad den innehöll. Med Filtrera och sortera kan du visa bara de sorter du vill ha. Appen grupperar dem så här:</p>
                         <ul>
                             <li><strong>Respiratorisk</strong>: snarkljud, flämtningar, hostningar och andningsstörningar.</li>
                             <li><strong>Sömnprat</strong>: tal som detekteras under sömnen.</li>
@@ -271,7 +271,7 @@
                         <p>Om du ser fler Högt ljud-etiketter än du skulle vänta dig är rummet oftast anledningen. Bakgrundsljud täcker över de andningsmönster som snarkklassificeraren lutar sig mot, och så snart ett rum ligger över ungefär 45 dB i vila hamnar fler ljud som Högt ljud-signaler i stället för snarkepisoder. Att dra ner på fläktar, vitbrusmaskiner, ventilation och en TV som står på hjälper appen att klassificera snarkande mer träffsäkert. <a href="/sv/support/how-detection-works#background-noise">Bakgrundsljud</a> beskriver vad du bör dämpa först.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tips</span>
-                            <p>Undrar du hur många gånger du snarkade i natt? Öppna den natten och titta på totalsiffrorna per natt och episodlistan. Varje episod visar sitt eget signalantal, med flämtningar och hostningar räknade för sig vid sidan av snarkandet.</p>
+                            <p>Undrar du hur många gånger du snarkade i natt? Öppna den natten och titta på nattens totalsiffror och episodlistan. Tryck på en episod för att se dess eget signalantal, med flämtningar och hostningar räknade för sig.</p>
                         </div>
                         <p>En sak att ha i åtanke. Snore Timeline analyserar bara ljud. Episodantal och händelsetaggar är till för din egen insikt, eller för att ta med till en läkare, och appen ställer varken diagnosen sömnapné eller någon annan.</p>
                     </div>
@@ -307,7 +307,7 @@
                     <li><a href="/sv/support/how-detection-works">Hur detektering fungerar</a></li>
                     <li><a href="/sv/support/timeline-and-playback">Tidslinje &amp; uppspelning</a></li>
                     <li><a href="/sv/support/breathing-disruptions">Andningsstörningar</a></li>
-                    <li><a href="/sv/support/sleep-stages">Sömnstadier</a></li>
+                    <li><a href="/sv/support/sleep-stages">Sömnfaser</a></li>
                 </ul>
             </div>
             <div class="support-footer-col">
@@ -320,12 +320,13 @@
                     <li><a href="/sv/support/faq">Vanliga frågor</a></li>
                     <li><a href="/sv/blog/">Guider</a></li>
                     <li><a href="/sv/support/contact">Kontakt</a></li>
+                    <li><a href="/sv/tip">Donera</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Alla rättigheter förbehållna.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

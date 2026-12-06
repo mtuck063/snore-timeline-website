@@ -64,7 +64,7 @@
       "url": "https://snoretimeline.com/support/timeline-and-playback",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-08-27",
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-31",
       "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
       "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
@@ -104,7 +104,7 @@
                     <span class="support-eyebrow">Your results</span>
                     <h1 class="privacy-title">Reading Your Timeline &amp; Playing Back Audio</h1>
                     <p class="privacy-updated">Every color, zoom level, and tap on the waveform, explained.</p>
-                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-08-27">27 Aug 2026</time> &middot; Updated <time datetime="2026-11-14">14 Nov 2026</time></p>
+                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-08-27">27 Aug 2026</time> &middot; Updated <time datetime="2026-12-31">31 Dec 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -116,9 +116,10 @@
                             <li><a href="#zoom-levels">Zoom levels and auto-scroll</a></li>
                             <li><a href="#finding-moments">Finding a specific moment</a></li>
                             <li><a href="#calendar">Moving between nights</a></li>
-                            <li><a href="#status-bar">The status bar</a></li>
+                            <li><a href="#status-bar">What the player shows</a></li>
                             <li><a href="#playback">Playing back your night</a></li>
                             <li><a href="#audio-enhancement">Audio enhancement</a></li>
+                            <li><a href="#ipad">On iPad</a></li>
                         </ul>
                     </details>
 
@@ -126,7 +127,7 @@
 
                     <div class="privacy-section" id="reading-the-waveform">
                         <h2>Reading the waveform</h2>
-                        <p>Snore Timeline draws your night as a waveform. Time runs left to right, and each bar's height is the peak average level for that slice of the night. A time indicator in the middle of the display shows the exact time under it and updates as you scroll, or as a recording goes on. Drag the waveform left or right to move through the night. A quick flick keeps it gliding until it slows to a stop.</p>
+                        <p>Snore Timeline draws your night as a waveform. Time runs left to right, and each bar's height is the peak average level for that slice of the night. The waveform sits in the player at the bottom of your night. Tap the player to open it. A line in the middle shows the exact time under it and updates as you scroll, or as a recording goes on. Drag the waveform left or right to move through the night. A quick flick keeps it gliding until it slows to a stop.</p>
                         <p>The bars are colored by sound type, so you can spot what's what without playing anything:</p>
                         <ul>
                             <li><strong>Orange/apricot</strong> marks regular audio.</li>
@@ -136,25 +137,25 @@
                             <li><strong>Faded gray</strong> marks stretches with no audio at all. These skip the mirrored bottom half of the waveform, so silence looks different from quiet sound.</li>
                             <li><strong>Lighter, semi-transparent gray</strong> marks episodes from before your current recording session, so old data stays visually separate from live data.</li>
                         </ul>
-                        <p>Detected <a href="/support/sleep-stages#hypnogram">sleep stages</a> show up as a hypnogram in your nightly summary. Tap a stage block there and the timeline jumps to that moment, which is handy for lining up snoring episodes with a particular stage. On nights where a wearable synced sleep data but you didn't record any audio, the otherwise empty waveform draws your heart rate as bars, tinted by sleep stage in the hypnogram colors, and the status bar reads out the stage and your vitals under the center line, something like "Light &middot; 57 bpm &middot; 13 br/min &middot; SpO2 96%".</p>
+                        <p>Detected <a href="/support/sleep-stages#hypnogram">sleep stages</a> show up as a hypnogram on your Sleep Score page. Tap the Sleep Score card to open it. Tap a stage block there and the timeline jumps to that moment, which is handy for lining up snoring episodes with a particular stage. On nights where a wearable synced sleep data but you didn't record any audio, the otherwise empty waveform draws your heart rate as bars, tinted by sleep stage in the hypnogram colors, and the open player shows what your device measured at the center line: heart rate, breaths a minute, blood oxygen and sleep stage.</p>
                         <p><strong>The shades of orange</strong> mean something too. The orange bars stack into shades that show how a sound's energy is spread across frequencies. Darker orange is the low end, roughly 50 to 250 Hz, the deep rumble of snoring. Medium orange is the mids, about 250 to 1500 Hz, where harmonics and vowel sounds sit. Bright orange is the highs, about 1500 to 8000 Hz, sibilants like the "s" in "sss". You get this detail on the 1-second bars, one step out from the real-time view. At wider zoom levels the bars are solid. <a href="/support/how-detection-works#decibels">How Detection Works</a> explains the frequency colors, and as with everything here, it's for your own insight and isn't a medical reading.</p>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/shot-nightly.webp" type="image/webp">
-                                    <img src="/support/img/shot-nightly.png" alt="Full app screen" loading="lazy" width="600" height="1170">
+                                    <source srcset="/support/img/ios/shot-nightly.webp" type="image/webp">
+                                    <img src="/support/img/ios/shot-nightly.png" alt="A night in Snore Timeline with the player open: the whole night as a waveform, heart rate, blood oxygen and breathing from Apple Watch, and a Closest Episode button" loading="lazy" width="600" height="1305">
                                 </picture>
-                                <span class="magnify-region" style="left:0.0%;top:8.7%;width:100.0%;height:23.8%"></span>
+                                <span class="magnify-region" style="left:3.2%;top:33.9%;width:93.8%;height:24.6%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Zoomed in</span>
                                 <div class="magnify-shot">
                                     <picture>
-                                        <source srcset="/support/img/shot-waveform.webp" type="image/webp">
-                                        <img src="/support/img/shot-waveform.png" alt="Zoomed-in waveform with dusty rose snoring bars, faded gray silence, and the Snoring Signal legend" loading="lazy" width="900" height="417">
+                                        <source srcset="/support/img/ios/shot-waveform.webp" type="image/webp">
+                                        <img src="/support/img/ios/shot-waveform.png" alt="The open player showing a whole night: rose bars for snoring, gray before and after the recording, and a label reading 3:00 AM, Snoring at the center line" loading="lazy" width="1000" height="571">
                                     </picture>
-                                    <span class="magnify-pin magnify-pin--snore" style="--x:30%;--y:24%">Snoring signal</span>
-                                    <span class="magnify-pin magnify-pin--other magnify-pin--below" style="--x:17%;--y:29%">Sound, but no snoring</span>
+                                    <span class="magnify-pin magnify-pin--snore" style="--x:45%;--y:37%">Snoring signal</span>
+                                    <span class="magnify-pin magnify-pin--other magnify-pin--below" style="--x:69%;--y:71%">Sound, but no snoring</span>
                                 </div>
                                 <figcaption>Rose is snoring the app picked up. Orange is other sound, with no snoring in it.</figcaption>
                             </div>
@@ -167,14 +168,14 @@
                         <p>Zoom all the way in and the bars go away. The real-time view traces sound as one continuous shape, fine enough that you can watch a single snore rise and fall. It's the view the app opens the moment you start a recording.</p>
                         <figure class="support-figure support-figure--card">
                             <picture>
-                                <source srcset="/support/img/shot-realtime.webp" type="image/webp">
-                                <img src="/support/img/shot-realtime.png" alt="Real-time waveform: apricot and rose swells growing out of a dashed noise-floor line, with a 61 dB reading and a Snoring Signal label below" loading="lazy" width="1110" height="496">
+                                <source srcset="/support/img/ios/shot-realtime.webp" type="image/webp">
+                                <img src="/support/img/ios/shot-realtime.png" alt="The closest zoom: a wave of apricot and rose swells either side of a line at 2:59:13 AM" loading="lazy" width="1000" height="571">
                             </picture>
-                            <figcaption>A few seconds of snoring. The dashed line is the room's noise floor, and the bright centers are where sound carried.</figcaption>
+                            <figcaption>A few seconds of snoring. The bright centers are where sound carried.</figcaption>
                         </figure>
                         <p><strong>The dashed line is your room's noise floor.</strong> Each night the app measures the quiet baseline of wherever you're sleeping, and the wave grows out from that line instead of from zero. That's why quiet breathing stays visible in a silent bedroom and in a room with a fan running. The baseline moves with the room.</p>
                         <p><strong>Brightness tells you how much sound carried.</strong> Each swell has a translucent outer shape and a denser bright center. The outer shape traces the peak, and the bright center shows how much of that slice held sound. A swell that barely brightens was a flicker of noise. The full ones are a snore, a voice, or movement, and those are the ones worth playing.</p>
-                        <p><strong>Color names the signal.</strong> Every colored swell is a signal the app counted, the same signals your nightly summary adds up. Rose is snoring, cream is sleep talking, pale purple is a <a href="/support/breathing-disruptions#timeline-markers">breathing disruption</a>, cyan is a gasp, green is a cough. Apricot is a sound the app counted but couldn't name, like a door or a car going past.</p>
+                        <p><strong>Color names the signal.</strong> Every colored swell is a signal the app counted, the same signals your nightly summary adds up. Rose is snoring, cream is sleep talking, pale purple is a <a href="/support/breathing-disruptions#timeline-markers">breathing disruption</a>, lilac is a gasp, yellow is a cough. Apricot is a sound the app counted but couldn't name, like a door or a car going past.</p>
                         <p>That last case is the reason to scrub through this view. The wave brightens the instant a sound starts, about a second before a snoring or sleep-talking label can appear, so a bright apricot swell often means the app heard something it couldn't put a name to. Play those and you'll find the surprises. The decibel reading under the wave is just as fine-grained at this zoom. It reports the level at that exact instant instead of a window average, and refreshes eight times a second while you scrub.</p>
                         <p>While a recording is running, the wave grows to the right and stops at the center line. Nothing gets drawn ahead of it. What you see is what the microphone has already captured.</p>
                     </div>
@@ -183,47 +184,47 @@
                         <h2>Zoom levels and auto-scroll</h2>
                     <figure class="support-figure support-figure--phone support-figure--video">
                         <div class="support-video-frame">
-                            <video loading="lazy" src="/support/video/en/zoom.mp4?v=1" poster="/support/video/en/zoom.webp?v=1" width="720" height="1566" muted loop playsinline autoplay preload="metadata" aria-label="Video: tapping zoom in takes the timeline from three nights down to single snores"></video>
+                            <video loading="lazy" src="/support/video/ios/zoom.mp4?v=1" poster="/support/video/ios/zoom.webp?v=1" width="720" height="1566" muted loop playsinline autoplay preload="metadata" aria-label="Video: tapping zoom in takes the timeline from three nights down to single snores"></video>
                         </div>
                         <figcaption>Zooming from three nights down to single snores. The pill names each level as you go. Hold a zoom button to jump all the way in or out.</figcaption>
                     </figure>
-                        <p>There are six zoom levels. The closest is the <a href="#real-time-view">real-time view</a>, which draws a continuous wave instead of bars. Outside it are five levels of bars, from most detailed to widest: <strong>1-second, 5-second, 1-minute, 10-minute, and 1-hour</strong>. The 1-second bars show individual sounds, and the 1-hour view fits the whole night on screen. The plus and minus magnifying-glass buttons in the top-right corner of the timeline move one level in or out per tap.</p>
+                        <p>There are six zoom levels. The closest is the <a href="#real-time-view">real-time view</a>, which draws a continuous wave instead of bars. Outside it are five levels of bars, from most detailed to widest: <strong>1-second, 5-second, 1-minute, 10-minute, and 1-hour</strong>. The 1-second bars show individual sounds, the 10-minute bars fit a whole night on screen, and the 1-hour bars show several nights. Open the player and use the plus and minus buttons at the top right of the waveform. Each tap moves one level in or out.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tip</span>
-                            <p>Hold a zoom button for about a third of a second and it jumps all the way to the closest or widest view in that direction, so you don't have to tap through every level.</p>
+                            <p>Hold a zoom button for half a second and it jumps all the way to the closest or widest view in that direction, so you don't have to tap through every level.</p>
                         </div>
                         <p>The app also changes zoom and scrolling on its own in a few situations. Knowing the rules saves some confusion:</p>
                         <ul>
                             <li><strong>When a recording starts</strong>, the timeline switches to the <a href="#real-time-view">real-time view</a> and goes live, so you can watch sound come in as the microphone picks it up.</li>
                             <li><strong>While live</strong>, it scrolls by itself to keep the newest audio in view. The real-time view glides. The bar views step along about once a second.</li>
-                            <li><strong>When recording stops</strong>, it zooms to fit what you just recorded. Under a couple of minutes stays on the real-time view. A short session lands on the 1-second or 5-second bars. A full night opens at the 1-minute view so you get an overview.</li>
+                            <li><strong>When recording stops</strong>, it zooms to fit what you just recorded. Under a couple of minutes stays on the real-time view. A short session lands on the 1-second or 5-second bars. A full night opens on the 10-minute bars, so you see all of it at once.</li>
                             <li><strong>If you come back after an hour or more away</strong>, it resets to live mode on today's date at the wider 10-minute view.</li>
                         </ul>
-                        <p>To stop the auto-scrolling, scroll backward. The moment you move toward earlier audio the timeline freezes and stays where you put it so you can browse. Scroll back past the oldest data that's loaded and the app fetches the previous stretch in the background, keeping the time you were looking at centered. You can change the zoom yourself at any point with the magnifying-glass buttons.</p>
+                        <p>To stop the auto-scrolling, scroll backward. The moment you move toward earlier audio the timeline freezes and stays where you put it so you can browse. Scroll back past the oldest data that's loaded and the app fetches the previous stretch in the background, keeping the time you were looking at centered. You can change the zoom yourself at any point with the plus and minus buttons in the open player.</p>
                     </div>
 
                     <div class="privacy-section" id="finding-moments">
                         <h2>Finding a specific moment</h2>
-                        <p>To get to a specific time, drag the waveform until that time sits under the center indicator. To get to a specific episode, <strong>long-press the waveform</strong> and the app jumps to the nearest one and scrolls the episode list to match.</p>
+                        <p>To get to a specific time, drag the waveform until that time sits under the center indicator. To get to a specific episode, open the player and use the <strong>previous and next arrows</strong>. Between two episodes, tap <strong>Closest Episode</strong> to open the nearest one.</p>
                         <p>You don't need to scrub the whole night to find the loud parts. Open the episode list, which jumps straight to detected episodes, then tap one to see its details and play it. Each episode shows its volume in dB, so scan the list for the biggest numbers. Sounds are measured in dB SPL up to a maximum of 105 dB. <a href="/support/episodes-and-events#episode-details">Episodes &amp; Events</a> explains everything on an episode card.</p>
                     </div>
 
                     <div class="privacy-section" id="calendar">
                         <h2>Moving between nights</h2>
-                        <p>Tap the date label above the waveform to open the calendar. It shows the current month and the ones before it. Swipe left or right to move between them. Future dates are grayed out, and the right arrow goes inactive once you reach the current month, since there's nothing past it to show.</p>
-                        <p>Nights with data carry up to two <strong>small dots</strong>. A rose dot means recorded audio, a mint dot means synced watch sleep data, so you can tell recording-only, watch-only, and both apart. Tap any past date with data and the timeline centers on the middle of that night's recording, so the whole night is in view. Tapping today's date jumps to the current time instead, since tonight hasn't happened yet.</p>
-                        <p>For neighboring nights you can skip the calendar. Swipe left or right on the Nightly Summary screen to move between nights, and do the same on the Weekly Summary screen to move between weeks.</p>
+                        <p>Tap the calendar button at the top left of a night to open the calendar. It shows the current month and the ones before it. Swipe left or right to move between them. Future dates are grayed out, and the right arrow goes inactive once you reach the current month, since there's nothing past it to show.</p>
+                        <p>Each day fills with color, and <strong>fuller means more snoring</strong>. If you mostly record sleep talking or loud sounds, the fill shows those instead. Small dots mark other sounds that night, and a mint dot means data from a watch or ring. Tap any past date with data and the timeline centers on the middle of that night's recording, so the whole night is in view. Tapping today's date jumps to the current time instead, since tonight hasn't happened yet.</p>
+                        <p>For neighboring nights you can skip the calendar. Swipe left or right on the Nightly Summary screen to move between nights.</p>
                     </div>
 
                     <div class="privacy-section" id="status-bar">
-                        <h2>The status bar</h2>
-                        <p>The strip below the waveform tells you what the timeline is doing at that moment:</p>
+                        <h2>What the player shows</h2>
+                        <p>The player tells you what the timeline is doing. Its title is always in view, and the figures show when you open it:</p>
                         <ul>
-                            <li><strong>While recording</strong>, it shows the current input device and the live decibel level.</li>
-                            <li><strong>When you move over a bar</strong>, it names the signal type, snoring or sleep talking say, and shows that window's peak volume in dB.</li>
+                            <li><strong>While recording</strong>, it shows how long you've been recording. Open it for the live loudness, your breaths a minute and the episode count.</li>
+                            <li><strong>When you move over a bar</strong>, it names the sound beside the time on the center line, such as snoring or sleep talking, and shows the loudness in dB below.</li>
                             <li><strong>If you try to play from an empty stretch</strong>, it tells you there's no playable audio nearby.</li>
-                            <li><strong>When a recording delay is set</strong>, it counts down until recording begins.</li>
-                            <li><strong>When you're reviewing a night at the minute or hour zoom</strong>, the right side shows the snoring rate for the minute under the center line, like "12 snores/min", and updates as you scrub. Quiet minutes read 0. Nights with no snoring at all hide the readout.</li>
+                            <li><strong>During a Recording Delay</strong>, it counts down and shows the time recording starts.</li>
+                            <li><strong>When you're reviewing a night</strong>, the open player shows the snoring rate for the minute under the center line as Snores/min, and it updates as you scrub. Quiet minutes show a dash.</li>
                         </ul>
                         <p>Changing zoom also flashes a small label naming the new time scale, from the real-time view at the closest zoom out to 1-hour bars at the widest, so you always know what you're looking at.</p>
                         <p>Decibel readings here, like everywhere else in the app, are dB SPL up to a maximum of 105 dB. <a href="/support/how-detection-works#decibels">How Detection Works</a> explains what the numbers mean.</p>
@@ -234,22 +235,31 @@
                         <p>Your recordings live inside the timeline. There are no separate files or folders to deal with. Open a night and the audio is right there under the waveform. (To save a clip outside the app, see <a href="/support/export-and-sharing#audio-export">Export &amp; Sharing</a>.)</p>
                         <figure class="support-figure support-figure--phone support-figure--video">
                             <div class="support-video-frame">
-                                <video loading="lazy" src="/support/video/en/play.mp4?v=1" poster="/support/video/en/play.webp?v=1" width="720" height="1566" muted loop playsinline autoplay preload="metadata" aria-label="Video: tapping play on an episode, and the timeline jumping to that moment and playing it"></video>
+                                <video loading="lazy" src="/support/video/ios/play.mp4?v=1" poster="/support/video/ios/play.webp?v=1" width="720" height="1566" muted loop playsinline autoplay preload="metadata" aria-label="Video: tapping play on an episode, and the timeline jumping to that moment and playing it"></video>
                             </div>
                             <figcaption>Tap play on any episode. The timeline jumps to that moment and follows along.</figcaption>
                         </figure>
-                        <p>When there's audio and you're not recording, a <strong>play button</strong> appears at the top right. Scroll the waveform so the moment you want is in the center, then tap play to hear it. Tap again to stop. If there's no playable audio at the center, the play button looks forward and plays the next episode it finds. While audio plays, the timeline scrolls to keep the playback position centered, so the bars you're looking at match what you're hearing.</p>
-                        <p>To skip around, tap any point on the timeline and playback moves there. Press and drag to scrub. Playback pauses while you drag so you can find the exact spot, then picks back up when you let go if it was playing before. Same thing if you drag during playback. It pauses, then resumes shortly after you stop, unless you tapped stop yourself.</p>
-                        <p><strong>To hear only certain kinds of sounds</strong>, work from the episode list instead of the waveform. Episode cards carry badges for snoring, sleep talking, breathing disruptions, and loud sounds, so you can pick the type you care about. Tap an episode and playback starts about 2 seconds before it begins, so you get a moment of context before the sound itself.</p>
+                        <p>When there's audio and you're not recording, the player at the bottom has a <strong>play button</strong>. Tap it to start with the episode at the top of your list. The list opens newest first, so that's the last one of the night. To hear a certain moment, open the player, drag that moment to the center line and tap play. Tap again to stop. If there's no playable audio at the center, the play button looks forward and plays the next episode it finds. While audio plays, the timeline scrolls to keep the playback position centered, so the bars you're looking at match what you're hearing.</p>
+                        <p>To skip around, drag the waveform, use the previous and next arrows, or tap the snoring chart in your summary to play from that point. Playback pauses while you drag so you can find the exact spot, then picks back up when you let go if it was playing before. Same thing if you drag during playback. It pauses, then resumes shortly after you stop, unless you tapped stop yourself.</p>
+                        <p><strong>To hear only certain kinds of sounds</strong>, work from the episode list instead of the waveform. <strong>Filter &amp; Sort</strong> above the list lets you pick snoring, sleep talking, loud sounds or only breathing disruptions. Tap the play button on a card and playback starts about 2 seconds before the episode begins, so you get a moment of context before the sound itself.</p>
                         <p><strong>Playback is gapless.</strong> When a night is split across several recording segments, the app lines up the next one while the current one is still playing, looking for a compatible segment within about 10 minutes. If the formats match, audio carries on with no audible gap, so a single session can play through a 7-hour night without you switching files.</p>
-                        <p>While an episode plays, the app shows its type label, start time, duration, and end time (the end time is hidden at the largest accessibility text sizes to save space), plus the <strong>peak and average volume in decibels</strong> and a waveform of the sound. That's how you find out how loud your snores were. Watch the dB figures while you listen. The app also highlights whichever episode is playing and clears the highlight once playback moves past it. As always, the numbers are for your own insight and aren't a medical measurement.</p>
-                        <p><strong>If a recording won't play</strong>, a few rules usually explain it. The app won't start playback while a recording is in progress, so stop the session first. It skips files too small to hold any real audio. And playback ends on its own when the audio runs out or when you leave the app. Stopping resets the position to the beginning, so your next tap starts fresh from wherever you pick.</p>
+                        <p>While an episode plays, the player shows its name, its number in the night and how far in you are. The card shows its <strong>peak volume in decibels</strong>. Tap the card's title for its page, with the average volume and the start and end times. That's how you find out how loud your snores were. Watch the dB figures while you listen. The app also highlights whichever episode is playing and clears the highlight once playback moves past it. As always, the numbers are for your own insight and aren't a medical measurement.</p>
+                        <p><strong>If a recording won't play</strong>, a few rules usually explain it. The app won't start playback while a recording is in progress, so stop the session first. It skips files too small to hold any real audio. And playback ends on its own when the audio runs out. Stopping keeps your place, so the next tap picks up from there. Opening Trends or Settings also stops playback.</p>
                     </div>
 
                     <div class="privacy-section" id="audio-enhancement">
                         <h2>Audio enhancement</h2>
                         <p>Playback can sound clearer and fuller than the room did at the time. That's on purpose. For recordings made in a quiet room, the app shapes the audio during playback. It boosts the low and mid frequencies where snoring, breathing, and speech sit, pulls back the highs where hiss and fan noise live, and evens out the volume so soft sounds come up while loud snores stay in check. Faint breathing you'd miss in the raw audio becomes audible.</p>
                         <p>There's no switch for this. The app decides based on how the recording was made. Quiet-room recordings get the clarity boost. Recordings made while other audio was playing skip the shaping and stay close to their original levels, since they were already captured at full volume. Either way you get the clearest playback available without touching anything.</p>
+                    </div>
+
+                    <div class="privacy-section" id="ipad">
+                        <h2>On iPad</h2>
+                        <p>Snore Timeline runs on iPad in portrait and landscape, and next to another app in Split View or Stage Manager. On a wide screen, the nightly summary and Trends use two columns. A trackpad or Apple Pencil adds a few things:</p>
+                        <ul>
+                            <li><strong>Hover over the timeline</strong> to read the time and sound level under the pointer. On the sleep stage chart, hovering names the stage, and on the snoring chart it reads out the bar.</li>
+                            <li><strong>Squeeze or double-tap Apple Pencil</strong> to start or stop playback, on models that support those gestures.</li>
+                        </ul>
                     </div>
 
                     <div class="related-pages">
@@ -296,12 +306,13 @@
                     <li><a href="/support/faq">FAQ</a></li>
                     <li><a href="/blog/">Guides</a></li>
                     <li><a href="/support/contact">Contact</a></li>
+                    <li><a href="/tip">Donate</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

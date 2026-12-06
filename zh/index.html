@@ -78,18 +78,18 @@
     <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
 
-    <link rel="preload" href="/hero-tour/zh-poster.webp?v=10" as="image" type="image/webp" fetchpriority="high">
+    <link rel="preload" href="/hero/zh/night-poster.webp?v=3" as="image" type="image/webp" fetchpriority="high">
 
-    <link rel="stylesheet" href="../styles.css?v=34">
+    <link rel="stylesheet" href="../styles.css?v=37">
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "@id": "https://snoretimeline.com/#organization",
+  "@id": "https://snoretimeline.com/zh/#organization",
   "name": "Snore Timeline",
-  "url": "https://snoretimeline.com/",
+  "url": "https://snoretimeline.com/zh/",
   "logo": {
     "@type": "ImageObject",
     "url": "https://snoretimeline.com/logo.png"
@@ -99,13 +99,13 @@
     "@type": "ContactPoint",
     "contactType": "customer support",
     "email": "support@snoretimeline.com",
-    "url": "https://snoretimeline.com/support/contact"
+    "url": "https://snoretimeline.com/zh/support/contact"
   },
   "founder": {
-    "@id": "https://snoretimeline.com/about#person",
+    "@id": "https://snoretimeline.com/zh/about#person",
     "@type": "Person",
     "name": "Menelik Tucker",
-    "url": "https://snoretimeline.com/about"
+    "url": "https://snoretimeline.com/zh/about"
   },
   "sameAs": [
     "https://apps.apple.com/app/id6751759381",
@@ -114,261 +114,268 @@
 }
     </script>
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Snore Timeline",
+  "description": "记录鼾声和梦话，并在设备端把梦话转写成文字。配有在浅睡眠时叫醒您的智能唤醒闹钟、每夜睡眠评分和恢复评分、睡眠阶段、呼吸暂停检测，以及 Apple Watch 鼾声轻推。可通过 Apple 健康或 Health Connect 与 Apple Watch、Oura、Garmin、Whoop 和 Ultrahuman 配合使用。完全隐私，所有处理均在设备上完成。",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "iOS, Android, watchOS",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "ratingCount": "590",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Menelik Tucker"
+  },
+  "image": "https://snoretimeline.com/logo.png",
+  "screenshot": "https://snoretimeline.com/app-screenshot.png",
+  "url": "https://apps.apple.com/us/app/snore-timeline/id6751759381",
+  "downloadUrl": "https://apps.apple.com/us/app/snore-timeline/id6751759381",
+  "featureList": [
+    "交互式打鼾时间轴：点按任意时刻即可收听",
+    "自动打鼾检测，整夜录音，不采样",
+    "梦话检测与设备端转写",
+    "呼吸中断检测，由设备端模型完成，该模型用睡眠实验室录音训练（非医学诊断）",
+    "在浅睡眠时叫醒您的智能唤醒闹钟",
+    "自定义闹钟铃声：导入音频文件或自行录制",
+    "每夜睡眠评分（0 到 100）",
+    "每晚打鼾评分（0 到 100），依据打鼾时长、响度和打鼾频率得出",
+    "每晚恢复评分，依据 HRV、静息心率、心率降幅、SpO2 和手腕温度得出（HRV 和温度仅限 iPhone）",
+    "对照您本人 28 晚基线评估的夜间生命体征",
+    "根据呼吸音频估算睡眠阶段（清醒、浅睡眠、深度睡眠、快速眼动）",
+    "鼾声轻推：打鼾时响起提示音、让手机振动或轻点手腕",
+    "鼾声轻推级别：每次鼾声都轻推，或只在大声打鼾时轻推",
+    "统一的轻推时长（2 到 30 秒），同时适用于提示音、振动和手腕轻点",
+    "在 Apple Watch、Garmin、Fitbit、Huawei 及其他能显示手机通知的手表上实现无声手腕轻点",
+    "App Store 隐私标签：Data Not Collected（未收集数据）。设备端处理，无需账户",
+    "可通过 Apple 健康或 Health Connect 与 Apple Watch、Oura、Garmin、Whoop 和 Ultrahuman 配合使用",
+    "Apple Watch 应用，带睡眠评分表盘复杂功能和无声手腕轻点闹钟",
+    "打鼾片段分组，附时长和强度",
+    "每晚的每分钟鼾声图表",
+    "打鼾、呼吸、睡眠和生命体征趋势，可按周、月、年或全部夜晚查看",
+    "睡眠因素比较：对比有和没有某项改变的夜晚",
+    "小睡录音，带闹钟和单独的摘要",
+    "主屏幕小组件，显示评分、睡眠时间、本周情况和睡眠盈亏",
+    "iPad 双栏布局，支持分屏浏览和台前调度",
+    "备份与恢复，把每一晚都转移到同一系统的新手机",
+    "巨大声响检测，自动阈值设在比房间高 5 dB 的位置",
+    "灵动岛和锁定屏幕上的录音状态，可一键停止、在延迟期间立即开始，以及一键继续录音",
+    "“今晚”页面，提供就寝倒计时和睡前检查",
+    "睡眠因素指南，为常见止鼾办法给出试验时长",
+    "增强音频回放",
+    "睡眠储备：对照您自己的睡眠目标（6 到 10 小时）计算的每周睡眠不足",
+    "导出 7 天、30 天、全部时间或自选日期的 CSV 数据，外加某一晚的音频",
+    "录音期间的实时心率",
+    "支持 AirPods 和蓝牙麦克风",
+    "智能存储管理",
+    "就寝提醒",
+    "支持 VoiceOver 和语音控制"
+  ],
+  "review": [
     {
-          "@context": "https://schema.org",
-          "@type": "MobileApplication",
-          "name": "Snore Timeline",
-          "description": "记录鼾声和梦话，并在设备端把梦话转写成文字。配有在浅睡眠时叫醒您的智能唤醒闹钟、每夜睡眠评分和恢复评分、睡眠阶段、呼吸暂停检测，以及 Apple Watch 鼾声轻推。可通过 Apple 健康 与 Apple Watch、Oura、Garmin、Whoop 和 Ultrahuman 配合使用。完全隐私，所有处理均在设备上完成。",
-          "applicationCategory": "HealthApplication",
-          "operatingSystem": "iOS, Android, watchOS",
-          "offers": {
-                "@type": "Offer",
-                "price": "0",
-                "priceCurrency": "USD"
-          },
-          "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "ratingCount": "590",
-                "bestRating": "5",
-                "worstRating": "1"
-          },
-          "author": {
-                "@type": "Person",
-                "name": "Menelik Tucker"
-          },
-          "image": "https://snoretimeline.com/logo.png",
-          "screenshot": "https://snoretimeline.com/app-screenshot.png",
-          "url": "https://apps.apple.com/us/app/snore-timeline/id6751759381",
-          "downloadUrl": "https://apps.apple.com/us/app/snore-timeline/id6751759381",
-          "featureList": [
-                "交互式打鼾时间轴：点按任意时刻即可收听",
-                "自动打鼾检测，整夜录音，不采样",
-                "梦话检测与设备端转写",
-                "基于音频的呼吸暂停检测（非医学诊断）",
-                "在浅睡眠时叫醒您的智能唤醒闹钟",
-                "自定义闹钟铃声：导入音频文件或自行录制",
-                "每夜睡眠评分（0 到 100）",
-                "根据 HRV、静息心率、SpO2 和腕部温度得出的每夜恢复评分",
-                "对照您本人 28 晚基线评估的夜间生命体征",
-                "根据呼吸音频估算睡眠阶段（清醒、浅睡眠、深度睡眠、REM）",
-                "鼾声轻推：打鼾时响起提示音、让 iPhone 振动或轻点手腕",
-                "鼾声轻推级别：每次鼾声都轻推，或只在响亮鼾声时轻推",
-                "统一的轻推时长（2 到 30 秒），同时适用于提示音、振动和手腕轻点",
-                "在 Apple Watch、Garmin、Fitbit、Huawei 及其他能显示 iPhone 通知的手表上实现无声手腕轻点",
-                "App Store 隐私标签：Data Not Collected（未收集数据）。设备端处理，无需账户",
-                "可通过 Apple 健康 与 Apple Watch、Oura、Garmin、Whoop 和 Ultrahuman 配合使用",
-                "Apple Watch 应用，带睡眠评分表盘复杂功能和无声手腕轻点闹钟",
-                "打鼾片段分组，附时长和强度",
-                "每分钟鼾声图表和每周趋势",
-                "巨大声响检测，自动阈值设在比房间高 5 dB 的位置",
-                "灵动岛和锁定屏幕上的录音状态，中断后一键继续录音",
-                "“今晚”页面，提供就寝倒计时和睡前检查",
-                "睡眠因素指南，为常见止鼾办法给出试验时长",
-                "增强音频回放",
-                "睡眠储备：对照您自己的睡眠目标（6 到 10 小时）计算的每周睡眠不足",
-                "导出 7 天、30 天或全部时间的 CSV 数据和音频",
-                "录音期间的实时心率和 HRV",
-                "支持 AirPods 和蓝牙麦克风",
-                "智能存储管理",
-                "就寝录音提醒",
-                "支持 VoiceOver 和语音控制"
-          ],
-          "review": [
-                {
-                      "@type": "Review",
-                      "author": {
-                            "@type": "Person",
-                            "name": "mdmorz"
-                      },
-                      "datePublished": "2026-07-27",
-                      "name": "Great App",
-                      "reviewBody": "Everything needed for analysing snoring patterns, no gimmicks app",
-                      "reviewRating": {
-                            "@type": "Rating",
-                            "ratingValue": "5",
-                            "bestRating": "5",
-                            "worstRating": "1"
-                      }
-                },
-                {
-                      "@type": "Review",
-                      "author": {
-                            "@type": "Person",
-                            "name": "smjtysx"
-                      },
-                      "datePublished": "2026-07-18",
-                      "name": "好用",
-                      "reviewBody": "记录清晰完整准确，值得推荐！",
-                      "reviewRating": {
-                            "@type": "Rating",
-                            "ratingValue": "5",
-                            "bestRating": "5",
-                            "worstRating": "1"
-                      }
-                },
-                {
-                      "@type": "Review",
-                      "author": {
-                            "@type": "Person",
-                            "name": "MoralSuperiorityComplex"
-                      },
-                      "datePublished": "2026-07-14",
-                      "name": "Thank you for making my life better. CEO in California.",
-                      "reviewBody": "Thank you for making my life better. CEO in California.",
-                      "reviewRating": {
-                            "@type": "Rating",
-                            "ratingValue": "5",
-                            "bestRating": "5",
-                            "worstRating": "1"
-                      }
-                },
-                {
-                      "@type": "Review",
-                      "author": {
-                            "@type": "Person",
-                            "name": "snap hater lol"
-                      },
-                      "datePublished": "2026-07-02",
-                      "name": "Absolute game changer",
-                      "reviewBody": "It’s really amazing how people can built an actually good app, It’s also all free. nothing locked behind a paywall! it’s so incredibly helpful and incredible",
-                      "reviewRating": {
-                            "@type": "Rating",
-                            "ratingValue": "5",
-                            "bestRating": "5",
-                            "worstRating": "1"
-                      }
-                },
-                {
-                      "@type": "Review",
-                      "author": {
-                            "@type": "Person",
-                            "name": "Jerooskii"
-                      },
-                      "datePublished": "2026-07-02",
-                      "name": "Todo lo necesario!",
-                      "reviewBody": "Graba ronquidos y tiene la opción de que se guarden únicamente los que se detectan.\n\nTiene despertador incluido opcional y el resumen de la noche es completo y me ha ayudado a dar seguimiento a mis hábitos de sueño\n\nSúper recomendada y el diseño de interfaz es impecable",
-                      "reviewRating": {
-                            "@type": "Rating",
-                            "ratingValue": "5",
-                            "bestRating": "5",
-                            "worstRating": "1"
-                      }
-                },
-                {
-                      "@type": "Review",
-                      "author": {
-                            "@type": "Person",
-                            "name": "Mic winter"
-                      },
-                      "datePublished": "2026-06-23",
-                      "name": "👍",
-                      "reviewBody": "❤️￼ best snore app I’ve used yet",
-                      "reviewRating": {
-                            "@type": "Rating",
-                            "ratingValue": "5",
-                            "bestRating": "5",
-                            "worstRating": "1"
-                      }
-                },
-                {
-                      "@type": "Review",
-                      "author": {
-                            "@type": "Person",
-                            "name": "Sasanki124"
-                      },
-                      "datePublished": "2026-06-22",
-                      "name": "Thank you",
-                      "reviewBody": "Thank you for making this free. You are the best",
-                      "reviewRating": {
-                            "@type": "Rating",
-                            "ratingValue": "5",
-                            "bestRating": "5",
-                            "worstRating": "1"
-                      }
-                },
-                {
-                      "@type": "Review",
-                      "author": {
-                            "@type": "Person",
-                            "name": "Jj hiker"
-                      },
-                      "datePublished": "2026-06-16",
-                      "name": "Three thumbs up!",
-                      "reviewBody": "What an impressive app!  \n\nIncredibly robust, long feature list with lots of anticipated needs and corresponding features. Super impressed with what's there!   Kudos to the developer for the level of maturity obtained.  If I had a third hand - it'd be rated three thumbs up!",
-                      "reviewRating": {
-                            "@type": "Rating",
-                            "ratingValue": "5",
-                            "bestRating": "5",
-                            "worstRating": "1"
-                      }
-                },
-                {
-                      "@type": "Review",
-                      "author": {
-                            "@type": "Person",
-                            "name": "DarthMike98"
-                      },
-                      "datePublished": "2026-06-10",
-                      "name": "Amazing app",
-                      "reviewBody": "Well written app. Using it is a delight! Just tracked my first sleep!",
-                      "reviewRating": {
-                            "@type": "Rating",
-                            "ratingValue": "5",
-                            "bestRating": "5",
-                            "worstRating": "1"
-                      }
-                },
-                {
-                      "@type": "Review",
-                      "author": {
-                            "@type": "Person",
-                            "name": "UndertakerActual"
-                      },
-                      "datePublished": "2026-06-09",
-                      "name": "Great App!",
-                      "reviewBody": "I hardly ever write reviews, but I want other people like myself (skeptics by nature) to know that this is an excellent app that preforms exactly as advertised, and most importantly, without ANY additional fees, subscriptions, ads, paywalls, etc. \n\nI learned about this app on Reddit, from the developer himself, I believe. I decided to give it a try, and was pleasantly surprised to find out if it does exactly what it said it would do. A rare find these days! Highly recommend if you’re looking for a solid, straightforward snore app.",
-                      "reviewRating": {
-                            "@type": "Rating",
-                            "ratingValue": "5",
-                            "bestRating": "5",
-                            "worstRating": "1"
-                      }
-                },
-                {
-                      "@type": "Review",
-                      "author": {
-                            "@type": "Person",
-                            "name": "Emma.abcd"
-                      },
-                      "datePublished": "2026-06-07",
-                      "name": "Best app for sleep tracker",
-                      "reviewBody": "I’ve searched and tested a lot of different sleep tracker but this one is honestly the best. The recording settings are very good and so is the sleep analysis. And compared to other apps every features are free! I would definitely recommend this to anyone who wants to understand better their sleep!",
-                      "reviewRating": {
-                            "@type": "Rating",
-                            "ratingValue": "5",
-                            "bestRating": "5",
-                            "worstRating": "1"
-                      }
-                },
-                {
-                      "@type": "Review",
-                      "author": {
-                            "@type": "Person",
-                            "name": "Mohammed😀"
-                      },
-                      "datePublished": "2026-06-07",
-                      "name": "Better than other paid apps!",
-                      "reviewBody": "I am surprised this app is free because it works better than other premium snore recording apps that cost money. Much easier to navigate and listen to recordings compared to other apps. Kudos to the developer!",
-                      "reviewRating": {
-                            "@type": "Rating",
-                            "ratingValue": "5",
-                            "bestRating": "5",
-                            "worstRating": "1"
-                      }
-                }
-          ]
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "mdmorz"
+      },
+      "datePublished": "2026-09-27",
+      "name": "Great App",
+      "reviewBody": "Everything needed for analysing snoring patterns, no gimmicks app",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "smjtysx"
+      },
+      "datePublished": "2026-09-19",
+      "name": "好用",
+      "reviewBody": "记录清晰完整准确，值得推荐！",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "MoralSuperiorityComplex"
+      },
+      "datePublished": "2026-09-15",
+      "name": "Thank you for making my life better. CEO in California.",
+      "reviewBody": "Thank you for making my life better. CEO in California.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "snap hater lol"
+      },
+      "datePublished": "2026-08-24",
+      "name": "Absolute game changer",
+      "reviewBody": "It’s really amazing how people can built an actually good app, It’s also all free. nothing locked behind a paywall! it’s so incredibly helpful and incredible",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Jerooskii"
+      },
+      "datePublished": "2026-08-22",
+      "name": "Todo lo necesario!",
+      "reviewBody": "Graba ronquidos y tiene la opción de que se guarden únicamente los que se detectan.\n\nTiene despertador incluido opcional y el resumen de la noche es completo y me ha ayudado a dar seguimiento a mis hábitos de sueño\n\nSúper recomendada y el diseño de interfaz es impecable",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Mic winter"
+      },
+      "datePublished": "2026-08-07",
+      "name": "👍",
+      "reviewBody": "❤️￼ best snore app I’ve used yet",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Sasanki124"
+      },
+      "datePublished": "2026-07-27",
+      "name": "Thank you",
+      "reviewBody": "Thank you for making this free. You are the best",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Jj hiker"
+      },
+      "datePublished": "2026-07-02",
+      "name": "Three thumbs up!",
+      "reviewBody": "What an impressive app!  \n\nIncredibly robust, long feature list with lots of anticipated needs and corresponding features. Super impressed with what's there!   Kudos to the developer for the level of maturity obtained.  If I had a third hand - it'd be rated three thumbs up!",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "DarthMike98"
+      },
+      "datePublished": "2026-06-16",
+      "name": "Amazing app",
+      "reviewBody": "Well written app. Using it is a delight! Just tracked my first sleep!",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "UndertakerActual"
+      },
+      "datePublished": "2026-06-09",
+      "name": "Great App!",
+      "reviewBody": "I hardly ever write reviews, but I want other people like myself (skeptics by nature) to know that this is an excellent app that preforms exactly as advertised, and most importantly, without ANY additional fees, subscriptions, ads, paywalls, etc. \n\nI learned about this app on Reddit, from the developer himself, I believe. I decided to give it a try, and was pleasantly surprised to find out if it does exactly what it said it would do. A rare find these days! Highly recommend if you’re looking for a solid, straightforward snore app.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Emma.abcd"
+      },
+      "datePublished": "2026-06-07",
+      "name": "Best app for sleep tracker",
+      "reviewBody": "I’ve searched and tested a lot of different sleep tracker but this one is honestly the best. The recording settings are very good and so is the sleep analysis. And compared to other apps every features are free! I would definitely recommend this to anyone who wants to understand better their sleep!",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Mohammed😀"
+      },
+      "datePublished": "2026-05-23",
+      "name": "Better than other paid apps!",
+      "reviewBody": "I am surprised this app is free because it works better than other premium snore recording apps that cost money. Much easier to navigate and listen to recordings compared to other apps. Kudos to the developer!",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
     }
+  ]
+}
     </script>
     <!-- FAQ Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -381,7 +388,15 @@
           "name": "为什么录音在半夜停了？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "通常是来电、其他应用占用了麦克风，或 AirPods 断开连接。请让手机接着电，并开启睡眠专注模式。万一录音还是被打断，锁定屏幕上会出现“继续录音”按钮。"
+            "text": "通常是来电、其他应用占用了麦克风，或 AirPods 断开连接。请让手机接着电，并开启睡眠专注模式或勿扰模式。万一录音还是被打断，应用会尝试自动恢复。如果在 iPhone 上恢复不了，锁定屏幕上会出现“继续录音”按钮。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "在 Android 上，为什么应用更新后录音停了？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google Play 常在夜间安装更新，而安装时 Android 会关闭应用。只要通知、全屏通知和勿扰模式中的闹钟都已允许，Snore Timeline 就会自动重新开始录音。如有未开启的项，第二天早上的横幅会提供开启按钮。"
           }
         },
         {
@@ -389,7 +404,7 @@
           "name": "我的录音在哪里？怎么分享？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "点按片段上的下载箭头，就能把这段剪辑存到“文件”App。想要整晚的内容，就打开“导出报告”，得到一个包含音频和电子表格的 ZIP，可以直接发给医生。"
+            "text": "点按一个片段，再点按片段页面底部的“将音频存储到‘文件’”（Android 上为“保存音频”）。想要整晚的内容，就点按当晚页面顶部的分享按钮，选择“电子表格”，并打开“音频”。您会得到一个 ZIP，可以直接发给医生。"
           }
         },
         {
@@ -397,7 +412,7 @@
           "name": "能配合我的 Apple Watch 或其他手表使用吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "录音由手机完成。手表通过 Apple 健康或 Health Connect 补充心率、HRV 和血氧数据；Apple Watch、Garmin、Fitbit 和大多数其他手表，还能在您打鼾时轻点您的手腕。"
+            "text": "录音由手机完成。手表通过 Apple 健康或 Health Connect 补充心率和血氧数据，在 iPhone 上还有 HRV；Apple Watch、Garmin、Fitbit 和大多数其他手表，还能在您打鼾时轻点您的手腕。"
           }
         },
         {
@@ -414,6 +429,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "是的，所有功能都免费，没有广告，也没有订阅。无需账户，检测在您的手机上运行，不会上传任何内容。App Store 隐私标签显示为“未收集数据”。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "它能捕捉到无声的呼吸停顿吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "能。应用找到的呼吸中断约有 70% 是无声的。在睡眠实验室测试中，对于多数患有重度睡眠呼吸暂停的人群，它找到了约 60% 的完全阻塞；程度较轻时约为 20%，所以请把次数看作最低值。它不能诊断睡眠呼吸暂停。"
           }
         },
         {
@@ -444,9 +467,7 @@
     <!-- Hero Section -->
     <main id="main" tabindex="-1">
     <section class="hero" aria-label="主图区域">
-        <canvas id="hero-shader" aria-hidden="true"></canvas>
-        <div class="hero-bg-orb hero-bg-orb-1"></div>
-        <div class="hero-bg-orb hero-bg-orb-2"></div>
+        <!-- Animated background elements -->
         <div class="hero-stars">
             <div class="star star-1"></div>
             <div class="star star-2"></div>
@@ -455,14 +476,12 @@
             <div class="star star-5"></div>
         </div>
 
-        <div class="container hero-content">
-            <article class="hero-text">
-                <h1 class="hero-title">
-                    <span class="hero-title-line">听完整的一夜，而不是零星采样。</span>
-                </h1>
-                <p class="hero-subtitle">
-                    昨晚的打鼾、梦话、磨牙和呼吸暂停，都排在一条时间轴上，点按即可播放。免费，无需账户，也没有订阅。
-                </p>
+        <!-- Each step shows one slide in the phone. A slide is an <img> or a muted <video>;
+             --focus is how far the phone moves up on small screens to show the part described. -->
+        <div class="container ht" id="hero-steps">
+            <div class="ht-text">
+                <h1 class="hero-title ht-title">听完整的一夜，而不是零星采样。</h1>
+                <p class="hero-subtitle ht-sub">打鼾、梦话和呼吸暂停，都排在一条时间轴上，点按即可播放。免费，无需账户。</p>
                 <div class="hero-buttons">
                     <a href="https://apps.apple.com/app/apple-store/id6751759381?pt=126594410&ct=Marketing%20Website&mt=8" class="app-store-badge app-store-badge-large" data-store-badge="ios" target="_blank" rel="noopener noreferrer">
                         <svg viewBox="0 0 24 24" fill="currentColor">
@@ -484,7 +503,6 @@
                     </a>
                 </div>
                 <p class="hero-rating"><span class="hero-rating-stars">★★★★★</span> 深受 App Store 与 Google Play 用户喜爱</p>
-                <p class="hero-tip-nudge">iOS 和 Android 免费</p>
                 <div class="hero-trust-badges">
                     <div class="trust-badge">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -507,29 +525,43 @@
                         <span>无订阅</span>
                     </div>
                 </div>
-            </article>
-            <aside class="hero-visual" aria-label="应用预览">
-                <div class="phone-scene" id="phone-scene">
-                    <div class="phone-glow"></div>
-                    <span class="phone-contact-shadow" aria-hidden="true"></span>
-                    <div class="phone-float">
-                        <div class="phone-swing">
-                            <div class="phone-3d">
-                                <div class="phone-frame">
-                                    <div class="phone-screen">
-                                        <video id="hero-video" poster="/hero-tour/zh-poster.webp?v=10" class="app-screenshot" width="720" height="1566" muted loop playsinline aria-label="Snore Timeline 展示一整晚：时间轴，回放一段打鼾、一段梦话和一声巨响，睡眠评分和睡眠阶段，以及手表生命体征">
-                            <source src="/hero-tour/zh.mp4?v=10" type="video/mp4">
-                            <source src="/hero-tour/zh.webm?v=10" type="video/webm">
-                        </video>
-                                        <span class="phone-island" aria-hidden="true"></span>
-                                        <span class="phone-glare" aria-hidden="true"></span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+            </div>
+            <div class="ht-window" role="img" aria-label="iPhone 上的 Snore Timeline：一晚的鼾声图表、鼾声列表、手表生命体征、趋势，以及开始录音的按钮">
+                <div class="phone-frame ht-phone" style="--focus:-26%">
+                    <div class="phone-screen">
+                            <video class="ht-slide is-on" poster="/hero/zh/night-poster.webp?v=3" src="/hero/zh/night.mp4?v=3" width="640" height="1392" muted playsinline preload="auto" aria-hidden="true" style="--focus:-26%" data-marks='[[0.3,3.0,50,32.6,99,13,"r"],[3.9,6.2,15.6,63.0,30.3,7.8,"l"],[6.4,8.5,50,81.3,20,8,"r"]]'></video>
+                            <video class="ht-slide" poster="/hero/zh/snores-poster.webp?v=3" src="/hero/zh/snores.mp4?v=3" width="640" height="1392" muted playsinline preload="none" aria-hidden="true" style="--focus:0%" data-marks='[[0.2,2.4,86.1,28.4,18,8.5,"r"],[3.3,7.6,50,35.3,100,8,"r"]]'></video>
+                            <video class="ht-slide" poster="/hero/zh/vitals-poster.webp?v=1" src="/hero/zh/vitals.mp4?v=1" width="640" height="1392" muted playsinline preload="none" aria-hidden="true" style="--focus:0%" data-marks='[[0.3,1.88,76.9,29.6,40.3,6.2,"r"],[1.98,3.72,79.1,34.6,35.9,6.2,"r"],[4.78,6.83,30,39.7,58,6.5,"l"]]'></video>
+                            <video class="ht-slide" poster="/hero/zh/trends-poster.webp?v=1" src="/hero/zh/trends.mp4?v=1" width="640" height="1392" muted playsinline preload="none" aria-hidden="true" style="--focus:0%" data-marks='[[4.98,99,50,19.7,97,6.6,"r"]]'></video>
+                            <video class="ht-slide" poster="/hero/zh/tonight-poster.webp?v=3" src="/hero/zh/tonight.mp4?v=3" width="640" height="1392" muted playsinline preload="none" aria-hidden="true" style="--focus:-40%" data-marks='[[0.3,1.95,50,56.5,92,8,"r"],[6.2,10.1,50,75.6,104,24,"r"]]'></video>
+                        <div class="phone-island"></div>
                     </div>
+                    <svg class="ht-marks" viewBox="0 0 100 217.4" aria-hidden="true"><path pathLength="1"/><path pathLength="1"/></svg>
                 </div>
-            </aside>
+            </div>
+            <div class="ht-side">
+                <ol class="ht-steps">
+                        <li class="ht-step is-on">
+                            <button type="button" aria-current="true"><span class="ht-step-title">看清整晚</span><span class="ht-step-text">每一次鼾声、梦话和停顿，精确到分钟。</span></button>
+                        </li>
+                        <li class="ht-step">
+                            <button type="button" aria-current="false"><span class="ht-step-title">每段鼾声都能播放</span><span class="ht-step-text">每一段都标有时间和响度。</span></button>
+                        </li>
+                        <li class="ht-step">
+                            <button type="button" aria-current="false"><span class="ht-step-title">加入手表的心率数据</span><span class="ht-step-text">把静息心率与鼾声放在一起看。</span></button>
+                        </li>
+                        <li class="ht-step">
+                            <button type="button" aria-current="false"><span class="ht-step-title">找出什么管用</span><span class="ht-step-text">比较用了和没用某种办法的夜晚。</span></button>
+                        </li>
+                        <li class="ht-step">
+                            <button type="button" aria-current="false"><span class="ht-step-title">睡前点一下麦克风</span><span class="ht-step-text">放下手机，安心睡觉。应用会一直录到早上。</span></button>
+                        </li>
+                </ol>
+                <div class="ht-bar">
+                    <div class="ht-dots"><button type="button" class="ht-dot is-on" aria-label="看清整晚"></button><button type="button" class="ht-dot" aria-label="点按任意鼾声即可收听"></button><button type="button" class="ht-dot" aria-label="加入手表的心率数据"></button><button type="button" class="ht-dot" aria-label="找出什么管用"></button><button type="button" class="ht-dot" aria-label="睡前点一下麦克风"></button></div>
+                    <button type="button" class="ht-pause" aria-label="暂停" data-play="Play" data-pause="Pause"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="ht-i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="ht-i-play" d="M8 5l11 7-11 7z"/></svg></button>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -551,32 +583,7 @@
                 <p class="section-subtitle cursive">没有挑选</p>
             </div>
 
-            <div class="rv-panel" id="reviewsPanel" data-rv-state="static"
-                data-rv-nobreakdown="（未公布星级分布）"
-                data-rv-histlabel="评分分布：{rows}"
-                data-rv-justnow="刚刚"
-                data-rv-updatedpre="每小时核对 · 最近一次新评分 "
-                data-rv-updatedpost=""
-                data-rv-starslabel="5 星中的 {n} 星"
-                data-rv-newtag="最新"
-                data-rv-readmore="阅读完整评价"
-                data-rv-readreply="查看开发者回复"
-                data-rv-translate="翻译"
-                data-rv-translating="翻译中…"
-                data-rv-alreadylang="已是您的语言"
-                data-rv-translated="已翻译"
-                data-rv-translatefailed="翻译失败，点按重试"
-                data-rv-empty="暂时没有符合该筛选条件的评价。"
-                data-rv-emptycountry="{country}有 {n} 个评分，但还没有文字评价。"
-                data-rv-showing="显示 {total} 条文字评价中的 {shown} 条"
-                data-rv-showingone="显示唯一一条文字评价"
-                data-rv-showall="显示全部 {n} 条评价"
-                data-rv-weeknone="本周没有新的文字评价。没有文字的评分已计入上方。"
-                data-rv-weekone="{n} 条新的文字评价"
-                data-rv-weekmany="{n} 条新的文字评价"
-                data-rv-nrating="{n} 个评分"
-                data-rv-nratings="{n} 个评分"
-                data-rv-devresponse="开发者回复">
+            <div class="rv-panel" id="reviewsPanel" data-rv-state="static">
                 <div class="rv-summary">
                     <div class="rv-summary-top">
                         <label class="rv-select rv-select-scope">
@@ -599,6 +606,7 @@
                         <div class="rv-bar-row"><span class="rv-bar-label">2★</span><span class="rv-bar"><span class="rv-bar-fill" style="width:0%"></span></span><span class="rv-bar-num">0</span></div>
                         <div class="rv-bar-row"><span class="rv-bar-label">1★</span><span class="rv-bar"><span class="rv-bar-fill" style="width:0.6%"></span></span><span class="rv-bar-num">2</span></div>
                     </div>
+
                 </div>
 
                 <p class="rv-updated" data-rv="updated">
@@ -649,10 +657,10 @@
                     <article class="rv-card">
                         <div class="rv-card-top">
                             <span class="rv-card-stars"><span class="rv-star-on">★★★★★</span></span>
-                            <span class="rv-card-date">2026-07-27</span>
+                            <span class="rv-card-date">2026-09-27</span>
                         </div>
                         <h3 class="rv-card-title">Great App</h3>
-                        <p class="rv-card-body">Everything needed for analysing snoring patterns, no gimmicks app</p>
+                        <p class="rv-card-body">I looked at several sleep/snore trackers online and Snore Timeline takes the cake against all the others. The interface is clean and easy to navigate. There are numerous settings available to customize your sleep tracking and events. It can be set to not only log events but ping your watch, phone, or both when an event triggers. You can delay when to start recording and there’s also options for Bluetooth (if you have earbuds in at night) or your phone. This app is amazing and highly recommendable. The only thing that could make this app better would be the ability to change from Celsius to Fahrenheit on the wrist temp. But that doesn’t lower my rating on the app; I still find it totally amazing! And it’s free.</p>
                         <div class="rv-card-foot">
                             <span class="rv-card-author">mdmorz</span>
                             <span class="rv-card-meta">🇮🇳 India · v4.10</span>
@@ -661,10 +669,10 @@
                     <article class="rv-card">
                         <div class="rv-card-top">
                             <span class="rv-card-stars"><span class="rv-star-on">★★★★★</span></span>
-                            <span class="rv-card-date">2026-07-18</span>
+                            <span class="rv-card-date">2026-09-19</span>
                         </div>
-                        <h3 class="rv-card-title">好用</h3>
-                        <p class="rv-card-body">记录清晰完整准确，值得推荐！</p>
+                        <h3 class="rv-card-title">Everything needed for analysing snoring patterns, no gimmicks app</h3>
+                        <p class="rv-card-body">好用</p>
                         <div class="rv-card-foot">
                             <span class="rv-card-author">smjtysx</span>
                             <span class="rv-card-meta">🇨🇳 China · v4.9</span>
@@ -673,9 +681,9 @@
                     <article class="rv-card">
                         <div class="rv-card-top">
                             <span class="rv-card-stars"><span class="rv-star-on">★★★★★</span></span>
-                            <span class="rv-card-date">2026-07-14</span>
+                            <span class="rv-card-date">2026-09-15</span>
                         </div>
-                        <h3 class="rv-card-title">Thank you for making my life better. CEO in California.</h3>
+                        <h3 class="rv-card-title">记录清晰完整准确，值得推荐！</h3>
                         <p class="rv-card-body">Thank you for making my life better. CEO in California.</p>
                         <div class="rv-card-foot">
                             <span class="rv-card-author">MoralSuperiorityComplex</span>
@@ -685,10 +693,10 @@
                     <article class="rv-card">
                         <div class="rv-card-top">
                             <span class="rv-card-stars"><span class="rv-star-on">★★★★★</span></span>
-                            <span class="rv-card-date">2026-07-02</span>
+                            <span class="rv-card-date">2026-08-24</span>
                         </div>
-                        <h3 class="rv-card-title">Absolute game changer</h3>
-                        <p class="rv-card-body">It’s really amazing how people can built an actually good app, It’s also all free. nothing locked behind a paywall! it’s so incredibly helpful and incredible</p>
+                        <h3 class="rv-card-title">Thank you for making my life better. CEO in California.</h3>
+                        <p class="rv-card-body">Absolute game changer</p>
                         <div class="rv-card-foot">
                             <span class="rv-card-author">snap hater lol</span>
                             <span class="rv-card-meta">🇺🇸 United States · v4.8</span>
@@ -697,14 +705,10 @@
                     <article class="rv-card">
                         <div class="rv-card-top">
                             <span class="rv-card-stars"><span class="rv-star-on">★★★★★</span></span>
-                            <span class="rv-card-date">2026-07-02</span>
+                            <span class="rv-card-date">2026-08-22</span>
                         </div>
-                        <h3 class="rv-card-title">Todo lo necesario!</h3>
-                        <p class="rv-card-body">Graba ronquidos y tiene la opción de que se guarden únicamente los que se detectan.
-
-Tiene despertador incluido opcional y el resumen de la noche es completo y me ha ayudado a dar seguimiento a mis hábitos de sueño
-
-Súper recomendada y el diseño de interfaz es impecable</p>
+                        <h3 class="rv-card-title">It’s really amazing how people can built an actually good app, It’s also all free. nothing locked behind a paywall! it’s so incredibly helpful and incredible</h3>
+                        <p class="rv-card-body">Todo lo necesario!</p>
                         <div class="rv-card-foot">
                             <span class="rv-card-author">Jerooskii</span>
                             <span class="rv-card-meta">🇲🇽 Mexico · v4.8</span>
@@ -713,9 +717,13 @@ Súper recomendada y el diseño de interfaz es impecable</p>
                     <article class="rv-card">
                         <div class="rv-card-top">
                             <span class="rv-card-stars"><span class="rv-star-on">★★★★★</span></span>
-                            <span class="rv-card-date">2026-06-23</span>
+                            <span class="rv-card-date">2026-08-07</span>
                         </div>
-                        <h3 class="rv-card-title">👍</h3>
+                        <h3 class="rv-card-title">Graba ronquidos y tiene la opción de que se guarden únicamente los que se detectan.
+
+Tiene despertador incluido opcional y el resumen de la noche es completo y me ha ayudado a dar seguimiento a mis hábitos de sueño
+
+Súper recomendada y el diseño de interfaz es impecable</h3>
                         <p class="rv-card-body">❤️￼ best snore app I’ve used yet</p>
                         <div class="rv-card-foot">
                             <span class="rv-card-author">Mic winter</span>
@@ -725,7 +733,7 @@ Súper recomendada y el diseño de interfaz es impecable</p>
                     <article class="rv-card">
                         <div class="rv-card-top">
                             <span class="rv-card-stars"><span class="rv-star-on">★★★★★</span></span>
-                            <span class="rv-card-date">2026-06-22</span>
+                            <span class="rv-card-date">2026-07-27</span>
                         </div>
                         <h3 class="rv-card-title">Thank you</h3>
                         <p class="rv-card-body">Thank you for making this free. You are the best</p>
@@ -737,7 +745,7 @@ Súper recomendada y el diseño de interfaz es impecable</p>
                     <article class="rv-card">
                         <div class="rv-card-top">
                             <span class="rv-card-stars"><span class="rv-star-on">★★★★★</span></span>
-                            <span class="rv-card-date">2026-06-16</span>
+                            <span class="rv-card-date">2026-07-02</span>
                         </div>
                         <h3 class="rv-card-title">Three thumbs up!</h3>
                         <p class="rv-card-body">What an impressive app!  
@@ -751,7 +759,7 @@ Incredibly robust, long feature list with lots of anticipated needs and correspo
                     <article class="rv-card">
                         <div class="rv-card-top">
                             <span class="rv-card-stars"><span class="rv-star-on">★★★★★</span></span>
-                            <span class="rv-card-date">2026-06-10</span>
+                            <span class="rv-card-date">2026-06-16</span>
                         </div>
                         <h3 class="rv-card-title">Amazing app</h3>
                         <p class="rv-card-body">Well written app. Using it is a delight! Just tracked my first sleep!</p>
@@ -789,7 +797,7 @@ I learned about this app on Reddit, from the developer himself, I believe. I dec
                     <article class="rv-card">
                         <div class="rv-card-top">
                             <span class="rv-card-stars"><span class="rv-star-on">★★★★★</span></span>
-                            <span class="rv-card-date">2026-06-07</span>
+                            <span class="rv-card-date">2026-05-23</span>
                         </div>
                         <h3 class="rv-card-title">Better than other paid apps!</h3>
                         <p class="rv-card-body">I am surprised this app is free because it works better than other premium snore recording apps that cost money. Much easier to navigate and listen to recordings compared to other apps. Kudos to the developer!</p>
@@ -823,7 +831,7 @@ I learned about this app on Reddit, from the developer himself, I believe. I dec
             <div class="hv-trust-item">
                 <span class="hv-trust-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16v10H4zM2.5 7h19v4h-19zM12 7v14"/><path d="M12 7c-1.5-3.5-6-3.5-6-1s4 1 6 1zm0 0c1.5-3.5 6-3.5 6-1s-4 1-6 1z"/></svg></span>
                 <h3>无订阅</h3>
-                <p>所有功能免费，靠打赏维持。</p>
+                <p>所有功能免费，靠捐赠维持。</p>
             </div>
             <div class="hv-trust-item">
                 <span class="hv-trust-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h1.5M7 8v8M10.5 5v14M14 9v6M17.5 6.5v11M21 12h-1"/></svg></span>
@@ -839,15 +847,19 @@ I learned about this app on Reddit, from the developer himself, I believe. I dec
             <h2 class="section-title" id="faq-heading">常见问题</h2>
             <details class="hv-q">
                 <summary>为什么录音在半夜停了？</summary>
-                <p>通常是来电、其他应用占用了麦克风，或 AirPods 断开连接。请让手机接着电，并开启睡眠专注模式。万一录音还是被打断，锁定屏幕上会出现“继续录音”按钮。<a href="/zh/support/troubleshooting#stopped-recording">修复中断的录音</a></p>
+                <p>通常是来电、其他应用占用了麦克风，或 AirPods 断开连接。请让手机接着电，并开启睡眠专注模式或勿扰模式。万一录音还是被打断，应用会尝试自动恢复。如果在 iPhone 上恢复不了，锁定屏幕上会出现“继续录音”按钮。<a href="/zh/support/troubleshooting#stopped-recording">修复中断的录音</a></p>
+            </details>
+            <details class="hv-q">
+                <summary>在 Android 上，为什么应用更新后录音停了？</summary>
+                <p>Google Play 常在夜间安装更新，而安装时 Android 会关闭应用。只要通知、全屏通知和勿扰模式中的闹钟都已允许，Snore Timeline 就会自动重新开始录音。如有未开启的项，第二天早上的横幅会提供开启按钮。 <a href="/zh/support/android#app-updates">应用更新时继续录音</a></p>
             </details>
             <details class="hv-q">
                 <summary>我的录音在哪里？怎么分享？</summary>
-                <p>点按片段上的下载箭头，就能把这段剪辑存到“文件”App。想要整晚的内容，就打开“导出报告”，得到一个包含音频和电子表格的 ZIP，可以直接发给医生。<a href="/zh/support/export-and-sharing">导出与分享</a></p>
+                <p>点按一个片段，再点按片段页面底部的“将音频存储到‘文件’”（Android 上为“保存音频”）。想要整晚的内容，就点按当晚页面顶部的分享按钮，选择“电子表格”，并打开“音频”。您会得到一个 ZIP，可以直接发给医生。<a href="/zh/support/export-and-sharing">导出与分享</a></p>
             </details>
             <details class="hv-q">
                 <summary>能配合我的 Apple Watch 或其他手表使用吗？</summary>
-                <p>录音由手机完成。手表通过 Apple 健康或 Health Connect 补充心率、HRV 和血氧数据；Apple Watch、Garmin、Fitbit 和大多数其他手表，还能在您打鼾时轻点您的手腕。<a href="/zh/support/apple-watch">手表与可穿戴设备</a></p>
+                <p>录音由手机完成。手表通过 Apple 健康或 Health Connect 补充心率和血氧数据，在 iPhone 上还有 HRV；Apple Watch、Garmin、Fitbit 和大多数其他手表，还能在您打鼾时轻点您的手腕。<a href="/zh/support/apple-watch">手表与可穿戴设备</a></p>
             </details>
             <details class="hv-q">
                 <summary>它能把我的鼾声和伴侣的鼾声、风扇或音乐区分开吗？</summary>
@@ -856,6 +868,10 @@ I learned about this app on Reddit, from the developer himself, I believe. I dec
             <details class="hv-q">
                 <summary>真的免费吗？我的数据会怎样？</summary>
                 <p>是的，所有功能都免费，没有广告，也没有订阅。无需账户，检测在您的手机上运行，不会上传任何内容。App Store 隐私标签显示为“未收集数据”。</p>
+            </details>
+            <details class="hv-q">
+                <summary>它能捕捉到无声的呼吸停顿吗？</summary>
+                <p>能。应用找到的呼吸中断约有 70% 是无声的。在睡眠实验室测试中，对于多数患有重度睡眠呼吸暂停的人群，它找到了约 60% 的完全阻塞；程度较轻时约为 20%，所以请把次数看作最低值。它不能诊断睡眠呼吸暂停。<a href="/zh/support/breathing-disruptions">呼吸中断</a></p>
             </details>
             <details class="hv-q">
                 <summary>它能检测睡眠呼吸暂停吗？</summary>
@@ -879,9 +895,9 @@ I learned about this app on Reddit, from the developer himself, I believe. I dec
                 <img class="hv-tip-icon" src="/logo.png" alt="" width="56" height="56">
                 <span class="hv-tip-text">
                     <strong>免费，由一个人开发</strong>
-                    <span>如果 Snore Timeline 帮到了您，可以打赏一次。不会自动续费。</span>
+                    <span>如果 Snore Timeline 帮到了您，可以捐赠一次。不会自动续费。</span>
                 </span>
-                <span class="hv-tip-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4h2c.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="currentColor"/></svg>打赏一次</span>
+                <span class="hv-tip-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4h2c.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="currentColor"/></svg>捐赠</span>
             </a>
         </div>
     </section>
@@ -974,6 +990,7 @@ I learned about this app on Reddit, from the developer himself, I believe. I dec
                     <li><a href="/zh/support/android">Android</a></li>
                     <li><a href="/zh/support/faq">常见问题</a></li>
                     <li><a href="/zh/support/contact">联系我们</a></li>
+                    <li><a href="/zh/tip">捐赠</a></li>
                 </ul>
             </div>
         </div>
@@ -989,6 +1006,6 @@ I learned about this app on Reddit, from the developer himself, I believe. I dec
         <a href="https://apps.apple.com/app/apple-store/id6751759381?pt=126594410&ct=Marketing%20Website&mt=8" class="btn btn-primary" data-store-cta target="_blank" rel="noopener noreferrer"><svg class="store-cta-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>下载</a>
     </div>
 
-    <script src="../script.js?v=38"></script>
+    <script src="../script.js?v=40"></script>
 </body>
 </html>

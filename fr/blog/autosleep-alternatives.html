@@ -82,9 +82,9 @@
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://snoretimeline.com/fr/"},
-        {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://snoretimeline.com/fr/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "Alternatives à AutoSleep (2026) : face à Apple Santé et Snore Timeline", "item": "https://snoretimeline.com/fr/blog/autosleep-alternatives"}
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://snoretimeline.com/fr/" },
+        { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://snoretimeline.com/fr/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Alternatives à AutoSleep (2026) : face à Apple Santé et Snore Timeline", "item": "https://snoretimeline.com/fr/blog/autosleep-alternatives" }
       ]
     }
     </script>
@@ -95,14 +95,14 @@
       "headline": "Alternatives à AutoSleep (2026) : face à Apple Santé et Snore Timeline",
       "description": "AutoSleep, l'app Santé d'Apple et Snore Timeline, plus cinq applis de sommeil pour Apple Watch : prix, suivi auto, réveil intelligent, son, précision.",
       "url": "https://snoretimeline.com/fr/blog/autosleep-alternatives",
-      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://snoretimeline.com/fr/blog/autosleep-alternatives"},
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://snoretimeline.com/fr/blog/autosleep-alternatives" },
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-11-08",
       "dateModified": "2026-11-08",
       "articleSection": "Compare",
       "inLanguage": "fr",
-      "author": {"@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about"},
-      "publisher": {"@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": {"@type": "ImageObject", "url": "https://snoretimeline.com/logo.png"}},
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/fr/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/fr/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/fr/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/fr/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } },
       "citation": [
         {"@type": "CreativeWork", "name": "AutoSleep on the App Store", "url": "https://apps.apple.com/us/app/id1164801111"},
         {"@type": "CreativeWork", "name": "AutoSleep", "url": "https://autosleepapp.tantsissa.com/"},
@@ -133,19 +133,47 @@
         {"@type": "CreativeWork", "name": "Sleep Cycle Freemium vs. Premium Features", "url": "https://support.sleepcycle.com/hc/en-us/articles/206704909-Sleep-Cycle-Freemium-vs-Premium-Features"},
         {"@type": "CreativeWork", "name": "Share your health data on iPhone", "url": "https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios"}
       ],
-      "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"]}
+      "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"] }
     }
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "AutoSleep est-elle meilleure que l'app Santé intégrée d'Apple ?", "acceptedAnswer": {"@type": "Answer", "text": "Elle en fait plus avec la même montre, siestes et réveil intelligent compris, sans horaires à respecter. L'app d'Apple est gratuite et AutoSleep peut afficher ses phases : beaucoup de propriétaires utilisent donc les deux."}},
-        {"@type": "Question", "name": "AutoSleep fonctionne-t-elle sans Apple Watch ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Sa fiche indique qu'elle en exige une, et même son mode temps au lit utilise la montre. Pour les applis qui fonctionnent avec le téléphone seul, voir les meilleures applis gratuites de suivi du sommeil pour iPhone."}},
-        {"@type": "Question", "name": "Puis-je utiliser Snore Timeline et AutoSleep ensemble ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Les deux lisent et écrivent dans Apple Santé, qui n'affiche qu'une source de sommeil à la fois : choisissez la source prioritaire sous Sommeil, puis Sources de données et accès. AutoSleep suit la montre pendant que Snore Timeline ajoute l'audio."}},
-        {"@type": "Question", "name": "Pourquoi AutoSleep a-t-elle cessé de suivre mes nuits ?", "acceptedAnswer": {"@type": "Answer", "text": "Après iOS 27, un nouvel écran d'autorisations Santé a piégé beaucoup de propriétaires. La FAQ d'AutoSleep donne la solution : réinstaller l'appli, redémarrer les deux appareils et accorder toutes les autorisations."}}
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "AutoSleep est-elle meilleure que l'app Santé intégrée d'Apple ?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Elle en fait plus avec la même montre, siestes et réveil intelligent compris, sans horaires à respecter. L'app d'Apple est gratuite et AutoSleep peut afficher ses phases : beaucoup de propriétaires utilisent donc les deux."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "AutoSleep fonctionne-t-elle sans Apple Watch ?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Non. Sa fiche indique qu'elle en exige une, et même son mode temps au lit utilise la montre. Pour les applis qui fonctionnent avec le téléphone seul, voir les meilleures applis gratuites de suivi du sommeil pour iPhone."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Puis-je utiliser Snore Timeline et AutoSleep ensemble ?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Oui. Les deux lisent et écrivent dans Apple Santé, qui n'affiche qu'une source de sommeil à la fois : choisissez la source prioritaire sous Sommeil, puis Sources de données et accès. AutoSleep suit la montre pendant que Snore Timeline ajoute l'audio."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Pourquoi AutoSleep a-t-elle cessé de suivre mes nuits ?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Après iOS 27, un nouvel écran d'autorisations Santé a piégé beaucoup de propriétaires. La FAQ d'AutoSleep donne la solution : réinstaller l'appli, redémarrer les deux appareils et accorder toutes les autorisations."
+                      }
+                }
+          ]
     }
     </script>
 </head>
@@ -185,7 +213,7 @@
                 <div class="privacy-content">
                     <div class="tldr">
                         <span class="tldr-label">Réponse rapide</span>
-                        <p>Je développe Snore Timeline, une alternative gratuite à AutoSleep sans abonnement, sans essai et sans rien de verrouillé. Avec une Apple Watch, elle récupère vos nuits d'elle-même et en tire un score de récupération. Elle enregistre aussi la nuit sur votre iPhone : vous avez donc des phases de sommeil les nuits où la montre charge, et des ronflements à réécouter. AutoSleep coûte 9,99 $ en achat unique et analyse elle-même les données de votre montre, sans horaires de sommeil à configurer. L'app Santé intégrée d'Apple est gratuite et vous donne un score de sommeil, des phases et des signes vitaux à partir de la même montre, mais pas de réveil intelligent.</p>
+                        <p>Je développe Snore Timeline, une alternative gratuite à AutoSleep sans abonnement, sans essai et sans rien de verrouillé. Avec une Apple Watch, elle récupère vos nuits d'elle-même et en tire un score de récupération. Elle enregistre aussi la nuit sur votre iPhone : vous avez donc des phases du sommeil les nuits où la montre charge, et des ronflements à réécouter. AutoSleep coûte 9,99 $ en achat unique et analyse elle-même les données de votre montre, sans horaires de sommeil à configurer. L'app Santé intégrée d'Apple est gratuite et vous donne un score de sommeil, des phases et des signes vitaux à partir de la même montre, mais pas de réveil intelligent.</p>
                     </div>
 
                     <div class="key-takeaways">
@@ -193,7 +221,7 @@
                         <ul>
                             <li><strong>Prix :</strong> AutoSleep coûte 9,99 $ en achat unique. Apple Santé est fournie gratuitement avec l'iPhone. Snore Timeline est gratuite, sans rien à acheter.</li>
                             <li><strong>Suivi automatique :</strong> les trois enregistrent vos nuits avec la montre sans rien toucher. Apple Santé suit votre sommeil une fois l'option Suivre le sommeil avec l'Apple Watch activée, et Snore Timeline récupère ces nuits d'elle-même. AutoSleep utilise sa propre détection, sans horaires de sommeil.</li>
-                            <li><strong>Sans montre :</strong> AutoSleep et Apple Santé n'enregistrent aucun sommeil avec l'iPhone seul. Snore Timeline suit les phases de sommeil à partir des sons de votre respiration.</li>
+                            <li><strong>Sans montre :</strong> AutoSleep et Apple Santé n'enregistrent aucun sommeil avec l'iPhone seul. Snore Timeline suit les phases du sommeil à partir des sons de votre respiration.</li>
                             <li><strong>Son :</strong> les données de ronflement d'AutoSleep viennent d'AutoSnore, une appli séparée à 4,99 $. L'Apple Watch ne suit pas le ronflement.</li>
                         </ul>
                     </div>
@@ -217,7 +245,7 @@
                                     <tr><th scope="row">Achats</th><td>Aucun</td><td>Achat unique, 9,99 $</td><td>Aucun, intégrée</td></tr>
                                     <tr><th scope="row">Exige une Apple Watch</th><td>Non</td><td>Oui, Series 4 ou ultérieure</td><td>Oui, pour toute donnée de sommeil</td></tr>
                                     <tr><th scope="row">Démarre seule</th><td>Oui, avec une montre</td><td>Oui, sans horaires à définir</td><td>Oui, avec Suivre le sommeil activé</td></tr>
-                                    <tr><th scope="row">Phases de sommeil</th><td>Oui, par l'audio ou la montre</td><td>Oui, les siennes ou celles d'Apple</td><td>Oui, par la montre</td></tr>
+                                    <tr><th scope="row">Phases du sommeil</th><td>Oui, par l'audio ou la montre</td><td>Oui, les siennes ou celles d'Apple</td><td>Oui, par la montre</td></tr>
                                     <tr><th scope="row">Score de sommeil</th><td>Oui, de 0 à 100 avec détail par facteur</td><td>Oui, Sleep Rating</td><td>Oui, de 0 à 100</td></tr>
                                     <tr><th scope="row">Récupération ou forme</th><td>Oui, exige une montre ou une bague</td><td>Oui, forme quotidienne</td><td>Oui, Series 12 et Ultra 4 uniquement</td></tr>
                                     <tr><th scope="row">Réveil intelligent</th><td>Oui, 15, 30 ou 45 minutes</td><td>Oui, de 1 à 28 minutes sur la montre</td><td>Non <a href="#sources">[9]</a></td></tr>
@@ -294,7 +322,7 @@
                         <h2>Les applis, une par une</h2>
 
                         <h3 id="app-snore-timeline">Snore Timeline</h3>
-                        <p>Snore Timeline enregistre avec le micro de l'iPhone, estime les phases Éveillé, Léger, Profond et Paradoxal à partir de votre respiration et vous fait réécouter chaque ronflement et chaque épisode de somniloquie. Avec une montre, elle utilise les phases de la montre dans le <a href="/fr/support/sleep-score">score de sommeil</a> et ajoute un score de récupération.</p>
+                        <p>Snore Timeline enregistre avec le micro de l'iPhone, estime les phases Éveil, Léger, Profond et Paradoxal à partir de votre respiration et vous fait réécouter chaque ronflement et chaque épisode de somniloquie. Avec une montre, elle utilise les phases de la montre dans le <a href="/fr/support/sleep-score">score de sommeil</a> et ajoute un score de récupération.</p>
                         <ul>
                             <li><strong>Version gratuite :</strong> tout, y compris l'alarme de réveil intelligente, la <a href="/fr/support/snore-nudge">tape anti-ronflement</a> et l'app Apple Watch.</li>
                             <li><strong>Prix :</strong> aucun <a href="#sources">[13]</a>.</li>
@@ -371,7 +399,7 @@
                     <div class="privacy-section" id="pick">
                         <h2>Laquelle choisir</h2>
                         <ul>
-                            <li><strong>Choisissez Snore Timeline si</strong> vous voulez une appli gratuite : nuits de la montre enregistrées d'elles-mêmes, phases de sommeil par le téléphone les nuits où la montre charge, un score de sommeil, un score de récupération, des ronflements à réécouter et un réveil intelligent.</li>
+                            <li><strong>Choisissez Snore Timeline si</strong> vous voulez une appli gratuite : nuits de la montre enregistrées d'elles-mêmes, phases du sommeil par le téléphone les nuits où la montre charge, un score de sommeil, un score de récupération, des ronflements à réécouter et un réveil intelligent.</li>
                             <li><strong>Choisissez AutoSleep si</strong> vous voulez sa propre analyse des données de votre montre, sans horaires de sommeil à configurer, pour 9,99 $ en achat unique.</li>
                             <li><strong>Choisissez Apple Santé si</strong> vous ne voulez rien installer.</li>
                             <li><strong>Choisissez Bevel si</strong> vous voulez l'effort, le stress et la nutrition dans la même appli que le sommeil.</li>
@@ -518,7 +546,7 @@
                     <li><a href="/fr/support/how-detection-works">Comment fonctionne la détection</a></li>
                     <li><a href="/fr/support/timeline-and-playback">Chronologie et lecture</a></li>
                     <li><a href="/fr/support/breathing-disruptions">Perturbations respiratoires</a></li>
-                    <li><a href="/fr/support/sleep-stages">Phases de sommeil</a></li>
+                    <li><a href="/fr/support/sleep-stages">Phases du sommeil</a></li>
                 </ul>
             </div>
             <div class="support-footer-col">
@@ -531,6 +559,7 @@
                     <li><a href="/fr/support/faq">FAQ</a></li>
                     <li><a href="/fr/blog/">Guides</a></li>
                     <li><a href="/fr/support/contact">Contact</a></li>
+                    <li><a href="/fr/tip">Faire un don</a></li>
                 </ul>
             </div>
         </div>

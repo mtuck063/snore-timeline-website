@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/ms/support/episodes-and-events",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-10-30",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/ms/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/ms/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/ms/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/ms/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">Keputusan anda</span>
                     <h1 class="privacy-title">Episod, isyarat &amp; kejadian</h1>
                     <p class="privacy-updated">Bagaimana bunyi dengkuran individu menjadi episod yang anda semak setiap pagi.</p>
-                    <p class="article-meta">Oleh <a href="/ms/about">Menelik Tucker</a> &middot; Diterbitkan <time datetime="2026-06-13">13 Jun 2026</time> &middot; Dikemas kini <time datetime="2026-10-30">30 Okt 2026</time></p>
+                    <p class="article-meta">Oleh <a href="/ms/about">Menelik Tucker</a> &middot; Diterbitkan <time datetime="2026-06-13">13 Jun 2026</time> &middot; Dikemas kini <time datetime="2026-12-28">28 Dis 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -127,7 +127,7 @@
                         <h2>Isyarat vs. episod</h2>
                         <p>Setiap kali Snore Timeline mendengar bunyi dengkuran, ia merekod satu <strong>isyarat dengkuran</strong>. Isyarat ialah unit terkecil yang dijejak aplikasi, iaitu satu dengkuran yang dikesan. Lebih banyak isyarat bermakna lebih banyak dengkuran.</p>
                         <p>Sebuah <strong>episod</strong> ialah sekumpulan isyarat yang berlaku berdekatan dari segi masa. Tempoh dengkuran berselang-seli sekitar 2 pagi muncul sebagai satu episod yang mengandungi berpuluh isyarat, dan itu memberitahu anda berapa lama ia berlangsung serta betapa padatnya.</p>
-                        <p>Kedua-dua lapisan itu kelihatan sepanjang malam juga. Semasa rakaman, Aktiviti Langsung memaparkan dua kiraan berjalan, <strong>kiraan episod</strong> di sebelah ikon gelombang bunyi dan <strong>kiraan isyarat</strong> di sebelah ikon bulan. Kedua-duanya memberi gambaran kasar tentang perjalanan malam itu. Pecahan penuh menanti dalam aplikasi keesokan paginya. Lihat <a href="/ms/support/siri-and-shortcuts#live-activity">Aktiviti Langsung</a> untuk cara menyediakannya.</p>
+                        <p>Anda juga boleh mengikuti bilangan episod sepanjang malam. Semasa rakaman, Aktiviti Langsung boleh memaparkan berapa banyak <strong>episod</strong> yang ditemui apl setakat ini, seperti "12 episod dengkuran". Ia memberi gambaran kasar tentang perjalanan malam itu. Pecahan penuh ada dalam aplikasi keesokan paginya. Lihat <a href="/ms/support/siri-and-shortcuts#live-activity">Aktiviti Langsung</a> untuk cara menyediakannya.</p>
                     </div>
 
                     <div class="privacy-section" id="grouping">
@@ -188,10 +188,10 @@
                             </svg>
                             <figcaption>Selang 20 saat kekal di dalam episod yang sama. Senyap selama 30 saat membelahnya kepada dua.</figcaption>
                         </figure>
-                        <p>Saat-saat hening di dalam episod juga tidak hilang. Tempoh hening melebihi 10 saat dalam sesebuah episod direkodkan sebagai <strong>jeda penting</strong>, jadi anda nampak jeda itu tanpa episodnya berpecah.</p>
+                        <p>Saat-saat hening di dalam episod juga tidak hilang. Tempoh hening melebihi 10 saat dalam sesebuah episod dikira sebagai <strong>jeda senyap</strong>. Halaman episod menunjukkan berapa banyak jeda yang ada dan berapa lama jeda yang terpanjang.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Petua</span>
-                            <p>Jeda penting bukan perkara yang sama dengan gangguan pernafasan. Aplikasi hanya menanda gangguan apabila pernafasan yang boleh didengar pada minit sebelumnya berubah menjadi senyap sepenuhnya selama 10 saat atau lebih, lalu satu isyarat dengkuran memutuskannya. <a href="/ms/support/breathing-disruptions#detection-conditions">Gangguan Pernafasan</a> memuat keseluruhan syarat pengesanan.</p>
+                            <p>Jeda senyap bukan perkara yang sama dengan gangguan pernafasan. Gangguan ialah tempoh 8 saat atau lebih yang dinilai oleh model pengesanan aplikasi sebagai berbunyi seperti saluran pernafasan tersumbat, sama ada senyap atau tidak. <a href="/ms/support/breathing-disruptions#detection-conditions">Gangguan Pernafasan</a> menerangkan cara model membuat keputusan.</p>
                         </div>
                     </div>
 
@@ -204,37 +204,37 @@
                             <li><strong>Kelantangan puncak</strong>: saat paling kuat, dalam desibel.</li>
                             <li><strong>Kelantangan purata</strong>: tahap bunyi keseluruhan.</li>
                             <li><strong>Pecahan kejadian</strong>: kiraan dengkuran, tercungap, batuk dan igauan.</li>
-                            <li><strong>Dengkuran seminit</strong>: kadar dengkuran episod itu, dipaparkan di sebelah statistik kelantangan bagi episod dengkuran yang lebih panjang daripada seminit.</li>
+                            <li><strong>Isyarat Seminit</strong>: sekerap mana bunyi itu muncul, bagi episod yang lebih panjang daripada seminit.</li>
                             <li><strong>Ringkasan dalam bahasa mudah</strong>: sesuatu seperti &#8220;Dengkuran kuat selama lebih 20 minit, dengan satu gangguan pernafasan&#8221;.</li>
                             <li><strong>Hingar Latar Bilik</strong> dan <strong>Ambang Pengesanan</strong>, pada episod Bunyi Kuat: paras latar bilik yang stabil pada malam itu, dan paras yang perlu dilepasi oleh bunyi itu. <a href="/ms/support/how-detection-works#loud-sound-detection">Pengesanan Bunyi Kuat</a> menerangkan kedua-duanya.</li>
                         </ul>
-                        <p>Episod dengkuran yang lebih panjang daripada kira-kira lima minit menggantikan jalur gelombang kecilnya dengan <strong>carta kadar</strong>. Satu garisan menjejaki dengkuran seminit sepanjang episod, minit paling sibuk dan paling senyap dilabelkan, dan sebarang gangguan pernafasan dilukis sebagai jalur berlorek pada kedudukan dan lebar sebenarnya. Ketik mana-mana bahagian carta dan main semula bermula tepat pada saat itu, lalu penanda main bergerak di sepanjang garisan semasa audio dimainkan. Daripada &#8220;episod ini teruk&#8221;, anda dapat &#8220;ia memuncak pada 37 dengkuran seminit, tepat sebelum gangguan itu&#8221;.</p>
+                        <p>Ketik satu episod untuk membuka halamannya. Jika ia episod dengkuran yang lebih panjang daripada lima minit, halaman itu memaparkan <strong>carta kadar</strong> sebagai ganti bentuk gelombang. Satu garisan menjejaki dengkuran seminit sepanjang episod, minit paling sibuk dan paling senyap dilabelkan, dan sebarang gangguan pernafasan dilukis sebagai jalur berlorek pada kedudukan dan lebar sebenarnya. Ketik mana-mana bahagian carta untuk memulakan main semula dari saat itu, dan penanda main mengikuti garisan semasa audio dimainkan. Daripada "episod ini teruk", anda dapat "ia memuncak pada 37 dengkuran seminit, tepat sebelum gangguan itu".</p>
                         <figure class="support-figure support-figure--phone">
                             <picture>
-                                <source srcset="/support/img/ms/shot-rate-charts.webp" type="image/webp">
-                                <img src="/support/img/shot-rate-charts.png" alt="Kad episod dengan carta kadar dengkuran seminit yang memuncak pada 28 dengkuran seminit" loading="lazy" width="603" height="1311">
+                                <source srcset="/support/img/ios/ms/shot-rate-charts.webp" type="image/webp">
+                                <img src="/support/img/ios/ms/shot-rate-charts.webp" alt="Halaman episod: Dengkuran kuat selama lebih 10 minit, dengan satu gangguan pernafasan, carta kadar yang memuncak pada 41 dengkuran seminit, 293 isyarat dengkuran dan 24.4 isyarat seminit" loading="lazy" width="600" height="1304">
                             </picture>
-                            <figcaption>Carta kadar pada kad episod, dan bacaan dengkuran/min langsung di bawah bentuk gelombang.</figcaption>
+                            <figcaption>Carta kadar pada halaman episod.</figcaption>
                         </figure>
                         <p>Bacaan kelantangan menggunakan dB SPL, dan aplikasi mengukur sehingga 105 dB. Bacalah ia seperti penunjuk kelantangan. Setiap episod mempunyai nilai puncak dan nilai purata, dan itu penting, kerana episod panjang dengan satu lonjakan kuat menceritakan kisah yang berbeza daripada episod pendek yang kekal kuat sepanjang masa. <a href="/ms/support/how-detection-works#decibels">Cara Pengesanan Berfungsi</a> menghuraikan skala desibel.</p>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/ms/shot-episodes.webp" type="image/webp">
-                                    <img src="/support/img/shot-episodes.png" alt="Senarai episod Snore Timeline" loading="lazy" width="600" height="1170">
+                                    <source srcset="/support/img/ios/ms/shot-episodes.webp" type="image/webp">
+                                    <img src="/support/img/ios/ms/shot-episodes.webp" alt="Senarai Episod Dengkuran: kad bertajuk Dengkuran kuat dan Dengkuran ketara dengan masa, tempoh dan puncak kelantangan, setiap satu dengan butang main" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:69.7%;width:96.0%;height:24.5%"></span>
+                                <span class="magnify-region" style="left:4.0%;top:50.9%;width:92.0%;height:13.6%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Paparan diperbesar</span>
                                 <picture>
-                                    <source srcset="/support/img/ms/shot-episode-card.webp" type="image/webp">
-                                    <img src="/support/img/shot-episode-card.png" alt="Sebuah kad episod yang memaparkan masa mula dan tamat, tempoh, desibel puncak dan purata, serta lencana Isyarat Dengkuran" loading="lazy" width="1000" height="498">
+                                    <source srcset="/support/img/ios/ms/shot-episode-card.webp" type="image/webp">
+                                    <img src="/support/img/ios/ms/shot-episode-card.webp" alt="Kad episod bertajuk Dengkuran ketara: 8:28 pagi, 24 saat, puncak 59 dB, butang main dan bentuk gelombang" loading="lazy" width="1000" height="322">
                                 </picture>
-                                <figcaption>Setiap episod memaparkan tempohnya, dB puncak dan purata, lencana kejadian dan ringkasan dalam bahasa mudah seperti &#8220;Dengkuran ringan, dengan beberapa tempoh senyap.&#8221;</figcaption>
+                                <figcaption>Setiap kad memaparkan tajuk pendek seperti &#8220;Dengkuran ringan&#8221;, masa mula, tempoh, puncak dB, dan sebarang tercungap, batuk atau gangguan pernafasan. Ketiknya untuk melihat purata dan ringkasan penuh.</figcaption>
                             </div>
                         </figure>
-                        <p>Episod juga terhubung dengan audionya. Ketik mana-mana episod pada garis masa untuk memainkan bahagian rakaman anda itu, dengan penambahbaikan audio supaya bunyi tidur lebih mudah didengar. <a href="/ms/support/timeline-and-playback#playback">Garis Masa &amp; Main Semula</a> menunjukkan caranya.</p>
+                        <p>Episod juga terhubung dengan audionya. Ketik butang main pada kad mana-mana episod untuk memainkan bahagian rakaman anda itu, dengan penambahbaikan audio supaya bunyi tidur lebih mudah didengar. <a href="/ms/support/timeline-and-playback#playback">Garis Masa &amp; Main Semula</a> menunjukkan caranya.</p>
                     </div>
 
                     <div class="privacy-section" id="descriptions">
@@ -247,19 +247,19 @@
                             <li><strong>Ketara</strong>: 48 hingga 56 dB</li>
                             <li><strong>Kuat</strong>: 56 dB dan ke atas</li>
                         </ul>
-                        <p><strong>Corak rentak</strong> menggambarkan jarak antara isyarat:</p>
+                        <p><strong>Ketekalan Irama</strong>, pada halaman mana-mana episod yang berlangsung lima minit atau lebih, menggambarkan jarak antara isyarat:</p>
                         <ul>
                             <li><strong>Berirama</strong>: selang yang sekata antara dengkuran</li>
                             <li><strong>Teratur</strong>: variasi kecil dalam pemasaan</li>
-                            <li><strong>Berselang-seli</strong>: aktiviti tersekat-sekat</li>
+                            <li><strong>Berselang-seli</strong>: isyarat yang berhenti dan bermula semula, atau datang pada jarak yang tidak sekata</li>
                         </ul>
-                        <p><strong>Trend</strong> memberi arahnya: sama ada dengkuran menjadi lebih kuat, beransur reda, atau kekal stabil sepanjang episod.</p>
+                        <p><strong>Aliran</strong> memberi arahnya: sama ada dengkuran menjadi lebih kuat, beransur reda, atau kekal stabil sepanjang episod.</p>
                         <p>Jadi ringkasan seperti &#8220;Dengkuran kuat selama lebih 20 minit&#8221; bermakna kelantangan episod itu berada dalam jalur 56+ dB dan tempohnya melepasi tanda 20 minit. Setiap perkataan merujuk kepada angka yang boleh anda sahkan dalam statistik episod itu sendiri.</p>
                     </div>
 
                     <div class="privacy-section" id="event-types">
                         <h2>Jenis episod dan kejadian</h2>
-                        <p>Dengkuran bukan satu-satunya bunyi yang diklasifikasikan aplikasi, dan setiap episod membawa label jenis supaya anda boleh mengimbas malam itu dan terus menuju ke bahagian yang ingin anda semak. Terdapat empat jenis:</p>
+                        <p>Dengkuran bukan satu-satunya bunyi yang diklasifikasikan aplikasi, dan tajuk setiap episod menamakan apa yang ada di dalamnya. Tapis &amp; Isih membolehkan anda memaparkan jenis yang anda mahu sahaja. Aplikasi mengumpulkannya begini:</p>
                         <ul>
                             <li><strong>Pernafasan</strong>: dengkuran, tercungap, batuk dan gangguan pernafasan.</li>
                             <li><strong>Igauan</strong>: pertuturan yang dikesan semasa tidur.</li>
@@ -271,7 +271,7 @@
                         <p>Jika anda melihat lebih banyak label Bunyi Kuat daripada yang dijangka, biasanya bilik anda puncanya. Bunyi latar menyelubungi corak pernafasan yang menjadi sandaran pengelas dengkuran, dan sebaik sesebuah bilik melebihi kira-kira 45 dB pada paras asasnya, lebih banyak bunyi direkodkan sebagai isyarat Bunyi Kuat dan bukannya episod dengkuran. Mengurangkan kipas, mesin bunyi putih, penghawa dingin dan televisyen yang dibiarkan menyala membantu aplikasi mengelaskan dengkuran dengan lebih tepat. <a href="/ms/support/how-detection-works#background-noise">Bunyi latar</a> menyatakan apa yang perlu disenyapkan dahulu.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Petua</span>
-                            <p>Tertanya-tanya berapa kali anda berdengkur malam tadi? Buka malam itu dan semak jumlah keseluruhan malam serta senarai episod. Setiap episod memaparkan kiraan isyaratnya sendiri, dan tercungap serta batuk dikira berasingan di sebelah dengkuran.</p>
+                            <p>Tertanya-tanya berapa kali anda berdengkur malam tadi? Buka malam itu dan semak jumlah keseluruhan malam serta senarai episod. Ketik satu episod untuk melihat kiraan isyaratnya sendiri, dengan tercungap dan batuk dikira berasingan.</p>
                         </div>
                         <p>Satu perkara untuk diingat. Snore Timeline menganalisis audio sahaja. Kiraan episod dan label kejadian adalah untuk pemahaman anda sendiri, atau untuk dibawa kepada doktor, dan aplikasi ini tidak mendiagnosis apnea tidur mahupun sebarang keadaan perubatan lain.</p>
                     </div>
@@ -320,12 +320,13 @@
                     <li><a href="/ms/support/faq">Soalan Lazim</a></li>
                     <li><a href="/ms/blog/">Panduan</a></li>
                     <li><a href="/ms/support/contact">Hubungi</a></li>
+                    <li><a href="/ms/tip">Derma</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Hak cipta terpelihara.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

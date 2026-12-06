@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/ja/support/android",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-11-07",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2027-01-01",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/ja/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/ja/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/ja/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/ja/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">デバイスと健康</span>
                     <h1 class="privacy-title">Android版 Snore Timeline</h1>
                     <p class="privacy-updated">同じ夜を、Androidスマートフォンで。</p>
-                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 公開日 <time datetime="2026-06-13">2026年6月13日</time> &middot; 更新日 <time datetime="2026-11-07">2026年11月7日</time></p>
+                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 公開日 <time datetime="2026-06-13">2026年6月13日</time> &middot; 更新日 <time datetime="2027-01-01">2027年1月1日</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -115,54 +115,113 @@
                         <ul>
                             <li><a href="#whats-included">Androidアプリの機能</a></li>
                             <li><a href="#health-connect">ヘルスコネクトでウェアラブルと連携</a></li>
+                            <li><a href="#start-at-bedtime">就寝時刻に開始</a></li>
                             <li><a href="#differences">iPhoneとの違い</a></li>
                             <li><a href="#file-locations">ファイルの保存場所</a></li>
+                            <li><a href="#back-up">新しいAndroidスマートフォンに移行する</a></li>
                             <li><a href="#battery">バッテリーとバックグラウンド設定</a></li>
+                            <li><a href="#app-updates">アプリのアップデート中も録音を続ける</a></li>
                         </ul>
                     </details>
 
-                    <p class="privacy-intro">Snore Timeline は Android 10 以降の Android スマートフォンで動作します。睡眠中の音を録音し、インタラクティブなタイムライン上にラベルを付け、iPhone 版と同じやり方で夜を分析します。いまでは、ウェアラブルの取り込みや寝言の文字起こしから、いびきナッジ、スマート起床の時間帯まで、ほぼすべての機能が iPhone アプリと同じです。このページでは、Android で使える機能、ヘルスコネクトを通じてウォッチやリングのデータを取り込む方法、iPhone だけに残る数少ない機能、ファイルの保存場所、そして夜通しの録音を止めないためのバッテリー設定を扱います。</p>
+                    <p class="privacy-intro">Snore Timeline は Android 10 以降で動き、iPhone アプリのほぼすべての機能を使えます。このページでは、Android で使える機能、ウォッチやリングの連携方法、ファイルの保存場所、一晩中録音を続けるための設定を説明します。録音が早く止まる場合は、まず<a href="#battery">バッテリーとバックグラウンド設定</a>をご覧ください。</p>
 
                     <div class="privacy-section" id="whats-included">
                         <h2>Androidアプリの機能</h2>
-                        <p>AndroidアプリはiPhone版の中核を共有しています。あなたが眠っている間、スマートフォン上の音声分類器がマイクを聞き、聞こえたものにラベルを付けます。使えるのは次のとおりです。</p>
+                        <p>AndroidアプリはiPhone版の中核を共有しています。あなたが眠っている間、スマートフォン上の音声分類器がマイクを聞き、聞こえたものにラベルを付けます。ある夜の画面は次のようになります。</p>
+                        <div class="figure-row" role="region" aria-label="Androidのスクリーンショット" tabindex="0">
+                            <figure class="support-figure support-figure--phone">
+                                <picture>
+                                    <source srcset="/support/img/ja/shot-android-night.webp" type="image/webp">
+                                    <img src="/support/img/shot-android-night.png" alt="Androidの夜の画面。日付と時刻、一晩の音量グラフ、いびきの大きさ、睡眠ステージ、いちばん下にプレーヤー" loading="lazy" width="600" height="1333">
+                                </picture>
+                                <figcaption>夜の画面。いちばん下にプレーヤーがあります。</figcaption>
+                            </figure>
+                            <figure class="support-figure support-figure--phone">
+                                <picture>
+                                    <source srcset="/support/img/ja/shot-android-player.webp" type="image/webp">
+                                    <img src="/support/img/shot-android-player.png" alt="Androidで開いたプレーヤー。一晩の波形、選んだ時点の心拍数と血中酸素、再生ボタン" loading="lazy" width="600" height="1333">
+                                </picture>
+                                <figcaption>開いたプレーヤー。好きな場面までドラッグして、再生ボタンを押します。</figcaption>
+                            </figure>
+                            <figure class="support-figure support-figure--phone">
+                                <picture>
+                                    <source srcset="/support/img/ja/shot-android-trends.webp" type="image/webp">
+                                    <img src="/support/img/shot-android-trends.png" alt="Androidの「トレンド」タブ。1週間の夜ごとのいびきの時間と、網かけで示したいつもの範囲" loading="lazy" width="600" height="1333">
+                                </picture>
+                                <figcaption>トレンド。いつもの範囲が網かけで表示されます。</figcaption>
+                            </figure>
+                        </div>
+                        <p>使えるのは次のとおりです。</p>
                         <ul>
-                            <li><strong>音声検出。</strong> アプリはいびき、あえぎ、咳、くしゃみ、寝言、呼吸音を認識し、叫び声や泣き声などの大きな音も拾います。検出はすべてタイムラインに乗ります。ラベルについては<a href="/ja/support/how-detection-works">検出の仕組み</a>で扱っています。</li>
+                            <li><strong>音声検出。</strong> アプリはいびき、あえぎ、咳、くしゃみ、寝言、呼吸音を認識し、叫び声や泣き声などの大きな音も拾います。検出はすべてタイムラインに乗ります。大きな音は1つの物音につき1回と数え、それぞれに音の大きさと種類が表示されます。ラベルについては<a href="/ja/support/how-detection-works">検出の仕組み</a>で扱っています。</li>
                             <li><strong>インタラクティブなタイムライン。</strong>一夜が波形として描かれ、録音中のリアルタイム表示から1時間の概観までズームできます。デシベル値はおおよその dB SPL で表示されます。カレンダーから録音済みのどの夜にも飛べます。<a href="/ja/support/timeline-and-playback">タイムラインと再生</a>をご覧ください。</li>
-                            <li><strong>エピソードとイベント。</strong>近い時間のいびきはエピソードにまとめられ、30秒の間隔があると新しいエピソードが始まります。各カードには、あえぎと咳のバッジ、タップで再生できる波形ストリップが付き、5分を超えるエピソードには1分あたりのいびき回数のグラフも付きます。グループ化については<a href="/ja/support/episodes-and-events">エピソードとイベント</a>で説明しています。</li>
-                            <li><strong>呼吸の乱れ検出。</strong> 呼吸音が1分間確認されたあと、10秒以上の無音を見張り、回復音で確認します。乱れはタイムライン上に印が付きます。これは音声解析であって、医学的な検査ではありません。<a href="/ja/support/breathing-disruptions">呼吸の乱れ</a>をご覧ください。</li>
-                            <li><strong>睡眠ステージとハイプノグラム。</strong> 呼吸音と動作音から覚醒、浅い睡眠、深い睡眠、レム睡眠を推定し、一夜の推移をグラフで表示します。詳細は<a href="/ja/support/sleep-stages">睡眠ステージ</a>をご覧ください。</li>
-                            <li><strong>睡眠スコア、睡眠インサイト、週次トレンド。</strong>各夜に100点満点のスコアとその内訳となる要因が付きます。睡眠インサイトのカードにはハイプノグラムと呼吸数が出て、週次サマリーは夜ごとを比べて何が変わったかを示します。マウスガードや遅い時間の飲酒といった睡眠要因をタグ付けすれば、週次ビューで何が効いたかがわかります。<a href="/ja/support/sleep-score">睡眠スコア</a>をご覧ください。</li>
+                            <li><strong>エピソードとイベント。</strong>近い時間のいびきはエピソードにまとめられ、30秒の間隔があると新しいエピソードが始まります。各カードには、波形、最大音量、再生ボタンが表示されます。カードをタップすると、エピソードが開きます。グループ化については<a href="/ja/support/episodes-and-events">エピソードとイベント</a>で説明しています。</li>
+                            <li><strong>呼吸の乱れ検出。</strong> 睡眠検査施設の録音で学習したモデルが、スマートフォン上で呼吸を聞き取り、気道がふさがったように聞こえる区間に印を付けます。1時間あたりの回数と「低」から「高」までの区分、乱れのグループ、再生できる一覧が表示されます。これは音声解析であって、医学的な検査ではありません。<a href="/ja/support/breathing-disruptions">呼吸の乱れ</a>をご覧ください。</li>
+                            <li><strong>睡眠ステージとハイプノグラム。</strong> スマートフォン上の学習済みモデルが、夜間の音から覚醒、浅い睡眠、深い睡眠、レム睡眠を推定し、グラフで表示します。詳細は<a href="/ja/support/sleep-stages">睡眠ステージ</a>をご覧ください。</li>
+                            <li><strong>いびきスコア。</strong> どれだけいびきをかいたかを0〜100の1つの数字で示します。高いほどいびきが少ないことを表します。<a href="/ja/support/snore-score">いびきスコア</a>をご覧ください。</li>
+                            <li><strong>睡眠スコアとトレンド。</strong>各夜に100点満点のスコアとその内訳となる要因が付きます。「トレンド」タブは、いびき、呼吸、睡眠の変化を、7晩分または好きな期間でグラフにします。マウスピースや遅い時間の飲酒といった睡眠要因をタグ付けすると、トレンドがその要因のある夜とない夜を比べます。<a href="/ja/support/sleep-score">睡眠スコア</a>をご覧ください。</li>
+                            <li><strong>昼寝。</strong><strong>昼寝開始</strong>をタップし、終了時刻を選んで、アラームで起こすかどうかを決めます。<a href="/ja/support/naps">昼寝</a>をご覧ください。</li>
                             <li><strong>ヘルスコネクト経由のウォッチやリングのデータ。</strong>オンにすると、アプリはウェアラブルのアプリから睡眠ステージと夜間のバイタルを取り込み、睡眠バイタルのカードに表示し、回復度を加えます。詳しくは<a href="#health-connect">次のセクション</a>で扱います。</li>
-                            <li><strong>寝言の文字起こし。</strong>寝言のクリップで「文字起こし」をタップすると、スマートフォン上の音声モデルが言葉を書き起こします。モデルは一度だけのダウンロードで、スマートフォンのメモリに応じて約 265 MB または 547 MB です。64ビットのスマートフォンが必要です。<a href="/ja/support/sleep-talk-transcription">寝言の文字起こし</a>をご覧ください。</li>
-                            <li><strong>いびきナッジ。</strong>いびきが確認されると、スマートフォンが短い音を鳴らすか、振動するか、ペアリングしたスマートウォッチに手首タップを送ります。朝のグラフには各ナッジが記され、いびきが止まったかどうかの判定が付きます。<a href="/ja/support/snore-nudge">いびきナッジ</a>をご覧ください。</li>
-                            <li><strong>睡眠スケジュール。</strong>就寝リマインダー、5分刻みで最大180分の録音の遅延開始、そして録音を終える起床アラームがあります。アラームは内蔵の音のほか、自分で録音した音や読み込んだ音も鳴らせます。15分、30分、45分から選べるスマート起床の時間帯で、浅い睡眠のときに起こします。<a href="/ja/support/wake-up-alarm">スマート起床アラーム</a>をご覧ください。</li>
-                            <li><strong>「今夜」ページとヒント。</strong>録音の前に、バッテリー残量の不足やマイクへのアクセスがないことなど、夜の録音を途中で止めかねない点をアプリが確認します。最近の夜のまとめと、今夜のヒントも表示します。</li>
-                            <li><strong>音声再生とエクスポート。</strong> 任意の場面を再生し、一夜全体または個別のエピソードクリップをエクスポートできます。指定した期間のサマリー、睡眠ステージ、イベント、音声をまとめたレポートも作成可能です。詳細は<a href="/ja/support/export-and-sharing">エクスポートと共有</a>をご覧ください。</li>
-                            <li><strong>録音品質、ストレージの管理、睡眠目標。</strong>3段階の品質から選び、任意のストレージ上限を設定すれば、古い夜は自動で消えていきます。睡眠目標は6〜10時間の範囲で設定でき、睡眠バンクと録音通知の目標バーの基準になります。<a href="/ja/support/storage-and-quality">ストレージと音声品質</a>をご覧ください。</li>
+                            <li><strong>寝言の文字起こし。</strong>寝言のクリップで「文字起こし」をタップすると、スマートフォン上の音声モデルが言葉を書き起こします。モデルのダウンロードは一度だけで、サイズはスマートフォンのメモリに応じて約 264 MB または 574 MB です。64ビットのスマートフォンが必要で、古い機種や低価格帯の機種のプロセッサでは動かないことがあります。<a href="/ja/support/sleep-talk-transcription">寝言の文字起こし</a>をご覧ください。</li>
+                            <li><strong>いびきナッジ。</strong>いびきが確認されると、スマートフォンが短い音を鳴らすか、振動するか、ペアリングしたスマートウォッチに手首タップを送ります。朝のグラフには各ナッジが記され、いびきが止まったかどうかの判定が付きます。どのいびきに反応するかは「ナッジの対象」で「大きないびき」か「すべてのいびき」から選べます。<a href="/ja/support/snore-nudge">いびきナッジ</a>をご覧ください。</li>
+                            <li><strong>就寝時刻に開始。</strong>設定した時刻に録音が自動で始まります。アプリを閉じていても、画面がロックされていてもかまいません。<a href="#start-at-bedtime">設定方法は下にあります</a>。</li>
+                            <li><strong>睡眠スケジュール。</strong>最大180分の録音ディレイと、録音を終える起床アラームがあります。アラームは内蔵の音のほか、自分で録音した音や読み込んだ音を鳴らせます。スマートフォンを振動させたり、ウォッチで手首をタップしたりもできます。15分、30分、45分から選べるスマート起床の時間帯で、浅い睡眠のときに起こします。<a href="/ja/support/wake-up-alarm">スマート起床アラーム</a>をご覧ください。</li>
+                            <li><strong>「今夜」ページ。</strong>録音の前に、バッテリー残量の不足やマイクへのアクセスがないことなど、夜の録音を途中で止めかねない点をアプリが確認します。昨夜の結果も、あなたの基準値と並べて表示します。</li>
+                            <li><strong>音声再生とエクスポート。</strong>好きな場面を再生できます。エピソードを音声クリップとして保存することも、スプレッドシート、一晩分の音声、AIチャットで使える1つのファイルをエクスポートすることもできます。<a href="/ja/support/export-and-sharing">エクスポートと共有</a>をご覧ください。</li>
+                            <li><strong>医師向けレポート。</strong>呼吸の乱れといびきをまとめた短いPDFです。自分で選んだ音声クリップを付けられます。夜の画面を開き、共有ボタンをタップして、<strong>医師向けレポート</strong>をタップします。<a href="/ja/support/doctor-ready-data#building-a-report">持参用レポートの作成</a>をご覧ください。</li>
+                            <li><strong>バックアップ。</strong><a href="#back-up">バックアップと復元</a>を使うと、記録した夜を1つのファイルに保存し、別のAndroidスマートフォンに移せます。</li>
+                            <li><strong>ホーム画面ウィジェット。</strong>睡眠スコアと昨夜の数値が表示され、ボタンで録音を開始、停止できます。サイズを変えると、表示する内容を増やしたり減らしたりできます。</li>
+                            <li><strong>タブレット向けレイアウト。</strong>横幅の広い画面では、左側に夜の記録、右側にエピソードとスコアが並びます。</li>
+                            <li><strong>録音品質、ストレージの管理、睡眠目標。</strong>3段階の品質から選び、任意のストレージ上限を設定すれば、古い夜は自動で消えていきます。睡眠目標は6〜10時間の範囲で設定でき、睡眠バンクと連続記録の目標になります。<a href="/ja/support/storage-and-quality">ストレージと音声品質</a>をご覧ください。</li>
                         </ul>
                         <p>すべてはお使いのスマートフォン上で動きます。アカウントもクラウドへのアップロードもありません。アプリが行うダウンロードは、文字起こし用の任意の音声モデルだけで、そのダウンロードでは何も送信されません。詳細は<a href="/ja/privacy">プライバシーポリシー</a>にあります。</p>
-                        <p>Android アプリは12の言語に対応しています。英語、ドイツ語、スペイン語、フランス語、イタリア語、日本語、韓国語、オランダ語、ポルトガル語、トルコ語、簡体字中国語、繁体字中国語です。</p>
+                        <p>Android アプリは24の言語に対応しています。英語、アラビア語、デンマーク語、オランダ語、フィリピン語、フランス語、ドイツ語、ヒンディー語、インドネシア語、イタリア語、日本語、韓国語、マレー語、ノルウェー語、ポーランド語、ポルトガル語、ロシア語、簡体字中国語、スペイン語、スウェーデン語、タイ語、繁体字中国語、トルコ語、ウクライナ語です。</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">ヒント</span>
-                            <p>アプリを初めて使う方は、<a href="/ja/support/getting-started">スタートガイド</a>が最初の録音を案内します。ほぼすべてが Android にも当てはまります。睡眠の集中モードが出てくるところでは、サイレントモードかおやすみ時間モードを使ってください。Android のバッテリーに関する確認は<a href="#battery">後述</a>しています。</p>
+                            <p>アプリを初めて使う方は、<a href="/ja/support/getting-started">スタートガイド</a>が最初の録音を案内します。ほぼすべてが Android にも当てはまります。“睡眠”集中モードが出てくるところでは、サイレントモードかおやすみ時間モードを使ってください。Android のバッテリーに関する確認は<a href="#battery">後述</a>しています。</p>
                         </div>
                     </div>
 
                     <div class="privacy-section" id="health-connect">
                         <h2>ヘルスコネクトでウェアラブルと連携</h2>
-                        <p>ヘルスコネクトは Android 共通の健康データの保管場所で、ヘルスケアにあたるものです。Snore Timeline はヘルスコネクトへの書き込みと読み取りの両方を行うので、ふだん着けているウォッチやリングのデータを、朝にいびきと並べて見られます。初期設定ではオフです。</p>
-                        <p><strong>オンにする。</strong>設定を開き、「連携」の下にある<strong>Google ヘルスコネクト</strong>をオンにします。Android が書き込みと読み取りの権限をまとめて求めるので、許可してください。するとアプリがウェアラブルの履歴を最大2年分取り込み、見つかった夜の数を表示します。「今夜」ページにも<strong>ウォッチやウェアラブルを同期</strong>という同じスイッチがあります。スマートフォンにヘルスコネクトが入っていない場合は、スイッチから Play ストアのページが開きます。</p>
-                        <p><strong>書き込むもの。</strong>録音のたびに、睡眠セッションと睡眠ステージ、睡眠中の呼吸数を書き込みます。許可したアプリなら、Google Fit、Samsung Health、Garmin Connect、Fitbit、Oura、Withings などがこれを読めます。</p>
-                        <p><strong>読み取るもの。</strong>睡眠ステージ、心拍数、安静時心拍数、心拍変動、血中酸素、呼吸数、皮膚温を、ヘルスコネクトにそれらを書き込むアプリから読み取ります。Oura、Whoop、Garmin Connect、Fitbit、Google Fit、Samsung Health、Polar Flow、Withings、Zepp、Ultrahuman、COROS、Suunto、Mi Fitness などです。Snore Timeline はそれらのアプリが書き込んだものを読むだけで、代わりに書き込むことはありません。ヘルスコネクトが対応していれば、アプリはバックグラウンドでの読み取りも求めるので、新しい夜のデータが約1時間ごとに自動で届きます。</p>
-                        <p><strong>表示される内容。</strong>睡眠インサイトでは、切り替えメニューでアプリ自身の解析と各ウェアラブルの解析を行き来できます。ウェアラブルを選ぶと、そのハイプノグラム、自分の28夜の基準値と照らして各バイタルを評価する睡眠バイタルのカード（7夜そろうまでは「準備中」と表示）、そして回復度が出ます。アプリを使わずにウェアラブルだけが記録した夜も表示され、カレンダーに印が付き、週次サマリーにも数えられます。ウェアラブルが深い睡眠とレム睡眠を報告すると、睡眠スコアは音声による推定の代わりにそれを使い、回復度もスコアに反映されます。そのため、ウェアラブルのデータが届くと、その夜のスコアが変わることがあります。</p>
+                        <p>ヘルスコネクトは、Android のアプリが健康データを共有する場所です。iPhone のヘルスケアにあたります。Snore Timeline は、ウォッチやリングのデータをここから読み取り、いびきと並べて表示できます。初期設定ではオフです。</p>
+                        <p><strong>オンにするには：</strong></p>
+                        <ol>
+                            <li>ウォッチやリングのアプリで、睡眠とバイタルについてヘルスコネクトとの連携をオンにします。</li>
+                            <li>Snore Timeline で設定を開き、<strong>Health Connect</strong> をタップします。「今夜」ページにも、<strong>ウォッチやウェアラブルを同期</strong>という同じスイッチがあります。</li>
+                            <li>オンにします。ヘルスコネクトがインストールされていない場合は、Google Play のページが開きます。インストールしてから、アプリに戻ります。</li>
+                            <li>Android に確認されたデータの種類を許可します。</li>
+                        </ol>
+                        <p>すると、アプリがウェアラブルの夜のデータを最大2年分取り込み、見つかった数を表示します。あとで以前の夜が抜けていることに気づいたら、同じページの<strong>履歴を再インポート</strong>をタップします。既存のデータは上書きしません。</p>
+                        <p><strong>読み取るもの。</strong>睡眠ステージ、心拍数、血中酸素、呼吸数です。これらをヘルスコネクトに保存するアプリなら、どれからでも読み取ります。Oura、Whoop、Garmin Connect、Fitbit、Google Fit、Samsung Health、Polar Flow、Withings、Zepp、Ultrahuman、COROS、Suunto、Mi Fitness などです。対応するスマートフォンでは、バックグラウンドでの読み取りの許可も求めるので、新しい夜のデータが約1時間ごとに届きます。</p>
+                        <p><strong>書き込むもの。</strong>録音のたびに、睡眠セッション、睡眠ステージ、呼吸数を書き込みます。許可すれば、ほかのアプリもこれを読み取れます。</p>
+                        <p><strong>表示されるもの。</strong></p>
                         <ul>
-                            <li><strong>シンプルなトラッカー</strong>のように睡眠をステージに分けずに報告する機器では、その夜は「睡眠」として表示され、深い睡眠とレム睡眠の内訳は出ません。スコアもステージの要因を外して計算します。</li>
-                            <li>ヘルスコネクトの<strong>HRV</strong>は RMSSD で測られるため、アプリは一般的な範囲とは比べず、自分の基準値とだけ比べて評価します。</li>
-                            <li><strong>皮膚温</strong>は、リングで測った場合も、iPhone アプリと同じ「手首温度」というラベルで表示されます。</li>
-                            <li><strong>以前の夜が抜けている場合。</strong>設定の「Google ヘルスコネクト」の下にある<strong>再インポート</strong>をタップします。すべてのソースからもう一度取り込み、既存のデータは上書きしません。</li>
+                            <li><strong>ウェアラブルが記録した夜。</strong>夜の時刻の下にある<strong>Snore Timeline + Oura</strong>のような行をタップすると、それぞれのデータ元を確認し、どの睡眠ステージを使うかを選べます。睡眠スコアのページには、回復度スコアの付いた「睡眠バイタル」が加わります。</li>
+                            <li><strong>ふだんの自分との比較。</strong>各バイタルを過去28晩と比べます。7晩分がたまるまでは「準備中」と表示されます。日中もウォッチを着けていれば、<a href="/ja/support/sleep-score#heart-rate-dip">心拍数の下がり幅</a>もカードに加わります。</li>
+                            <li><strong>録音しなかった夜。</strong>カレンダーに表示され、トレンドにも含まれます。</li>
+                            <li><strong>あとから変わることのある睡眠スコア。</strong>ウェアラブルが深い睡眠とレム睡眠のステージを送ると、スコアは音声からの推定の代わりにそれを使います。回復度のスコアも使うので、データが届いたあとにその夜のスコアが変わることがあります。</li>
                         </ul>
-                        <p>ウェアラブルの睡眠ステージと回復度がスコアをどう変えるかは<a href="/ja/support/sleep-score#recovery-score">睡眠スコア</a>で、iPhone での同じ機能は<a href="/ja/support/apple-watch">Apple Watch とウェアラブル</a>で説明しています。</p>
+                        <p><strong>表示されないもの。</strong></p>
+                        <ul>
+                            <li><strong>シンプルなトラッカー</strong>がステージのない睡眠を送った場合、その夜は「睡眠」と表示され、深い睡眠とレム睡眠は出ません。スコアはステージの要因を外して計算します。</li>
+                            <li><strong>HRV と皮膚温</strong>は、Android ではまだ表示されません。</li>
+                        </ul>
+                        <p>これらがスコアをどう変えるかは<a href="/ja/support/sleep-score#recovery-score">睡眠スコア</a>で説明しています。iPhone での同じ機能は<a href="/ja/support/apple-watch">Apple Watch とウェアラブル</a>をご覧ください。</p>
+                    </div>
+
+                    <div class="privacy-section" id="start-at-bedtime">
+                        <h2>就寝時刻に開始</h2>
+                        <p>「就寝時刻に開始」を使うと、毎晩同じ時刻に録音が始まります。アプリを閉じていても、画面がロックされていても始まります。</p>
+                        <ol>
+                            <li>設定を開き、<strong>就寝時刻に開始</strong>をタップします。</li>
+                            <li>オンにして時刻を選びます。いつもベッドに入る時刻の15分ほど前がおすすめです。</li>
+                            <li>通知や全画面通知の許可など、ページに表示される手順を済ませます。画面がロックされているときに録音を始めるには、Android でこれらの許可が必要です。</li>
+                            <li>ページに<strong>準備完了です</strong>と表示されていることを確認します。スマートフォンの設定が妨げている場合は、その設定名が表示されます。直すまでは、代わりにタップして始める通知が届きます。</li>
+                        </ol>
+                        <p><strong>その時刻にスマートフォンを使っている場合</strong>、録音は待機します。画面をロックすると始まります。通知をタップしても始められます。アプリは1時間、開始を試み続けます。</p>
+                        <p>「就寝時刻に開始」には録音ディレイが適用されません。アプリは設定した時刻に聞き取りを始めます。自分で録音を始めたい場合は、<strong>代わりにリマインダーを受け取る</strong>を選ぶと、毎晩通知が届きます。</p>
                     </div>
 
                     <div class="privacy-section" id="differences">
@@ -170,54 +229,101 @@
                         <p>一部の機能はプラットフォーム固有です。iPhoneからAndroidに移ると変わるのは次の点です。</p>
                         <p><strong>Androidでは利用できない機能：</strong></p>
                         <ul>
-                            <li><strong>Apple Watch アプリはありません。</strong>ウォッチアプリ、録音中の手首でのリアルタイム表示、手首タップのサイレントアラームは iPhone だけの機能です。Android では、ウェアラブルの睡眠データとバイタルを代わりにヘルスコネクト経由で取り込みます。iPhone 側については<a href="/ja/support/apple-watch">Apple Watch とウェアラブル</a>をご覧ください。</li>
+                            <li><strong>Apple Watch アプリはありません。</strong>ウォッチアプリと、録音中の手首でのリアルタイム表示は iPhone だけの機能です。いびきナッジと起床アラームは、スマートフォンの通知を表示するウォッチなら手首をタップできます。Android では、ウェアラブルの睡眠データとバイタルを代わりにヘルスコネクト経由で取り込みます。iPhone 側については<a href="/ja/support/apple-watch">Apple Watch とウェアラブル</a>をご覧ください。</li>
                             <li><strong>Siri とショートカットは非対応。</strong> <a href="/ja/support/siri-and-shortcuts">Siri・ショートカット・ウィジェット</a>で説明している音声操作とショートカットの自動化はAndroidでは利用できません。</li>
                             <li><strong>ヘルスケアには非対応。</strong>Android ではヘルスコネクトを使います。<a href="#health-connect">前述</a>のとおりです。</li>
-                            <li><strong>ホーム画面ウィジェットには非対応。</strong>同じ情報は録音通知と「今夜」ページで確認できます。</li>
+                            <li><strong>iPhoneとAndroidの間でバックアップは使えません。</strong>Androidで作ったバックアップはAndroidでのみ、iPhoneのバックアップはiPhoneでのみ開けます。</li>
                         </ul>
+                        <p><strong>Android だけの機能：</strong><a href="#start-at-bedtime">就寝時刻に開始</a>。iOS ではアプリが自動でマイクを起動できないため、iPhone ではリマインダーをタップします。</p>
                         <p><strong>Android で代わりになるもの：</strong></p>
                         <ul>
-                            <li><strong>アプリショートカット。</strong> アプリアイコンを長押しすると、録音の開始・停止、前夜の確認、週間サマリーへのジャンプといったクイックアクションが使えます。</li>
-                            <li>睡眠の集中モードの代わりに<strong>サイレントモードかおやすみ時間モード</strong>。録音の前に「今夜」ページがオンにするよう知らせます。</li>
+                            <li><strong>アプリショートカット。</strong> アプリアイコンを長押しすると、録音の開始・停止、前夜の確認、前夜のレポートのエクスポート、トレンドの表示といったクイックアクションが使えます。Tasker や MacroDroid などのアプリで<a href="/ja/support/automate-exports#android">エクスポートを自動化</a>することもできます。</li>
+                            <li>“睡眠”集中モードの代わりに<strong>サイレントモードかおやすみ時間モード</strong>。録音の前に「今夜」ページがオンにするよう知らせます。</li>
                             <li>ライブアクティビティの代わりに<strong>ライブアップデート</strong>。Android 16 では、録音通知がステータスバーのチップとしても表示されます。それより前のバージョンでは、同じ内容の通知が出ます。</li>
-                            <li>設定の<strong>フィードバックを送信</strong>は、iPhone と同じく、アプリのバージョンとスマートフォンの機種が入力された状態でブラウザに<a href="/ja/support/contact">お問い合わせフォーム</a>を開きます。</li>
+                            <li>設定の<strong>フィードバックを送信</strong>は、iPhone と同じく、アプリのバージョンとスマートフォンの機種が入力された状態でブラウザに<a href="/ja/support/contact">お問い合わせフォーム</a>を開きます。診断レポートを添付するかどうかも選べます。送る前に中身を読むことも、添付しないこともできます。</li>
                         </ul>
                     </div>
 
                     <div class="privacy-section" id="file-locations">
                         <h2>ファイルの保存場所</h2>
-                        <p>音声やレポートをエクスポートすると、ファイルはスマートフォンの<strong>ダウンロード</strong>フォルダに日付ごとに整理されて保存されます。</p>
+                        <p>エクスポートしたファイルは、スマートフォンの<strong>ダウンロード</strong>フォルダに保存されます：</p>
                         <ul>
-                            <li><strong>ダウンロード &gt; Exported Recordings</strong> には一夜分の音声ファイルが保存され、日付と録音時間がファイル名に含まれます。</li>
-                            <li><strong>ダウンロード &gt; Snoring Episodes</strong> には個別のエピソードクリップが保存されます。</li>
-                            <li><strong>ダウンロード &gt; SnoreTimeline Reports</strong>には「レポートをエクスポート」のファイル一式が保存されます。指定した期間の CSV サマリー、睡眠ステージ、イベントに加え、含めた場合は音声も入ります。</li>
-                            <li><strong>ダウンロード &gt; SnoreTimeline</strong>には、一夜分のダウンロードボタンで保存した CSV ファイルが入ります。</li>
+                            <li><strong>ダウンロード &gt; SnoreTimeline Reports</strong>には、エクスポート画面で作ったものがすべて入ります。スプレッドシートのほか、含めた場合はエピソードクリップや一晩分の音声も入ります。</li>
+                            <li><strong>ダウンロード &gt; Snoring Episodes</strong>には、エピソードから保存したクリップが日付ごとのフォルダに分かれて入ります。</li>
+                            <li><strong>ダウンロード &gt; SnoreTimeline</strong>には、夜間サマリーのスプレッドシートが入ります。アプリが自動で最新の状態に保ちます。</li>
                         </ul>
+                        <p>AIチャット用ファイルとバックアップは、保存するときに選んだ場所に入ります。<strong>PDFを保存</strong>をタップした医師向けレポートも同じです。アプリ内のコピーは、最長30日間残ります。</p>
                         <p>ファイルを探すには：</p>
                         <ol>
                             <li>スマートフォンの<strong>ファイル</strong>アプリを開きます。</li>
                             <li><strong>ダウンロード</strong>フォルダに移動します。</li>
                             <li>目的のフォルダを開き、その中の日付フォルダを開きます。</li>
                         </ol>
-                        <p>ファイルはダウンロードフォルダにあるので、ダウンロードを読めるアプリならどれでも開いたり共有したりできます。<strong>「レポートをエクスポート」</strong>のシートは、指定した期間のサマリー、睡眠ステージ、イベント、任意の音声をまとめ、アプリから直接共有できます。レポート全体は<a href="/ja/support/export-and-sharing">エクスポートと共有</a>で扱っています。</p>
+                        <p>ダウンロードを読み取れるアプリなら、どれでもこれらのファイルを開いたり共有したりできます。エクスポートが終わったら、その場ですぐに共有することもできます。<a href="/ja/support/export-and-sharing">エクスポートと共有</a>をご覧ください。</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">ヒント</span>
-                            <p>何がしたいかに合わせて音声モードを選びましょう。流れをつかむなら一夜分のファイル、いびきだけでいいならエピソードクリップです。エピソードクリップははるかに小さいので、メールやチャットで共有しやすくなります。</p>
+                            <p>いびきをメールやチャットで共有するには、エピソードクリップをエクスポートします。一晩分よりはるかに小さいファイルです。</p>
                         </div>
+                    </div>
+
+                    <div class="privacy-section" id="back-up">
+                        <h2>新しいAndroidスマートフォンに移行する</h2>
+                        <p>バックアップファイルには、記録した夜、メモ、睡眠要因、設定が入ります。録音は最も容量を使うため、含めるかどうかを選べます。</p>
+                        <ol>
+                            <li>古いスマートフォンで「設定」を開き、<strong>バックアップと復元</strong>をタップします。</li>
+                            <li>音声も移したい場合は、<strong>録音を含める</strong>をオンにします。</li>
+                            <li><strong>バックアップを作成</strong>をタップし、ファイルの保存場所を選びます。</li>
+                            <li>ファイルを新しいスマートフォンにコピーします。</li>
+                            <li>新しいスマートフォンで同じページを開き、<strong>バックアップファイルを選択</strong>をタップしてから、<strong>復元</strong>をタップします。</li>
+                        </ol>
+                        <p>復元すると、新しいスマートフォンにない夜が追加されます。すでにある夜はそのまま残ります。</p>
+                        <p><strong>復元したあと</strong>、「設定」で就寝と起床のアラームをもう一度オンにしてください。ヘルスコネクトを使っている場合は、同じく「設定」で接続し直してください。</p>
+                        <p>ファイルは暗号化されていません。ファイルを手に入れた人は誰でも開けるので、人の目に触れない場所に保管してください。</p>
                     </div>
 
                     <div class="privacy-section" id="battery">
                         <h2>バッテリーとバックグラウンド設定</h2>
-                        <p>録音は画面オフのまま何時間も続くので、Androidの電力管理はほかの多くのアプリ以上に重要になります。夜通しのセッションを生かしておくものがいくつかあります。</p>
-                        <p><strong>アプリのバックグラウンド実行を許可する。</strong>初めて録音をタップすると、マイクの許可のすぐあとに、Snore Timeline を常にバックグラウンドで実行させるかどうかを Android が尋ねます。<strong>許可</strong>をタップしてください。このバッテリー最適化の除外があるから、Android は録音の途中でアプリを眠らせなくなります。許可しなかった場合は、「今夜」ページに<strong>一晩中録音を続ける</strong>という行が出て、その「許可」ボタンで確認画面をもう一度出せます。スマートフォンのアプリ設定のバッテリー項目にも同じスイッチがあります。</p>
-                        <p><strong>録音通知を表示したままにする。</strong>録音中はロック画面に通知が表示されます。眠りにつくまでは「入眠を待っています」と出て、そのあとは睡眠時間と、睡眠目標に向かって伸びるバー、その夜のエピソード数が表示されます。Android 16 では、ステータスバーにチップとしても表示されます。この通知があるから、Android はバックグラウンドでマイクを使い続けられます。通知を消したり、アプリの通知をブロックしたりすると、録音が途中で切れることがあります。</p>
-                        <p><strong>マイクを選ぶ。</strong>初期設定では、Bluetooth ヘッドホンをつないでいても、アプリはスマートフォン本体のマイクで録音するので、音楽は高音質のまま流れます。ヘッドセットのマイクで録音したい場合は、設定の「マイク」で<strong>ヘッドセットのマイク</strong>を選んでください。録音中、ヘッドセットで流れるほかの音声は通話品質に下がります。</p>
+                        <p>Android は電力を節約するため、画面が消えている間にアプリを閉じることがあります。次の手順で、Snore Timeline が閉じられないようにします：</p>
+                        <ol>
+                            <li><strong>バックグラウンドでの実行を許可します。</strong>初めて「録音」をタップしたときに、Android が確認します。<strong>許可</strong>をタップします。許可しなかった場合は、「今夜」ページで<strong>一晩中録音を続ける</strong>を探し、その「許可」ボタンをタップします。</li>
+                            <li><strong>録音の通知を残しておきます。</strong>通知を消したり、アプリの通知をブロックしたりしないでください。Android では、この通知が表示されている間だけ、アプリがバックグラウンドでマイクを使えます。</li>
+                            <li><strong>スマートフォンを充電器につなぎます。</strong>充電していない状態でバッテリーが10%になると、アプリは電力を節約するため録音を停止します。</li>
+                            <li><strong>スマートフォンの画面を下にして</strong>、頭から30〜60センチ離してベッドサイドテーブルに置きます。</li>
+                        </ol>
+                        <p><strong>それでも夜中に録音が止まる場合</strong>は、スマートフォンの設定を開き、Snore Timeline のバッテリーの項目を探して、<strong>制限なし</strong>を選びます。メーカー独自の節電機能が付いた機種もあり、この設定の名前は機種によって違います。</p>
+                        <p><strong>バックグラウンドでの使用がオフだとアプリに表示された場合</strong>、画面が消えると Android がマイクをミュートします。直すには：</p>
+                        <ol>
+                            <li>Snore Timeline の「アプリ情報」を開き、バッテリー使用量のページに進みます。</li>
+                            <li><strong>バックグラウンドでの使用を許可</strong>をオンにするか、<strong>制限なし</strong>を選びます。</li>
+                            <li>警告が消えない場合は、夜の間アプリを開いたままにし、スマートフォンを充電器につないでおきます。アプリが画面を暗くしてつけたままにするので、マイクは録音を続けます。</li>
+                        </ol>
+                        <p><strong>Bluetooth ヘッドホンを使う場合</strong>も、アプリはスマートフォンのマイクで録音するので、音楽は高音質のまま流れます。ヘッドセットで録音するには、設定 &gt; <strong>マイク</strong>を開き、使うヘッドホンを選びます。その場合、ヘッドセットの音楽は通話品質に下がります。</p>
+                        <p><strong>通話や別のアプリがマイクを使うと</strong>、通知が「録音を一時停止中」に変わります。マイクが空くと、録音は自動で再開します。30秒たつと、気づけるようにアラートも鳴ります。朝には、その夜のバナーに、録音の空白や早めの停止とその原因が表示されます。詳しくは<a href="/ja/support/troubleshooting#stopped-recording">トラブルシューティング</a>をご覧ください。</p>
+                    </div>
+
+                    <div class="privacy-section" id="app-updates">
+                        <h2>アプリのアップデート中も録音を続ける</h2>
+                        <p>アップデートをインストールするとき、Android はアプリを閉じるので、録音が止まります。多くは、スマートフォンを充電している夜間に起こります。そのあと、Snore Timeline は自動で録音を再開します。通知を出し、ロック画面の上でアプリを開きます。翌朝、その夜のバナーに、アップデートで録音が止まったことが表示されます。</p>
+                        <figure class="support-figure support-figure--card support-figure--banner">
+                            <picture>
+                                <source srcset="/support/img/ja/shot-android-update-banner.webp" type="image/webp">
+                                <img src="/support/img/shot-android-update-banner.png" alt="「録音が中断されました」のバナー：「夜間にスマートフォンがSnore Timelineのアップデートをインストールし、録音が止まりました。」その下に「通知を許可」「全画面通知を許可」「サイレントモードでアラームを許可」が並び、それぞれに「設定を開く」ボタンがあります。" loading="lazy" width="996" height="1558">
+                            </picture>
+                            <figcaption>アップデートで録音が止まったあとのバナー。「設定を開く」ボタンを押すと、それぞれの設定に直接移動します。</figcaption>
+                        </figure>
+                        <p>再開には次の3つの設定が必要です。寝る前に確認してください：</p>
                         <ul>
-                            <li><strong>充電しながら使う。</strong> バッテリーだけでも夜通し録音できますが、充電しておけばAndroidが節電のためにアプリを終了する機会はなくなります。</li>
-                            <li><strong>スマートフォンを画面を下にして</strong>、頭から30〜60センチのベッドサイドテーブルに置いてください。そうすれば呼吸が聞こえ続けます。呼吸の乱れの検出も睡眠ステージも、どちらもそこに頼っています。</li>
-                            <li><strong>強引な電力管理に気をつける。</strong> メーカーによっては、Androidの上に独自のアプリ終了レイヤーを載せています。録音が夜中に何度も止まる場合は、スマートフォンの設定でアプリごとのバッテリーまたはバックグラウンドの項目を探し、Snore Timelineを「無制限」にしてください。</li>
+                            <li>Snore Timeline の<strong>通知</strong>をオンにする。再開は通知として届きます。 <figure class="support-figure support-figure--card support-figure--setting"> <picture> <source srcset="/support/img/shot-android-notifications.webp" type="image/webp"> <img src="/support/img/shot-android-notifications.png" alt="Snore Timeline の通知設定画面。Snore Timeline のすべての通知がオンになっています" loading="lazy" width="1080" height="780"> </picture> <figcaption>Snore Timeline のすべての通知をオンにした状態。</figcaption>
+                                </figure>
+                            </li>
+                            <li><strong>全画面通知</strong>を許可する。画面がロックされているときにアプリを開くには、Android でこの許可が必要です。許可しない場合は通知が届き、それをタップするまで何も録音されません。 <figure class="support-figure support-figure--card support-figure--setting"> <picture> <source srcset="/support/img/shot-android-full-screen.webp" type="image/webp"> <img src="/support/img/shot-android-full-screen.png" alt="Snore Timeline の全画面通知の画面。このアプリからの全画面通知の許可がオンになっています" loading="lazy" width="1080" height="870"> </picture> <figcaption>このアプリからの全画面通知の許可をオンにした状態。</figcaption>
+                                </figure>
+                            </li>
+                            <li><strong>サイレントモードでアラームを許可する。</strong>再開はアラームとして届きます。サイレントモードやおやすみ時間モードがアラームを消音していると、再開できません。 <figure class="support-figure support-figure--card support-figure--setting"> <picture> <source srcset="/support/img/shot-android-dnd-alarms.webp" type="image/webp"> <img src="/support/img/shot-android-dnd-alarms.png" alt="サイレントモードのアラームとその他の割り込みの画面。アラームがオンになっています" loading="lazy" width="1080" height="470"> </picture> <figcaption>サイレントモードでアラームをオンにした状態。この画面の構成はメーカーによって異なるため、バナーのボタンから開いてください。</figcaption>
+                                </figure>
+                            </li>
                         </ul>
-                        <p>アプリ自身もセッションの面倒を見ます。通話や別のアプリがマイクを使うと、通知が「録音を一時停止中」に変わり、マイクが空くと録音は自動で再開します。30秒たつと、気づけるようにアラートも鳴らします。充電していない状態でバッテリーが10%になると、電力を節約するため録音を止めます。朝には、その夜のサマリーにバナーが出て、録音の空白や早めの停止を一覧にするので、短い夜の理由がわからないままになることはありません。それでも録音が途切れる場合は、<a href="/ja/support/troubleshooting#stopped-recording">トラブルシューティング</a>で原因をたどれます。</p>
+                        <p>アップデートで録音が止まり、このうちどれかがオフになっていた場合は、朝のバナーにその項目が、オンにするボタンと一緒に表示されます。</p>
                     </div>
 
                     <div class="related-pages">
@@ -263,12 +369,13 @@
                     <li><a href="/ja/support/faq">よくある質問</a></li>
                     <li><a href="/ja/blog/">ガイド</a></li>
                     <li><a href="/ja/support/contact">お問い合わせ</a></li>
+                    <li><a href="/ja/tip">寄付する</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

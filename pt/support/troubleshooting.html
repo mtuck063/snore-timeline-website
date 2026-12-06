@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/pt/support/troubleshooting",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-09-09",
-      "dateModified": "2026-11-07",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-30",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/pt/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/pt/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/pt/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/pt/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">Ajuda</span>
                     <h1 class="privacy-title">Resolução de problemas</h1>
                     <p class="privacy-updated">Porque aconteceu e como resolver.</p>
-                    <p class="article-meta">Por <a href="/pt/about">Menelik Tucker</a> &middot; Publicado <time datetime="2026-09-09">9 de setembro de 2026</time> &middot; Atualizado <time datetime="2026-11-07">7 de novembro de 2026</time></p>
+                    <p class="article-meta">Por <a href="/pt/about">Menelik Tucker</a> &middot; Publicado <time datetime="2026-09-09">9 de setembro de 2026</time> &middot; Atualizado <time datetime="2026-12-30">30 de dezembro de 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -114,6 +114,7 @@
                         <summary>Nesta página</summary>
                         <ul>
                             <li><a href="#stopped-recording">Uma gravação parou a meio da noite</a></li>
+                            <li><a href="#silent-stretch">Parte da sua noite não tem som</a></li>
                             <li><a href="#blank-timeline">Acordou com uma linha do tempo em branco</a></li>
                             <li><a href="#focus-setup">Impedir que chamadas e alertas interrompam</a></li>
                             <li><a href="#other-audio">Ouvir áudio enquanto grava</a></li>
@@ -131,207 +132,235 @@
                         </ul>
                     </details>
 
-                    <p class="privacy-intro">A maioria dos problemas de gravação resume-se a algumas causas. Outra app a apanhar o microfone, a bateria a esgotar-se, ou o armazenamento a encher. Esta página associa cada sintoma comum à razão por detrás dele e à solução, para que saiba o que mudar antes da próxima noite.</p>
+                    <p class="privacy-intro">Procure o seu problema na lista abaixo. Cada secção começa pela solução e depois explica a causa. A maioria das gravações é interrompida por um de três motivos: uma chamada ou outra app ocupou o microfone, a bateria ficou fraca ou o telemóvel ficou sem espaço.</p>
 
                     <div class="privacy-section" id="stopped-recording">
                         <h2>Uma gravação parou a meio da noite</h2>
-                        <p>A razão mais comum é uma interrupção. Uma chamada telefónica, um alarme do sistema ou outra app que apanha o microfone põem a gravação em pausa. Quando isso acontece vê <strong>Gravação pausada</strong>, e a app tenta retomar por conta própria. Tenta novamente até cinco vezes, com esperas crescentes de 1, 3, 7, 12 e 20 segundos.</p>
-                        <p id="recording-paused">Se essas tentativas falharem com o telemóvel bloqueado, a gravação fica em pausa e avisa-o disso. O ecrã bloqueado, a Dynamic Island e o widget do ecrã principal passam a mostrar <strong>Gravação pausada</strong> com um botão <strong>Retomar Gravação</strong>. Se não tiver retomado 30 segundos depois da pausa, segue-se uma notificação com som: «Outro app interrompeu a gravação. Toque para retomar.» É uma notificação urgente, por isso o modo de concentração Dormir deixa-a passar. Tocar em qualquer um destes abre a app e reinicia a gravação, e abrir a app por si próprio faz o mesmo. Nada é gravado enquanto a noite fica em pausa, por isso retome assim que der por isso. Se mesmo consigo presente a app não conseguir recuperar o microfone, mostra <strong>Não é possível retomar a gravação</strong>.</p>
-                        <p>A música, os podcasts e as apps de meditação podem tocar a noite toda sem parar a gravação. <a href="#other-audio">Ouvir áudio enquanto grava</a> explica como funciona.</p>
-                        <p>Outras causas:</p>
+                        <p>No iPhone, se a app mostrar <strong>Gravação pausada</strong>, toque em <strong>Retomar Gravação</strong>. O botão está no ecrã bloqueado, na Dynamic Island e no widget do ecrã principal. Também pode abrir a app. Nada é gravado enquanto a noite está em pausa, por isso retome assim que reparar.</p>
+                        <p>No Android, não há nenhum botão em que tocar. A notificação <strong>Gravação pausada</strong> diz o que ocupou o microfone, e a gravação retoma quando o microfone fica livre. Se outra app estiver a gravar, feche-a.</p>
+                        <p>Para que não volte a acontecer, faça isto antes de se deitar:</p>
+                        <ol>
+                            <li>Ligue o telemóvel à corrente.</li>
+                            <li>Ponha-o <strong>virado para baixo</strong>, a 30 a 60 cm da sua cabeça. Nos iPhones com ecrã sempre ligado (Always-On), isto poupa bateria e evita <a href="#silent-stretch">períodos sem som</a>.</li>
+                            <li>Ative o <strong>modo de concentração Dormir ou o Não incomodar</strong> para que as chamadas não ocupem o microfone.</li>
+                            <li>Feche as outras apps que gravam áudio, como as apps de memos de voz.</li>
+                            <li>Confirme que tem pelo menos 500 MB de espaço livre (100 MB no Android). Se não tiver, consulte <a href="#storage-full">Armazenamento cheio</a>.</li>
+                        </ol>
+                        <p>Estas são as causas habituais:</p>
                         <ul>
-                            <li><strong>Modo de Poupança de Energia ou bateria fraca.</strong> A app mantém o microfone ativo durante toda a noite, por isso se a bateria se esgotar a gravação pode terminar mais cedo. O iOS também fecha apps em segundo plano quando a carga fica baixa.</li>
-                            <li><strong>Armazenamento que se esgota a meio da sessão.</strong> Vê <strong>Armazenamento cheio - gravação interrompida</strong> quando o dispositivo já não tem espaço para guardar o áudio.</li>
-                            <li><strong>Outra app que grava</strong>, como uma app de memos de voz ou uma chamada, a apanhar o microfone durante a noite.</li>
+                            <li><strong>Uma chamada telefónica, um alarme do sistema ou outra app</strong> ocupou o microfone.</li>
+                            <li><strong>A bateria ficou fraca.</strong> Aos 10%, se o telemóvel não estiver a carregar, a app termina a gravação para poupar energia. Um aviso nessa noite informa-o. O iOS também pode fechar apps em segundo plano quando a carga está baixa.</li>
+                            <li><strong>O telemóvel ficou sem espaço.</strong> Vê a mensagem <strong>Armazenamento cheio - gravação interrompida</strong>.</li>
                         </ul>
-                        <p>Para reduzir as paragens a meio da noite:</p>
+                        <p id="recording-paused"><strong>O que a app faz sozinha.</strong> Quando algo ocupa o microfone, a app para iPhone tenta retomar até cinco vezes. Espera 1, 3, 7, 12 e depois 20 segundos entre tentativas, por isso uma interrupção curta costuma resolver-se sozinha. Se o telemóvel estiver bloqueado e as cinco tentativas falharem, a gravação fica em pausa. Ao fim de 30 segundos recebe uma notificação com som: «Outro app interrompeu a gravação. Toque para retomar.» O modo de concentração Dormir deixa-a passar. Se abrir a app e ela continuar sem conseguir usar o microfone, mostra <strong>Não é possível retomar a gravação</strong>. A app para Android continua a tentar durante toda a noite e, se for uma chamada, espera que ela termine.</p>
+                        <p>A música, os podcasts e as apps de meditação podem tocar a noite toda sem parar a gravação. Consulte <a href="#other-audio">Ouvir áudio enquanto grava</a>.</p>
+                    </div>
+
+                    <div class="privacy-section" id="silent-stretch">
+                        <h2>Parte da sua noite não tem som</h2>
+                        <p>Para gravar a noite inteira, faça uma destas coisas:</p>
                         <ul>
-                            <li>Mantenha o telemóvel <strong>ligado à corrente</strong> e ponha-o <strong>virado para baixo</strong> a trinta a sessenta centímetros de distância. Virado para baixo desliga o ecrã sempre ligado (Always-On) nos iPhones que o têm, e o cabo protege contra um corte prematuro por bateria.</li>
-                            <li>Ative o <strong>modo de concentração Dormir ou o Não incomodar</strong> para que as chamadas e os alertas não interrompam a sessão.</li>
-                            <li><strong>Feche as apps que gravam áudio</strong>, como as apps de memos de voz, antes de começar.</li>
-                            <li>Confirme que tem espaço livre suficiente ou defina um Limite de armazenamento (consulte <a href="/pt/support/storage-and-quality#freeing-space">Armazenamento e Qualidade do Áudio</a>).</li>
+                            <li><strong>Deixe o telemóvel com o ecrã para baixo.</strong> O ecrã apaga-se quando o pousa, e o microfone continua a gravar.</li>
+                            <li><strong>Se quiser o ecrã virado para cima</strong>, abra Definições do iPhone &gt; Ecrã e brilho e desative o ecrã sempre ligado.</li>
                         </ul>
-                        <div class="callout callout--tip">
-                            <span class="callout-label">Dica</span>
-                            <p>Uma interrupção breve costuma recuperar através das cinco tentativas de retoma. Os hábitos acima contam sobretudo para interrupções que se prolongam para além do que a app consegue esperar.</p>
-                        </div>
+                        <p>Alguns iPhones silenciam o microfone quando o iOS desliga o ecrã sempre ligado durante a noite. A gravação continua, mas fica sem som até pegar no telemóvel. Se isso durar 5 minutos ou mais, um aviso nessa noite indica as horas, como «Em silêncio de 02:10 a 04:45».</p>
+                        <p>A app não consegue recuperar a parte silenciosa, porque o microfone nunca enviou som.</p>
                     </div>
 
                     <div class="privacy-section" id="blank-timeline">
                         <h2>Acordou com uma linha do tempo em branco</h2>
-                        <p>Uma linha do tempo em branco significa normalmente que a gravação nunca captou áudio, ou que parou no início da noite. Percorra estes pontos:</p>
+                        <p>Uma linha do tempo em branco significa normalmente que a app nunca recebeu som, ou que a gravação parou cedo. Verifique estes pontos por ordem:</p>
                         <ol>
-                            <li><strong>Permissão do microfone.</strong> Confirme que está concedida em Definições do iOS &gt; Snore Timeline &gt; Microfone. Se estiver desativada, a app não consegue gravar e mostra <strong>Microfone indisponível. Verifique as permissões.</strong></li>
-                            <li><strong>Atraso da gravação.</strong> Não é gravado áudio durante a janela de atraso, que pode definir até 180 minutos. Se a gravação foi interrompida ou parou durante esse período, nada é guardado. Além disso, o atraso só começa a contar depois de tocar em Gravar ou em Iniciar contagem regressiva. Defini-lo nos Ajustes não inicia nenhuma noite por si só.</li>
-                            <li><strong>Espaço livre.</strong> A app não inicia se o armazenamento estiver demasiado baixo, mostrando <strong>Não é possível gravar - apenas (82)MB livres</strong>.</li>
-                            <li><strong>Outra app ocupou o microfone.</strong> Se algo manteve o microfone ocupado durante todo o tempo, a gravação pode ter sido bloqueada desde o início.</li>
+                            <li><strong>Permissão do microfone.</strong> Se o botão do microfone mostrar um microfone riscado, toque nele. A app diz <strong>É necessário acesso ao microfone</strong>. Toque em <strong>Abrir Ajustes</strong> e ative o Microfone. Também encontra o interruptor em Definições do iPhone &gt; Apps &gt; Snore Timeline.</li>
+                            <li><strong>Atraso da gravação.</strong> Abra Ajustes &gt; Atraso da gravação e veja quanto tempo a app espera. Nada é gravado durante o atraso, que pode ir até 180 minutos. Se a noite acabou antes do atraso, não há nada para mostrar.</li>
+                            <li><strong>A noite chegou a começar?</strong> Definir um atraso não inicia uma gravação. A contagem decrescente começa quando toca em Gravar ou em <strong>Iniciar contagem regressiva agora</strong>.</li>
+                            <li><strong>Espaço livre.</strong> Se viu uma mensagem como <strong>Não é possível gravar - apenas 82MB livres</strong>, a gravação nunca começou. Consulte <a href="#storage-full">Armazenamento cheio</a>.</li>
+                            <li><strong>Outra app.</strong> Se outra app estava a usar o microfone, feche-a antes de voltar a gravar.</li>
+                            <li><strong>Distância.</strong> Mantenha o telemóvel a 30 a 60 cm da sua cabeça.</li>
                         </ol>
-                        <p>A colocação também conta. Mantenha o telemóvel a trinta a sessenta centímetros da sua cabeça para que capte os seus sons com clareza. Reveja as mensagens de estado que a app mostrou e depois verifique as permissões e o espaço livre antes da próxima sessão. Também pode ter tido uma noite calma, com pouco para detetar, o que é um resultado perfeitamente normal e não quer dizer que algo tenha falhado.</p>
+                        <p>Se estiver tudo bem em todos estes pontos, talvez tenha tido uma noite calma, com pouco para detetar.</p>
                     </div>
 
                     <div class="privacy-section" id="focus-setup">
                         <h2>Impedir que chamadas e alertas interrompam</h2>
-                        <p>As chamadas telefónicas e os alarmes do sistema apanham o microfone e põem a gravação em pausa. Para manter a noite sem interrupções:</p>
+                        <p>As chamadas telefónicas e os alarmes do sistema ocupam o microfone e põem a gravação em pausa. Antes de se deitar, ative o <strong>modo de concentração Dormir ou o Não incomodar</strong> para que as chamadas e as notificações fiquem em silêncio.</p>
                         <ul>
-                            <li>Ative o <strong>modo de concentração Dormir ou o Não incomodar</strong> durante as suas horas de sono para que as chamadas e notificações fiquem silenciosas e não se apoderem do microfone.</li>
-                            <li>Se quiser, deixe a música, o podcast ou os sons para dormir a tocar. Tocam ao mesmo tempo que a gravação, como explica <a href="#other-audio">a secção seguinte</a>.</li>
+                            <li>Pode deixar música, podcasts ou sons para dormir a tocar. Tocam ao mesmo tempo que a gravação, como explica <a href="#other-audio">a secção seguinte</a>.</li>
+                            <li>O lembrete da hora de dormir continua a aparecer no ecrã bloqueado durante o modo de concentração Dormir. Não interrompe uma gravação que já esteja em curso.</li>
                         </ul>
-                        <p>Se uma interrupção acontecer, a app mostra <strong>Gravação pausada</strong> e tenta retomar até cinco vezes, por isso uma interrupção breve costuma recuperar. Uma pausa durante o Atraso da gravação não reinicia o atraso: a app cumpre os minutos que faltavam e depois começa a gravar. O Lembrete de Gravação na Hora de Dormir opcional está marcado como urgente, por isso ainda chega ao ecrã bloqueado durante o modo de concentração Dormir. Ele apenas o convida a iniciar uma sessão e não interrompe a que já está a decorrer. A página <a href="/pt/support/getting-started#through-the-night">Primeiros passos</a> aborda a mesma configuração para uma instalação nova.</p>
+                        <p>Se uma chamada passar mesmo assim, a app mostra <strong>Gravação pausada</strong> e tenta retomar até cinco vezes. <a href="/pt/support/getting-started#through-the-night">Primeiros passos</a> explica o resto da preparação para a noite.</p>
                     </div>
 
                     <div class="privacy-section" id="other-audio">
                         <h2>Ouvir áudio enquanto grava</h2>
-                        <p>Pode adormecer a ouvir música, um podcast, um audiolivro ou uma app de meditação enquanto o Snore Timeline grava. A outra app continua a tocar e a gravação segue a noite inteira.</p>
+                        <p>Pode adormecer a ouvir música, um podcast, um audiolivro ou uma app de meditação. O áudio continua a tocar e o Snore Timeline continua a gravar. Ponha o áudio a tocar antes ou depois de tocar em Gravar. Não precisa de voltar à app.</p>
                         <ul>
-                            <li><strong>Comece o seu áudio quando quiser</strong>, antes ou depois de tocar em gravar. Cerca de 2 segundos depois de outra app começar a tocar, o Snore Timeline ajusta a gravação em segundo plano, sem precisar de voltar à app. Quando o outro áudio para, volta ao modo anterior 20 segundos depois.</li>
-                            <li><strong>Pelo altifalante do telemóvel</strong>, a outra app toca ao volume normal. O microfone também a ouve, por isso a app corrige as leituras de intensidade enquanto o telemóvel reproduz áudio, e trata sons constantes como música ou chuva como ruído de fundo e não como ressonar. Um quarto mais silencioso continua a dar resultados mais limpos.</li>
-                            <li><strong>Pelos AirPods ou auscultadores</strong>, escolha <strong>Microfone do iPhone</strong> nos Ajustes para que os auscultadores mantenham o som em qualidade total. O iOS pode baixar um pouco o volume da outra app, porque o Snore Timeline fica no seu modo de gravação mais preciso quando o som não sai do telemóvel. <a href="#bluetooth">Bluetooth e AirPods</a> fala mais sobre a definição Microfone.</li>
+                            <li><strong>Se usar o altifalante do telemóvel</strong>, a outra app toca ao volume normal. O microfone também a ouve, por isso a app corrige as leituras de intensidade e trata sons constantes, como música ou chuva, como ruído de fundo. Um quarto mais silencioso continua a dar resultados mais limpos.</li>
+                            <li><strong>Se usar AirPods ou auscultadores</strong>, abra Ajustes &gt; <strong>Microfone</strong> e escolha <strong>Microfone do iPhone</strong>. Assim os auscultadores mantêm o som em qualidade total. O iOS pode baixar um pouco o volume da outra app. Consulte <a href="#bluetooth">Bluetooth e AirPods</a>.</li>
                         </ul>
-                        <p>As chamadas telefónicas e os alarmes do sistema continuam a pôr a gravação em pausa, e a app retoma sozinha depois deles. Algumas apps de áudio ainda podem apanhar o microfone quando começam. Se isso acontecer, a gravação fica em pausa e recebe um botão Retomar Gravação e uma notificação, como explica <a href="#recording-paused">Uma gravação parou a meio da noite</a>.</p>
+                        <p>A app ajusta a gravação cerca de 2 segundos depois de outro áudio começar, e volta ao modo anterior 20 segundos depois de ele parar.</p>
+                        <p>Algumas apps de áudio ainda podem ocupar o microfone quando começam. Se isso acontecer, a gravação fica em pausa e recebe uma notificação, com um botão <strong>Retomar Gravação</strong> no iPhone. Consulte <a href="#recording-paused">O que a app faz sozinha</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="mic-busy">
                         <h2>Mensagens de estado explicadas</h2>
-                        <p>O Snore Timeline mostra mensagens de estado curtas para que saiba o que se está a passar:</p>
-                        <ul>
-                            <li><strong>Gravação pausada</strong>: uma chamada, um alarme ou outra app apanhou o microfone e a gravação parou temporariamente.</li>
-                            <li><strong>A tentar retomar a gravação...</strong> e <strong>A repetir a retoma...</strong>: a app está a tentar recuperar o microfone.</li>
-                            <li><strong>Gravação retomada!</strong>: a retoma foi bem-sucedida.</li>
-                            <li><strong>Não é possível retomar a gravação</strong>: desistiu após cinco tentativas.</li>
-                            <li><strong>O áudio de outra app bloqueou a gravação</strong>: o iOS recusou reiniciar o microfone por cima da reprodução de outra app enquanto o Snore Timeline estava em segundo plano. A gravação fica em pausa até tocar em <strong>Retomar Gravação</strong> no ecrã bloqueado, no widget ou na notificação, ou até abrir a app.</li>
-                            <li><strong>Bloqueado por chamada ou áudio</strong>: uma chamada telefónica ou áudio do sistema, como um alarme, está a usar o microfone.</li>
-                            <li><strong>Armazenamento cheio - gravação interrompida</strong> e <strong>Não é possível gravar - apenas (82)MB livres</strong>: ambas indicam a necessidade de mais espaço livre.</li>
-                            <li><strong>Mudou para (AirPods, Microfone do iPhone, Microfone do auricular)</strong>: a sua entrada de áudio mudou para o dispositivo indicado, e a gravação continuou sem parar.</li>
-                        </ul>
-                        <p>Às vezes perguntam se o Atraso da gravação recomeça quando uma gravação é interrompida e retoma. Não recomeça. O atraso é um temporizador único da fase de adormecer que só se aplica no início de uma sessão. Depois de uma interrupção, a app volta a captar áudio de imediato, em vez de ficar em silêncio durante outro período de atraso. Se a interrupção acontecer durante o próprio atraso, a contagem decrescente continua com o tempo que faltava.</p>
+                        <p>Procure a mensagem que viu:</p>
+                        <div role="region" aria-labelledby="cap-messages" tabindex="0" class="cmp-table-wrap">
+                            <table class="cmp-table" style="min-width:0">
+                            <caption id="cap-messages">Mensagens de estado e o que fazer.</caption>
+                            <thead><tr><th scope="col">Mensagem</th><th scope="col">O que fazer</th></tr></thead>
+                            <tbody>
+                            <tr><th scope="row">Gravação pausada</th><td>Uma chamada, um alarme ou outra app ocupou o microfone. Se a gravação não retomar sozinha, toque em <strong>Retomar Gravação</strong>.</td></tr>
+                            <tr><th scope="row">Tentando retomar a gravação...</th><td>A app está a tentar recuperar o microfone. Espere alguns segundos.</td></tr>
+                            <tr><th scope="row">Tentando retomar novamente...</th><td>A primeira tentativa falhou e a app está a tentar de novo. Espere alguns segundos.</td></tr>
+                            <tr><th scope="row">Gravação retomada!</th><td>A app está a gravar outra vez. Não precisa de fazer nada.</td></tr>
+                            <tr><th scope="row">Não é possível retomar a gravação</th><td>As cinco tentativas falharam. Termine a chamada ou feche a outra app e depois inicie uma nova gravação.</td></tr>
+                            <tr><th scope="row">O áudio de outro app bloqueou a gravação</th><td>O iOS não deixou reiniciar o microfone enquanto outra app estava a tocar. Toque em <strong>Retomar Gravação</strong> no ecrã bloqueado, no widget ou na notificação, ou abra a app.</td></tr>
+                            <tr><th scope="row">Bloqueado por chamada ou áudio</th><td>Uma chamada telefónica ou um áudio do sistema, como um alarme, está a usar o microfone. Termine-o primeiro.</td></tr>
+                            <tr><th scope="row">Armazenamento cheio - gravação interrompida</th><td>O telemóvel ficou sem espaço durante a noite. <a href="#storage-full">Liberte espaço</a>.</td></tr>
+                            <tr><th scope="row">Não é possível gravar - apenas 82MB livres</th><td>Não há espaço suficiente para começar. O número é o espaço que lhe resta. No Android, a mensagem é <strong>Não há espaço suficiente para iniciar a gravação</strong>. <a href="#storage-full">Liberte espaço</a>.</td></tr>
+                            <tr><th scope="row">Alternado para AirPods</th><td>A app grava agora com o dispositivo indicado na mensagem. A gravação não parou.</td></tr>
+                            </tbody>
+                            </table>
+                        </div>
+                        <p><strong>O Atraso da gravação recomeça depois de uma interrupção?</strong> Não. Depois de uma interrupção, a app volta a gravar de imediato. Se a interrupção acontecer durante o atraso, a contagem decrescente continua a partir do ponto em que parou.</p>
                     </div>
 
                     <div class="privacy-section" id="bluetooth">
                         <h2>Bluetooth e AirPods</h2>
-                        <p>O Snore Timeline funciona com dispositivos de áudio Bluetooth, incluindo AirPods. A definição <strong>Microfone</strong>, nos Ajustes, controla qual microfone grava:</p>
+                        <p>O Snore Timeline funciona com AirPods e outros dispositivos Bluetooth. Para escolher o microfone que grava, abra Ajustes &gt; <strong>Microfone</strong>:</p>
                         <ul>
-                            <li><strong>Automático</strong> grava pelo microfone dos auscultadores sempre que estiverem ligados.</li>
-                            <li><strong>Microfone do iPhone</strong> grava com o microfone incorporado do telemóvel mesmo com os auscultadores ligados.</li>
+                            <li><strong>Microfone do iPhone</strong> grava sempre com o telemóvel. Escolha esta opção se adormece a ouvir música ou um podcast nos AirPods. Eles mantêm o som em qualidade total a noite toda.</li>
+                            <li><strong>Automático</strong> grava pelos auscultadores sempre que estiverem ligados. Nesse caso, os AirPods passam para um som de chamada, de menor qualidade, enquanto ouve.</li>
                         </ul>
-                        <p><strong>Adormece com música ou um podcast nos AirPods?</strong> Escolha Microfone do iPhone. O microfone incorporado do telemóvel trata da gravação e os seus AirPods mantêm a ligação de áudio em qualidade máxima toda a noite. Em Automático grava o próprio microfone dos AirPods, o que os obriga ao modo de chamada com menos qualidade enquanto ouve.</p>
-                        <p>Se a sua entrada de áudio mudar durante a noite, entre o microfone incorporado, auscultadores com fios ou um microfone Bluetooth, a app mostra <strong>Mudou para (AirPods, Microfone do iPhone, Microfone do auricular)</strong> e a gravação segue sem parar.</p>
-                        <p>Duas coisas a ter em conta quando grava através de auriculares Bluetooth:</p>
+                        <p>Recomendo o Microfone do iPhone, com o telemóvel virado para baixo a 30 a 60 cm da sua cabeça. A deteção está calibrada para essa posição, e é aí que ouve melhor a sua respiração.</p>
+                        <p>Se gravar através de auriculares:</p>
                         <ul>
-                            <li><strong>Os auriculares Bluetooth gastam a sua própria bateria</strong> e podem desligar-se quando ela acaba, o que altera a entrada de áudio.</li>
-                            <li><strong>Os AirPods ficam dentro ou perto dos seus ouvidos</strong>, o que altera o volume e a clareza com que os sons chegam, em comparação com o microfone do telemóvel.</li>
+                            <li><strong>A bateria deles pode acabar.</strong> Quando se desligam, a gravação continua com o microfone do telemóvel e vê uma mensagem como <strong>Alternado para Microfone do iPhone</strong>.</li>
+                            <li><strong>Os seus sons ficam com outra intensidade.</strong> Os AirPods estão nos ouvidos, por isso as leituras deles não se comparam com as do telemóvel.</li>
                         </ul>
-                        <p>Para os resultados mais consistentes ao longo de toda a noite, ponha o telemóvel virado para baixo a trinta a sessenta centímetros de distância e deixe o microfone incorporado tratar da gravação. É a colocação para a qual a deteção está calibrada, e dá a captura de respiração mais estável.</p>
                     </div>
 
                     <div class="privacy-section" id="battery">
                         <h2>Bateria e carregamento</h2>
-                        <p>Gravar durante toda a noite consome bateria, já que o microfone permanece ativo enquanto dorme. Em muitos iPhones, o ecrã é o fator mais importante:</p>
+                        <p>Ligue o telemóvel à corrente e ponha-o virado para baixo. O microfone fica ligado a noite toda, por isso gravar gasta bateria.</p>
                         <ul>
-                            <li><strong>Virado para baixo reduz a descarga para metade.</strong> Um iPhone com ecrã sempre ligado (Always-On) deixado virado para cima durante a noite pode consumir cerca do dobro da bateria de um colocado virado para baixo, porque virado para baixo desliga o ecrã.</li>
-                            <li><strong>Carregar enquanto grava não faz mal.</strong> A app continua a gravar em segundo plano com o ecrã bloqueado, esteja ou não o telemóvel ligado à corrente, por isso carregar durante a noite apenas mantém a bateria cheia.</li>
+                            <li><strong>Virado para baixo</strong>, o ecrã desliga-se. Um iPhone com ecrã sempre ligado (Always-On) pode gastar cerca do dobro da bateria durante a noite se estiver virado para cima. Virá-lo para baixo também evita <a href="#silent-stretch">períodos sem som</a>.</li>
+                            <li><strong>Carregar</strong> o telemóvel não afeta a gravação. A app grava com o ecrã bloqueado, esteja ou não o telemóvel ligado à corrente.</li>
+                            <li><strong>Um cabo comprido</strong> permite carregar o telemóvel e mantê-lo a 30 a 60 cm da sua cabeça.</li>
                         </ul>
-                        <p>Use um cabo que chegue à sua mesa de cabeceira para que o telemóvel possa ficar a trinta a sessenta centímetros enquanto carrega. Se não teve gravação nenhuma, em vez de uma paragem prematura, verifique também a permissão do microfone e o espaço livre, já que qualquer um deles pode impedir a gravação de começar.</p>
+                        <p>Se a gravação nunca começou, a causa provavelmente não é a bateria. Consulte <a href="#blank-timeline">Acordou com uma linha do tempo em branco</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="storage-full">
                         <h2>Armazenamento cheio</h2>
-                        <p>O Snore Timeline precisa de espaço livre para guardar o áudio. No início de uma sessão, espaço insuficiente mostra <strong>Não é possível gravar - apenas (82)MB livres</strong> e a sessão não começa. Se o espaço se esgotar a meio da sessão, vê <strong>Armazenamento cheio - gravação interrompida</strong>. A app precisa de cerca de 500 MB livres para arrancar.</p>
-                        <p>Para o evitar:</p>
-                        <ul>
-                            <li>Defina um <strong>Limite de armazenamento</strong> (1, 2, 4 ou 8 GB) para que a app elimine o áudio das noites mais antigas quando o limite for atingido.</li>
-                            <li>Ative <strong>Manter histórico</strong> para que apenas os ficheiros de áudio sejam removidos e fiquem os episódios, a análise do sono e o histórico da linha do tempo.</li>
-                            <li>Ative o <strong>Armazenamento só de Episódios</strong> para retirar as partes silenciosas e manter apenas os segmentos com episódios detetados.</li>
-                            <li>Baixe a qualidade de gravação para reduzir o tamanho dos ficheiros e liberte armazenamento geral no seu iPhone.</li>
-                        </ul>
-                        <p><a href="/pt/support/storage-and-quality#freeing-space">Armazenamento e Qualidade do Áudio</a> percorre cada uma destas definições.</p>
+                        <p>Uma gravação precisa de cerca de 500 MB de espaço livre para começar no iPhone, e de 100 MB no Android. Se não houver espaço suficiente, a app para iPhone mostra uma mensagem como <strong>Não é possível gravar - apenas 82MB livres</strong>. Se o espaço acabar durante a noite, vê <strong>Armazenamento cheio - gravação interrompida</strong>.</p>
+                        <p>Para libertar espaço já, apague do iPhone apps, fotografias ou vídeos de que não precisa.</p>
+                        <p>Para que não volte a acontecer, abra Ajustes &gt; <strong>Armazenamento</strong> no Snore Timeline:</p>
+                        <ol>
+                            <li>Ative o <strong>Limite de armazenamento</strong> e escolha 1, 2, 4 ou 8 GB. Quando atingir o limite, a app limpa as suas noites mais antigas.</li>
+                            <li>Ative <strong>Manter histórico</strong>, que aparece por baixo do limite. No início está desativado. Com ele ativo, a app apaga apenas o áudio. Com ele desativado, apaga também os episódios e a análise do sono dessas noites.</li>
+                            <li>Ative o <strong>Armazenamento Apenas de Episódios</strong> para guardar só as partes da noite com episódios.</li>
+                        </ol>
+                        <p>Também pode escolher uma <strong>Qualidade do Áudio</strong> mais baixa nos Ajustes para que cada gravação ocupe menos espaço. <a href="/pt/support/storage-and-quality#freeing-space">Armazenamento e Qualidade do Áudio</a> explica cada definição.</p>
                     </div>
 
                     <div class="privacy-section" id="detection-off">
                         <h2>A deteção parece imprecisa</h2>
-                        <p>O Snore Timeline deteta a tosse na sua própria categoria, ao lado do ressonar e dos engasgos, por isso uma tosse é normalmente identificada como tosse. A deteção baseia-se em padrões acústicos e pontuações de confiança, por isso de vez em quando um som acaba na categoria errada, sobretudo quando dois sons se sobrepõem ou a roupa de cama abafa um deles. As classificações incorretas são um limite normal da deteção automática de sons e não significam que haja algo de errado com a sua gravação.</p>
-                        <p>Se um evento parecer estranho, reproduza o áudio desse momento e ouça o que aconteceu. Aumentar a sensibilidade capta mais sons ténues mas deixa entrar mais deteções falsas. Baixá-la mantém apenas os eventos mais nítidos e mais altos. <a href="/pt/support/how-detection-works#confidence">Como funciona a deteção</a> explica os limiares de confiança por detrás de cada rótulo.</p>
+                        <p>Reproduza primeiro o som, para saber o que a app ouviu. É normal haver uma etiqueta errada de vez em quando, sobretudo quando dois sons se sobrepõem ou a roupa da cama abafa um deles. Não significa que haja algo de errado com a sua gravação.</p>
+                        <p>Se acontecer muitas vezes, abra Ajustes &gt; <strong>Ronco</strong> e ajuste a <strong>Sensibilidade ao Ronco</strong>:</p>
+                        <ul>
+                            <li><strong>Se a app não apanhar roncos baixos</strong>, aumente-a. Pode ter mais deteções falsas.</li>
+                            <li><strong>Se outros sons forem etiquetados como ressonar</strong>, diminua-a. A app pode não apanhar alguns roncos baixos.</li>
+                        </ul>
+                        <p>No Android, a definição chama-se <strong>Certeza do ronco</strong> e o controlo funciona ao contrário. Se a app não apanhar o ressonar mais baixo, desloque-o para <strong>Qualquer indício</strong>. Se outros sons aparecerem como ressonar, desloque-o para <strong>Certo</strong>. A tosse, os arquejos e o ressonar têm cada um a sua etiqueta. <a href="/pt/support/how-detection-works#confidence">Como funciona a deteção</a> explica como a app escolhe uma.</p>
                     </div>
 
                     <div class="privacy-section" id="nudge-sound">
 
                         <h2>Não consegue ouvir nem sentir o Toque Anti-ronco</h2>
-
-                        <p>O som do toque sai pelo motor de áudio da própria app, por cima da gravação, e, se o volume de multimédia do seu iPhone estiver abaixo de metade, a app sobe-o até metade enquanto o som toca. Se não lhe está a chegar:</p>
-
-                        <ul>
-
-                            <li><strong>Verifique a entrega.</strong> Se só Vibração ou Pulso estiver ativo em <strong>Toque com</strong>, nos Ajustes, o iPhone fica em silêncio de propósito. Ative Som.</li>
-
-                            <li><strong>Verifique para onde vai o áudio.</strong> O som segue o encaminhamento de áudio da gravação. Gravar através dos AirPods leva-o para os AirPods, e uma coluna Bluetooth ligada ao seu iPhone pode reproduzi-lo em vez do telemóvel. Use Testar toque durante uma gravação para ouvir exatamente onde vai parar e com que volume.</li>
-
-                            <li><strong>Verifique o aviso de volume.</strong> Se a app disser que o volume do seu iPhone está baixo quando a gravação começa, suba-o antes de se deitar. A app sobe-o até metade para cada som, por isso qualquer volume acima disso fica por sua conta. O aviso junto a Testar toque, nos Ajustes, atualiza-se à medida que muda o volume.</li>
-
-                            <li><strong>Verifique a duração do alerta.</strong> Se o som terminar antes de o acordar o suficiente para se virar, aumente a <strong>Duração do alerta</strong> em Toque Anti-ronco, nos Ajustes. Vai de 2 a 30 segundos, e a predefinição é 8. A mesma duração define quanto tempo o telemóvel vibra e quantas vezes o relógio lhe toca no pulso.</li>
-
-                        </ul>
-
-                        <p>Se escolheu Vibração e o telemóvel não vibra, verifique duas definições do iPhone: Sons e háptica &gt; Háptica definida como <strong>Reproduzir sempre</strong>, e Acessibilidade &gt; Toque &gt; Vibração ativada. Uma alteração à Vibração aplica-se a partir da gravação seguinte que iniciar. Para os toques no pulso, consulte <a href="#wrist-taps">Os toques no pulso não chegam</a>.</p>
-                        <p>O som não é uma notificação, por isso nem o modo de concentração Dormir nem o interruptor de silêncio o calam. O modo de concentração Dormir pode reter a notificação Parar som, mas o botão Parar som na Atividade em Direto continua a funcionar, e o som termina sozinho quando acaba a sua duração do alerta. O <a href="/pt/support/snore-nudge#delivery">Toque Anti-ronco</a> explica as opções de entrega.</p>
-
+                        <p>Abra Ajustes &gt; <strong>Toque Anti-ronco</strong> e verifique estes pontos por ordem:</p>
+                        <ol>
+                            <li><strong>O Som está ativo?</strong> Veja em <strong>Toque com</strong>. Se só Vibração ou Pulso estiver ativo, o iPhone não emite som.</li>
+                            <li><strong>O volume está alto o suficiente?</strong> Se o volume do iPhone estiver abaixo de metade, a app sobe-o até metade para cada som. Se precisar de mais, suba o volume antes de se deitar. A app para Android nunca altera o volume, por isso ajuste o volume de multimédia antes de se deitar.</li>
+                            <li><strong>O toque dura o suficiente?</strong> Aumente a <strong>Duração do alerta</strong>. Vai de 2 a 30 segundos (0,5 a 30 no Android), e a predefinição é 8. Também define quanto tempo o telemóvel vibra e quantos toques o relógio lhe dá no pulso.</li>
+                            <li><strong>O som está a sair noutro lado?</strong> Inicie uma gravação e toque em <strong>Testar toque</strong>. Se gravar através dos AirPods, o som toca nos AirPods. Uma coluna Bluetooth ligada também pode reproduzi-lo em vez do telemóvel.</li>
+                        </ol>
+                        <p>Se escolheu Vibração e o telemóvel não vibra:</p>
+                        <ol>
+                            <li>Desative o <strong>Modo silencioso</strong>. É a causa habitual.</li>
+                            <li>Em Definições do iPhone &gt; Sons e háptica &gt; Háptica, escolha <strong>Reproduzir sempre</strong>.</li>
+                            <li>Em Definições do iPhone &gt; Acessibilidade &gt; Toque, ative <strong>Vibração</strong>.</li>
+                            <li>Inicie uma nova gravação. Uma alteração em Vibração não se aplica a uma gravação que já esteja em curso.</li>
+                        </ol>
+                        <p>O modo de concentração Dormir e o Modo silencioso não calam o som. O modo de concentração Dormir pode esconder a notificação Parar toque, mas o botão <strong>Parar toque</strong> no ecrã bloqueado continua a funcionar. Para os toques no pulso, consulte <a href="#wrist-taps">Os toques no pulso não chegam</a>. Para todas as opções de entrega, consulte <a href="/pt/support/snore-nudge#delivery">Toque Anti-ronco</a>.</p>
                     </div>
 
 
                     <div class="privacy-section" id="wrist-taps">
                         <h2>Os toques no pulso não chegam</h2>
-                        <p>O Toque Anti-ronco e o alarme para acordar entregam os toques no pulso como notificações do iPhone, e o relógio dá um toque quando mostra uma. Toque em <strong>Testar toque</strong> nos Ajustes e, se nada chegar, toque em <strong>Não sentiu nada?</strong> por baixo para ver uma lista de verificação. Abrange estes pontos, por esta ordem:</p>
+                        <p>O Toque Anti-ronco e o alarme para acordar enviam os toques no pulso como notificações do iPhone. O relógio dá-lhe um toque quando mostra uma. Para testar, abra Ajustes &gt; <strong>Toque Anti-ronco</strong>, toque em <strong>Testar toque</strong> e bloqueie logo o iPhone. Enquanto o iPhone está desbloqueado, a notificação fica no telemóvel e o relógio não a recebe.</p>
+                        <p>Se nada chegar, verifique estes pontos por ordem. A app tem a mesma lista em <strong>Não sentiu nada?</strong></p>
                         <ol>
-                            <li><strong>Bloqueie o iPhone logo a seguir ao teste.</strong> As notificações ficam no iPhone enquanto ele está desbloqueado, por isso o relógio nunca as recebe.</li>
-                            <li><strong>Deixe passar as notificações.</strong> Nas Definições do iPhone &gt; Notificações &gt; Snore Timeline, ative Permitir notificações, Sons, Notificações urgentes, Ecrã bloqueado, Centro de notificações e Faixas, e defina Mostrar pré-visualizações como Sempre.</li>
-                            <li><strong>Num Apple Watch:</strong> na app Watch do iPhone, abra O meu relógio &gt; Notificações, desça até à lista de apps e ative o Snore Timeline. Use o relógio no pulso e desbloqueado, com a Deteção de pulso ativa. No relógio, defina Definições &gt; Sons e háptica &gt; Háptica como Predefinido ou Distintos.</li>
-                            <li><strong>Noutro relógio:</strong> permita o Snore Timeline na app do próprio relógio e mantenha essa app a correr em segundo plano, desative o Não incomodar e o modo de sono do relógio durante a noite, e ative Partilhar notificações do sistema para o relógio nas Definições do iPhone &gt; Bluetooth. <a href="/pt/support/snore-nudge#other-watches">Toques no pulso noutros relógios</a> tem os passos para cada marca.</li>
-                            <li><strong>Verifique o modo de concentração do iPhone.</strong> Desative Dormir e Não incomodar, ou permita o Snore Timeline neles.</li>
+                            <li><strong>Notificações do iPhone.</strong> Abra Definições do iPhone &gt; Notificações &gt; Snore Timeline. Ative Permitir notificações, Sons e Notificações urgentes. Em Avisos, assinale Ecrã bloqueado. Se o seu relógio não for um Apple Watch, assinale também Centro de notificações e defina Mostrar pré-visualizações como Sempre.</li>
+                            <li><strong>Notificações do Apple Watch.</strong> Na app Watch do iPhone, abra O meu relógio &gt; Notificações, desça até à lista de apps e ative o Snore Timeline.</li>
+                            <li><strong>Háptica do Apple Watch.</strong> Use o relógio no pulso, desbloqueie-o e mantenha a Deteção de pulso ativa. No relógio, abra Definições &gt; Sons e háptica e confirme que a háptica está ligada. Para toques mais firmes, ative <strong>Distintos</strong>.</li>
+                            <li><strong>Outro relógio.</strong> Permita o Snore Timeline na app do próprio relógio e mantenha essa app a funcionar em segundo plano. Desative o Não incomodar e o modo de sono do relógio durante a noite. Em Definições do iPhone &gt; Bluetooth, ative Partilhar notificações do sistema para o relógio. <a href="/pt/support/snore-nudge#other-watches">Toques no pulso noutros relógios</a> tem os passos para cada marca.</li>
+                            <li><strong>Modos de concentração do iPhone.</strong> Em Definições do iPhone &gt; Concentração, abra cada modo que usa à noite, como Dormir ou Não incomodar. Em Notificações permitidas &gt; Apps, adicione o Snore Timeline.</li>
                         </ol>
-                        <p>Continua sem nada num relógio que não seja da Apple? Desligue e volte a ligar o Bluetooth, reinicie o relógio e teste de novo. Se não resultar, remova o relógio na app dele e volte a emparelhá-lo.</p>
-                        <p>Se os toques chegam mas dorme sem dar por eles, <a href="/pt/support/snore-nudge#sleep-through">Se dormir sem dar pelos toques</a> tem as soluções.</p>
+                        <p>Se um relógio que não seja um Apple Watch continuar sem dar toques, desligue e volte a ligar o Bluetooth, reinicie o relógio e teste de novo. Se não resultar, remova o relógio na app dele e volte a emparelhá-lo.</p>
+                        <p>Se os toques chegam mas não o acordam, consulte <a href="/pt/support/snore-nudge#sleep-through">Se dormir sem dar pelos toques</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="quiet-audio">
                         <h2>Áudio mais baixo do que o esperado</h2>
-                        <p>Há duas ou três coisas que podem tornar a reprodução mais baixa ou mais abafada do que esperava:</p>
                         <ul>
-                            <li><strong>Qualidade de gravação.</strong> Na qualidade Básico (Focado em Ronco), os ressonares mais fracos soam mais abafados e os sons mais suaves levam menos detalhe, porque essa definição comprime a gravação para se concentrar nas frequências baixas onde vive o ressonar. Mudar para Padrão ou Alta Fidelidade nos Ajustes dá-lhe mais detalhe e clareza.</li>
-                            <li><strong>Distância do microfone.</strong> Quanto mais longe o telemóvel estiver de si, mais fraca é a gravação. Mantenha-o a cerca de trinta a sessenta centímetros, com o microfone desobstruído.</li>
+                            <li><strong>Aproxime o telemóvel.</strong> Mantenha-o a 30 a 60 cm da sua cabeça e não tape o microfone.</li>
+                            <li><strong>Aumente a qualidade.</strong> Abra Ajustes &gt; <strong>Qualidade do Áudio</strong> e escolha Padrão ou Alta Fidelidade. Básico cria ficheiros mais pequenos, mas os roncos baixos soam abafados. A alteração aplica-se à próxima gravação.</li>
                         </ul>
-                        <p>Mais uma nota sobre iniciar uma sessão. A Siri ou um widget não conseguem começar uma gravação se já houver uma sessão em curso (verá <strong>Já existe uma gravação em curso</strong>), se o armazenamento estiver demasiado baixo ou se o acesso ao microfone estiver desativado. <a href="/pt/support/siri-and-shortcuts#siri">Siri, Atalhos e widgets</a> aborda essas condições de início.</p>
+                        <p>Se a Siri ou um widget não iniciar uma gravação, consulte <a href="/pt/support/siri-and-shortcuts#why-it-fails">Quando a Siri ou um widget não iniciam</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="wearable-data">
                         <h2>Os dados do dispositivo vestível não aparecem</h2>
-                        <p>O Snore Timeline lê as fases do sono e os sinais vitais a partir da Saúde da Apple. Se o seu Oura, Whoop, Garmin ou outro dispositivo não aparece, quase sempre é porque os dados nunca chegaram à Saúde, ou porque a app não tem permissão para os ler. Encontre o que está a ver e aplique a solução:</p>
+                        <p>No iPhone, o Snore Timeline lê os estágios do sono e os sinais vitais a partir da Saúde da Apple. Se faltarem dados de um Oura, Whoop, Garmin ou outro dispositivo, ou o dispositivo não os enviou para a Saúde, ou o Snore Timeline não tem permissão para os ler. Procure o que está a ver:</p>
                         <ul>
-                            <li><strong>A noite mostra «Conectar o Saúde da Apple».</strong> A Saúde da Apple está desativada no Snore Timeline. Toque no aviso, ou ative o botão <strong>Saúde da Apple</strong> nos Ajustes, em Integração com a Saúde, e aceite a janela de permissões.</li>
-                            <li><strong>A noite indica que o sono do seu dispositivo está a sincronizar.</strong> O dispositivo registou-o, mas a app dele ainda não enviou as fases finais. Abra a app do dispositivo para que sincronize. A noite completa-se sozinha assim que os dados chegam.</li>
-                            <li><strong>O seu dispositivo nunca aparece.</strong> Abra a app Saúde e vá a Explorar, Sono e Fontes de dados e acesso. Se a app do dispositivo não estiver na lista, não está a escrever o sono na Saúde: ative a ligação à Saúde da Apple nas definições dela. Se estiver, confirme que o Snore Timeline tem permissão para ler o sono: na app Saúde, toque na sua fotografia de perfil, depois em Apps e depois em Snore Timeline.</li>
-                            <li><strong>A noite inteira aparece como sono leve.</strong> O dispositivo escreveu «A dormir» na Saúde sem separar as fases. O Snore Timeline conta esse tempo como sono leve. Alguns dispositivos só enviam as fases se ativar uma opção na app deles, por isso verifique as definições da Saúde da Apple nessa app.</li>
-                            <li><strong>As fases aparecem, mas a frequência cardíaca e a HRV não.</strong> Os sinais vitais precisam de permissões à parte. Conceda-as na app do dispositivo e, para o Snore Timeline, na app Saúde.</li>
-                            <li><strong>Faltam noites antigas.</strong> Toque em <strong>Reimportar histórico</strong> nos Ajustes, em Saúde da Apple. Traz até 2 anos de noites de todas as suas fontes e preenche as lacunas sem substituir nada.</li>
+                            <li><strong>A noite mostra «Conectar o Saúde da Apple».</strong> Toque no aviso, ou abra Ajustes &gt; <strong>Saúde da Apple</strong> e ative a opção. Depois permita os tipos de dados na janela de permissões.</li>
+                            <li><strong>A noite indica que o sono do seu dispositivo está a sincronizar.</strong> Abra a app do próprio dispositivo para que envie os estágios do sono finais. A noite completa-se depois sozinha.</li>
+                            <li><strong>O seu dispositivo nunca aparece.</strong> Abra a app Saúde e vá a Explorar &gt; Sono &gt; Fontes de dados e acesso. Se a app do dispositivo não estiver na lista, ative a ligação à Saúde da Apple nas definições dessa app. Se estiver, toque na sua fotografia de perfil na app Saúde, depois em Apps &gt; Snore Timeline, e permita Sono.</li>
+                            <li><strong>A noite inteira aparece como sono leve.</strong> O dispositivo enviou «a dormir» sem estágios, e o Snore Timeline conta esse tempo como sono leve. Procure uma opção de estágios do sono na app do dispositivo. Se outro relógio, anel ou pulseira registou estágios nessa noite, a sua pontuação do sono usa esses.</li>
+                            <li><strong>Os estágios aparecem, mas a frequência cardíaca ou a VFC não.</strong> Estes dados têm permissões próprias. Permita-os na app do dispositivo e permita que o Snore Timeline os leia na app Saúde.</li>
+                            <li><strong>Faltam noites antigas.</strong> Abra Ajustes &gt; Saúde da Apple e toque em <strong>Reimportar histórico</strong>. A app traz até 2 anos de noites, preenche as lacunas e atualiza as últimas 30 noites para corresponderem à Saúde da Apple.</li>
                         </ul>
-                        <p>Continua sem nada depois de uma noite completa? Toque em <strong>Enviar feedback</strong> nos Ajustes, ou use o <a href="/pt/support/contact">formulário de contacto</a>, e indique o modelo do seu dispositivo. Os passos de configuração completos estão na página <a href="/pt/support/apple-watch#connect-a-wearable">Apple Watch e Saúde</a>.</p>
-                        <p><strong>No Android</strong>, a app lê através do Health Connect. Confirme que o Health Connect está instalado e que <strong>Conexão Saúde</strong> está ativado nos Ajustes, em Integrações, que a app do seu dispositivo escreve o sono e os sinais vitais no Health Connect e que o Snore Timeline tem acesso de leitura nas autorizações de apps do Health Connect. Um monitor que regista o sono sem fases mostra a noite como Sono, sem divisão entre profundo e REM. Para noites antigas, toque em <strong>Reimportar</strong> nos Ajustes. A <a href="/pt/support/android#health-connect">página do Android</a> tem os detalhes.</p>
+                        <p><strong>No Android</strong>, a app lê os dados do Health Connect. Verifique estes pontos por ordem:</p>
+                        <ol>
+                            <li>No Snore Timeline, abra Ajustes &gt; <strong>Health Connect</strong> e confirme que está ativado. Se o Health Connect não estiver instalado, o interruptor leva-o ao Google Play.</li>
+                            <li>Na app do seu dispositivo, ative a ligação ao Health Connect para o sono e os sinais vitais.</li>
+                            <li>Nas permissões de apps do Health Connect, permita que o Snore Timeline os leia.</li>
+                            <li>Se faltarem noites antigas, toque em <strong>Reimportar histórico</strong> na página Health Connect, nos Ajustes.</li>
+                        </ol>
+                        <p>Se o seu monitor enviar o sono sem estágios, o Android mostra a noite como Sono, sem sono profundo nem REM. Consulte a <a href="/pt/support/android#health-connect">página do Android</a>.</p>
+                        <p>Se os dados continuarem em falta depois de uma noite completa, toque em <strong>Enviar feedback</strong> nos Ajustes e diga-me o modelo do seu dispositivo. Anexe o relatório de diagnóstico, que me mostra o que a app recebeu. Também pode usar o <a href="/pt/support/contact">formulário de contacto</a>, mas ele não consegue anexar o relatório quando o abre a partir daqui. Para a configuração completa, consulte <a href="/pt/support/apple-watch#connect-a-wearable">Ligar o seu relógio, anel ou pulseira</a>.</p>
                     </div>
 
                     <div class="privacy-section" id="zero-kb-download">
                         <h2>A transferência de um episódio ficou guardada como um ficheiro de 0 KB</h2>
-                        <p>As versões mais antigas podiam guardar um ficheiro vazio quando transferia um episódio gravado na qualidade Básico ou Padrão ou através de um microfone Bluetooth. A versão atual exporta-os corretamente. Uma transferência que falhe apaga agora o ficheiro parcial, tocar no X vermelho tenta de novo, e uma transferência continua durante algum tempo se mudar de app.</p>
-                        <p>Os ficheiros vazios guardados por uma versão mais antiga ficam na app Ficheiros até os apagar. Transfira o episódio outra vez e o novo ficheiro substitui o vazio.</p>
+                        <p>Atualize a app e transfira o episódio outra vez. O novo ficheiro substitui o vazio.</p>
+                        <p>As versões mais antigas podiam guardar um ficheiro vazio se gravasse na qualidade Básico ou Padrão, ou através de um microfone Bluetooth. Os ficheiros vazios ficam na app Ficheiros até os substituir ou apagar.</p>
+                        <p>Agora, se uma transferência falhar, a app apaga o ficheiro incompleto. Toque no X vermelho para tentar de novo.</p>
                     </div>
 
                     <div class="privacy-section" id="restart">
                         <h2>Reiniciar a app</h2>
-                        <p>Quando a app está a portar-se mal, force o encerramento e reabra-a:</p>
+                        <p>Se estiver a gravar, pare primeiro a gravação. Fechar a app desta forma termina-a. Depois:</p>
                         <ol>
-                            <li>Deslize para cima a partir da base do ecrã e faça uma pausa a meio para abrir o Comutador de Apps. Nos iPhones mais antigos com botão principal, prima duas vezes o botão principal.</li>
-                            <li>Deslize para cima no cartão do Snore Timeline para o fechar.</li>
-                            <li>Toque no ícone no ecrã principal para o reabrir e depois inicie uma nova gravação.</li>
+                            <li>Deslize para cima a partir da base do ecrã e pare a meio. Se o seu iPhone tiver botão principal, prima-o duas vezes.</li>
+                            <li>Deslize para cima no cartão do Snore Timeline.</li>
+                            <li>Abra o Snore Timeline a partir do ecrã principal.</li>
                         </ol>
                         <div class="callout callout--tip">
                             <span class="callout-label">Ainda com problemas?</span>
-                            <p>Se um problema não desaparecer, escreva a partir d<a href="/pt/support/contact">o centro de apoio</a>. Indique o seu <strong>modelo de telemóvel e versão do iOS</strong>, <strong>o que estava a fazer</strong> quando aconteceu e <strong>quaisquer mensagens de erro</strong> que tenha visto. Com esses três detalhes costumo conseguir reproduzir o problema depressa.</p>
+                            <p>Envie-me uma mensagem na <a href="/pt/support/contact">página de contacto</a>. Indique o <strong>modelo do telemóvel e a versão do iOS ou do Android</strong>, <strong>o que estava a fazer</strong> e <strong>qualquer mensagem que tenha visto</strong>. Com isso costumo encontrar o problema depressa.</p>
                         </div>
                     </div>
 
@@ -366,7 +395,7 @@
                     <li><a href="/pt/support/how-detection-works">Como funciona a deteção</a></li>
                     <li><a href="/pt/support/timeline-and-playback">Linha do tempo e reprodução</a></li>
                     <li><a href="/pt/support/breathing-disruptions">Interrupções respiratórias</a></li>
-                    <li><a href="/pt/support/sleep-stages">Fases do sono</a></li>
+                    <li><a href="/pt/support/sleep-stages">Estágios do sono</a></li>
                 </ul>
             </div>
             <div class="support-footer-col">
@@ -379,12 +408,13 @@
                     <li><a href="/pt/support/faq">FAQ</a></li>
                     <li><a href="/pt/blog/">Guias</a></li>
                     <li><a href="/pt/support/contact">Contacto</a></li>
+                    <li><a href="/pt/tip">Doar</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Todos os direitos reservados.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

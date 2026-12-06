@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/fil/support/how-detection-works",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-09-09",
-      "dateModified": "2026-11-07",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/fil/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/fil/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/fil/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/fil/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">Pag-record</span>
                     <h1 class="privacy-title">Paano Gumagana ang Pagtukoy ng Tunog</h1>
                     <p class="privacy-updated">Ano ang pinakikinggan ng app, paano ito nagdedesisyon, at ano ang ibig sabihin ng mga numero.</p>
-                    <p class="article-meta">Ni <a href="/fil/about">Menelik Tucker</a> &middot; Inilathala <time datetime="2026-09-09">9 Setyembre 2026</time> &middot; In-update <time datetime="2026-11-07">7 Nobyembre 2026</time></p>
+                    <p class="article-meta">Ni <a href="/fil/about">Menelik Tucker</a> &middot; Inilathala <time datetime="2026-09-09">9 Setyembre 2026</time> &middot; In-update <time datetime="2026-12-28">28 Disyembre 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -129,13 +129,13 @@
                         <p>Hindi itinuturing ng app na paghilik ang bawat ingay. Inuuri nito ang naririnig sa anim na pangunahing kategorya:</p>
                         <ul>
                             <li><strong>Paghilik</strong>, ang pangunahing kaganapan. Lumalapag ang bawat isa sa timeline kasama ang lakas nito.</li>
-                            <li><strong>Mga Paghahangos</strong>, matatalim na paghigop ng hangin, kadalasang kaagad matapos ang isang pause sa paghinga.</li>
+                            <li><strong>Mga Singhap</strong>, matatalim na paghigop ng hangin, kadalasang kaagad matapos ang isang pause sa paghinga.</li>
                             <li><strong>Mga ubo</strong>, hiwalay na binibilang para hindi mahalo sa paghilik.</li>
                             <li><strong>Pagsasalita Habang Natutulog</strong>: pananalita, bulong, at bulong-bulong.</li>
                             <li><strong>Tawa</strong>. Tumatawa ang tao habang natutulog.</li>
                             <li><strong>Mga Malakas na Tunog</strong>, anumang mas malakas sa background noise ng iyong silid, o sa antas na itatakda mo. Higit pa riyan sa <a href="#loud-sound-detection">ibaba</a>.</li>
                         </ul>
-                        <p>Ang paghilik, hingal, at ubo ang bumubuo sa pangkat na pampaghinga. Sinusundan din ng app ang paghinga mo sa buong gabi. Kung tatahimik nang mga 10 segundo o higit pa at saka may darating na tunog ng pagbawi na malinaw na mas malakas kaysa sa katahimikang iyon, namamarkahan iyon bilang pagkaabala sa paghinga. Tinatalakay iyon nang maayos ng <a href="/fil/support/breathing-disruptions">Mga Pagkaabala sa Paghinga</a>.</p>
+                        <p>Ang paghilik, singhap, at ubo ang bumubuo sa pangkat na pampaghinga. Sinusundan din ng app ang paghinga mo sa buong gabi gamit ang ikalawang model, na sinanay sa mga recording mula sa sleep lab, na nagmamarka sa mga yugtong 8 segundo o higit pa na parang may baradong daanan ng hangin. Mga pagkaabala sa paghinga ang mga iyon, at mas malalim itong tinatalakay ng <a href="/fil/support/breathing-disruptions">Mga Pagkaabala sa Paghinga</a>.</p>
                         <p>Kaya paano nito pinaghihiwalay ang paghilik sa ubo? May sariling acoustic fingerprint ang bawat uri ng tunog. Nasa low at mid range ang halos lahat ng enerhiya ng paghilik, humigit-kumulang 50 Hz hanggang 3 kHz, at iyon ang naghihiwalay dito sa pananalita, sa ubo, at sa ingay ng silid. Tinitingnan ng classifier ang hugis ng tunog at ang komposisyon ng frequency nito bago magpasya ng label. Karamihan sa background noise ay walang nakukuhang label.</p>
                         <p>May mga pagkakataong nagkakamali ito. Kapag nagsanib ang dalawang tunog, o napigil ng kumot ang isa, napupunta ang kaganapan sa maling kategorya. Kung mukhang mali ang isang label, i-playback ang sandaling iyon at pakinggan mo mismo. At paalala lang, pagsusuri ng audio ang lahat ng ito para sa sarili mong kaalaman. Hindi nagdiagnose ang app ng sleep apnea o ng anuman.</p>
                     </div>
@@ -183,7 +183,7 @@
   <!-- Step 3: Detected events -->
   <g font-size="12.5">
     <g transform="translate(404,62)"><rect width="196" height="20" rx="10" fill="rgba(236,154,77,0.09)" stroke="currentColor" stroke-opacity="0.4" class="dgm-accent"/><circle cx="16" cy="10" r="2.7" class="dgm-accent-fill"/><text x="30" y="14.5" style="fill:var(--sup-ink)">Paghilik</text></g>
-    <g transform="translate(404,88)"><rect width="196" height="20" rx="10" fill="rgba(236,154,77,0.09)" stroke="currentColor" stroke-opacity="0.4" class="dgm-accent"/><circle cx="16" cy="10" r="2.7" class="dgm-accent-fill"/><text x="30" y="14.5" style="fill:var(--sup-ink)">Hingal</text></g>
+    <g transform="translate(404,88)"><rect width="196" height="20" rx="10" fill="rgba(236,154,77,0.09)" stroke="currentColor" stroke-opacity="0.4" class="dgm-accent"/><circle cx="16" cy="10" r="2.7" class="dgm-accent-fill"/><text x="30" y="14.5" style="fill:var(--sup-ink)">Singhap</text></g>
     <g transform="translate(404,114)"><rect width="196" height="20" rx="10" fill="rgba(236,154,77,0.09)" stroke="currentColor" stroke-opacity="0.4" class="dgm-accent"/><circle cx="16" cy="10" r="2.7" class="dgm-accent-fill"/><text x="30" y="14.5" style="fill:var(--sup-ink)">Ubo</text></g>
     <g transform="translate(404,140)"><rect width="196" height="20" rx="10" fill="rgba(236,154,77,0.09)" stroke="currentColor" stroke-opacity="0.4" class="dgm-accent"/><circle cx="16" cy="10" r="2.7" class="dgm-accent-fill"/><text x="30" y="14.5" style="fill:var(--sup-ink)">Pagsasalita sa tulog</text></g>
     <g transform="translate(404,166)"><rect width="196" height="20" rx="10" fill="rgba(236,154,77,0.09)" stroke="currentColor" stroke-opacity="0.4" class="dgm-accent"/><circle cx="16" cy="10" r="2.7" class="dgm-accent-fill"/><text x="30" y="14.5" style="fill:var(--sup-ink)">Paghinga</text></g>
@@ -192,27 +192,28 @@
 </svg>
                         <figcaption>Inuuri ang audio sa mismong sandaling nangyari ito, sa telepono mo. Nila-label ang bawat tunog sa totoong oras, at wala ni isa sa mga iyon ang napupunta kahit saan.</figcaption>
                     </figure>
-                        <p>May mga app na nagtitipid ng baterya sa pamamagitan ng sampling. Gumigising sila paminsan-minsan, nakikinig sandali, at natutulog muli, kaya nawawala ang anumang nangyari sa pagitan. Nakikinig ang Snore Timeline sa buong panahon, gamit ang Sound Analysis framework ng Apple sa mismong telepono. Pinoproseso ang bawat tunog habang nangyayari, at walang ina-upload. Para makita kung paano ito ikinukumpara sa ibang snoring app, tingnan ang <a href="/fil/blog/snoring-app-privacy-labels">kung aling mga snoring app ang kumokolekta ng datos mo</a>.</p>
+                        <p>May mga app na nagtitipid ng baterya sa pamamagitan ng sampling. Gumigising sila paminsan-minsan, nakikinig sandali, at natutulog muli, kaya nawawala ang anumang nangyari sa pagitan. Nakikinig ang Snore Timeline sa buong panahon, gamit ang isang sound model sa mismong telepono: ang Sound Analysis framework ng Apple sa iPhone, at ang YAMNet ng Google sa Android. Pinoproseso ang bawat tunog habang nangyayari, at walang ina-upload. Para makita kung paano ito ikinukumpara sa ibang snoring app, tingnan ang <a href="/fil/blog/snoring-app-privacy-labels">kung aling mga snoring app ang kumokolekta ng datos mo</a>.</p>
                         <p>Dalawang bagay ang mapapansin mo dahil dito:</p>
                         <ul>
                             <li><strong>Agad nagsisimula ang pagtukoy.</strong> Walang hakbang ng calibration o setup. Kasing bigat ng ikasandaang paghilik ang una sa gabing iyon.</li>
                             <li><strong>Walang butas ang timeline.</strong> Dahil hindi tumitigil ang app sa pakikinig, ang tahimik na puwang ay nangangahulugang tahimik nga ang silid, at ang mga puwang na iyon ang nagpapakain sa pagsusuri ng paghinga at ng <a href="/fil/support/sleep-stages">mga yugto ng tulog</a>.</li>
                         </ul>
                         <p>Lahat ito ay tumatakbo on-device. Hindi kailanman umaalis ang audio mo sa telepono mo. Ipinapaliwanag ng <a href="/fil/privacy">Patakaran sa Privacy</a> kung ano ang ibig sabihin niyon sa praktika.</p>
-                        <p>Ang live na pagtukoy ay nangangahulugan ding may magagawa ang app sa paghilik habang nangyayari pa ito. Nagpapatunog ang <a href="/fil/support/snore-nudge">Udyok sa Paghilik</a> ng maikling tono mula sa iyong iPhone, o tinatapik nito ang pulso mo sa pamamagitan ng Apple Watch, kapag nakumpirma na ang paghilik, at madalas sapat na iyon para bumaling ka. Karamihan sa mga tracker ay sa umaga na lang makapagsasabi.</p>
+                        <p>Ang live na pagtukoy ay nangangahulugan ding may magagawa ang app sa paghilik habang nangyayari pa ito. Nagpapatunog ang <a href="/fil/support/snore-nudge">Udyok Kontra Hilik</a> ng maikling tono mula sa iyong iPhone, o tinatapik nito ang pulso mo sa pamamagitan ng Apple Watch, kapag nakumpirma na ang paghilik, at madalas sapat na iyon para bumaling ka. Karamihan sa mga tracker ay sa umaga na lang makapagsasabi.</p>
                     </div>
 
                     <div class="privacy-section" id="confidence">
                         <h2>Sensitivity at mga false positive</h2>
                         <p>Hindi lahat ng tunog ay pumapasa. Itinatala lamang ng app ang isang kaganapan kapag sapat na malakas ang pagtugma ng tunog sa isa sa mga kategorya nito. Iyon ang pumipigil sa langitngit ng radyator na punuin ang gabi mo ng mga huwad na paghilik.</p>
-                        <p>Ikaw ang nagtatakda kung gaano kahigpit ang bakod na iyon, gamit ang setting na Sensitivity sa Hilik. Lima ang antas, <strong>Kaunti, Mababa, Balanse, Mataas, at Maximum</strong>, at Balanse ang default.</p>
+                        <p>Ikaw ang nagtatakda kung gaano kahigpit ang bakod na iyon, gamit ang setting na Sensitivity sa Hilik. Lima ang antas, <strong>Minimum, Mababa, Balanse, Mataas, at Maximum</strong>, at Balanse ang default.</p>
                         <ul>
-                            <li><strong>Kaunti</strong> ay kumukuha lamang ng malinaw at malakas na paghilik at binabalewala ang halos lahat ng iba pa. Gamitin ito sa maingay na silid, o kapag paulit-ulit na pinapaandar ng paghilik ng katabi mo ang detector.</li>
+                            <li><strong>Minimum</strong> ay kumukuha lamang ng malinaw at malakas na paghilik at binabalewala ang halos lahat ng iba pa. Gamitin ito sa maingay na silid, o kapag paulit-ulit na pinapaandar ng paghilik ng katabi mo ang detector.</li>
                             <li><strong>Maximum</strong> ay nakakakuha ng napakahinang paghilik, kapalit ng mas maraming background noise at mas maraming maling pagtukoy.</li>
                         </ul>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tip</span>
                             <p>Hayaang sabihin sa iyo ng timeline kung saan ka pupunta. Maraming kalat na kaganapang wala palang laman kapag ni-playback? Ibaba ang sensitivity. May mga paghilik na naririnig sa recording pero nakaligtaan ng app? Itaas mo. Magandang panimulang punto ang Balanse para sa karamihan.</p>
+                        <p>Sa Android, <strong>Katiyakan sa Hilik</strong> ang setting na ito, at pabaligtad ang paggana nito. Ang mga antas ay <strong>Kahit bahagya, Posible, Balanse, Malamang, at Tiyak</strong>. Ilapit ito sa <strong>Kahit bahagya</strong> para mas maraming hilik ang mahuli, at sa <strong>Tiyak</strong> para mabawasan ang maling pagtukoy.</p>
                         </div>
                     </div>
 
@@ -228,7 +229,7 @@
                         <p>May peak at average na antas ang bawat episode. Ituring mong personal na sanggunian ang mga numero. Hindi calibrated meter ang teleponong nasa bedside table.</p>
                         <p>Alam ng app kung aling mikropono ang ginagamit, at itinatama nito ang mga reading habang nagpe-play ng audio ang telepono mo, gaya ng musika o podcast.</p>
                         <p>Halo ng mga frequency ang bawat tunog. Ang frequency ay kung gaano kabilis nanginginig ang hangin, sinusukat sa hertz (Hz). Mabagal manginig ang mababang tunog at mabilis ang mataas. Pindutin ang play, i-drag ang slider, at panoorin ang wave na humihigpit habang tumataas ang tono:</p>
-                        <figure class="pitch-demo" id="pitch-demo" data-band-low="Mababa" data-band-mid="Gitna" data-band-high="Mataas"
+                        <figure class="pitch-demo" id="pitch-demo" data-band-low="Low" data-band-mid="Mid" data-band-high="High"
                                 aria-label="I-drag para baguhin ang pitch at tingnan kung paano mas mabilis nanginginig ang mas mataas na frequency">
                             <div class="pitch-stage"><canvas class="pitch-canvas" width="960" height="170"></canvas></div>
                             <div class="pitch-head">
@@ -237,7 +238,7 @@
                             </div>
                             <input type="range" class="pitch-slider" min="0" max="1000" value="300" aria-label="I-drag para baguhin ang pitch">
                             <div class="pitch-controls">
-                                <button type="button" class="pitch-play" aria-pressed="false" data-label-play="I-play" data-label-stop="Itigil">
+                                <button type="button" class="pitch-play" aria-pressed="false" data-label-play="Play" data-label-stop="Stop">
                                     <svg class="pitch-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                                     <svg class="pitch-pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
                                     <span class="pitch-play-label">I-play</span>
@@ -246,7 +247,7 @@
                             </div>
                             <figcaption>Iisa ang scale na ginagamit ng mga band sa ibaba. Ang mabagal na panginginig ang mababang band, ang mabilis ang mataas. Nasa pinakailalim ang paghilik. Nasa pinakaitaas ang mahinang sutsot ng paghinga palabas. Kailangan mo ng headphone o speaker para marinig ito.</figcaption>
                         </figure>
-                        <p>I-zoom hanggang dulo sa waveform at nahahati ang bawat bar sa nakasalansang na mga lilim ng kahel, na nagpapakita kung saan sa saklaw ng frequency nakaupo ang enerhiya ng tunog na iyon:</p>
+                        <p>Mag-zoom in sa waveform hanggang isang segundo na ang bawat bar, isang hakbang bago ang pinakamalapit na view. Nahahati sa magkakapatong na lilim ng kahel ang mga bar na walang natukoy na tunog, na nagpapakita kung nasaan ang enerhiya sa saklaw ng frequency:</p>
                         <ul>
                             <li><strong>Mas madilim na kahel</strong>: mababang frequency, humigit-kumulang 50 hanggang 250 Hz, ang malalim na ugong ng paghilik.</li>
                             <li><strong>Katamtamang kahel</strong>: gitnang frequency, mga 250 hanggang 1500 Hz, mga harmonic at tunog ng patinig.</li>
@@ -259,9 +260,9 @@
                                 <button class="wave-tab" type="button" data-clip="snoring" aria-pressed="false">Paghilik</button>
                             </div>
                             <div class="wave-stage"><canvas class="wave-canvas" width="960" height="240"></canvas></div>
-                            <div class="wave-status" aria-live="polite" data-inhale="Paghinga papasok" data-exhale="Paghinga palabas &mdash; mas maraming enerhiya sa mataas na band" data-idle="Pindutin ang play at sundan ang bawat hininga"></div>
+                            <div class="wave-status" aria-live="polite" data-inhale="Inhale" data-exhale="Exhale. More energy in the high band" data-idle="Press play and follow each breath"></div>
                             <div class="wave-bar">
-                                <button type="button" class="wave-play" aria-pressed="false" data-label-play="I-play" data-label-stop="I-pause">
+                                <button type="button" class="wave-play" aria-pressed="false" data-label-play="Play" data-label-stop="Pause">
                                     <svg class="wave-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                                     <svg class="wave-pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
                                     <span class="wave-play-label">I-play</span>
@@ -273,24 +274,24 @@
                                     <span class="wave-key" data-band="low">Mababa</span>
                                 </span>
                             </div>
-                            <figcaption>Dalawang totoong recording, kinulayan sa paraang ipininta ng app ang waveform, at hinati ang bawat bar sa low, mid, at high na enerhiya. Pindutin ang play at sundan ang linya. Sa clip ng paghinga, pumipitik pataas ang maliwanag na mataas na band sa bawat paghinga palabas kahit mahina pa rin ang tunog. Sa clip ng paghilik, ang madilim na mababang band ang nangingibabaw. Kapag tumigil ang ritmong iyon ng mataas na band, iyon ang nagtuturo sa posibleng <a href="/fil/support/breathing-disruptions">pagkaabala sa paghinga</a>.</figcaption>
+                            <figcaption>Dalawang totoong recording, kinulayan gaya ng pagkulay ng app sa waveform, na hinati ang bawat bar sa mababa, gitna, at mataas na enerhiya. Pindutin ang play at sundan ang linya. Sa clip ng paghinga, pansinin kung paano pumipitik pataas ang maliwanag na mataas na band sa bawat paghinga palabas kahit mahina pa rin ang tunog. Sa clip ng paghilik, ang madilim na mababang band ang nangingibabaw.</figcaption>
                         </figure>
-                        <p>Para sa paghinga, ang maliwanag na mataas na band ang mahalaga. Bawat paghinga palabas ay gumagawa ng mahinang sutsot, isang malambot na &#8220;sss&#8221;, at nasa itaas ng mataas na band ang sutsot na iyon. Sinusundan ito ng Snore Timeline para subaybayan ang paghinga mo sa buong gabi, at sa pagsubaybay na iyon nakatayo ang <a href="/fil/support/breathing-disruptions">pagtukoy ng pagkaabala sa paghinga</a> at ang mga <a href="/fil/support/sleep-stages">pagtatantya ng yugto ng tulog</a>. Iyon din ang dahilan kung bakit pinapahina ng masyadong malayong telepono, o ng maingay na silid, ang dalawang ito. Mahina ang sutsot, kaya iyon ang unang nawawala.</p>
+                        <p>Para sa paghinga, ang maliwanag na mataas na band ang mahalaga. Bawat paghinga palabas ay gumagawa ng mahinang sutsot, isang malambot na &#8220;sss&#8221;, at nasa mataas na band ang sutsot na iyon. Sinusundan ito ng Snore Timeline para subaybayan ang paghinga mo sa buong gabi, at doon nakabatay ang <a href="/fil/support/sleep-stages">mga tantiya ng yugto ng tulog</a>. Hiwalay na model ang humahanap ng <a href="/fil/support/breathing-disruptions">mga pagkaabala sa paghinga</a>. Iyon din ang dahilan kung bakit humihina ang dalawang feature kapag masyadong malayo ang telepono o maingay ang kuwarto. Mahina ang sutsot, kaya iyon ang unang nawawala.</p>
                         <p>Nakukuha mo lang ang detalye ng frequency sa mga 1-segundong bar, isang hakbang palabas mula sa <a href="/fil/support/timeline-and-playback#real-time-view">real-time na view</a>. Sa mas malalawak na antas ng zoom, buong kulay ang mga bar. Tinatalakay ng <a href="/fil/support/timeline-and-playback#reading-the-waveform">Timeline at Playback</a> kung paano basahin ang waveform sa kabuuan.</p>
-                        <div class="callout callout--tip"><span class="callout-label">Subukan ito</span><p>I-zoom hanggang dulo sa isang tahimik na yugto ng gabi mo at maghanap ng maiikling pagsabog ng maliwanag na kahel na halos walang laman sa ilalim. Iyon ang paghinga mo.</p></div>
+                        <div class="callout callout--tip"><span class="callout-label">Subukan ito</span><p>Mag-zoom in sa mga 1 segundong bar sa isang tahimik na bahagi ng gabi mo at maghanap ng maiikling pagsiklab ng maliwanag na kahel na halos walang laman sa ilalim. Iyon ang paghinga mo.</p></div>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/fil/shot-frequency-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-frequency-full.png" alt="Buong screen ng app" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/fil/shot-frequency-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/fil/shot-frequency-full.webp" alt="Snore Timeline na nakabukas ang player sa mga 1 segundong bar habang may episode" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:0.0%;top:7.6%;width:100.0%;height:21.3%"></span>
+                                <span class="magnify-region" style="left:3.2%;top:40.2%;width:93.8%;height:18.4%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Naka-zoom</span>
                                 <picture>
-                                    <source srcset="/support/img/fil/shot-frequency.webp" type="image/webp">
-                                    <img src="/support/img/shot-frequency.png" alt="Naka-zoom na waveform na may nakasalansang na kulay-kahel na frequency band sa isang episode ng paghilik" loading="lazy" width="900" height="385">
+                                    <source srcset="/support/img/ios/fil/shot-frequency.webp" type="image/webp">
+                                    <img src="/support/img/ios/fil/shot-frequency.webp" alt="Mga 1 segundong bar sa magkakapatong na lilim ng kahel, na may kulay-rosas na bar kung saan nakarinig ang app ng paghilik" loading="lazy" width="1000" height="428">
                                 </picture>
                                 <figcaption>Mga kulay ng frequency sa 1-segundong bar.</figcaption>
                             </div>
@@ -299,20 +300,20 @@
 
                     <div class="privacy-section" id="loud-sound-detection">
                         <h2>Pagtukoy ng Malakas na Tunog</h2>
-                        <p>Ang paghilik at ang pagsasalita habang natutulog ay hawak na mismo ng classifier. Para sa lahat ng iba pa ang Pagtukoy ng Malakas na Tunog. Gumagawa ito ng episode tuwing lalampas ang isang tunog sa threshold ng lakas, anuman ang lumabas na tunog iyon. Nahuhuli nito ang mga ingay na hindi mapangalanan ng classifier, gaya ng binulong na pagsasalita habang natutulog na masyadong mahina para mabilang na pananalita, pagngangalit ng ngipin, ang kaluskos kapag bumaling ka, o kung ano pa mang nangyari sa silid. Naka-off ito bilang default. I-on ito sa Settings, o sa switch sa card na <em>Ang iyong unang gabi</em> bago ang una mong buong gabi.</p>
-                        <p>May dalawang mode ang threshold, na itinatakda sa ilalim ng <strong>Mode ng threshold</strong> sa Settings:</p>
+                        <p>Ang paghilik at ang pagsasalita habang natutulog ay hawak na mismo ng classifier. Para sa lahat ng iba pa ang Pagtukoy ng Malakas na Tunog. Gumagawa ito ng episode tuwing lalampas ang isang tunog sa threshold ng lakas, anuman ang lumabas na tunog iyon. Nahuhuli nito ang mga ingay na hindi mapangalanan ng classifier, gaya ng binulong na pagsasalita habang natutulog na masyadong mahina para mabilang na pananalita, pagngangalit ng ngipin, ang kaluskos kapag bumaling ka, o kung ano pa mang nangyari sa silid. Naka-off ito bilang default. I-on ito sa Settings sa ilalim ng <strong>Mga Malakas na Tunog</strong>, o sa switch sa card na <em>Ang iyong unang gabi</em> bago ang una mong buong gabi.</p>
+                        <p>May dalawang mode ang threshold, na itinatakda sa ilalim ng <strong>Threshold</strong> sa parehong page:</p>
                         <ul>
                             <li><strong>Awtomatiko</strong>, ang default. Sinusukat ng app ang background noise ng silid mo habang nagre-record ka at itinatakda ang threshold nang 5 dB na mas mataas doon, kaya hindi ito napapagana ng tuloy-tuloy na ugong ng karaniwang silid. Ang background level ay ang tahimik na sahig ng gabi, ang antas na nilalampasan ng silid nang 90% ng oras, na binibilang sa pagitan ng 28 at 45 dB. Muli itong sinusukat ng app kada minuto, kaya itinataas ng bentilador na bumukas o bintanang nabuksan ang threshold at ibinababa ito ng mas tahimik na silid, at nagsisimula ang bawat gabi mula sa huling gabing sinukat nito. Ipinapakita ng Settings ang sinukat na antas, kung aling gabi ito nanggaling, at ang dB na nilalabas nito.</li>
                             <li><strong>Nakatakda</strong>. Isang dB slider na ikaw mismo ang nagtatakda, para kapag gusto mo ng parehong linya gabi-gabi. Kung may itinakda ka nang antas bago pa umiral ang Awtomatiko, nasa Nakatakda ka pa rin sa antas na iyon.</li>
                         </ul>
                         <p>Habang tumatahimik ang silid, mas mababa ang threshold, at mas marami kang mahuhuli. Sa tahimik na kuwartong 28 dB, nasa 33 dB ang linya.</p>
-                        <p>Ipinapakita ng bawat episode ng Malakas na Tunog ang silid kung saan ito nangyari. Dala ng card ang antas ng silid, gaya ng <em>34 dB na silid</em>, at idinadagdag ng mga detalye ng episode ang <strong>Ingay sa Background ng Kuwarto</strong> at <strong>Threshold ng Pag-detect</strong>, halimbawa "Awtomatiko: 5 dB sa itaas ng sahig ng silid nang ito ay gumana (34 dB)." Ang mga episode na na-record bago ito idinagdag ay nagpapakita ng sahig nang walang linya ng threshold.</p>
+                        <p>Ipinapakita ng bawat episode ng Malakas na Tunog ang kuwarto kung saan ito nangyari. Nasa card ang antas ng kuwarto, gaya ng <em>Kuwarto: 34 dB</em>, at idinadagdag ng sariling page ng episode ang <strong>Ingay sa Background ng Kuwarto</strong> at <strong>Threshold ng Pag-detect</strong>, halimbawa "Awtomatiko: 5 dB sa itaas ng ingay sa background ng kuwarto nang ito'y ma-trigger (34 dB)." Sa mga episode na na-record bago ito idinagdag, ingay sa background lang ang makikita at walang linya ng threshold.</p>
                         <figure class="support-figure support-figure--card">
                             <picture>
-                                <source srcset="/support/img/fil/shot-loud-room.webp" type="image/webp">
-                                <img src="/support/img/shot-loud-room.png" alt="Card ng episode ng Malakas na Tunog na nagpapakita ng 105 dB na peak, 94 dB na average, at 36 dB na silid, na may mga detalye ng Volume Analysis na naglilista ng Peak na Volume at Karaniwang Volume" loading="lazy" width="603" height="600">
+                                <source srcset="/support/img/ios/fil/shot-loud-room.webp" type="image/webp">
+                                <img src="/support/img/ios/fil/shot-loud-room.webp" alt="Isang episode card ng Malakas na tunog: 5:41 AM, 2 minuto 11 segundo, 105 dB na peak, 23 tunog, Kuwarto: 36 dB" loading="lazy" width="1000" height="400">
                             </picture>
-                            <figcaption>Isang episode ng Malakas na Tunog kasama ang antas ng silid nito. Mas luma ito kaysa sa linya ng threshold, kaya sahig lang ang ipinapakita nito.</figcaption>
+                            <figcaption>Isang malakas na tunog sa tahimik na kuwarto. Ipinapakita ng card ang peak at ang antas ng kuwarto.</figcaption>
                         </figure>
                         <p>Minsan may makikita kang nakatala bilang Malakas na Tunog na sigurado kang paghilik. Nangyayari iyon kapag tinatakpan ng background noise ang mga pattern ng paghinga na inaasahan ng classifier ng paghilik. Kailangan nito ng malinis na signal para tawaging paghilik ang isang bagay, at kapag lumampas na sa mga 45 dB ang silid habang tahimik, mas maraming tunog ang naitatala bilang signal ng Malakas na Tunog sa halip na paghilik. Tinatalakay ng susunod na seksyon kung ano ang gagawin.</p>
                     </div>
@@ -329,23 +330,23 @@
                         <p>Kapag wala kang magagawa sa ingay, sa hotel room halimbawa, gamitin ang kung ano ang mayroon ka:</p>
                         <ul>
                             <li><strong>Ilapit ang telepono sa ulo mo</strong> para manatiling naririnig ang paghinga mo sa kabila ng huni. Tinatalakay ng <a href="/fil/support/getting-started#placement">Pagsisimula</a> ang paglalagay.</li>
-                            <li><strong>Itaas ang <a href="#confidence">sensitivity</a></strong> para makuha pa rin ng app ang mas mahihinang tunog sa kabila ng background.</li>
+                            <li><strong>Itaas ang <a href="#confidence">sensitivity</a></strong> para makuha pa rin ng app ang mas mahihinang tunog sa kabila ng background. Sa Android, ilapit ang Katiyakan sa Hilik sa <strong>Kahit bahagya</strong>.</li>
                         </ul>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/fil/shot-loud-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-loud-full.png" alt="Buong screen ng app" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/fil/shot-loud-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/fil/shot-loud-full.webp" alt="Page ng isang episode ng malakas na tunog sa Snore Timeline" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:67.6%;width:96.0%;height:23.9%"></span>
+                                <span class="magnify-region" style="left:1.9%;top:14.2%;width:96.1%;height:30.8%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Naka-zoom</span>
                                 <picture>
-                                    <source srcset="/support/img/fil/shot-loud.webp" type="image/webp">
-                                    <img src="/support/img/shot-loud.png" alt="Episode ng natukoy na malalakas na tunog na may peak at average na decibel at badge na Senyales ng Malakas na Tunog" loading="lazy" width="1000" height="500">
+                                    <source srcset="/support/img/ios/fil/shot-loud.webp" type="image/webp">
+                                    <img src="/support/img/ios/fil/shot-loud.webp" alt="May natukoy na maraming malakas na tunog sa loob ng mahigit isang minuto, na may waveform, 47 dB na peak at 42 dB na average" loading="lazy" width="1000" height="769">
                                 </picture>
-                                <figcaption>Isang gabing naka-record na lampas sa noise floor na 45 dB.</figcaption>
+                                <figcaption>Ang sariling page ng isang episode ng malakas na tunog.</figcaption>
                             </div>
                         </figure>
                     </div>
@@ -394,13 +395,14 @@
                     <li><a href="/fil/support/faq">FAQ</a></li>
                     <li><a href="/fil/blog/">Mga Gabay</a></li>
                     <li><a href="/fil/support/contact">Kontak</a></li>
+                    <li><a href="/fil/tip">Mag-donate</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Nakalaan ang lahat ng karapatan.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
     <script src="/support/pitch-demo.js"></script>
     <script>SnorePitch.init('#pitch-demo');</script>
     <script src="/support/breath-demo.js?v=2"></script>

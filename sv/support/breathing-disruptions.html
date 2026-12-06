@@ -9,7 +9,7 @@
     <!-- Primary Meta Tags -->
     <title>Andningsstörningar - Snore Timeline Support</title>
     <meta name="title" content="Andningsstörningar - Snore Timeline Support">
-    <meta name="description" content="Hur Snore Timeline identifierar andningspauser från ljud: de tre detektionsvillkoren, tidslinjemarkörerna och värden per timme. Ingen medicinsk diagnos.">
+    <meta name="description" content="Hur Snore Timeline hittar andningsstörningar med en modell på enheten, tränad på ljud från sömnlaboratorium: träffsäkerhet, nivåer, kort och tidslinje. Ingen diagnos.">
     <meta name="robots" content="index, follow">
 
     <!-- Theme Color for Mobile Browsers -->
@@ -22,7 +22,7 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://snoretimeline.com/sv/support/breathing-disruptions">
     <meta property="og:title" content="Andningsstörningar - Snore Timeline Support">
-    <meta property="og:description" content="Hur Snore Timeline identifierar andningspauser från ljud: de tre detektionsvillkoren, tidslinjemarkörerna och värden per timme. Ingen medicinsk diagnos.">
+    <meta property="og:description" content="Hur Snore Timeline hittar andningsstörningar med en modell på enheten, tränad på ljud från sömnlaboratorium: träffsäkerhet, nivåer, kort och tidslinje. Ingen diagnos.">
     <meta property="og:image" content="https://snoretimeline.com/app-screenshot.png">
     <meta property="og:site_name" content="Snore Timeline">
 
@@ -30,7 +30,7 @@
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://snoretimeline.com/sv/support/breathing-disruptions">
     <meta property="twitter:title" content="Andningsstörningar - Snore Timeline Support">
-    <meta property="twitter:description" content="Hur Snore Timeline identifierar andningspauser från ljud: de tre detektionsvillkoren, tidslinjemarkörerna och värden per timme. Ingen medicinsk diagnos.">
+    <meta property="twitter:description" content="Hur Snore Timeline hittar andningsstörningar med en modell på enheten, tränad på ljud från sömnlaboratorium: träffsäkerhet, nivåer, kort och tidslinje. Ingen diagnos.">
     <meta property="twitter:image" content="https://snoretimeline.com/app-screenshot.png">
 
     <!-- Favicons -->
@@ -60,13 +60,13 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Detektering av andningsstörningar i Snore Timeline",
-      "description": "Hur Snore Timeline identifierar andningspauser från ljud: de tre detektionsvillkoren, tidslinjemarkörerna och värden per timme. Ingen medicinsk diagnos.",
+      "description": "Hur Snore Timeline hittar andningsstörningar med en modell på enheten, tränad på ljud från sömnlaboratorium: träffsäkerhet, nivåer, kort och tidslinje. Ingen diagnos.",
       "url": "https://snoretimeline.com/sv/support/breathing-disruptions",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-09-27",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-31",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/sv/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/sv/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/sv/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/sv/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -105,8 +105,8 @@
                 <header class="support-header">
                     <span class="support-eyebrow">Dina resultat</span>
                     <h1 class="privacy-title">Detektering av andningsstörningar</h1>
-                    <p class="privacy-updated">Vad appen lyssnar efter, vad de gråblå markörerna betyder och hur du tolkar siffrorna.</p>
-                    <p class="article-meta">Av <a href="/sv/about">Menelik Tucker</a> &middot; Publicerad <time datetime="2026-06-13">13 juni 2026</time> &middot; Uppdaterad <time datetime="2026-09-27">27 september 2026</time></p>
+                    <p class="privacy-updated">Vad appen lyssnar efter, hur träffsäker den är och hur du tolkar siffrorna.</p>
+                    <p class="article-meta">Av <a href="/sv/about">Menelik Tucker</a> &middot; Publicerad <time datetime="2026-06-13">13 juni 2026</time> &middot; Uppdaterad <time datetime="2026-12-31">31 december 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -114,128 +114,148 @@
                         <summary>På den här sidan</summary>
                         <ul>
                             <li><a href="#what-is-a-disruption">Vad är en andningsstörning?</a></li>
-                            <li><a href="#detection-conditions">De tre detektionsvillkoren</a></li>
-                            <li><a href="#timeline-markers">Markörer på din tidslinje</a></li>
-                            <li><a href="#metrics">Värdena i din sammanfattning</a></li>
+                            <li><a href="#detection-conditions">Hur appen hittar dem</a></li>
+                            <li><a href="#accuracy">Hur träffsäker den är</a></li>
+                            <li><a href="#metrics">Så läser du din siffra</a></li>
+                            <li><a href="#card">Vad kortet visar</a></li>
+                            <li><a href="#compare-watch">Jämför med Apple Watch</a></li>
+                            <li><a href="#timeline-markers">På din tidslinje</a></li>
+                            <li><a href="#older-nights">Nätter från före uppdateringen</a></li>
                             <li><a href="#gasps">Flämtningar jämfört med andningsstörningar</a></li>
                             <li><a href="#cpap">CPAP-nätter och tysta andare</a></li>
                             <li><a href="#medical-disclaimer">Medicinskt ansvarsfriskrivande</a></li>
                         </ul>
                     </details>
 
-                    <p class="privacy-intro">Snore Timeline lyssnar efter pauser i din andning genom telefonens mikrofon. När appen hör jämn andning tystna en stund och sedan brytas av ett återhämtningsljud loggar den en andningsstörning. Den här sidan går igenom de exakta villkoren bakom varje markering, hur störningar visas på din tidslinje och sammanfattning, och var det räcker att bara lyssna.</p>
+                    <p class="privacy-intro">Snore Timeline lyssnar efter stunder då din luftväg stängs och luften slutar komma igenom. En detekteringsmodell, tränad på inspelningar från sömnlaboratorium och körd på din telefon, markerar var och en som en andningsstörning. Den här sidan går igenom vad modellen lyssnar efter, hur träffsäker den är, hur du läser kortet och tidslinjen och var det inte räcker att bara lyssna.</p>
 
                     <div class="privacy-section" id="what-is-a-disruption">
                         <h2>Vad är en andningsstörning?</h2>
-                        <p>En andningsstörning är ett bestämt mönster i ljudet. Hörbar andning, sedan en lång tystnad, sedan ett återhämtningsljud. Det mönstret kan betyda att du slutade andas en stund i sömnen, så appen ger det en egen händelsetyp i stället för att klumpa ihop det med snarkningen.</p>
-                        <p>Varje störning loggas med tidsstämpel, hur länge tystnaden varade och hur kraftigt återhämtningsandetaget var. Appen graderar också varje störning efter tystnadens längd. Under 12 sekunder är milt, 12 till 20 sekunder måttligt och över 20 sekunder allvarligt. Din nattliga sammanfattning lyfter fram nattens längsta paus med en egen gradering, så att en enstaka lång störning syns även på en natt med få störningar.</p>
+                        <p>En andningsstörning är en period, oftast 10 till 20 sekunder, då luftvägen stängs och lite eller ingen luft når lungorna. Bröstkorgen fortsätter att försöka andas. Sedan öppnas luftvägen och andningen kommer tillbaka, ofta med en fnysning, en flämtning eller ett djupt andetag.</p>
+                        <p>De flesta störningar som appen hittar är tysta: ungefär 70 % av dem. Snarkningen upphör medan luftvägen är stängd och börjar sedan igen. I resten fortsätter snarkning eller kvävningsljud medan du kämpar mot den blockerade luftvägen. Varje störning i listan anger vilken sort det var.</p>
                     </div>
 
                     <div class="privacy-section" id="detection-conditions">
-                        <h2>De tre detektionsvillkoren</h2>
-                    <figure class="support-diagram" aria-label="Diagram: andning, sedan en tyst paus, sedan ett kraftigare återhämtningsandetag">
-                        <svg viewBox="0 0 600 200" role="img" xmlns="http://www.w3.org/2000/svg">
-<line class="dgm-grid" x1="20" y1="120" x2="580" y2="120"/>
-<path class="dgm-accent" stroke-width="2" stroke-linecap="round" d="M30 120 Q45 104 60 120 T90 120 T120 120 T150 120 T180 120 T206 120"/>
-<path class="dgm-accent" stroke-width="2" stroke-linecap="round" d="M206 120 L398 120"/>
-<path class="dgm-accent" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M398 120 L430 46 L452 120 Q467 110 482 120 T512 120 T542 120 T570 120"/>
-<line class="dgm-grid" x1="206" y1="40" x2="206" y2="148" stroke-dasharray="4 4"/>
-<line class="dgm-grid" x1="398" y1="40" x2="398" y2="148" stroke-dasharray="4 4"/>
-<path class="dgm-ctx" d="M446 120 L462 120 M446 46 L462 46 M454 120 L454 46"/>
-<text class="dgm-label-strong" x="470" y="87">starkare</text>
-<text class="dgm-label" x="34" y="172">1 · Hörbar andning</text>
-<text class="dgm-label-sm" x="34" y="186">minst 1 minut</text>
-<text class="dgm-label" x="246" y="172">2 · Tystnad</text>
-<text class="dgm-label-sm" x="246" y="186">10 sekunder eller mer</text>
-<text class="dgm-label" x="420" y="172">3 · Återhämtningsandetag</text>
-<text class="dgm-label-sm" x="420" y="186">starkare än tystnaden</text>
-</svg>
-                        <figcaption>En störning kräver alla tre i ordning: en minut hörbar andning, sedan 10 sekunder eller mer av tystnad, sedan ett återhämtningsljud som bryter tystnaden, som en hög snarkning, en flämtning eller ett andetag.</figcaption>
-                    </figure>
-                        <p>Appen markerar bara en störning när tre saker händer i tur och ordning:</p>
+                        <h2>Hur appen hittar dem</h2>
+                        <p>Modellen har lärt sig av hundratals timmar av inspelningar från sömnlaboratorium. Under de nätterna visade sensorer vid näsan exakt när andningen var blockerad, så modellen kunde lära sig hur de stunderna låter för en mikrofon.</p>
+                        <figure class="support-diagram" aria-label="Diagram: var 5:e minut går appen igenom ett ljudavsnitt på 11 minuter, 4 minuter före blocket, blocket på 5 minuter och 2 minuter efter">
+                            <svg viewBox="0 0 600 170" role="img" xmlns="http://www.w3.org/2000/svg"> <line class="dgm-grid" x1="20" y1="80" x2="580" y2="80"/> <rect class="dgm-ctx" x="40" y="58" width="160" height="44" rx="6" fill="none"/> <rect class="dgm-accent-fill" x="200" y="58" width="200" height="44" rx="6" opacity="0.35"/> <rect class="dgm-ctx" x="400" y="58" width="80" height="44" rx="6" fill="none"/> <path class="dgm-accent" stroke-width="2" stroke-linecap="round" d="M48 80 Q58 66 68 80 T88 80 T108 80 T128 80 T148 80 T168 80 T192 80 M208 80 Q218 64 228 80 T248 80 T268 80 L320 80 L330 52 L340 80 Q350 66 360 80 T380 80 T396 80 M408 80 Q418 66 428 80 T448 80 T472 80"/> <text class="dgm-label-strong" x="300" y="44" text-anchor="middle">Blocket på 5 minuter som markeras</text> <text class="dgm-label" x="120" y="126" text-anchor="middle">4 min före</text> <text class="dgm-label" x="300" y="126" text-anchor="middle">5 min</text> <text class="dgm-label" x="440" y="126" text-anchor="middle">2 min efter</text> <text class="dgm-label-sm" x="260" y="150" text-anchor="middle">Minuterna runt varje block ger modellen sammanhang</text> </svg>
+                            <figcaption>Var 5:e minut går modellen igenom ett avsnitt på 11 minuter: det nya blocket på 5 minuter plus minuterna före och efter.</figcaption>
+                        </figure>
                         <ol>
-                            <li><strong>Baslinjeandning.</strong> Appen måste höra andning i minst en minut före tystnaden. Den kontrollerar tolv 5-sekundersfönster och behöver andning i minst 11 av dem. Det visar att din andning över huvud taget var tillräckligt hörbar, så att tystnaden som följer betyder något. Utan den kontrollen skulle en lugn stund från någon vars andning aldrig registrerades se precis ut som en riktig paus.</li>
-                            <li><strong>Utdragen tystnad.</strong> Fullständig tystnad i 10 sekunder eller mer. Allt kortare räknas aldrig, vilket sorterar bort de normala pauserna mellan andetag.</li>
-                            <li><strong>Återhämtningsljud.</strong> Tystnaden måste sluta med ett återhämtningsljud, en flämtning, ett fnysande, ett plötsligt kraftigt andetag, som tydligt bryter tystnaden. Det bekräftar att andningen kom tillbaka med viss kraft, och inte att du bara rullade bort från telefonen.</li>
+                            <li><strong>Den lyssnar på dina andningsljud.</strong> Fyra gånger i sekunden läser den av ljudets tonhöjd, hur regelbundet det är och hur högt det är. Det behöver inte vara helt tyst, så den kan fånga störningar där du fortsätter att snarka eller ger ifrån dig kvävningsljud.</li>
+                            <li><strong>Den hör minuterna runt varje ögonblick.</strong> Den bedömer varje sekund med flera minuters ljud på båda sidor: snarkningen före, pausen eller ansträngningen och fnysningen eller flämtningen när andningen kommer i gång igen.</li>
+                            <li><strong>Den markerar perioder på 8 sekunder eller mer</strong> som låter som en blockerad luftväg. Två markeringar med några få sekunders mellanrum räknas som en.</li>
+                            <li><strong>Den räknar bara tiden du sover,</strong> utifrån appens egna sömnfaser, och bara perioder med snarkning inom 5 minuter före eller efter. Tysta perioder långt från all snarkning lämnas utanför.</li>
                         </ol>
-                        <svg viewBox="0 0 680 180" role="img" aria-labelledby="disruption-diagram-title" style="width:100%; height:auto; display:block; margin:var(--spacing-md) 0; background:var(--color-bg-light); border:1px solid var(--color-border); border-radius:var(--radius-md);">
-                            <title id="disruption-diagram-title">Diagram över trekonditionssekvensen: regelbundna andningsvågor, sedan en plan tystnad på tio sekunder eller mer, sedan en hög återhämtningssignal.</title>
-                            <line x1="30" y1="110" x2="650" y2="110" stroke="var(--color-border)" stroke-width="2"/>
-                            <!-- Phase 1: baseline breathing -->
-                            <path d="M 40 110 Q 52 80 64 110 Q 76 80 88 110 Q 100 80 112 110 Q 124 80 136 110 Q 148 80 160 110 Q 172 80 184 110 Q 196 80 208 110 Q 220 80 232 110" fill="none" stroke="var(--color-primary)" stroke-width="3" stroke-linecap="round"/>
-                            <!-- Phase 2: silence -->
-                            <line x1="232" y1="110" x2="440" y2="110" stroke="var(--color-text-secondary)" stroke-width="3" stroke-dasharray="6 6"/>
-                            <!-- Phase 3: recovery spike -->
-                            <path d="M 440 110 L 458 30 L 476 110 Q 488 90 500 110 Q 512 88 524 110 Q 536 86 548 110" fill="none" stroke="var(--color-secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                            <!-- Labels -->
-                            <text x="136" y="145" text-anchor="middle" fill="var(--color-text)" font-size="14" font-weight="600">1. Andning</text>
-                            <text x="136" y="164" text-anchor="middle" fill="var(--color-text-secondary)" font-size="12">&#8805; 1 min hörbar</text>
-                            <text x="336" y="145" text-anchor="middle" fill="var(--color-text)" font-size="14" font-weight="600">2. Tystnad</text>
-                            <text x="336" y="164" text-anchor="middle" fill="var(--color-text-secondary)" font-size="12">&#8805; 10 sekunder</text>
-                            <text x="494" y="145" text-anchor="middle" fill="var(--color-text)" font-size="14" font-weight="600">3. Återhämtning</text>
-                            <text x="494" y="164" text-anchor="middle" fill="var(--color-text-secondary)" font-size="12">bryter tystnaden</text>
-                        </svg>
-                        <p>Striktheten är avsiktlig. Varje villkor utesluter ett eget falskt larm. Baslinjen utesluter personer vars andning inte går att höra, 10-sekundersgolvet utesluter vanliga glapp och återhämtningskravet utesluter tystnad som beror på att man rullat bort från telefonen. Kompromissen går bara åt ett håll. När appen har fel är det för att den missar händelser, aldrig för att den hittar på dem. <a href="#cpap">Avsnittet om tysta andare</a> förklarar vad det innebär för dina siffror och <a href="/sv/support/how-detection-works#decibels">Hur detektering fungerar</a> förklarar decibelvärdena bakom det tredje villkoret.</p>
+                        <p>Eftersom modellen arbetar i block på 5 minuter dyker en markering upp 2 till 7 minuter efter att störningen inträffat, och det första resultatet kräver ungefär 11 minuters inspelning. Kortet uppdateras under natten, så du kan titta på det innan du stoppar. Allt körs på din telefon. Inget ljud lämnar den.</p>
                     </div>
 
-                    <div class="privacy-section" id="timeline-markers">
-                        <h2>Markörer på din tidslinje</h2>
-                        <p>Andningsstörningar visas som dämpade gråblå markörer på din tidslinje. Färgen håller dem synliga utan att slåss med snarkningsepisoderna om uppmärksamheten, så att du kan överblicka hela natten och se om de klustrar sig. Störningar som hopar sig i en del av natten betyder något annat än samma antal jämnt fördelade.</p>
-                        <p>Du kan också trycka på en andningsstörning i din nattliga sammanfattning för att hoppa till det ögonblicket på tidslinjen och <a href="/sv/support/timeline-and-playback#playback">lyssna på det</a>. Att höra tystnaden sluta i en flämtning landar annorlunda än att läsa en siffra, och det är ljudet som gör det här värt att ta med till en läkare.</p>
-                        <figure class="feature-magnify">
-                            <div class="feature-magnify-phone">
-                                <picture>
-                                    <source srcset="/support/img/sv/shot-breathing-markers.webp" type="image/webp">
-                                    <img src="/support/img/shot-breathing-markers.png" alt="Skärm med andningsstörningar" loading="lazy" width="600" height="1207">
-                                </picture>
-                                <span class="magnify-region" style="left:0.0%;top:7.4%;width:100.0%;height:24.4%"></span>
-                            </div>
-                            <div class="magnify-detail">
-                                <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Inzoomat</span>
-                                <picture>
-                                    <source srcset="/support/img/sv/shot-breathing-wave.webp" type="image/webp">
-                                    <img src="/support/img/shot-breathing-wave.png" alt="Inzoomad vågform med den gråblå förklaringen Andningsstörningssignal" loading="lazy" width="900" height="442">
-                                </picture>
-                                <figcaption>Gråblå markörer visar var appen hörde andningsstörningar.</figcaption>
-                            </div>
-                        </figure>
+                    <div class="privacy-section" id="accuracy">
+                        <h2>Hur träffsäker den är</h2>
+                        <p><strong>En markering stämmer nästan alltid. En utebliven markering säger inte mycket.</strong> Appen markerar en störning bara när tecknen är tydliga, så den gör få fel men missar många.</p>
+                        <p>Jag jämförde appens detektor med inspelningar från sömnlaboratorium, där sensorer vid näsan visade när luftvägen var blockerad. Resultaten beror på hur svår sömnapné personen har:</p>
+                        <div role="region" aria-labelledby="cap-dis-accuracy" tabindex="0" class="cmp-table-wrap">
+                        <table class="cmp-table cmp-table--fit">
+                            <caption id="cap-dis-accuracy">Detektorns resultat på inspelningar från sömnlaboratorium.</caption>
+                            <thead><tr><th scope="col">Resultat</th><th scope="col">71 personer, de flesta med svår sömnapné</th><th scope="col">13 personer med lindrigare sömnapné</th></tr></thead>
+                            <tbody>
+                                <tr><td>Markeringar som motsvarade en verklig blockering</td><td>99 %</td><td>Ungefär 94 %</td></tr>
+                                <tr><td>Fullständiga blockeringar som appen hittade</td><td>Ungefär 60 %</td><td>Ungefär 20 %</td></tr>
+                                <tr><td>Partiella blockeringar som appen hittade</td><td>Ungefär 10 %</td><td>Ungefär 4 %</td></tr>
+                            </tbody>
+                        </table>
+                        </div>
+                        <p>Vid en fullständig blockering kommer nästan ingen luft igenom. Vid en partiell smalnar luftvägen av utan att stängas.</p>
+                        <ul>
+                            <li><strong>Se din siffra som ett minimum.</strong> I den första gruppen räknade sömnstudien i regel ungefär 3 gånger så många störningar som appen. Skillnaden är större i lindrigare fall.</li>
+                            <li><strong>En låg siffra utesluter inte sömnapné.</strong> En person i den lindrigare gruppen hade 57 fullständiga blockeringar i laboratoriet, och appen markerade ingen av dem.</li>
+                            <li><strong>Tyst andning döljer störningar.</strong> Appen kan inte markera ett ljud som telefonen inte fångar upp.</li>
+                        </ul>
+                        <p>Inspelningarna gjordes med laboratoriets mikrofoner. Jag har inte jämfört en telefon på ett nattduksbord med en sömnstudie, så dina resultat kan se annorlunda ut. Din trend över många nätter säger mer än en enskild natt.</p>
                     </div>
 
                     <div class="privacy-section" id="metrics">
-                        <h2>Värdena i din sammanfattning</h2>
-                        <p><strong>Störningar per timme</strong> är huvudmåttet. Appen delar de störningar den hittade med dina sömntimmar och graderar resultatet. Färre än 1 per timme är Minimal, 1 till 3 är Mild, 3 till 5 är Anmärkningsvärd och mer än 5 är Betydande. Varje nivå kommer med en kort sammanfattning och en färg. Eftersom appen bara kan räkna det den hör kan även en låg siffra förtjäna uppmärksamhet, och en högre frekvens är värd att ta upp med en läkare. Frekvensen är inget medicinskt mått.</p>
-                        <p><strong>Återhämtningsandetagets styrka</strong> visas som ett decibelvärde, till exempel +16 dB, alltså att återhämtningsljudet var 16 decibel starkare än tystnaden omedelbart före. Ett större värde innebär en kraftigare återhämtning, vilket kan tyda på att kroppen fick jobba hårdare för att få igång luften igen. Din sammanfattning visar nattens kraftigaste återhämtning.</p>
-                        <p><strong>Nattbedömningen</strong> kräver minst 2 timmars sömn. Om din inspelning var kortare, eller om appen inte hörde tillräckligt med andning att arbeta med, visas inte bedömningen för den natten. En hel natt med telefonen nära ger den vad den behöver.</p>
-                        <p>Din sammanfattning kan också visa:</p>
+                        <h2>Så läser du din siffra</h2>
+                        <p>Den viktigaste siffran är <strong>störningar per timme</strong> sömn. Kortet placerar den i en av fyra nivåer:</p>
+                        <div role="region" aria-labelledby="cap-dis-bands" tabindex="0" class="cmp-table-wrap">
+                        <table class="cmp-table">
+                            <caption id="cap-dis-bands">Nivåer för andningsstörningar, efter störningar per timme sömn.</caption>
+                            <thead><tr><th scope="col">Nivå</th><th scope="col">Per timme</th></tr></thead>
+                            <tbody>
+                                <tr><td>Låg</td><td>Under 5</td></tr>
+                                <tr><td>Mild</td><td>5 till 15</td></tr>
+                                <tr><td>Måttlig</td><td>15 till 30</td></tr>
+                                <tr><td>Hög</td><td>30 eller mer</td></tr>
+                            </tbody>
+                        </table>
+                        </div>
+                        <p>När du har minst 5 nätter från de senaste två veckorna jämför kortet också natten med hur det brukar vara: fler, färre eller ungefär lika många. Kortet kräver minst 30 minuters sömn.</p>
+                    </div>
+
+                    <div class="privacy-section" id="card">
+                        <h2>Vad kortet visar</h2>
+                        <p>Kortet för andningsstörningar ligger under <a href="/sv/support/snore-score">Snarkpoäng</a> i din nattliga sammanfattning. Tryck på <strong>Visa uppdelning</strong> på kortet Snarkpoäng för att öppna det. Under siffran och nivån hittar du:</p>
                         <ul>
-                            <li><strong>Genomsnittlig andningsfrekvens</strong> i andetag per minut, med det normala vuxenintervallet 12 till 20 som referens</li>
-                            <li><strong>Genomsnittlig snarkningsintensitet</strong> i decibel</li>
-                            <li><strong>Längsta paus</strong> under natten med dess allvarlighetsbetyg</li>
-                            <li><strong>Flämtningar</strong> som totalt antal och frekvens per timme</li>
-                            <li><strong>Blodets syresättning</strong>, om du har parat ihop en <a href="/sv/support/apple-watch#biometrics">Apple Watch</a> som registrerar det: hur stor del av natten du låg under 95 % mättnad, och ditt lägsta värde</li>
+                            <li><strong>Kluster.</strong> Störningar som kom inom 2 minuter från varandra, med det totala antalet och det längsta klustret.</li>
+                            <li><strong>Tid med störningar.</strong> Hur stor del av sömnen som gick åt till störningar.</li>
+                            <li><strong>Typisk längd</strong> och den längsta, plus en uppdelning av hur länge de varade: 8 till 15, 15 till 25, 25 till 40 och 40 sekunder eller mer.</li>
+                            <li><strong>Under natten.</strong> En stapel för var 15:e minut, med REM-sömnen skuggad om du bar en Apple Watch. Tryck på en stapel för att se bara de störningarna och spela upp dem.</li>
+                            <li><strong>Listan.</strong> Varje störning beskrivs som ”14 tysta sekunder, sedan en flämtning” eller ”11 sekunder med snarkning eller kvävningsljud”. De tydligaste har etiketten <strong>Troligen en fullständig luftvägsblockering</strong>: tysta i 15 sekunder eller mer, eller tysta och avslutade med ett högt andetag eller en flämtning. Tryck på spela upp för att höra den eller hoppa till det ögonblicket på tidslinjen.</li>
+                            <li><strong>REM-sömn.</strong> Med minst 20 minuters REM från Apple Watch visar kortet om dina störningar samlades i drömsömnen eller var utspridda över natten.</li>
+                            <li><strong>Syrenivå i blodet.</strong> Ditt lägsta och genomsnittliga värde, om din <a href="/sv/support/apple-watch#biometrics">Apple Watch</a> registrerade det.</li>
                         </ul>
-                        <p>Andningsstörningar matar också in i ditt <a href="/sv/support/sleep-score#sleep-factors">sömnpoäng</a>. Snarkning och störningar hör till de faktorer som kan dra ner det, tillsammans med sömnduration, djupsömn och REM-sömn, sömneffektivitet och uppvaknanden. Andningsavsnittet är den detaljerade vyn av störningsaktiviteten, och poängen är helhetsbilden. Störningssiffror visas också i din <a href="/sv/support/sleep-score#weekly-trends">Veckosammanfattning</a> och i faktorkortens jämförelser. Knappen "Hur fungerar det här?" i appens andningsavsnitt öppnar en fullständig förklaring av detekteringen och dess gränser.</p>
+                        <p>Knappen ”Hur upptäcks andningsstörningar?” under kortet öppnar hela förklaringen i appen.</p>
+                    </div>
+
+                    <div class="privacy-section" id="compare-watch">
+                        <h2>Jämför med Apple Watch</h2>
+                        <p>Apple Watch Series 9 eller senare, Ultra 2 eller senare och SE 3 registrerar ett nattligt värde som Apple också kallar Andningsstörningar. Om din klocka gör det finns kortet <strong>Jämför med Apple Watch</strong> under kortet för andningsstörningar. Det visar klockans värde bredvid Snore Timelines:</p>
+                        <ul>
+                            <li><strong>Två siffror per timme</strong> för natten, en från klockan och en från din inspelning.</li>
+                            <li><strong>Ett omdöme på en rad</strong>: Snore Timeline stämmer överens, räknade fler eller räknade färre.</li>
+                            <li><strong>Ett diagram över dina senaste 30 nätter.</strong> Tryck på en natt för att se dess två siffror.</li>
+                        </ul>
+                        <p>Räkna med att siffrorna skiljer sig åt. Klockan mäter små rörelser i handleden. Snore Timeline lyssnar efter snarkning eller andning som bryts. Två värden som stiger samma nätter säger mer än två som är exakt lika.</p>
+                        <p>Klockans värde når Apple Health några timmar efter att du vaknat, så på morgonen kan det stå <strong>Väntar</strong> på kortet. Om du inte ser kortet trycker du på <strong>Importera historik igen</strong> i Inställningar under Apple Health och tillåter den nya datatypen.</p>
+                    </div>
+
+                    <div class="privacy-section" id="timeline-markers">
+                        <h2>På din tidslinje</h2>
+                        <p>Varje störning visas på vågformen som ett svagt ljuslila band på alla zoomnivåer, så att du kan överblicka en hel natt och upptäcka kluster. Under snarkdiagrammet trycker du på <strong>Andningsstörningar</strong> och stegar igenom dem med pilarna. Då ser du om luftvägen troligen var helt blockerad, hur länge luftflödet var stoppat, vilket ljud andningen kom i gång med och närmaste syrenivå i blodet och sömnfas. <a href="/sv/support/timeline-and-playback#playback">Att spela upp den</a> säger något annat än att läsa en siffra, och det är ljudet som gör den värd att ta med till en läkare.</p>
+                        <figure class="support-figure support-figure--card">
+                            <picture>
+                                <source srcset="/support/img/ios/sv/shot-disruption-detail.webp" type="image/webp">
+                                <img src="/support/img/ios/sv/shot-disruption-detail.webp" alt="Störning 1 av 2 kl. 02:38:55: luftflödet blockerat i 12 sekunder, andningen kom i gång med en högljudd fnysning, lätt sömn, närmaste syrenivå i blodet 92 % tre minuter efter" loading="lazy" width="1000" height="403">
+                            </picture>
+                            <figcaption>En störning, med pilarna för att gå till nästa.</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="privacy-section" id="older-nights">
+                        <h2>Nätter från före uppdateringen</h2>
+                        <p>Den tidigare detektorn räknade bara en lång tystnad följd av en flämtning, så den hittade långt färre störningar. Nätter som spelades in före uppdateringen behåller sina gamla antal och sitt gamla kort, märkt ”Inspelad med den tidigare detektorn”. Ljudet från dem är borta, så de kan inte analyseras på nytt. Räkna med att siffrorna hoppar upp för nya nätter. Det beror på att den gamla detektorn räknade för lågt, inte på att din andning har blivit sämre. Jämför nya nätter med varandra, inte med äldre. <a href="/sv/support/android">Android-appen</a> använder också den nya modellen.</p>
                     </div>
 
                     <div class="privacy-section" id="gasps">
                         <h2>Flämtningar jämfört med andningsstörningar</h2>
-                        <p>Appen räknar flämtningar separat från andningsstörningar, och skillnaden spelar roll. En flämtning är ett enda ljud, en plötslig kraftfull inandning, som kan följa på en paus och kan vara ett tecken på att kroppen kämpar för luft. En andningsstörning är hela det tredelade mönstret av baslinjeandning, ett tyst glapp på 10 sekunder eller mer och ett återhämtningsljud. En flämtning kan inträffa utan det mönstret runt sig, och det är därför de två siffrorna glider isär. Flämtningar redovisas som totalt antal och frekvens per timme. Störningar redovisas per timme. Båda visas som egna poster i din nattliga sammanfattning, och <a href="/sv/support/episodes-and-events#event-types">Episoder och händelser</a> behandlar flämtningar tillsammans med de övriga händelsetyperna.</p>
+                        <p>En flämtning är ett enda ljud, ett plötsligt och kraftigt andetag in, och appen loggar den fortfarande som en egen händelse på tidslinjen. En andningsstörning är hela den blockerade perioden. När en störning slutar med en flämtning, hosta, högljudd fnysning eller ett högt andetag står det i listan, så att du ser vilka flämtningar som följde på en blockering. <a href="/sv/support/episodes-and-events#event-types">Episoder &amp; händelser</a> tar upp flämtningar och de andra händelsetyperna.</p>
+                        <p>Störningar påverkar också din <a href="/sv/support/sleep-score#sleep-factors">sömnpoäng</a> och visas i <a href="/sv/support/sleep-score#weekly-trends">Trender</a> och i jämförelser av sömnfaktorer. Kortet i Trender visar din siffra per timme i ett diagram och delar upp hur många som troligen var fullständiga blockeringar, hur länge de varade och hur ofta de kom i kluster.</p>
                     </div>
 
                     <div class="privacy-section" id="cpap">
                         <h2>CPAP-nätter och tysta andare</h2>
-                        <p>Detektering fungerar genom att lyssna, så den hänger på att höra både din andning och återhämtningsljudet. Tyst andning, en tystgående CPAP-maskin eller en telefon som ligger för långt bort gör den allihop mindre tillförlitlig, och tysta störningar kan gå oregistrerade. Kom ihåg det första villkoret. Appen behöver en hel minut med jämn hörbar andning innan den börjar bevaka en paus. Om din andning knappt hörs hela natten bildas baslinjen aldrig, och appen underskattar eller missar händelser.</p>
-                        <p>Räkna med att siffran hamnar för lågt. Att bara lyssna missar:</p>
+                        <p>Detekteringen bygger på att lyssna, så den måste kunna höra din andning. Modellen hoppar också över perioder utan snarkning i närheten. Tyst andning, en CPAP-mask som gör att du inte snarkar eller en telefon som ligger för långt bort kan alla ge färre markeringar. Att bara lyssna missar:</p>
                         <ul>
-                            <li>Tysta störningar som mikrofonen aldrig fångar upp</li>
-                            <li>Händelser utan andningsansträngning, eftersom det då inte finns något ljud att höra</li>
-                            <li>Händelser som slutar utan ett hörbart återhämtningsljud</li>
-                            <li>Allt som ligger begravt under bakgrundsljud som en fläkt, en vitbrusmaskin eller ventilationen</li>
+                            <li>Partiella blockeringar, där luftvägen smalnar av utan att stängas</li>
+                            <li>Störningar hos den som andas tyst, där det knappt finns något ljud att höra</li>
+                            <li>Allt som dränks av en fläkt, luftrenare eller vitt brus</li>
+                            <li>Hur mycket syrenivån sjönk efter varje störning och i vilken ställning du sov</li>
                         </ul>
-                        <p>Vi kontrollerade markeringen mot samma 57 inspelningar från sömnlaboratoriet som användes för uppskattningen av sömnstadier (<a href="https://doi.org/10.1038/s41597-021-00977-w" rel="noopener noreferrer">PSG-Audio</a>). Händelser som poängsätts i laboratoriet omfattar hypopnéer och tysta apnéer som inte låter alls, så markeringen fångar bara en del av dem, och appen har inte validerats kliniskt. Betrakta antalet som en försiktig uppskattning, och använd det för att följa trender natt för natt. En frekvens som stiger eller sjunker över veckor säger dig mer än en enskild natts totalsumma.</p>
+                        <p>Modellen är tränad och testad på sömnlaboratorieinspelningarna i <a href="https://doi.org/10.1038/s41597-021-00977-w" rel="noopener noreferrer">PSG-Audio</a>, och appen har inte validerats kliniskt.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tips</span>
-                            <p>För bästa chans att fånga störningar, håll telefonen ungefär 30 till 60 cm bort och se till att rummet är tyst. <a href="/sv/support/getting-started#placement">Placeringsguiden</a> går igenom uppställningen.</p>
+                            <p>Lägg telefonen på nattduksbordet nära huvudet, inte under en kudde eller ett täcke, och stäng av högljudda fläktar och vitt brus om du kan. Bär din Apple Watch för att lägga till sömnfaser och syrenivå i blodet. På Android bär du en klocka eller ring som delar dem med Health Connect. <a href="/sv/support/getting-started#placement">Placeringsguiden</a> går igenom hur du ställer upp allt.</p>
                         </div>
                     </div>
 
@@ -243,7 +263,7 @@
                         <h2>Medicinskt ansvarsfriskrivande</h2>
                         <div class="callout callout--medical">
                             <span class="callout-label">Medicinskt ansvarsfriskrivande</span>
-                            <p><strong>Det här är enbart ljudanalys. Snore Timeline är ingen medicinsk enhet.</strong> Den kan inte ställa diagnosen sömnapné eller något annat tillstånd. Den mäter ljudmönster. Den mäter inte syremättnad i blodet, luftflöde, bröströrelser eller hjärnaktivitet, och det är just det en professionell sömnbedömning vilar på. Om du ser täta andningsstörningar, eller om du är sömnig på dagen, vaknar med huvudvärk, eller en partner har lagt märke till pauser i din andning, ta med resultaten till en vårdgivare.</p>
+                            <p><strong>Det här är enbart ljudanalys. Snore Timeline är ingen medicinsk enhet.</strong> Den kan inte ställa diagnosen sömnapné eller något annat tillstånd. Den mäter ljudmönster. Den mäter inte syrenivå i blodet, luftflöde, bröströrelser eller hjärnaktivitet, och det är just det en professionell sömnbedömning vilar på. Om du ser täta andningsstörningar, eller om du är sömnig på dagen, vaknar med huvudvärk, eller en partner har lagt märke till pauser i din andning, ta med resultaten till en vårdgivare.</p>
                         </div>
                         <p>Resultaten är ett bra underlag för ett samtal. <a href="/sv/support/doctor-ready-data">Guiden Läkarklart underlag</a> visar hur du omvandlar dina inspelningar till något en läkare kan använda, och <a href="/sv/support/export-and-sharing#doctor">Export och delning</a> går igenom rapporten och ljudfilerna du kan ta med till ett läkarbesök. Allt stannar på din enhet tills du bestämmer dig för att dela det. Se <a href="/sv/privacy">Integritetspolicyn</a>.</p>
                     </div>
@@ -251,6 +271,7 @@
                     <div class="related-pages">
                         <h2>Relaterat</h2>
                         <ul>
+                            <li><a href="/sv/support/snore-score">Snarkpoäng</a></li>
                             <li><a href="/sv/support/doctor-ready-data">Guide: Läkarklart underlag</a></li>
                             <li><a href="/sv/support/how-detection-works">Hur ljuddetektering fungerar</a></li>
                             <li><a href="/sv/support/episodes-and-events">Episoder och händelser</a></li>
@@ -279,7 +300,7 @@
                     <li><a href="/sv/support/how-detection-works">Hur detektering fungerar</a></li>
                     <li><a href="/sv/support/timeline-and-playback">Tidslinje och uppspelning</a></li>
                     <li><a href="/sv/support/breathing-disruptions">Andningsstörningar</a></li>
-                    <li><a href="/sv/support/sleep-stages">Sömnstadier</a></li>
+                    <li><a href="/sv/support/sleep-stages">Sömnfaser</a></li>
                 </ul>
             </div>
             <div class="support-footer-col">
@@ -292,12 +313,13 @@
                     <li><a href="/sv/support/faq">Vanliga frågor</a></li>
                     <li><a href="/sv/blog/">Guider</a></li>
                     <li><a href="/sv/support/contact">Kontakt</a></li>
+                    <li><a href="/sv/tip">Donera</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Alla rättigheter förbehållna.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

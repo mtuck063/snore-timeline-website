@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/de/support/how-detection-works",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-09-09",
-      "dateModified": "2026-11-07",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/de/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/de/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/de/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/de/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">Aufnahme</span>
                     <h1 class="privacy-title">Wie die Geräuscherkennung funktioniert</h1>
                     <p class="privacy-updated">Worauf die App hört, wie sie entscheidet und was die Zahlen bedeuten.</p>
-                    <p class="article-meta">Von <a href="/de/about">Menelik Tucker</a> &middot; Veröffentlicht am <time datetime="2026-09-09">9. September 2026</time> &middot; Aktualisiert am <time datetime="2026-11-07">7. November 2026</time></p>
+                    <p class="article-meta">Von <a href="/de/about">Menelik Tucker</a> &middot; Veröffentlicht am <time datetime="2026-09-09">9. September 2026</time> &middot; Aktualisiert am <time datetime="2026-12-28">28. Dezember 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -135,7 +135,7 @@
                             <li><strong>Lachen</strong>. Ja, manche lachen tatsächlich im Schlaf.</li>
                             <li><strong>Laute Geräusche</strong>, alles, was lauter ist als das Hintergrundgeräusch deines Zimmers oder als ein Pegel, den du festlegst. Mehr dazu <a href="#loud-sound-detection">unten</a>.</li>
                         </ul>
-                        <p>Schnarchen, Keuchen und Husten bilden die Atemgruppe. Die App verfolgt außerdem deine Atmung durch die Nacht. Wird es etwa 10 Sekunden oder länger still und kommt danach ein Erholungsgeräusch, das deutlich lauter ist als die Stille davor, wird das als Atemunterbrechung markiert. <a href="/de/support/breathing-disruptions">Atemunterbrechungen</a> geht ausführlich darauf ein.</p>
+                        <p>Schnarchen, Keuchen und Husten bilden die Atemgruppe. Die App verfolgt außerdem deine Atmung durch die Nacht, mit einem zweiten Modell, das mit Schlaflabor-Aufnahmen trainiert wurde. Es markiert Abschnitte ab 8 Sekunden, die nach blockierten Atemwegen klingen. Das sind Atemunterbrechungen, und <a href="/de/support/breathing-disruptions">Atemunterbrechungen</a> geht ausführlich darauf ein.</p>
                         <p>Wie unterscheidet die App also ein Schnarchen von einem Husten? Jede Geräuschart hat ihren eigenen akustischen Fingerabdruck. Schnarchen trägt den Großteil seiner Energie im tiefen und mittleren Bereich, grob zwischen 50 Hz und 3 kHz, und das hebt es von Sprache, Husten und Raumgeräuschen ab. Der Klassifikator betrachtet sowohl die Form des Geräuschs als auch seine Frequenzzusammensetzung, bevor er sich auf eine Kategorie festlegt. Die meisten Hintergrundgeräusche bekommen gar keine.</p>
                         <p>Manchmal liegt er daneben. Wenn zwei Geräusche sich überlagern oder eine Decke eines dämpft, landet ein Ereignis in der falschen Kategorie. Wirkt eine Beschriftung falsch, spiel den Moment ab und hör selbst nach. Und zur Erinnerung: All das ist Audioanalyse für deine eigene Auswertung. Die App diagnostiziert weder Schlafapnoe noch irgendetwas anderes.</p>
                     </div>
@@ -192,7 +192,7 @@
 </svg>
                         <figcaption>Audio wird in dem Moment klassifiziert, in dem es entsteht, auf deinem Smartphone. Jedes Geräusch wird in Echtzeit beschriftet, und nichts davon geht irgendwohin.</figcaption>
                     </figure>
-                        <p>Manche Apps sparen Akku durch Sampling. Sie wachen ab und zu auf, hören kurz hin und schlafen wieder ein, sodass alles dazwischen verloren geht. Snore Timeline hört die ganze Zeit zu, mit Apples Sound Analysis Framework auf dem Smartphone selbst. Jedes Geräusch wird verarbeitet, sobald es entsteht, und nichts wird hochgeladen. Wie das im Vergleich zu anderen Schnarch-Apps aussieht, liest du unter <a href="/de/blog/snoring-app-privacy-labels">Welche Schnarch-Apps sammeln deine Daten?</a>.</p>
+                        <p>Manche Apps sparen Akku durch Sampling. Sie wachen ab und zu auf, hören kurz hin und schlafen wieder ein, sodass alles dazwischen verloren geht. Snore Timeline hört die ganze Zeit zu, mit einem Geräuschmodell auf dem Smartphone selbst: Apples Sound Analysis Framework auf dem iPhone und Googles YAMNet auf Android. Jedes Geräusch wird verarbeitet, sobald es entsteht, und nichts wird hochgeladen. Wie das im Vergleich zu anderen Schnarch-Apps aussieht, liest du unter <a href="/de/blog/snoring-app-privacy-labels">Welche Schnarch-Apps sammeln deine Daten?</a>.</p>
                         <p>Zwei Dinge wirst du dadurch bemerken:</p>
                         <ul>
                             <li><strong>Die Erkennung beginnt sofort.</strong> Es gibt keinen Kalibrierungs- oder Einrichtungsschritt. Das erste Schnarchen der Nacht zählt genauso wie das hundertste.</li>
@@ -213,6 +213,7 @@
                         <div class="callout callout--tip">
                             <span class="callout-label">Tipp</span>
                             <p>Lass dir von der Zeitleiste sagen, in welche Richtung es gehen soll. Viele Fremdereignisse, bei denen beim Abspielen nichts zu hören ist? Empfindlichkeit senken. Schnarchen, das in der Aufnahme zu hören ist und die App verpasst hat? Erhöhen. Ausgewogen ist für die meisten ein guter Ausgangspunkt.</p>
+                        <p>Auf Android heißt diese Einstellung <strong>Erkennungssicherheit</strong>, und sie funktioniert umgekehrt. Die Stufen sind <strong>Jeder Hinweis, Möglich, Ausgewogen, Wahrscheinlich und Sicher</strong>. In Richtung <strong>Jeder Hinweis</strong> erfasst die App mehr Schnarchen, in Richtung <strong>Sicher</strong> gibt es weniger Fehlerkennungen.</p>
                         </div>
                     </div>
 
@@ -228,7 +229,7 @@
                         <p>Jede Episode bekommt einen Spitzen- und einen Durchschnittswert. Nimm die Zahlen als persönliche Orientierung. Ein Smartphone auf dem Nachttisch ist kein kalibriertes Messgerät.</p>
                         <p>Die App weiß, welches Mikrofon verwendet wird, und korrigiert die Messwerte, während dein Smartphone Audio abspielt, etwa Musik oder einen Podcast.</p>
                         <p>Jedes Geräusch ist eine Mischung aus Frequenzen. Frequenz ist, wie schnell die Luft schwingt, gemessen in Hertz (Hz). Tiefe Klänge schwingen langsam, hohe schnell. Drücke auf Wiedergabe, zieh den Regler und sieh zu, wie sich die Welle mit steigender Tonhöhe verdichtet:</p>
-                        <figure class="pitch-demo" id="pitch-demo" data-band-low="Tief" data-band-mid="Mittel" data-band-high="Hoch"
+                        <figure class="pitch-demo" id="pitch-demo" data-band-low="Low" data-band-mid="Mid" data-band-high="High"
                                 aria-label="Ziehe den Regler, um die Tonhöhe zu ändern, und sieh, wie eine höhere Frequenz schneller schwingt">
                             <div class="pitch-stage"><canvas class="pitch-canvas" width="960" height="170"></canvas></div>
                             <div class="pitch-head">
@@ -237,7 +238,7 @@
                             </div>
                             <input type="range" class="pitch-slider" min="0" max="1000" value="300" aria-label="Ziehen, um die Tonhöhe zu ändern">
                             <div class="pitch-controls">
-                                <button type="button" class="pitch-play" aria-pressed="false" data-label-play="Abspielen" data-label-stop="Stopp">
+                                <button type="button" class="pitch-play" aria-pressed="false" data-label-play="Play" data-label-stop="Stop">
                                     <svg class="pitch-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                                     <svg class="pitch-pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
                                     <span class="pitch-play-label">Abspielen</span>
@@ -246,7 +247,7 @@
                             </div>
                             <figcaption>Die Bänder unten nutzen dieselbe Skala. Langsame Schwingungen sind das tiefe Band, schnelle das hohe. Schnarchen liegt tief unten. Das leise Zischen beim Ausatmen liegt weit oben. Zum Hören brauchst du Kopfhörer oder Lautsprecher.</figcaption>
                         </figure>
-                        <p>Zoom ganz in die Wellenform hinein, und jeder Balken teilt sich in gestapelte Orangetöne auf, die zeigen, wo die Energie dieses Geräuschs im Frequenzbereich sitzt:</p>
+                        <p>Zoome in die Wellenform hinein, bis jeder Balken eine Sekunde lang ist, eine Stufe vor der stärksten Vergrößerung. Balken ohne erkanntes Geräusch teilen sich in gestapelte Orangetöne auf, die zeigen, wo die Energie im Frequenzbereich sitzt:</p>
                         <ul>
                             <li><strong>Dunkles Orange</strong>: tiefe Frequenzen, grob 50 bis 250 Hz, das tiefe Grollen des Schnarchens.</li>
                             <li><strong>Mittleres Orange</strong>: mittlere Frequenzen, etwa 250 bis 1500 Hz, Obertöne und Vokalklänge.</li>
@@ -259,9 +260,9 @@
                                 <button class="wave-tab" type="button" data-clip="snoring" aria-pressed="false">Schnarchen</button>
                             </div>
                             <div class="wave-stage"><canvas class="wave-canvas" width="960" height="240"></canvas></div>
-                            <div class="wave-status" aria-live="polite" data-inhale="Einatmen" data-exhale="Ausatmen: mehr Energie im hohen Band" data-idle="Drücke auf Wiedergabe und folge jedem Atemzug"></div>
+                            <div class="wave-status" aria-live="polite" data-inhale="Inhale" data-exhale="Exhale. More energy in the high band" data-idle="Press play and follow each breath"></div>
                             <div class="wave-bar">
-                                <button type="button" class="wave-play" aria-pressed="false" data-label-play="Abspielen" data-label-stop="Pause">
+                                <button type="button" class="wave-play" aria-pressed="false" data-label-play="Play" data-label-stop="Pause">
                                     <svg class="wave-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                                     <svg class="wave-pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
                                     <span class="wave-play-label">Abspielen</span>
@@ -273,24 +274,24 @@
                                     <span class="wave-key" data-band="low">Tief</span>
                                 </span>
                             </div>
-                            <figcaption>Zwei echte Aufnahmen, eingefärbt so, wie die App die Wellenform zeichnet, jeder Balken aufgeteilt in tiefe, mittlere und hohe Energie. Drücke auf Wiedergabe und folge der Linie. Beim Atem-Clip blitzt das helle hohe Band bei jedem Ausatmen auf, obwohl das Geräusch leise bleibt. Beim Schnarch-Clip übernimmt das dunkle tiefe Band. Wenn dieser Rhythmus im hohen Band aufhört, deutet das auf eine mögliche <a href="/de/support/breathing-disruptions">Atemunterbrechung</a> hin.</figcaption>
+                            <figcaption>Zwei echte Aufnahmen, eingefärbt so, wie die App die Wellenform zeichnet, jeder Balken aufgeteilt in tiefe, mittlere und hohe Energie. Drücke auf Wiedergabe und folge der Linie. Beim Atem-Clip blitzt das helle hohe Band bei jedem Ausatmen auf, obwohl das Geräusch leise bleibt. Beim Schnarch-Clip übernimmt das dunkle tiefe Band.</figcaption>
                         </figure>
-                        <p>Für die Atmung ist das helle hohe Band das wichtigste. Jedes Ausatmen erzeugt ein leises Zischen, ein sanftes „sss“, und dieses Zischen sitzt oben im hohen Band. Snore Timeline nutzt es, um deine Atmung die ganze Nacht zu verfolgen, und darauf bauen die <a href="/de/support/breathing-disruptions">Atemunterbrechungserkennung</a> und die <a href="/de/support/sleep-stages">Schlafphasenschätzung</a> auf. Deshalb schwächt ein zu weit entferntes Smartphone oder ein lauter Raum beide Funktionen. Das Zischen ist leise und verschwindet als Erstes.</p>
+                        <p>Für die Atmung ist das helle hohe Band das wichtigste. Jedes Ausatmen erzeugt ein leises Zischen, ein sanftes „sss“, und dieses Zischen sitzt oben im hohen Band. Snore Timeline nutzt es, um deine Atmung die ganze Nacht zu verfolgen, und darauf baut die <a href="/de/support/sleep-stages">Schlafphasenschätzung</a> auf. <a href="/de/support/breathing-disruptions">Atemunterbrechungen</a> findet ein eigenes Modell. Deshalb schwächt ein zu weit entferntes Smartphone oder ein lauter Raum beide Funktionen. Das Zischen ist leise und verschwindet als Erstes.</p>
                         <p>Das Frequenzdetail bekommst du nur auf den 1-Sekunden-Balken, eine Stufe über der <a href="/de/support/timeline-and-playback#real-time-view">Echtzeit-Ansicht</a>. Bei gröberen Zoomstufen sind die Balken einfarbig. <a href="/de/support/timeline-and-playback#reading-the-waveform">Zeitleiste &amp; Wiedergabe</a> behandelt das Lesen der Wellenform als Ganzes.</p>
-                        <div class="callout callout--tip"><span class="callout-label">Probier es aus</span><p>Zoome ganz in einen ruhigen Abschnitt deiner Nacht hinein und achte auf kurze Ausschläge in hellem Orange mit fast nichts darunter. Das ist deine Atmung.</p></div>
+                        <div class="callout callout--tip"><span class="callout-label">Probier es aus</span><p>Zoome in einem ruhigen Abschnitt deiner Nacht bis zu den 1-Sekunden-Balken hinein und achte auf kurze Ausschläge in hellem Orange mit fast nichts darunter. Das ist deine Atmung.</p></div>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/de/shot-frequency-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-frequency-full.png" alt="Vollständiger App-Bildschirm" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/de/shot-frequency-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/de/shot-frequency-full.webp" alt="Snore Timeline mit geöffnetem Player in der Ansicht mit 1-Sekunden-Balken während einer Episode" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:0.0%;top:7.6%;width:100.0%;height:21.3%"></span>
+                                <span class="magnify-region" style="left:3.2%;top:40.2%;width:93.8%;height:18.4%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Herangezoomt</span>
                                 <picture>
-                                    <source srcset="/support/img/de/shot-frequency.webp" type="image/webp">
-                                    <img src="/support/img/shot-frequency.png" alt="Herangezoomte Wellenform mit gestapelten orangefarbenen Frequenzbändern während einer Schnarchepisode" loading="lazy" width="900" height="385">
+                                    <source srcset="/support/img/ios/de/shot-frequency.webp" type="image/webp">
+                                    <img src="/support/img/ios/de/shot-frequency.webp" alt="1-Sekunden-Balken in gestapelten Orangetönen, mit rosa Balken dort, wo die App Schnarchen gehört hat" loading="lazy" width="1000" height="428">
                                 </picture>
                                 <figcaption>Frequenzfarben auf den 1-Sekunden-Balken.</figcaption>
                             </div>
@@ -299,20 +300,20 @@
 
                     <div class="privacy-section" id="loud-sound-detection">
                         <h2>Erkennung lauter Geräusche</h2>
-                        <p>Um Schnarchen und Sprechen im Schlaf kümmert sich der Klassifikator allein. Die Erkennung lauter Geräusche ist für alles andere da. Sie erstellt eine Episode, sobald ein Geräusch eine Lautstärkeschwelle überschreitet, egal was es am Ende war. Damit werden Geräusche erfasst, die der Klassifikator nicht benennen kann, etwa geflüstertes Sprechen im Schlaf, das zu leise für Spracherkennung ist, Zähneknirschen, das Rascheln beim Umdrehen oder was sonst im Raum passiert ist. Standardmäßig ist sie aus. Schalte sie in den Einstellungen ein oder vor deiner ersten vollen Nacht über den Schalter auf der Karte <em>Deine erste Nacht</em>.</p>
-                        <p>Der Schwellenwert hat zwei Modi, eingestellt in den Einstellungen unter <strong>Schwellenwert-Modus</strong>:</p>
+                        <p>Um Schnarchen und Sprechen im Schlaf kümmert sich der Klassifikator allein. Die Erkennung lauter Geräusche ist für alles andere da. Sie erstellt eine Episode, sobald ein Geräusch eine Lautstärkeschwelle überschreitet, egal was es am Ende war. Damit werden Geräusche erfasst, die der Klassifikator nicht benennen kann, etwa geflüstertes Sprechen im Schlaf, das zu leise für Spracherkennung ist, Zähneknirschen, das Rascheln beim Umdrehen oder was sonst im Raum passiert ist. Standardmäßig ist sie aus. Schalte sie in den Einstellungen unter <strong>Laute Geräusche</strong> ein oder vor deiner ersten vollen Nacht über den Schalter auf der Karte <em>Deine erste Nacht</em>.</p>
+                        <p>Der Schwellenwert hat zwei Modi, eingestellt auf derselben Seite unter <strong>Schwellenwert</strong>:</p>
                         <ul>
                             <li><strong>Automatisch</strong>, die Voreinstellung. Die App misst das Hintergrundgeräusch deines Zimmers, während du aufnimmst, und setzt den Schwellenwert 5 dB darüber, damit das gleichmäßige Summen eines normalen Zimmers ihn nicht auslöst. Der Hintergrundpegel ist der ruhige Grundpegel der Nacht, also der Pegel, über dem das Zimmer 90 % der Zeit bleibt, begrenzt auf 28 bis 45 dB. Die App misst ihn jede Minute neu, sodass ein Ventilator, der anspringt, oder ein Fenster, das aufgeht, den Schwellenwert anhebt und ein ruhigeres Zimmer ihn senkt, und jede Nacht beginnt mit dem Wert der zuletzt gemessenen Nacht. In den Einstellungen stehen der gemessene Pegel, aus welcher Nacht er stammt und der dB-Wert, der sich daraus ergibt.</li>
                             <li><strong>Fest</strong>. Ein dB-Regler, den du selbst einstellst, für den Fall, dass du jede Nacht dieselbe Grenze willst. Hattest du schon einen Pegel gesetzt, bevor es den automatischen Modus gab, bleibst du weiterhin auf Fest mit diesem Pegel.</li>
                         </ul>
                         <p>Je ruhiger der Raum, desto niedriger liegt der Schwellenwert und desto mehr erfasst du. Ein ruhiges Schlafzimmer mit 28 dB setzt die Grenze auf 33 dB.</p>
-                        <p>Jede Episode „Lautes Geräusch“ zeigt, bei welchem Raumpegel sie aufgetreten ist. Die Karte trägt den Pegel des Raums, etwa <em>34 dB Raum</em>, und die Episodendetails ergänzen <strong>Grundgeräusch im Raum</strong> und <strong>Erkennungsschwelle</strong>, zum Beispiel „Automatisch: 5 dB über dem Grundgeräusch im Raum beim Auslösen (34 dB).“ Episoden, die vor dieser Neuerung aufgenommen wurden, zeigen das Grundgeräusch ohne die Zeile zur Schwelle.</p>
+                        <p>Jede Episode „Lautes Geräusch“ zeigt, bei welchem Raumpegel sie aufgetreten ist. Die Karte trägt den Pegel des Raums, etwa <em>Raum 34 dB</em>, und die eigene Seite der Episode ergänzt <strong>Grundgeräusch im Raum</strong> und <strong>Erkennungsschwelle</strong>, zum Beispiel „Automatisch: 5 dB über dem Grundgeräusch im Raum beim Auslösen (34 dB).“ Episoden, die vor dieser Neuerung aufgenommen wurden, zeigen das Grundgeräusch ohne die Zeile zur Schwelle.</p>
                         <figure class="support-figure support-figure--card">
                             <picture>
-                                <source srcset="/support/img/de/shot-loud-room.webp" type="image/webp">
-                                <img src="/support/img/shot-loud-room.png" alt="Eine Episodenkarte Lautes Geräusch mit 105 dB Spitze, 94 dB Durchschnitt und 36 dB Raum, darunter die Lautstärkeanalyse mit Spitzenlautstärke und Durchschnittlicher Lautstärke" loading="lazy" width="603" height="600">
+                                <source srcset="/support/img/ios/de/shot-loud-room.webp" type="image/webp">
+                                <img src="/support/img/ios/de/shot-loud-room.webp" alt="Eine Episodenkarte für laute Geräusche: 5:41 Uhr, 2 Minuten 11 Sekunden, 105 dB Spitzenwert, 23 Geräusche, Raum 36 dB" loading="lazy" width="1000" height="346">
                             </picture>
-                            <figcaption>Eine Episode „Lautes Geräusch“ mit ihrem Raumpegel. Sie stammt aus der Zeit vor der Zeile zur Schwelle und zeigt daher nur das Grundgeräusch.</figcaption>
+                            <figcaption>Ein lautes Geräusch in einem ruhigen Raum. Die Karte zeigt den Spitzenwert und den Pegel des Raums.</figcaption>
                         </figure>
                         <p>Manchmal landet etwas unter „Lautes Geräusch“, von dem du sicher warst, dass es Schnarchen war. Das passiert, wenn Hintergrundgeräusche die Atemmuster verdecken, auf die sich der Schnarchklassifikator stützt. Er braucht ein sauberes Signal, um etwas als Schnarchen zu bezeichnen, und sobald ein Raum im Ruhezustand über etwa 45 dB liegt, werden mehr Geräusche als „Lautes Geräusch“ statt als Schnarchen protokolliert. Der nächste Abschnitt behandelt, was dagegen hilft.</p>
                     </div>
@@ -329,23 +330,23 @@
                         <p>Wenn du den Lärm nicht kontrollieren kannst, im Hotelzimmer etwa, arbeite mit dem, was du hast:</p>
                         <ul>
                             <li><strong>Platziere das Smartphone näher an deinem Kopf</strong>, damit deine Atmung über dem Rauschen hörbar bleibt. <a href="/de/support/getting-started#placement">Erste Schritte</a> behandelt die Platzierung.</li>
-                            <li><strong>Erhöhe die <a href="#confidence">Empfindlichkeit</a></strong>, damit die App die leiseren Geräusche noch durch den Hintergrund hindurch erfasst.</li>
+                            <li><strong>Erhöhe die <a href="#confidence">Empfindlichkeit</a></strong>, damit die App die leiseren Geräusche noch durch den Hintergrund hindurch erfasst. Auf Android schiebst du die Erkennungssicherheit in Richtung <strong>Jeder Hinweis</strong>.</li>
                         </ul>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/de/shot-loud-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-loud-full.png" alt="Vollständiger App-Bildschirm" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/de/shot-loud-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/de/shot-loud-full.webp" alt="Die Seite einer Episode mit lauten Geräuschen in Snore Timeline" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:67.6%;width:96.0%;height:23.9%"></span>
+                                <span class="magnify-region" style="left:1.9%;top:14.2%;width:96.1%;height:30.8%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Herangezoomt</span>
                                 <picture>
-                                    <source srcset="/support/img/de/shot-loud.webp" type="image/webp">
-                                    <img src="/support/img/shot-loud.png" alt="Erkannte Episode lauter Geräusche mit Spitzen- und Durchschnitts-Dezibel sowie einer Kennzeichnung „Laute Geräusche“" loading="lazy" width="1000" height="500">
+                                    <source srcset="/support/img/ios/de/shot-loud.webp" type="image/webp">
+                                    <img src="/support/img/ios/de/shot-loud.webp" alt="Mehrere laute Geräusche im Verlauf von über einer Minute, mit der Wellenform, einem Spitzenwert von 47 dB und einem Durchschnitt von 42 dB" loading="lazy" width="1000" height="744">
                                 </picture>
-                                <figcaption>Eine Nacht, aufgezeichnet oberhalb des 45-dB-Grundrauschens.</figcaption>
+                                <figcaption>Die eigene Seite einer Episode mit lautem Geräusch.</figcaption>
                             </div>
                         </figure>
                     </div>
@@ -394,13 +395,14 @@
                     <li><a href="/de/support/faq">FAQ</a></li>
                     <li><a href="/de/blog/">Ratgeber</a></li>
                     <li><a href="/de/support/contact">Kontakt</a></li>
+                    <li><a href="/de/tip">Spenden</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Alle Rechte vorbehalten.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
     <script src="/support/pitch-demo.js"></script>
     <script>SnorePitch.init('#pitch-demo');</script>
     <script src="/support/breath-demo.js?v=2"></script>

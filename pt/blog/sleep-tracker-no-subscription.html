@@ -82,9 +82,9 @@
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://snoretimeline.com/pt/"},
-        {"@type": "ListItem", "position": 2, "name": "Guias", "item": "https://snoretimeline.com/pt/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "Apps de monitorização do sono sem subscrição (2026)", "item": "https://snoretimeline.com/pt/blog/sleep-tracker-no-subscription"}
+        { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://snoretimeline.com/pt/" },
+        { "@type": "ListItem", "position": 2, "name": "Guias", "item": "https://snoretimeline.com/pt/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Apps de monitorização do sono sem subscrição (2026)", "item": "https://snoretimeline.com/pt/blog/sleep-tracker-no-subscription" }
       ]
     }
     </script>
@@ -95,14 +95,14 @@
       "headline": "Apps de monitorização do sono sem subscrição (2026)",
       "description": "Cinco apps de sono para iPhone grátis ou de pagamento único, o que exige cada uma e que anéis e relógios enviam o sono para a Saúde da Apple sem pagar.",
       "url": "https://snoretimeline.com/pt/blog/sleep-tracker-no-subscription",
-      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://snoretimeline.com/pt/blog/sleep-tracker-no-subscription"},
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://snoretimeline.com/pt/blog/sleep-tracker-no-subscription" },
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-11-08",
       "dateModified": "2026-11-08",
       "articleSection": "Compare",
       "inLanguage": "pt",
-      "author": {"@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about"},
-      "publisher": {"@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": {"@type": "ImageObject", "url": "https://snoretimeline.com/logo.png"}},
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/pt/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/pt/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/pt/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/pt/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } },
       "citation": [
         {"@type": "CreativeWork", "name": "Snore Timeline on the App Store", "url": "https://apps.apple.com/us/app/id6751759381"},
         {"@type": "CreativeWork", "name": "AutoSleep on the App Store", "url": "https://apps.apple.com/us/app/id1164801111"},
@@ -138,20 +138,55 @@
         {"@type": "CreativeWork", "name": "How to access your HRV data on Apple Health", "url": "https://www.ultrahuman.com/blog/how-to-access-your-hrv-data-on-apple-health/"},
         {"@type": "CreativeWork", "name": "Galaxy Watch and iPhone compatibility", "url": "https://www.samsung.com/us/support/answer/ANS10004668/"}
       ],
-      "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"]}
+      "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"] }
     }
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "Existe alguma app de monitorização do sono sem subscrição e sem nenhuma compra?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O Snore Timeline não tem compras dentro da app de nenhum tipo, e a app Saúde da Apple não custa nada se tiver um Apple Watch. A tabela comparativa inclui as opções de pagamento único."}},
-        {"@type": "Question", "name": "Uma app gratuita consegue ler o meu anel Oura sem subscrição?", "acceptedAnswer": {"@type": "Answer", "text": "Não num Gen3 ou num Ring 4, porque a Oura só envia dados para a Saúde da Apple para membros com subscrição ativa. Um anel Gen2 sincroniza sem ela, e a tabela dos dispositivos vestíveis trata das outras marcas."}},
-        {"@type": "Question", "name": "O Snore Timeline regista o sono automaticamente?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, com um relógio ou anel: as noites que ele escreve na Saúde da Apple aparecem sozinhas na app. Uma automatização dos Atalhos pode iniciar a gravação de áudio à hora de deitar."}},
-        {"@type": "Question", "name": "Posso registar o sono de graça sem Apple Watch?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, com uma app para o telemóvel que ouve ou sente o movimento junto à cama. O Snore Timeline estima as fases a partir dos sons da sua respiração; o guia registar sem relógio explica a posição e a configuração."}},
-        {"@type": "Question", "name": "Que app sem subscrição grava o ressonar?", "acceptedAnswer": {"@type": "Answer", "text": "Das cinco aqui, só o Snore Timeline grava som. O guia apps de ressonar sem subscrição compara os gravadores de ressonar dedicados por custo."}}
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "Existe alguma app de monitorização do sono sem subscrição e sem nenhuma compra?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sim. O Snore Timeline não tem compras dentro da app de nenhum tipo, e a app Saúde da Apple não custa nada se tiver um Apple Watch. A tabela comparativa inclui as opções de pagamento único."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Uma app gratuita consegue ler o meu anel Oura sem subscrição?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Não num Gen3 ou num Ring 4, porque a Oura só envia dados para a Saúde da Apple para membros com subscrição ativa. Um anel Gen2 sincroniza sem ela, e a tabela dos dispositivos vestíveis trata das outras marcas."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "O Snore Timeline regista o sono automaticamente?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sim, com um relógio ou anel: as noites que ele escreve na Saúde da Apple aparecem sozinhas na app. Uma automatização dos Atalhos pode iniciar a gravação de áudio à hora de deitar."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Posso registar o sono de graça sem Apple Watch?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sim, com uma app para o telemóvel que ouve ou sente o movimento junto à cama. O Snore Timeline estima as fases a partir dos sons da sua respiração; o guia registar sem relógio explica a posição e a configuração."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Que app sem subscrição grava o ressonar?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Das cinco aqui, só o Snore Timeline grava som. O guia apps de ressonar sem subscrição compara os gravadores de ressonar dedicados por custo."
+                      }
+                }
+          ]
     }
     </script>
 </head>
@@ -498,7 +533,7 @@
                     <li><a href="/pt/support/how-detection-works">Como funciona a deteção</a></li>
                     <li><a href="/pt/support/timeline-and-playback">Linha do tempo e reprodução</a></li>
                     <li><a href="/pt/support/breathing-disruptions">Interrupções respiratórias</a></li>
-                    <li><a href="/pt/support/sleep-stages">Fases do sono</a></li>
+                    <li><a href="/pt/support/sleep-stages">Estágios do sono</a></li>
                 </ul>
             </div>
             <div class="support-footer-col">
@@ -511,6 +546,7 @@
                     <li><a href="/pt/support/faq">FAQ</a></li>
                     <li><a href="/pt/blog/">Guias</a></li>
                     <li><a href="/pt/support/contact">Contacto</a></li>
+                    <li><a href="/pt/tip">Doar</a></li>
                 </ul>
             </div>
         </div>

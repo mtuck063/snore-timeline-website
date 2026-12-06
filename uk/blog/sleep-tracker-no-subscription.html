@@ -82,9 +82,9 @@
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Головна", "item": "https://snoretimeline.com/uk/"},
-        {"@type": "ListItem", "position": 2, "name": "Посібники", "item": "https://snoretimeline.com/uk/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "Трекери сну без підписки (2026)", "item": "https://snoretimeline.com/uk/blog/sleep-tracker-no-subscription"}
+        { "@type": "ListItem", "position": 1, "name": "Головна", "item": "https://snoretimeline.com/uk/" },
+        { "@type": "ListItem", "position": 2, "name": "Посібники", "item": "https://snoretimeline.com/uk/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Трекери сну без підписки (2026)", "item": "https://snoretimeline.com/uk/blog/sleep-tracker-no-subscription" }
       ]
     }
     </script>
@@ -95,14 +95,14 @@
       "headline": "Трекери сну без підписки (2026)",
       "description": "П’ять трекерів сну для iPhone, безкоштовних або з разовою оплатою: що потрібно кожному й які кільця та годинники передають сон в Apple Health без членства.",
       "url": "https://snoretimeline.com/uk/blog/sleep-tracker-no-subscription",
-      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://snoretimeline.com/uk/blog/sleep-tracker-no-subscription"},
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://snoretimeline.com/uk/blog/sleep-tracker-no-subscription" },
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-11-08",
       "dateModified": "2026-11-08",
       "articleSection": "Compare",
       "inLanguage": "uk",
-      "author": {"@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about"},
-      "publisher": {"@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": {"@type": "ImageObject", "url": "https://snoretimeline.com/logo.png"}},
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/uk/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/uk/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/uk/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/uk/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } },
       "citation": [
         {"@type": "CreativeWork", "name": "Snore Timeline on the App Store", "url": "https://apps.apple.com/us/app/id6751759381"},
         {"@type": "CreativeWork", "name": "AutoSleep on the App Store", "url": "https://apps.apple.com/us/app/id1164801111"},
@@ -138,20 +138,55 @@
         {"@type": "CreativeWork", "name": "How to access your HRV data on Apple Health", "url": "https://www.ultrahuman.com/blog/how-to-access-your-hrv-data-on-apple-health/"},
         {"@type": "CreativeWork", "name": "Galaxy Watch and iPhone compatibility", "url": "https://www.samsung.com/us/support/answer/ANS10004668/"}
       ],
-      "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"]}
+      "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"] }
     }
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "Чи є трекер сну без підписки й узагалі без покупок?", "acceptedAnswer": {"@type": "Answer", "text": "Так. Snore Timeline не має жодних вбудованих покупок, а вбудований застосунок Apple «Здоров’я» нічого не коштує, якщо у вас є Apple Watch. Порівняльна таблиця охоплює варіанти з одноразовою оплатою."}},
-        {"@type": "Question", "name": "Чи може безкоштовний застосунок читати дані мого кільця Oura без членства?", "acceptedAnswer": {"@type": "Answer", "text": "Не з Gen3 чи Ring 4, бо Oura передає дані в Apple Health лише для активних учасників. Кільце Gen2 синхронізується без членства, а таблиця носимих пристроїв охоплює інші бренди."}},
-        {"@type": "Question", "name": "Чи відстежує Snore Timeline сон автоматично?", "acceptedAnswer": {"@type": "Answer", "text": "Так, з годинником чи кільцем: ночі, які вони записують в Apple Health, з’являються в застосунку самі. Автоматизація в «Командах» може запускати аудіозапис перед сном."}},
-        {"@type": "Question", "name": "Чи можна безкоштовно відстежувати сон без Apple Watch?", "acceptedAnswer": {"@type": "Answer", "text": "Так, за допомогою застосунку для телефона, який слухає або відчуває рух біля ліжка. Snore Timeline оцінює фази за звуками вашого дихання; відстеження без годинника пояснює, де розмістити телефон і як налаштувати."}},
-        {"@type": "Question", "name": "Який застосунок без підписки записує хропіння?", "acceptedAnswer": {"@type": "Answer", "text": "З п’яти тут звук записує лише Snore Timeline. Застосунки для хропіння без підписки порівнюють окремі записувачі хропіння за вартістю."}}
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "Чи є трекер сну без підписки й узагалі без покупок?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Так. Snore Timeline не має жодних вбудованих покупок, а вбудований застосунок Apple «Здоров’я» нічого не коштує, якщо у вас є Apple Watch. Порівняльна таблиця охоплює варіанти з одноразовою оплатою."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Чи може безкоштовний застосунок читати дані мого кільця Oura без членства?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Не з Gen3 чи Ring 4, бо Oura передає дані в Apple Health лише для активних учасників. Кільце Gen2 синхронізується без членства, а таблиця носимих пристроїв охоплює інші бренди."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Чи відстежує Snore Timeline сон автоматично?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Так, з годинником чи кільцем: ночі, які вони записують в Apple Health, з’являються в застосунку самі. Автоматизація в «Командах» може запускати аудіозапис перед сном."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Чи можна безкоштовно відстежувати сон без Apple Watch?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Так, за допомогою застосунку для телефона, який слухає або відчуває рух біля ліжка. Snore Timeline оцінює фази за звуками вашого дихання; відстеження без годинника пояснює, де розмістити телефон і як налаштувати."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Який застосунок без підписки записує хропіння?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "З п’яти тут звук записує лише Snore Timeline. Застосунки для хропіння без підписки порівнюють окремі записувачі хропіння за вартістю."
+                      }
+                }
+          ]
     }
     </script>
 </head>
@@ -511,6 +546,7 @@
                     <li><a href="/uk/support/faq">Поширені запитання</a></li>
                     <li><a href="/uk/blog/">Посібники</a></li>
                     <li><a href="/uk/support/contact">Контакти</a></li>
+                    <li><a href="/uk/tip">Пожертвувати</a></li>
                 </ul>
             </div>
         </div>

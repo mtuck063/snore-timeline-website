@@ -82,9 +82,9 @@
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://snoretimeline.com/zh-Hant/"},
-        {"@type": "ListItem", "position": 2, "name": "指南", "item": "https://snoretimeline.com/zh-Hant/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "AutoSleep 替代方案（2026）：與「健康」App 和 Snore Timeline 比較", "item": "https://snoretimeline.com/zh-Hant/blog/autosleep-alternatives"}
+        { "@type": "ListItem", "position": 1, "name": "首頁", "item": "https://snoretimeline.com/zh-Hant/" },
+        { "@type": "ListItem", "position": 2, "name": "指南", "item": "https://snoretimeline.com/zh-Hant/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "AutoSleep 替代方案（2026）：與「健康」App 和 Snore Timeline 比較", "item": "https://snoretimeline.com/zh-Hant/blog/autosleep-alternatives" }
       ]
     }
     </script>
@@ -95,14 +95,14 @@
       "headline": "AutoSleep 替代方案（2026）：與「健康」App 和 Snore Timeline 比較",
       "description": "AutoSleep、Apple 內建「健康」App 與 Snore Timeline 比較，另加五款 Apple Watch 睡眠 App：價格、自動追蹤、智慧鬧鐘、聲音與準確度。",
       "url": "https://snoretimeline.com/zh-Hant/blog/autosleep-alternatives",
-      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://snoretimeline.com/zh-Hant/blog/autosleep-alternatives"},
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://snoretimeline.com/zh-Hant/blog/autosleep-alternatives" },
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-11-08",
       "dateModified": "2026-11-08",
       "articleSection": "Compare",
       "inLanguage": "zh-Hant",
-      "author": {"@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about"},
-      "publisher": {"@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": {"@type": "ImageObject", "url": "https://snoretimeline.com/logo.png"}},
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/zh-Hant/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/zh-Hant/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/zh-Hant/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/zh-Hant/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } },
       "citation": [
         {"@type": "CreativeWork", "name": "AutoSleep on the App Store", "url": "https://apps.apple.com/us/app/id1164801111"},
         {"@type": "CreativeWork", "name": "AutoSleep", "url": "https://autosleepapp.tantsissa.com/"},
@@ -133,19 +133,47 @@
         {"@type": "CreativeWork", "name": "Sleep Cycle Freemium vs. Premium Features", "url": "https://support.sleepcycle.com/hc/en-us/articles/206704909-Sleep-Cycle-Freemium-vs-Premium-Features"},
         {"@type": "CreativeWork", "name": "Share your health data on iPhone", "url": "https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios"}
       ],
-      "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"]}
+      "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"] }
     }
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "AutoSleep 比 Apple 內建的「健康」App 好嗎？", "acceptedAnswer": {"@type": "Answer", "text": "用同一支手錶，它能做更多事，包括小睡與智慧鬧鐘，也不必遵守排程。Apple 的 App 免費，而 AutoSleep 能顯示它的睡眠階段，所以很多人兩個一起用。"}},
-        {"@type": "Question", "name": "沒有 Apple Watch 能用 AutoSleep 嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不能。它的上架頁面說需要手錶，連臥床時間模式也要用到手錶。只用手機的追蹤 App，請見iPhone 免費睡眠追蹤 App 推薦。"}},
-        {"@type": "Question", "name": "Snore Timeline 和 AutoSleep 可以一起用嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以。兩者都會讀寫「健康」App，而「健康」App 一次只以一個睡眠來源繪製圖表，所以請在「睡眠」底下的「資料來源與取用權限」中選擇優先來源。AutoSleep 負責追蹤手錶，Snore Timeline 加上音訊。"}},
-        {"@type": "Question", "name": "AutoSleep 為什麼不再追蹤我的夜晚？", "acceptedAnswer": {"@type": "Answer", "text": "iOS 27 之後，新的「健康」權限畫面讓很多使用者卡住。AutoSleep 的常見問題提供了解法：重新安裝、重新啟動兩台裝置，並允許所有權限。"}}
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "AutoSleep 比 Apple 內建的「健康」App 好嗎？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "用同一支手錶，它能做更多事，包括小睡與智慧鬧鐘，也不必遵守排程。Apple 的 App 免費，而 AutoSleep 能顯示它的睡眠階段，所以很多人兩個一起用。"
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "沒有 Apple Watch 能用 AutoSleep 嗎？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "不能。它的上架頁面說需要手錶，連臥床時間模式也要用到手錶。只用手機的追蹤 App，請見iPhone 免費睡眠追蹤 App 推薦。"
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Snore Timeline 和 AutoSleep 可以一起用嗎？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "可以。兩者都會讀寫「健康」App，而「健康」App 一次只以一個睡眠來源繪製圖表，所以請在「睡眠」底下的「資料來源與取用權限」中選擇優先來源。AutoSleep 負責追蹤手錶，Snore Timeline 加上音訊。"
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "AutoSleep 為什麼不再追蹤我的夜晚？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "iOS 27 之後，新的「健康」權限畫面讓很多使用者卡住。AutoSleep 的常見問題提供了解法：重新安裝、重新啟動兩台裝置，並允許所有權限。"
+                      }
+                }
+          ]
     }
     </script>
 </head>
@@ -294,7 +322,7 @@
                         <h2>逐一介紹各款 App</h2>
 
                         <h3 id="app-snore-timeline">Snore Timeline</h3>
-                        <p>Snore Timeline 透過 iPhone 麥克風錄音，從你的呼吸估算清醒、淺層、深層與快速動眼期，並回放每一聲鼾聲與每段說夢話。搭配手錶時，它會在<a href="/zh-Hant/support/sleep-score">睡眠分數</a>中採用手錶的睡眠階段，並加上恢復狀態。</p>
+                        <p>Snore Timeline 透過 iPhone 麥克風錄音，從你的呼吸估算清醒、淺睡、深睡與快速動眼期，並回放每一聲鼾聲與每段說夢話。搭配手錶時，它會在<a href="/zh-Hant/support/sleep-score">睡眠分數</a>中採用手錶的睡眠階段，並加上恢復狀態。</p>
                         <ul>
                             <li><strong>免費版：</strong>全部功能，包括智慧喚醒鬧鐘、<a href="/zh-Hant/support/snore-nudge">鼾聲輕推</a>與 Watch App。</li>
                             <li><strong>價格：</strong>無 <a href="#sources">[13]</a>。</li>
@@ -531,6 +559,7 @@
                     <li><a href="/zh-Hant/support/faq">常見問題</a></li>
                     <li><a href="/zh-Hant/blog/">指南</a></li>
                     <li><a href="/zh-Hant/support/contact">聯絡我們</a></li>
+                    <li><a href="/zh-Hant/tip">贊助</a></li>
                 </ul>
             </div>
         </div>

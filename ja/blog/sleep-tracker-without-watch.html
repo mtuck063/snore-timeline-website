@@ -54,7 +54,7 @@
     <meta property="og:site_name" content="Snore Timeline">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-08">
-    <meta property="article:modified_time" content="2026-11-08">
+    <meta property="article:modified_time" content="2026-12-28">
     <meta property="article:author" content="Menelik Tucker">
     <meta property="article:section" content="How-to">
 
@@ -82,9 +82,9 @@
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://snoretimeline.com/ja/"},
-        {"@type": "ListItem", "position": 2, "name": "ガイド", "item": "https://snoretimeline.com/ja/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "iPhone でウォッチなしに睡眠を記録する：使える方法（2026年）", "item": "https://snoretimeline.com/ja/blog/sleep-tracker-without-watch"}
+        { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://snoretimeline.com/ja/" },
+        { "@type": "ListItem", "position": 2, "name": "ガイド", "item": "https://snoretimeline.com/ja/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "iPhone でウォッチなしに睡眠を記録する：使える方法（2026年）", "item": "https://snoretimeline.com/ja/blog/sleep-tracker-without-watch" }
       ]
     }
     </script>
@@ -95,14 +95,14 @@
       "headline": "iPhone でウォッチなしに睡眠を記録する：使える方法（2026年）",
       "description": "ウォッチなしで iPhone の睡眠アプリが記録する仕組み（マイク、ソナー、動き）、スマートフォンの置き場所、アプリ6本の比較。",
       "url": "https://snoretimeline.com/ja/blog/sleep-tracker-without-watch",
-      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://snoretimeline.com/ja/blog/sleep-tracker-without-watch"},
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://snoretimeline.com/ja/blog/sleep-tracker-without-watch" },
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-11-08",
-      "dateModified": "2026-11-08",
+      "dateModified": "2026-12-28",
       "articleSection": "How-to",
       "inLanguage": "ja",
-      "author": {"@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about"},
-      "publisher": {"@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": {"@type": "ImageObject", "url": "https://snoretimeline.com/logo.png"}},
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/ja/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/ja/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/ja/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/ja/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } },
       "citation": [
         {"@type": "CreativeWork", "name": "Track your sleep with Apple Watch", "url": "https://support.apple.com/en-us/108906"},
         {"@type": "CreativeWork", "name": "Estimating Sleep Stages from Apple Watch (white paper)", "url": "https://www.apple.com/health/pdf/Estimating_Sleep_Stages_from_Apple_Watch_Oct_2025.pdf"},
@@ -128,18 +128,39 @@
         {"@type": "CreativeWork", "name": "Sleepwave on the App Store", "url": "https://apps.apple.com/us/app/id1565509007"},
         {"@type": "CreativeWork", "name": "Sleepzy on the App Store", "url": "https://apps.apple.com/us/app/id1064910141"}
       ],
-      "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"]}
+      "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"] }
     }
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "iPhone のヘルスケア App は、Apple Watch なしで睡眠を記録しますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。Apple によると、睡眠データには Apple Watch での睡眠記録が必要です。そのため、ヘルスケア App に睡眠が表示されるのは、ウォッチかほかのアプリがデータを書き込んだときだけです。"}},
-        {"@type": "Question", "name": "開始ボタンを押さなくても、スマートフォンのアプリで睡眠を記録できますか？", "acceptedAnswer": {"@type": "Answer", "text": "Rise ならできます。スマートフォンの使用状況から推測するためです。ただし、起きていた時間を睡眠として数えることがあります。マイクやソナーを使うアプリは開始の操作が必要ですが、ショートカットのオートメーションに任せることができます。"}},
-        {"@type": "Question", "name": "スマートフォンのアプリは Apple Watch と同じくらい正確ですか？", "acceptedAnswer": {"@type": "Answer", "text": "方法によります。マイクは呼吸の音を聞き、マットレスに置くアプリは体の動きを感じ取り、ウォッチは手首で心拍数と動きを読み取ります。Snore Timeline は、ウォッチのデータが同期されれば、そのステージを使います。"}}
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "iPhone のヘルスケア App は、Apple Watch なしで睡眠を記録しますか？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "いいえ。Apple によると、睡眠データには Apple Watch での睡眠記録が必要です。そのため、ヘルスケア App に睡眠が表示されるのは、ウォッチかほかのアプリがデータを書き込んだときだけです。"
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "開始ボタンを押さなくても、スマートフォンのアプリで睡眠を記録できますか？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Rise ならできます。スマートフォンの使用状況から推測するためです。ただし、起きていた時間を睡眠として数えることがあります。マイクやソナーを使うアプリは開始の操作が必要ですが、ショートカットのオートメーションに任せることができます。"
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "スマートフォンのアプリは Apple Watch と同じくらい正確ですか？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "方法によります。マイクは呼吸の音を聞き、マットレスに置くアプリは体の動きを感じ取り、ウォッチは手首で心拍数と動きを読み取ります。Snore Timeline は、ウォッチのデータが同期されれば、そのステージを使います。"
+                      }
+                }
+          ]
     }
     </script>
 </head>
@@ -173,7 +194,7 @@
                 <header class="support-header">
                     <span class="support-eyebrow">使い方</span>
                     <h1 class="privacy-title">iPhone でウォッチなしに睡眠を記録する：使える方法（2026年）</h1>
-                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 更新日 <time datetime="2026-11-08">2026年11月8日</time></p>
+                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 更新日 <time datetime="2026-12-28">2026年12月28日</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -257,7 +278,7 @@
                                 </tbody>
                             </table>
                         </div>
-                        <p>Snore Timeline はマイクを使います。約15分であなたの呼吸のベースラインを割り出し、そのあとは安定した呼吸を深い睡眠、不規則な呼吸をレム睡眠と判定します。聞こえないほど静かな呼吸には当て推量をせず、無音のラベルを付けます（<a href="/ja/support/sleep-stages">睡眠ステージの仕組み</a>）。</p>
+                        <p>Snore Timeline はマイクを使います。約15分であなたの呼吸の基準値を割り出し、そのあとは安定した呼吸を深い睡眠、不規則な呼吸をレム睡眠と判定します。聞こえないほど静かな呼吸には当て推量をせず、無音のラベルを付けます（<a href="/ja/support/sleep-stages">睡眠ステージの仕組み</a>）。</p>
                     </div>
 
                     <div class="privacy-section" id="what-it-measures">
@@ -276,7 +297,7 @@
                                     <tr><th scope="row">いびきと寝言</th><td>あり、マイクを使うアプリ</td><td>なし</td></tr>
                                     <tr><th scope="row">呼吸数</th><td>あり、音から推定</td><td>あり</td></tr>
                                     <tr><th scope="row">心拍数</th><td>なし</td><td>あり</td></tr>
-                                    <tr><th scope="row">手首の皮膚温</th><td>なし</td><td>あり、Series 8 以降</td></tr>
+                                    <tr><th scope="row">手首皮膚温</th><td>なし</td><td>あり、Series 8 以降</td></tr>
                                 </tbody>
                             </table>
                         </div>
@@ -288,8 +309,8 @@
                         <p>記録に失敗する夜のほとんどは、置き場所、バッテリー切れ、開始のし忘れが原因です。</p>
                         <ol>
                             <li><strong>方法に合わせて置く。</strong>マイクを使うアプリなら、ベッドサイドテーブルの上、頭から30〜60cm。ソナーなら、胸と同じ高さで、マイクを自分に向けます <a href="#sources">[9]</a>。動きを使うアプリなら、マットレスの上に画面を下にして、体から15〜25cm離して置きます <a href="#sources">[10]</a>。</li>
-                            <li><strong>電源につなぐ。</strong>バッテリー残量が少ないと、iOS が夜中にアプリを終了することがあります。Snore Timeline の消費は1時間あたり約3〜5%で、画面を下にすればさらに減ります（<a href="/ja/support/getting-started">置き場所のチェックリスト</a>）。</li>
-                            <li><strong>睡眠の集中モードをオンにする。</strong>着信で録音が中断されなくなります。</li>
+                            <li><strong>電源につなぐ。</strong>バッテリー残量が少ないと、iOS が夜中にアプリを終了することがあります。Snore Timeline の消費は1時間あたり約5〜7%で、画面を下にすればさらに減ります（<a href="/ja/support/getting-started">置き場所のチェックリスト</a>）。</li>
+                            <li><strong>“睡眠”集中モードをオンにする。</strong>着信で録音が中断されなくなります。</li>
                             <li><strong>開始を自動にする。</strong>ショートカットの時刻ベースの自動化で、毎晩午後11時に Snore Timeline の録音開始を実行できます（<a href="/ja/support/siri-and-shortcuts">ショートカットの設定</a>）。</li>
                             <li><strong>部屋を静かにする。</strong>扇風機、空気清浄機、テレビの音は、マイクを使うアプリが聞き取ろうとする呼吸の音をかき消すことがあります。</li>
                             <li><strong>できればひとりで寝る。</strong>SleepScore は、同じ部屋の2人を記録できません <a href="#sources">[6]</a>。マイクは全員の音を拾うので、スマートフォンはベッドの自分の側に置いてください。</li>
@@ -507,6 +528,7 @@
                     <li><a href="/ja/support/faq">よくある質問</a></li>
                     <li><a href="/ja/blog/">ガイド</a></li>
                     <li><a href="/ja/support/contact">お問い合わせ</a></li>
+                    <li><a href="/ja/tip">寄付する</a></li>
                 </ul>
             </div>
         </div>

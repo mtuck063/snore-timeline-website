@@ -82,9 +82,9 @@
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://snoretimeline.com/de/"},
-        {"@type": "ListItem", "position": 2, "name": "Ratgeber", "item": "https://snoretimeline.com/de/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "AutoSleep-Alternativen (2026): im Vergleich mit Apple Health und Snore Timeline", "item": "https://snoretimeline.com/de/blog/autosleep-alternatives"}
+        { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://snoretimeline.com/de/" },
+        { "@type": "ListItem", "position": 2, "name": "Ratgeber", "item": "https://snoretimeline.com/de/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "AutoSleep-Alternativen (2026): im Vergleich mit Apple Health und Snore Timeline", "item": "https://snoretimeline.com/de/blog/autosleep-alternatives" }
       ]
     }
     </script>
@@ -95,14 +95,14 @@
       "headline": "AutoSleep-Alternativen (2026): im Vergleich mit Apple Health und Snore Timeline",
       "description": "AutoSleep, Apples Health-App und Snore Timeline plus fünf weitere Apple-Watch-Schlaf-Apps: Preis, automatisches Tracking, Wecker, Ton, Genauigkeit.",
       "url": "https://snoretimeline.com/de/blog/autosleep-alternatives",
-      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://snoretimeline.com/de/blog/autosleep-alternatives"},
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://snoretimeline.com/de/blog/autosleep-alternatives" },
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-11-08",
       "dateModified": "2026-11-08",
       "articleSection": "Compare",
       "inLanguage": "de",
-      "author": {"@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about"},
-      "publisher": {"@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": {"@type": "ImageObject", "url": "https://snoretimeline.com/logo.png"}},
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/de/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/de/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/de/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/de/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } },
       "citation": [
         {"@type": "CreativeWork", "name": "AutoSleep on the App Store", "url": "https://apps.apple.com/us/app/id1164801111"},
         {"@type": "CreativeWork", "name": "AutoSleep", "url": "https://autosleepapp.tantsissa.com/"},
@@ -133,19 +133,47 @@
         {"@type": "CreativeWork", "name": "Sleep Cycle Freemium vs. Premium Features", "url": "https://support.sleepcycle.com/hc/en-us/articles/206704909-Sleep-Cycle-Freemium-vs-Premium-Features"},
         {"@type": "CreativeWork", "name": "Share your health data on iPhone", "url": "https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios"}
       ],
-      "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"]}
+      "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"] }
     }
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "Ist AutoSleep besser als Apples integrierte Health-App?", "acceptedAnswer": {"@type": "Answer", "text": "AutoSleep macht mehr aus derselben Uhr, Nickerchen und intelligenter Wecker inklusive, und du musst keinen Schlafplan einhalten. Apples App ist kostenlos, und AutoSleep kann ihre Phasen anzeigen, deshalb nutzen viele Besitzer beide."}},
-        {"@type": "Question", "name": "Funktioniert AutoSleep ohne Apple Watch?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Laut Eintrag braucht die App eine, und selbst ihr Modus für die Zeit im Bett nutzt die Uhr. Tracker, die nur das Smartphone brauchen, findest du im Ratgeber Die besten kostenlosen Schlaftracker-Apps fürs iPhone."}},
-        {"@type": "Question", "name": "Kann ich Snore Timeline und AutoSleep zusammen nutzen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Beide lesen und schreiben Apple Health, und Apple Health stellt immer nur eine Schlafquelle im Diagramm dar. Leg deshalb unter Schlaf > Datenquellen & Zugriff fest, welche Quelle vorne steht. AutoSleep erfasst die Uhr, Snore Timeline ergänzt das Audio."}},
-        {"@type": "Question", "name": "Warum hat AutoSleep aufgehört, meine Nächte zu erfassen?", "acceptedAnswer": {"@type": "Answer", "text": "Nach iOS 27 hat ein neuer Berechtigungsbildschirm von Health viele Besitzer aus dem Tritt gebracht. Die FAQ von AutoSleep nennt die Lösung: neu installieren, beide Geräte neu starten und jede Berechtigung erlauben."}}
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "Ist AutoSleep besser als Apples integrierte Health-App?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "AutoSleep macht mehr aus derselben Uhr, Nickerchen und intelligenter Wecker inklusive, und du musst keinen Schlafplan einhalten. Apples App ist kostenlos, und AutoSleep kann ihre Phasen anzeigen, deshalb nutzen viele Besitzer beide."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Funktioniert AutoSleep ohne Apple Watch?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Nein. Laut Eintrag braucht die App eine, und selbst ihr Modus für die Zeit im Bett nutzt die Uhr. Tracker, die nur das Smartphone brauchen, findest du im Ratgeber Die besten kostenlosen Schlaftracker-Apps fürs iPhone."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Kann ich Snore Timeline und AutoSleep zusammen nutzen?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Ja. Beide lesen und schreiben Apple Health, und Apple Health stellt immer nur eine Schlafquelle im Diagramm dar. Leg deshalb unter Schlaf > Datenquellen & Zugriff fest, welche Quelle vorne steht. AutoSleep erfasst die Uhr, Snore Timeline ergänzt das Audio."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Warum hat AutoSleep aufgehört, meine Nächte zu erfassen?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Nach iOS 27 hat ein neuer Berechtigungsbildschirm von Health viele Besitzer aus dem Tritt gebracht. Die FAQ von AutoSleep nennt die Lösung: neu installieren, beide Geräte neu starten und jede Berechtigung erlauben."
+                      }
+                }
+          ]
     }
     </script>
 </head>
@@ -341,7 +369,7 @@
                         </ul>
 
                         <h3 id="app-athlytic">Athlytic</h3>
-                        <p>Athlytic berechnet Erholungswerte aus der HRV und der Ruheherzfrequenz der Apple Watch und aus dem Schlaf, den die Uhr in Apple Health schreibt <a href="#sources">[19]</a>.</p>
+                        <p>Athlytic berechnet Erholungswerte aus der HFV und der Ruheherzfrequenz der Apple Watch und aus dem Schlaf, den die Uhr in Apple Health schreibt <a href="#sources">[19]</a>.</p>
                         <ul>
                             <li><strong>Gratisversion:</strong> Die Website dokumentiert eine 7-tägige Testphase und danach nichts Kostenloses <a href="#sources">[20]</a>.</li>
                             <li><strong>Preis:</strong> Pro, 4,99 $ bis 29,99 $.</li>
@@ -531,6 +559,7 @@
                     <li><a href="/de/support/faq">FAQ</a></li>
                     <li><a href="/de/blog/">Ratgeber</a></li>
                     <li><a href="/de/support/contact">Kontakt</a></li>
+                    <li><a href="/de/tip">Spenden</a></li>
                 </ul>
             </div>
         </div>

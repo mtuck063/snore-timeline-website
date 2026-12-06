@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/id/support/how-detection-works",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-09-09",
-      "dateModified": "2026-11-07",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/id/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/id/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/id/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/id/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">Perekaman</span>
                     <h1 class="privacy-title">Cara Kerja Deteksi Suara</h1>
                     <p class="privacy-updated">Apa yang didengarkan aplikasi, bagaimana ia memutuskan, dan apa arti angka-angkanya.</p>
-                    <p class="article-meta">Oleh <a href="/id/about">Menelik Tucker</a> &middot; Diterbitkan <time datetime="2026-09-09">9 Sep 2026</time> &middot; Diperbarui <time datetime="2026-11-07">7 Nov 2026</time></p>
+                    <p class="article-meta">Oleh <a href="/id/about">Menelik Tucker</a> &middot; Diterbitkan <time datetime="2026-09-09">9 Sep 2026</time> &middot; Diperbarui <time datetime="2026-12-28">28 Des 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -135,7 +135,7 @@
                             <li><strong>Tertawa</strong>. Orang memang tertawa dalam tidurnya.</li>
                             <li><strong>Suara keras</strong>, apa pun yang lebih keras daripada kebisingan latar ruangan Anda, atau tingkat yang Anda tetapkan sendiri. Lebih lanjut soal itu <a href="#loud-sound-detection">di bawah</a>.</li>
                         </ul>
-                        <p>Dengkuran, tersengal, dan batuk membentuk kelompok pernapasan. Aplikasi juga mengikuti pernapasan Anda sepanjang malam. Jika hening selama sekitar 10 detik atau lebih lalu muncul suara pemulihan yang jelas lebih keras daripada keheningan sebelumnya, itu ditandai sebagai gangguan pernapasan. <a href="/id/support/breathing-disruptions">Gangguan Pernapasan</a> membahasnya dengan tuntas.</p>
+                        <p>Dengkuran, tersengal, dan batuk membentuk kelompok pernapasan. Aplikasi juga mengikuti pernapasan Anda sepanjang malam dengan model kedua, yang dilatih dengan rekaman laboratorium tidur dan menandai rentang 8 detik atau lebih yang terdengar seperti saluran napas tersumbat. Itulah gangguan pernapasan, dan <a href="/id/support/breathing-disruptions">Gangguan Pernapasan</a> membahasnya dengan tuntas.</p>
                         <p>Jadi bagaimana ia membedakan dengkuran dari batuk? Setiap jenis suara punya sidik jari akustiknya sendiri. Dengkuran memusatkan sebagian besar energinya di rentang rendah dan menengah, kira-kira 50 Hz hingga 3 kHz, dan itulah yang memisahkannya dari ucapan, batuk, dan bunyi ruangan. Pengklasifikasi melihat bentuk suara sekaligus susunan frekuensinya sebelum memutuskan sebuah label. Sebagian besar kebisingan latar tidak mendapat label sama sekali.</p>
                         <p>Kadang ia salah. Ketika dua suara bertumpuk, atau selimut meredam salah satunya, sebuah peristiwa bisa masuk ke kategori yang keliru. Kalau sebuah label terasa janggal, putar momen itu dan dengarkan sendiri. Dan sebagai pengingat, semua ini adalah analisis audio untuk pemahaman Anda sendiri. Aplikasi tidak mendiagnosis apnea tidur atau apa pun.</p>
                     </div>
@@ -192,11 +192,11 @@
 </svg>
                         <figcaption>Audio diklasifikasikan tepat saat terjadi, di ponsel Anda. Setiap suara diberi label secara real-time, dan tidak satu pun dari itu pergi ke mana-mana.</figcaption>
                     </figure>
-                        <p>Beberapa aplikasi menghemat baterai dengan pengambilan sampel. Mereka bangun sesekali, mendengarkan sejenak, lalu tidur lagi, sehingga apa pun yang terjadi di antaranya hilang. Snore Timeline mendengarkan sepanjang waktu, memakai framework Sound Analysis dari Apple di ponsel itu sendiri. Setiap suara diproses tepat saat terjadi, dan tidak ada yang diunggah. Untuk perbandingannya dengan aplikasi dengkuran lain, lihat <a href="/id/blog/snoring-app-privacy-labels">aplikasi dengkuran mana yang mengumpulkan data Anda</a>.</p>
+                        <p>Beberapa aplikasi menghemat baterai dengan pengambilan sampel. Mereka bangun sesekali, mendengarkan sejenak, lalu tidur lagi, sehingga apa pun yang terjadi di antaranya hilang. Snore Timeline mendengarkan sepanjang waktu, memakai model suara di ponsel itu sendiri: framework Sound Analysis dari Apple di iPhone, dan YAMNet dari Google di Android. Setiap suara diproses tepat saat terjadi, dan tidak ada yang diunggah. Untuk perbandingannya dengan aplikasi dengkuran lain, lihat <a href="/id/blog/snoring-app-privacy-labels">aplikasi dengkuran mana yang mengumpulkan data Anda</a>.</p>
                         <p>Anda akan memperhatikan dua hal karenanya:</p>
                         <ul>
                             <li><strong>Deteksi langsung dimulai.</strong> Tidak ada langkah kalibrasi atau pengaturan. Dengkuran pertama malam itu dihitung sama seperti yang keseratus.</li>
-                            <li><strong>Lini masa tidak berlubang.</strong> Karena aplikasi tidak pernah berhenti mendengarkan, jeda hening berarti ruangan memang sunyi, dan jeda itu menjadi bahan bagi analisis pernapasan dan <a href="/id/support/sleep-stages">tahap tidur</a>.</li>
+                            <li><strong>Lini masa tidak berlubang.</strong> Karena aplikasi tidak pernah berhenti mendengarkan, jeda hening berarti ruangan memang sunyi, dan jeda itu menjadi bahan bagi analisis pernapasan dan <a href="/id/support/sleep-stages">fase tidur</a>.</li>
                         </ul>
                         <p>Semuanya berjalan di perangkat. Audio Anda tidak pernah meninggalkan ponsel Anda. <a href="/id/privacy">Kebijakan Privasi</a> menjelaskan apa artinya itu dalam praktiknya.</p>
                         <p>Deteksi langsung juga berarti aplikasi bisa berbuat sesuatu terhadap dengkuran selagi terjadi. <a href="/id/support/snore-nudge">Sentuhan Dengkur</a> membunyikan nada singkat dari iPhone Anda, atau mengetuk pergelangan tangan Anda lewat Apple Watch, begitu dengkuran dipastikan, dan itu sering sudah cukup untuk membuat Anda berbalik. Kebanyakan pelacak baru bisa memberi tahu Anda esok paginya.</p>
@@ -213,6 +213,7 @@
                         <div class="callout callout--tip">
                             <span class="callout-label">Tips</span>
                             <p>Biarkan lini masa memberi tahu Anda arahnya. Banyak peristiwa nyasar yang ternyata kosong saat diputar? Turunkan sensitivitasnya. Ada dengkuran yang terdengar di rekaman tapi terlewat aplikasi? Naikkan. Seimbang adalah titik awal yang baik bagi sebagian besar orang.</p>
+                        <p>Di Android, pengaturan ini bernama <strong>Kepastian Dengkuran</strong>, dan arahnya terbalik. Tingkatannya adalah <strong>Sedikit tanda, Mungkin, Seimbang, Kemungkinan besar, dan Pasti</strong>. Geser ke arah <strong>Sedikit tanda</strong> untuk menangkap lebih banyak dengkuran, dan ke arah <strong>Pasti</strong> untuk mengurangi deteksi yang keliru.</p>
                         </div>
                     </div>
 
@@ -228,7 +229,7 @@
                         <p>Setiap episode mendapat tingkat puncak sekaligus rata-rata. Perlakukan angka-angka itu sebagai referensi pribadi. Ponsel di meja samping tempat tidur bukan alat ukur terkalibrasi.</p>
                         <p>Aplikasi tahu mikrofon mana yang sedang dipakai, dan ia mengoreksi pembacaan saat ponsel Anda memutar audio, seperti musik atau podcast.</p>
                         <p>Setiap suara adalah campuran frekuensi. Frekuensi adalah seberapa cepat udara bergetar, diukur dalam hertz (Hz). Suara rendah bergetar lambat dan suara tinggi bergetar cepat. Tekan putar, seret penggeser, dan lihat gelombangnya merapat seiring nada yang naik:</p>
-                        <figure class="pitch-demo" id="pitch-demo" data-band-low="Rendah" data-band-mid="Menengah" data-band-high="Tinggi"
+                        <figure class="pitch-demo" id="pitch-demo" data-band-low="Low" data-band-mid="Mid" data-band-high="High"
                                 aria-label="Seret untuk mengubah nada dan lihat bagaimana frekuensi yang lebih tinggi bergetar lebih cepat">
                             <div class="pitch-stage"><canvas class="pitch-canvas" width="960" height="170"></canvas></div>
                             <div class="pitch-head">
@@ -237,7 +238,7 @@
                             </div>
                             <input type="range" class="pitch-slider" min="0" max="1000" value="300" aria-label="Seret untuk mengubah nada">
                             <div class="pitch-controls">
-                                <button type="button" class="pitch-play" aria-pressed="false" data-label-play="Putar" data-label-stop="Hentikan">
+                                <button type="button" class="pitch-play" aria-pressed="false" data-label-play="Play" data-label-stop="Stop">
                                     <svg class="pitch-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                                     <svg class="pitch-pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
                                     <span class="pitch-play-label">Putar</span>
@@ -246,7 +247,7 @@
                             </div>
                             <figcaption>Pita di bawah memakai skala yang sama. Getaran lambat adalah pita rendah, getaran cepat adalah pita tinggi. Dengkuran tinggal jauh di bawah. Desis lembut embusan napas tinggal jauh di atas. Anda perlu headphone atau speaker untuk mendengarnya.</figcaption>
                         </figure>
-                        <p>Perbesar bentuk gelombang sampai maksimum dan setiap batang terbagi menjadi gradasi oranye bertumpuk, yang menunjukkan di mana energi suara itu berada sepanjang rentang frekuensi:</p>
+                        <p>Perbesar bentuk gelombang sampai setiap batang mewakili satu detik, satu langkah sebelum tampilan terdekat. Batang tanpa suara yang terdeteksi terbagi menjadi gradasi oranye bertumpuk, yang menunjukkan di mana energinya berada sepanjang rentang frekuensi:</p>
                         <ul>
                             <li><strong>Oranye gelap</strong>: frekuensi rendah, kira-kira 50 hingga 250 Hz, gemuruh dalam dari dengkuran.</li>
                             <li><strong>Oranye sedang</strong>: frekuensi menengah, sekitar 250 hingga 1.500 Hz, harmonik dan bunyi vokal.</li>
@@ -259,9 +260,9 @@
                                 <button class="wave-tab" type="button" data-clip="snoring" aria-pressed="false">Dengkuran</button>
                             </div>
                             <div class="wave-stage"><canvas class="wave-canvas" width="960" height="240"></canvas></div>
-                            <div class="wave-status" aria-live="polite" data-inhale="Tarik napas" data-exhale="Embuskan napas &mdash; lebih banyak energi di pita tinggi" data-idle="Tekan putar dan ikuti setiap napas"></div>
+                            <div class="wave-status" aria-live="polite" data-inhale="Inhale" data-exhale="Exhale. More energy in the high band" data-idle="Press play and follow each breath"></div>
                             <div class="wave-bar">
-                                <button type="button" class="wave-play" aria-pressed="false" data-label-play="Putar" data-label-stop="Jeda">
+                                <button type="button" class="wave-play" aria-pressed="false" data-label-play="Play" data-label-stop="Pause">
                                     <svg class="wave-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                                     <svg class="wave-pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
                                     <span class="wave-play-label">Putar</span>
@@ -273,24 +274,24 @@
                                     <span class="wave-key" data-band="low">Rendah</span>
                                 </span>
                             </div>
-                            <figcaption>Dua rekaman sungguhan, diwarnai seperti cara aplikasi mewarnai bentuk gelombang, dengan setiap batang terbagi menjadi energi rendah, menengah, dan tinggi. Tekan putar dan ikuti garisnya. Pada klip pernapasan, pita tinggi yang terang berkedip naik pada setiap embusan napas meski suaranya tetap pelan. Pada klip dengkuran, pita rendah yang gelap mengambil alih. Ketika irama pita tinggi itu berhenti, itulah yang menandakan kemungkinan <a href="/id/support/breathing-disruptions">gangguan pernapasan</a>.</figcaption>
+                            <figcaption>Dua rekaman sungguhan, diwarnai seperti cara aplikasi mewarnai bentuk gelombang, dengan setiap batang terbagi menjadi energi rendah, menengah, dan tinggi. Tekan putar dan ikuti garisnya. Pada klip pernapasan, pita tinggi yang terang berkedip naik pada setiap embusan napas meski suaranya tetap pelan. Pada klip dengkuran, pita rendah yang gelap mengambil alih.</figcaption>
                         </figure>
-                        <p>Untuk pernapasan, pita tinggi yang terang itulah yang penting. Setiap embusan napas menghasilkan desis samar, "sss" yang lembut, dan desis itu berada di bagian atas pita tinggi. Snore Timeline mengikutinya untuk melacak pernapasan Anda sepanjang malam, dan pelacakan itulah yang menjadi dasar <a href="/id/support/breathing-disruptions">deteksi gangguan pernapasan</a> dan <a href="/id/support/sleep-stages">perkiraan tahap tidur</a>. Itu juga sebabnya ponsel yang terlalu jauh, atau ruangan yang bising, melemahkan keduanya. Desisnya pelan, jadi itulah yang pertama menghilang.</p>
+                        <p>Untuk pernapasan, pita tinggi yang terang itulah yang penting. Setiap embusan napas menghasilkan desis samar, &#8220;sss&#8221; yang lembut, dan desis itu berada di pita tinggi. Snore Timeline mengikutinya untuk melacak pernapasan Anda sepanjang malam, dan pelacakan itulah yang menjadi dasar <a href="/id/support/sleep-stages">perkiraan fase tidur</a>. Model terpisah menemukan <a href="/id/support/breathing-disruptions">gangguan pernapasan</a>. Itu juga sebabnya ponsel yang terlalu jauh, atau ruangan yang bising, melemahkan kedua fitur. Desisnya pelan, jadi itulah yang pertama menghilang.</p>
                         <p>Detail frekuensi hanya Anda dapatkan pada batang 1 detik, satu langkah di luar <a href="/id/support/timeline-and-playback#real-time-view">tampilan waktu nyata</a>. Pada tingkat perbesaran yang lebih lebar, batangnya berwarna padat. <a href="/id/support/timeline-and-playback#reading-the-waveform">Lini Masa &amp; Pemutaran</a> membahas cara membaca bentuk gelombang secara keseluruhan.</p>
-                        <div class="callout callout--tip"><span class="callout-label">Coba ini</span><p>Perbesar sampai maksimum pada bagian malam yang tenang dan cari semburan singkat oranye terang yang di bawahnya nyaris kosong. Itulah pernapasan Anda.</p></div>
+                        <div class="callout callout--tip"><span class="callout-label">Coba ini</span><p>Perbesar sampai batang 1 detik pada bagian malam yang tenang dan cari semburan singkat oranye terang yang di bawahnya nyaris kosong. Itulah pernapasan Anda.</p></div>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/id/shot-frequency-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-frequency-full.png" alt="Layar aplikasi penuh" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/id/shot-frequency-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/id/shot-frequency-full.webp" alt="Snore Timeline dengan pemutar terbuka pada batang 1 detik selama sebuah episode" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:0.0%;top:7.6%;width:100.0%;height:21.3%"></span>
+                                <span class="magnify-region" style="left:3.2%;top:40.2%;width:93.8%;height:18.4%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Diperbesar</span>
                                 <picture>
-                                    <source srcset="/support/img/id/shot-frequency.webp" type="image/webp">
-                                    <img src="/support/img/shot-frequency.png" alt="Bentuk gelombang yang diperbesar dengan pita frekuensi oranye bertumpuk selama episode mendengkur" loading="lazy" width="900" height="385">
+                                    <source srcset="/support/img/ios/id/shot-frequency.webp" type="image/webp">
+                                    <img src="/support/img/ios/id/shot-frequency.webp" alt="Batang 1 detik dalam gradasi oranye bertumpuk, dengan batang merah muda di tempat aplikasi mendengar dengkuran" loading="lazy" width="1000" height="428">
                                 </picture>
                                 <figcaption>Warna frekuensi pada batang 1 detik.</figcaption>
                             </div>
@@ -299,20 +300,20 @@
 
                     <div class="privacy-section" id="loud-sound-detection">
                         <h2>Deteksi Suara Keras</h2>
-                        <p>Dengkuran dan igauan ditangani sendiri oleh pengklasifikasi. Deteksi Suara Keras ada untuk segala hal lainnya. Ia membuat episode setiap kali sebuah suara melampaui ambang volume, apa pun suara itu ternyata. Dengan begitu terjaring bunyi yang tidak bisa diberi nama oleh pengklasifikasi, seperti igauan berbisik yang terlalu pelan untuk dihitung sebagai ucapan, gemeretak gigi, gemerisik saat Anda berbalik, atau apa pun yang terjadi di ruangan itu. Fitur ini mati secara bawaan. Nyalakan di Pengaturan, atau lewat sakelar di kartu <em>Malam pertama Anda</em> sebelum malam penuh pertama Anda.</p>
-                        <p>Ambang itu punya dua mode, diatur di bawah <strong>Mode ambang</strong> pada Pengaturan:</p>
+                        <p>Dengkuran dan igauan ditangani sendiri oleh pengklasifikasi. Deteksi Suara Keras ada untuk segala hal lainnya. Ia membuat episode setiap kali sebuah suara melampaui ambang volume, apa pun suara itu ternyata. Dengan begitu terjaring bunyi yang tidak bisa diberi nama oleh pengklasifikasi, seperti igauan berbisik yang terlalu pelan untuk dihitung sebagai ucapan, gemeretak gigi, gemerisik saat Anda berbalik, atau apa pun yang terjadi di ruangan itu. Fitur ini mati secara bawaan. Nyalakan di Pengaturan pada bagian <strong>Suara Keras</strong>, atau lewat sakelar di kartu <em>Malam pertama Anda</em> sebelum malam penuh pertama Anda.</p>
+                        <p>Ambang itu punya dua mode, diatur di bawah <strong>Ambang</strong> pada halaman yang sama:</p>
                         <ul>
                             <li><strong>Otomatis</strong>, bawaannya. Aplikasi mengukur kebisingan latar ruangan Anda selama Anda merekam dan menetapkan ambang 5 dB di atasnya, sehingga dengung stabil ruangan biasa tidak memicunya. Tingkat latar itu adalah tingkat hening dasar malam itu, yaitu tingkat yang dilampaui ruangan 90% dari waktu, dihitung antara 28 dan 45 dB. Aplikasi mengukurnya ulang setiap menit, sehingga kipas angin yang menyala atau jendela yang dibuka menaikkan ambangnya dan ruangan yang lebih sunyi menurunkannya, dan tiap malam dimulai dari malam terakhir yang diukurnya. Pengaturan menampilkan tingkat yang terukur, dari malam mana asalnya, dan nilai dB hasilnya.</li>
                             <li><strong>Tetap</strong>. Penggeser dB yang Anda atur sendiri, untuk saat Anda ingin garis yang sama setiap malam. Kalau Anda sudah menetapkan sebuah tingkat sebelum Otomatis ada, Anda tetap berada di Tetap pada tingkat itu.</li>
                         </ul>
                         <p>Makin hening ruangannya, makin rendah ambangnya, dan makin banyak yang tertangkap. Kamar tidur yang hening di 28 dB menempatkan garisnya di 33 dB.</p>
-                        <p>Setiap episode Suara Keras menunjukkan ruangan tempat episode itu terjadi. Kartunya memuat tingkat ruangan, seperti <em>ruangan 34 dB</em>, dan detail episode menambahkan <strong>Kebisingan Dasar Ruangan</strong> dan <strong>Ambang Deteksi</strong>, misalnya "Otomatis: 5 dB di atas kebisingan dasar ruangan saat terpicu (34 dB)." Episode yang direkam sebelum fitur ini ditambahkan menampilkan kebisingan dasar tanpa baris ambang.</p>
+                        <p>Setiap episode Suara Keras menunjukkan ruangan tempat episode itu terjadi. Kartunya memuat tingkat ruangan, seperti <em>Ruangan 34 dB</em>, dan halaman episode itu sendiri menambahkan <strong>Kebisingan Dasar Ruangan</strong> dan <strong>Ambang Deteksi</strong>, misalnya "Otomatis: 5 dB di atas kebisingan dasar ruangan saat terpicu (34 dB)." Episode yang direkam sebelum fitur ini ditambahkan menampilkan kebisingan dasar tanpa baris ambang.</p>
                         <figure class="support-figure support-figure--card">
                             <picture>
-                                <source srcset="/support/img/id/shot-loud-room.webp" type="image/webp">
-                                <img src="/support/img/shot-loud-room.png" alt="Kartu episode Suara Keras bertuliskan puncak 105 dB, rata-rata 94 dB, dan ruangan 36 dB, dengan detail Analisis Volume yang mencantumkan Volume Puncak dan Rata-rata Volume" loading="lazy" width="603" height="600">
+                                <source srcset="/support/img/ios/id/shot-loud-room.webp" type="image/webp">
+                                <img src="/support/img/ios/id/shot-loud-room.webp" alt="Kartu episode Suara keras: pukul 05.41, 2 menit 11 detik, puncak 105 dB, 23 suara, Ruangan 36 dB" loading="lazy" width="1000" height="346">
                             </picture>
-                            <figcaption>Episode Suara Keras dengan tingkat ruangannya. Episode ini lebih lama dari baris ambang, jadi hanya menampilkan kebisingan dasar.</figcaption>
+                            <figcaption>Suara keras di ruangan yang tenang. Kartunya menampilkan puncak suara dan tingkat ruangan.</figcaption>
                         </figure>
                         <p>Kadang Anda akan melihat sesuatu tercatat sebagai Suara Keras padahal Anda yakin itu dengkuran. Itu terjadi ketika kebisingan latar menutupi pola pernapasan yang menjadi sandaran pengklasifikasi dengkuran. Ia butuh sinyal yang bersih untuk menyebut sesuatu dengkuran, dan begitu ruangan dalam keadaan diam berada di atas sekitar 45 dB, lebih banyak suara tercatat sebagai sinyal Suara Keras alih-alih dengkuran. Bagian berikutnya membahas apa yang bisa dilakukan.</p>
                     </div>
@@ -329,23 +330,23 @@
                         <p>Ketika kebisingan di luar kendali Anda, misalnya di kamar hotel, manfaatkan apa yang ada:</p>
                         <ul>
                             <li><strong>Dekatkan ponsel ke kepala Anda</strong> agar pernapasan Anda tetap terdengar di atas dengungan. <a href="/id/support/getting-started#placement">Memulai</a> membahas penempatan.</li>
-                            <li><strong>Naikkan <a href="#confidence">sensitivitas</a></strong> agar aplikasi tetap menangkap suara yang lebih pelan menembus kebisingan latar.</li>
+                            <li><strong>Naikkan <a href="#confidence">sensitivitas</a></strong> agar aplikasi tetap menangkap suara yang lebih pelan menembus kebisingan latar. Di Android, geser Kepastian Dengkuran ke arah <strong>Sedikit tanda</strong>.</li>
                         </ul>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/id/shot-loud-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-loud-full.png" alt="Layar aplikasi penuh" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/id/shot-loud-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/id/shot-loud-full.webp" alt="Halaman sebuah episode suara keras di Snore Timeline" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:67.6%;width:96.0%;height:23.9%"></span>
+                                <span class="magnify-region" style="left:1.9%;top:14.2%;width:96.1%;height:30.8%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Diperbesar</span>
                                 <picture>
-                                    <source srcset="/support/img/id/shot-loud.webp" type="image/webp">
-                                    <img src="/support/img/shot-loud.png" alt="Episode suara keras terdeteksi dengan desibel puncak dan rata-rata serta lencana Sinyal Suara Keras" loading="lazy" width="1000" height="500">
+                                    <source srcset="/support/img/ios/id/shot-loud.webp" type="image/webp">
+                                    <img src="/support/img/ios/id/shot-loud.webp" alt="Beberapa suara keras terdeteksi selama lebih dari satu menit, dengan bentuk gelombang, puncak 47 dB, dan rata-rata 42 dB" loading="lazy" width="1000" height="769">
                                 </picture>
-                                <figcaption>Sebuah malam yang direkam dengan lantai kebisingan di atas 45 dB.</figcaption>
+                                <figcaption>Halaman sebuah episode suara keras.</figcaption>
                             </div>
                         </figure>
                     </div>
@@ -381,7 +382,7 @@
                     <li><a href="/id/support/how-detection-works">Cara Kerja Deteksi</a></li>
                     <li><a href="/id/support/timeline-and-playback">Lini Masa &amp; Pemutaran</a></li>
                     <li><a href="/id/support/breathing-disruptions">Gangguan Pernapasan</a></li>
-                    <li><a href="/id/support/sleep-stages">Tahap Tidur</a></li>
+                    <li><a href="/id/support/sleep-stages">Fase Tidur</a></li>
                 </ul>
             </div>
             <div class="support-footer-col">
@@ -394,13 +395,14 @@
                     <li><a href="/id/support/faq">FAQ</a></li>
                     <li><a href="/id/blog/">Panduan</a></li>
                     <li><a href="/id/support/contact">Kontak</a></li>
+                    <li><a href="/id/tip">Donasi</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Semua hak dilindungi.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
     <script src="/support/pitch-demo.js"></script>
     <script>SnorePitch.init('#pitch-demo');</script>
     <script src="/support/breath-demo.js?v=2"></script>

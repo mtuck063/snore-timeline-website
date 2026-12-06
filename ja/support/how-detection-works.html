@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/ja/support/how-detection-works",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-09-09",
-      "dateModified": "2026-11-07",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/ja/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/ja/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/ja/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/ja/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">録音</span>
                     <h1 class="privacy-title">音声検出の仕組み</h1>
                     <p class="privacy-updated">アプリが何を聴き、どのように判断し、数値が何を意味するか。</p>
-                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 公開日 <time datetime="2026-09-09">2026年9月9日</time> &middot; 更新日 <time datetime="2026-11-07">2026年11月7日</time></p>
+                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 公開日 <time datetime="2026-09-09">2026年9月9日</time> &middot; 更新日 <time datetime="2026-12-28">2026年12月28日</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -135,7 +135,7 @@
                             <li><strong>笑い声</strong>。人は寝ていても笑います。</li>
                             <li><strong>大きな音</strong>：部屋の背景ノイズ、または自分で決めた値を超える音すべて。詳しくは<a href="#loud-sound-detection">この後</a>で説明します。</li>
                         </ul>
-                        <p>いびき、あえぎ、咳が呼吸グループを構成します。アプリは一晩を通じて呼吸も追いかけています。約10秒以上静かな状態が続いた後、その静けさより明らかに大きな回復音が現れると、呼吸の乱れとしてフラグが立ちます。詳しくは<a href="/ja/support/breathing-disruptions">呼吸の乱れ</a>できちんと扱っています。</p>
+                        <p>いびき、あえぎ、咳が呼吸グループを構成します。アプリは、睡眠検査施設の録音で学習した2つ目のモデルを使って、一晩を通じて呼吸も追いかけています。このモデルは、気道がふさがったように聞こえる8秒以上の区間に印を付けます。これが呼吸の乱れです。詳しくは<a href="/ja/support/breathing-disruptions">呼吸の乱れ</a>で扱っています。</p>
                         <p>では、いびきと咳をどう見分けているのでしょうか。音の種類ごとに固有の音響的な指紋があります。いびきはエネルギーの大部分が低音域と中音域、おおむね50 Hz〜3 kHzに集中しており、それが話し声や咳、部屋の物音との違いになります。分類器はラベルを決める前に、音の形と周波数の構成の両方を見ます。背景ノイズの大半にはラベルが付きません。</p>
                         <p>間違えることもあります。2つの音が重なったり、布団が片方を覆ってしまったりすると、イベントが違うカテゴリに入ります。ラベルがおかしいと感じたら、その瞬間を再生して自分の耳で確かめてください。念のためお伝えすると、これはすべてご自身の把握のための音声解析です。アプリは睡眠時無呼吸症候群もそれ以外も診断しません。</p>
                     </div>
@@ -192,7 +192,7 @@
 </svg>
                         <figcaption>音声はスマートフォンの中で、発生したその瞬間に分類されます。どの音もリアルタイムでラベル付けされ、そのどれもがどこにも送られません。</figcaption>
                     </figure>
-                        <p>一部のアプリはサンプリングでバッテリーを節約します。ときどき起動して少しだけ聴き、また休止するので、その間に起きたことは失われます。Snore Timeline はスマートフォン本体で動くApple の Sound Analysis フレームワークを使い、ずっと聴き続けます。どの音も発生と同時に処理され、アップロードは一切ありません。ほかのいびきアプリとの比較については、<a href="/ja/blog/snoring-app-privacy-labels">あなたのデータを収集するいびきアプリは？</a>をご覧ください。</p>
+                        <p>一部のアプリはサンプリングでバッテリーを節約します。ときどき起動して少しだけ聴き、また休止するので、その間に起きたことは失われます。Snore Timeline はスマートフォン本体で動く音声モデルを使い、ずっと聴き続けます。iPhone では Apple の Sound Analysis フレームワーク、Android では Google の YAMNet です。どの音も発生と同時に処理され、アップロードは一切ありません。ほかのいびきアプリとの比較については、<a href="/ja/blog/snoring-app-privacy-labels">あなたのデータを収集するいびきアプリは？</a>をご覧ください。</p>
                         <p>その結果、次の2つに気づくはずです。</p>
                         <ul>
                             <li><strong>検出はすぐ始まります。</strong>キャリブレーションも準備の手順もありません。夜最初のいびきも100回目のいびきも同じように数えます。</li>
@@ -213,6 +213,7 @@
                         <div class="callout callout--tip">
                             <span class="callout-label">ヒント</span>
                             <p>どちらに動かすかはタイムラインが教えてくれます。再生しても何も聞こえない余計なイベントが多いなら、感度を下げてください。録音では聞こえるのにアプリが取りこぼしたいびきがあるなら、上げてください。「バランス」はたいていの人にとってよい出発点です。</p>
+                        <p>Android では、この設定は<strong>いびきの確信度</strong>という名前で、向きが逆になります。レベルは<strong>わずかな兆候、可能性あり、バランス、おそらく、確実</strong>です。<strong>わずかな兆候</strong>に近づけるほど多くのいびきを拾い、<strong>確実</strong>に近づけるほど誤検出が減ります。</p>
                         </div>
                     </div>
 
@@ -228,7 +229,7 @@
                         <p>エピソードごとにピーク値と平均値の両方が付きます。数値は個人的な目安として見てください。枕元のスマートフォンは校正された測定器ではありません。</p>
                         <p>アプリは使用中のマイクを把握しており、音楽やポッドキャストなどをスマートフォンが再生している間は読み取り値を補正します。</p>
                         <p>すべての音は周波数の混ざり合いです。周波数とは空気の振動の速さのことで、ヘルツ（Hz）で測ります。低い音はゆっくり、高い音は速く振動します。再生を押してスライダーをドラッグし、音が高くなるにつれて波が詰まっていく様子を見てください。</p>
-                        <figure class="pitch-demo" id="pitch-demo" data-band-low="低音域" data-band-mid="中音域" data-band-high="高音域"
+                        <figure class="pitch-demo" id="pitch-demo" data-band-low="Low" data-band-mid="Mid" data-band-high="High"
                                 aria-label="ドラッグして音の高さを変え、周波数が高いほど速く振動する様子を確認できます">
                             <div class="pitch-stage"><canvas class="pitch-canvas" width="960" height="170"></canvas></div>
                             <div class="pitch-head">
@@ -237,7 +238,7 @@
                             </div>
                             <input type="range" class="pitch-slider" min="0" max="1000" value="300" aria-label="ドラッグして音の高さを変更">
                             <div class="pitch-controls">
-                                <button type="button" class="pitch-play" aria-pressed="false" data-label-play="再生" data-label-stop="停止">
+                                <button type="button" class="pitch-play" aria-pressed="false" data-label-play="Play" data-label-stop="Stop">
                                     <svg class="pitch-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                                     <svg class="pitch-pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
                                     <span class="pitch-play-label">再生</span>
@@ -246,7 +247,7 @@
                             </div>
                             <figcaption>下の帯域も同じスケールです。ゆっくりした振動が低音域、速い振動が高音域。いびきは低い帯域に集中し、呼気のかすかな摩擦音は高い帯域に現れます。聞くにはヘッドフォンかスピーカーが必要です。</figcaption>
                         </figure>
-                        <p>波形を目一杯ズームインすると、バーが積み重なったオレンジの階調に分かれ、その音のエネルギーが周波数帯のどこにあるかが見えてきます。</p>
+                        <p>波形を、バー1本が1秒になるまで拡大します。最大拡大の1つ手前です。検出された音がないバーは、積み重なったオレンジの階調に分かれ、エネルギーが周波数帯のどこにあるかが見えてきます。</p>
                         <ul>
                             <li><strong>濃いオレンジ</strong>：低音域、約50〜250 Hz。いびき特有の深い唸り音。</li>
                             <li><strong>中間のオレンジ</strong>：中音域、約250〜1500 Hz。倍音や母音の音。</li>
@@ -259,9 +260,9 @@
                                 <button class="wave-tab" type="button" data-clip="snoring" aria-pressed="false">いびき</button>
                             </div>
                             <div class="wave-stage"><canvas class="wave-canvas" width="960" height="240"></canvas></div>
-                            <div class="wave-status" aria-live="polite" data-inhale="吸気" data-exhale="呼気 &mdash; 高音域のエネルギーが増えます" data-idle="再生を押して、ひと呼吸ずつ追ってみましょう"></div>
+                            <div class="wave-status" aria-live="polite" data-inhale="Inhale" data-exhale="Exhale. More energy in the high band" data-idle="Press play and follow each breath"></div>
                             <div class="wave-bar">
-                                <button type="button" class="wave-play" aria-pressed="false" data-label-play="再生" data-label-stop="一時停止">
+                                <button type="button" class="wave-play" aria-pressed="false" data-label-play="Play" data-label-stop="Pause">
                                     <svg class="wave-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                                     <svg class="wave-pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
                                     <span class="wave-play-label">再生</span>
@@ -273,24 +274,24 @@
                                     <span class="wave-key" data-band="low">低音域</span>
                                 </span>
                             </div>
-                            <figcaption>実際の録音を2つ、アプリが波形を描くのと同じ色で、各バーを低音・中音・高音のエネルギーに分けて表示しています。再生を押して線を追ってください。呼吸のクリップでは、音そのものは小さいままなのに、呼気のたびに明るい高音域がぴくっと跳ね上がります。いびきのクリップでは濃い低音域が主役になります。その高音域のリズムが止まったとき、それが<a href="/ja/support/breathing-disruptions">呼吸の乱れ</a>の可能性を示すサインです。</figcaption>
+                            <figcaption>実際の録音を2つ、アプリが波形を描くのと同じ色で、各バーを低音・中音・高音のエネルギーに分けて表示しています。再生を押して線を追ってください。呼吸のクリップでは、音そのものは小さいままなのに、呼気のたびに明るい高音域がぴくっと跳ね上がります。いびきのクリップでは濃い低音域が主役になります。</figcaption>
                         </figure>
-                        <p>呼吸で効いてくるのは明るい高音域です。呼気のたびにかすかな摩擦音、やわらかい「スス」という音が出て、それが高音域の上のほうに現れます。Snore Timeline はそれを追って一晩中の呼吸をたどり、<a href="/ja/support/breathing-disruptions">呼吸の乱れ検出</a>と<a href="/ja/support/sleep-stages">睡眠ステージの推定</a>はその追跡の上に成り立っています。スマートフォンが遠すぎたり部屋が騒がしかったりすると、この両方が弱くなるのもそのためです。摩擦音は小さいので、真っ先に消えてしまいます。</p>
+                        <p>呼吸で重要なのは明るい高音域です。呼気のたびにかすかな摩擦音、やわらかい「スー」という音が出て、それが高音域に現れます。Snore Timeline はそれを追って一晩中の呼吸をたどり、<a href="/ja/support/sleep-stages">睡眠ステージの推定</a>はその追跡の上に成り立っています。<a href="/ja/support/breathing-disruptions">呼吸の乱れ</a>は別のモデルが見つけます。スマートフォンが遠すぎたり部屋が騒がしかったりすると、この両方の精度が落ちるのもそのためです。摩擦音は小さいので、真っ先に消えてしまいます。</p>
                         <p>周波数の詳細が見えるのは1秒バーだけで、<a href="/ja/support/timeline-and-playback#real-time-view">リアルタイム表示</a>の1段階外側にあたります。それより広いズームではバーは単色です。波形全体の読み方は<a href="/ja/support/timeline-and-playback#reading-the-waveform">タイムラインと再生</a>で扱っています。</p>
-                        <div class="callout callout--tip"><span class="callout-label">試してみる</span><p>夜の静かな区間を目一杯ズームインして、下にほとんど何もない明るいオレンジの短い山を探してみてください。それがあなたの呼吸です。</p></div>
+                        <div class="callout callout--tip"><span class="callout-label">試してみる</span><p>夜の静かな区間をバー1本が1秒になるまで拡大して、下にほとんど何もない明るいオレンジの短い山を探してみてください。それがあなたの呼吸です。</p></div>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/ja/shot-frequency-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-frequency-full.png" alt="アプリの全画面表示" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/ja/shot-frequency-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/ja/shot-frequency-full.webp" alt="エピソード中にプレーヤーを開き、1秒ごとのバーを表示した Snore Timeline" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:0.0%;top:7.6%;width:100.0%;height:21.3%"></span>
+                                <span class="magnify-region" style="left:3.2%;top:40.2%;width:93.8%;height:18.4%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> ズームイン</span>
                                 <picture>
-                                    <source srcset="/support/img/ja/shot-frequency.webp" type="image/webp">
-                                    <img src="/support/img/shot-frequency.png" alt="いびきエピソード中に積み重なったオレンジ色の周波数帯域を示すズームイン波形" loading="lazy" width="900" height="385">
+                                    <source srcset="/support/img/ios/ja/shot-frequency.webp" type="image/webp">
+                                    <img src="/support/img/ios/ja/shot-frequency.webp" alt="オレンジの階調が積み重なった1秒ごとのバー。アプリがいびきを聞き取った部分はローズ色のバーになっている" loading="lazy" width="1000" height="428">
                                 </picture>
                                 <figcaption>1秒バーでの周波数カラー。</figcaption>
                             </div>
@@ -299,20 +300,20 @@
 
                     <div class="privacy-section" id="loud-sound-detection">
                         <h2>大きな音の検出</h2>
-                        <p>いびきと寝言は分類器だけで処理します。それ以外はすべて大きな音の検出の担当です。音が音量のしきい値を超えると、その音が何であってもエピソードを作成します。そのため、発話として数えるには小さすぎるささやき声の寝言、歯ぎしり、寝返りの衣擦れなど、分類器が名前を付けられない音や、部屋で起きたほかの音も拾えます。初期状態ではオフです。設定でオンにするか、最初の一晩を録音する前に<em>はじめての夜</em>カードのスイッチでオンにしてください。</p>
-                        <p>しきい値には2つのモードがあり、設定の<strong>しきい値モード</strong>で選びます。</p>
+                        <p>いびきと寝言は分類器だけで処理します。それ以外はすべて大きな音の検出の担当です。音が音量のしきい値を超えると、その音が何であってもエピソードを作成します。そのため、発話として数えるには小さすぎるささやき声の寝言、歯ぎしり、寝返りの衣擦れなど、分類器が名前を付けられない音や、部屋で起きたほかの音も拾えます。初期状態ではオフです。設定の<strong>大きな音</strong>でオンにするか、最初の一晩を録音する前に<em>はじめての夜</em>カードのスイッチでオンにしてください。</p>
+                        <p>しきい値には2つのモードがあり、同じページの<strong>しきい値</strong>で選びます：</p>
                         <ul>
                             <li><strong>自動</strong>（既定）。録音中にアプリが部屋の背景ノイズを測り、しきい値をその5 dB上に設定するので、ふつうの部屋の一定のうなりでは反応しません。背景ノイズのレベルとは、その夜の静かなときの下限、つまり部屋の音が90%の時間それを上回っているレベルで、28〜45 dBの範囲で数えます。アプリはこれを1分ごとに測り直すので、扇風機が回り始めたり窓が開いたりすればしきい値は上がり、静かな部屋では下がります。それぞれの夜は、最後に測定した夜の値から始まります。設定画面には、測定された音量、それがどの夜のものか、そしてそこから決まる dB が表示されます。</li>
                             <li><strong>固定</strong>。毎晩同じ線で見たいときのために、自分で決める dB のスライダーです。「自動」の導入前にしきい値を設定していた場合は、その値で「固定」のままです。</li>
                         </ul>
                         <p>部屋が静かなほどしきい値は下がり、それだけ多くの音を捉えられます。28 dBの静かな寝室なら、線は33 dBになります。</p>
-                        <p>大きな音のエピソードには、それが起きたときの部屋の状態が表示されます。カードには<em>室内 34 dB</em>のように部屋のレベルが載り、エピソードの詳細には<strong>室内の暗騒音</strong>と<strong>検出しきい値</strong>が加わります。たとえば「自動：室内の暗騒音より5 dB高い値（検出時の暗騒音：34 dB）。」のように表示されます。この機能が加わる前に録音したエピソードでは、暗騒音だけが表示され、しきい値の行はありません。</p>
+                        <p>大きな音のエピソードには、それが起きたときの部屋の状態が表示されます。カードには<em>室内 34 dB</em>のように部屋のレベルが載り、エピソードのページには<strong>室内の暗騒音</strong>と<strong>検出しきい値</strong>が加わります。たとえば「自動：室内の暗騒音より5 dB高い値（検出時の暗騒音：34 dB）。」のように表示されます。この機能が加わる前に録音したエピソードでは、暗騒音だけが表示され、しきい値の行はありません。</p>
                         <figure class="support-figure support-figure--card">
                             <picture>
-                                <source srcset="/support/img/ja/shot-loud-room.webp" type="image/webp">
-                                <img src="/support/img/shot-loud-room.png" alt="ピーク 105 dB、平均 94 dB、室内 36 dB と表示された大きな音のエピソードカードと、最大音量と平均音量が並ぶ音量分析の詳細" loading="lazy" width="603" height="600">
+                                <source srcset="/support/img/ios/ja/shot-loud-room.webp" type="image/webp">
+                                <img src="/support/img/ios/ja/shot-loud-room.webp" alt="「大きな音」のエピソードカード。午前5時41分、2分11秒、ピーク105 dB、23回、室内 36 dB" loading="lazy" width="1000" height="346">
                             </picture>
-                            <figcaption>部屋のレベルが表示された大きな音のエピソード。しきい値の行が加わる前の録音なので、暗騒音だけが表示されています。</figcaption>
+                            <figcaption>静かな部屋での大きな音。カードにはピークと部屋のレベルが表示されます。</figcaption>
                         </figure>
                         <p>いびきだと思っていた音が大きな音のカテゴリに入っていることがあります。これは背景ノイズが、いびき分類器の頼りにしている呼吸パターンを覆い隠すときに起こります。いびきと判定するにはノイズの少ない音が必要で、静かなときの部屋が約45 dBを超えると、いびきではなく大きな音のシグナルとして記録される音が増えます。対処法は次のセクションで扱います。</p>
                     </div>
@@ -329,23 +330,23 @@
                         <p>ホテルの部屋などでノイズをどうにもできないときは、あるもので工夫してください。</p>
                         <ul>
                             <li><strong>スマートフォンを頭の近くに置いてください</strong>。うなり音の中でも呼吸が聞き取れるようにするためです。配置については<a href="/ja/support/getting-started#placement">はじめに</a>で扱っています。</li>
-                            <li><strong><a href="#confidence">感度</a>を上げてください</strong>。背景ノイズの向こうにある小さめの音もアプリが拾えるようになります。</li>
+                            <li><strong><a href="#confidence">感度</a>を上げてください</strong>。背景ノイズの向こうにある小さめの音もアプリが拾えるようになります。Android では、「いびきの確信度」を<strong>わずかな兆候</strong>のほうへ動かします。</li>
                         </ul>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/ja/shot-loud-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-loud-full.png" alt="アプリの全画面表示" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/ja/shot-loud-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/ja/shot-loud-full.webp" alt="Snore Timeline の大きな音のエピソードのページ" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:67.6%;width:96.0%;height:23.9%"></span>
+                                <span class="magnify-region" style="left:1.9%;top:14.2%;width:96.1%;height:30.8%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> ズームイン</span>
                                 <picture>
-                                    <source srcset="/support/img/ja/shot-loud.webp" type="image/webp">
-                                    <img src="/support/img/shot-loud.png" alt="ピーク・平均デシベルと大きな音シグナルバッジを表示した大きな音の検出エピソード" loading="lazy" width="1000" height="500">
+                                    <source srcset="/support/img/ios/ja/shot-loud.webp" type="image/webp">
+                                    <img src="/support/img/ios/ja/shot-loud.webp" alt="1分以上の間に大きな音を複数回検出。波形、ピーク47 dB、平均42 dBが表示されている" loading="lazy" width="1000" height="697">
                                 </picture>
-                                <figcaption>45 dBのノイズフロアを超える部屋での録音例。</figcaption>
+                                <figcaption>大きな音のエピソードのページ。</figcaption>
                             </div>
                         </figure>
                     </div>
@@ -394,13 +395,14 @@
                     <li><a href="/ja/support/faq">よくある質問</a></li>
                     <li><a href="/ja/blog/">ガイド</a></li>
                     <li><a href="/ja/support/contact">お問い合わせ</a></li>
+                    <li><a href="/ja/tip">寄付する</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
     <script src="/support/pitch-demo.js"></script>
     <script>SnorePitch.init('#pitch-demo');</script>
     <script src="/support/breath-demo.js?v=2"></script>

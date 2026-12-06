@@ -82,9 +82,9 @@
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://snoretimeline.com/es/"},
-        {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://snoretimeline.com/es/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "Apps de seguimiento del sueño sin suscripción (2026)", "item": "https://snoretimeline.com/es/blog/sleep-tracker-no-subscription"}
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://snoretimeline.com/es/" },
+        { "@type": "ListItem", "position": 2, "name": "Guías", "item": "https://snoretimeline.com/es/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Apps de seguimiento del sueño sin suscripción (2026)", "item": "https://snoretimeline.com/es/blog/sleep-tracker-no-subscription" }
       ]
     }
     </script>
@@ -95,14 +95,14 @@
       "headline": "Apps de seguimiento del sueño sin suscripción (2026)",
       "description": "Cinco apps de sueño para iPhone gratis o de pago único, qué necesita cada una y qué anillos y relojes envían el sueño a Apple Salud sin membresía.",
       "url": "https://snoretimeline.com/es/blog/sleep-tracker-no-subscription",
-      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://snoretimeline.com/es/blog/sleep-tracker-no-subscription"},
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://snoretimeline.com/es/blog/sleep-tracker-no-subscription" },
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-11-08",
       "dateModified": "2026-11-08",
       "articleSection": "Compare",
       "inLanguage": "es",
-      "author": {"@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about"},
-      "publisher": {"@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": {"@type": "ImageObject", "url": "https://snoretimeline.com/logo.png"}},
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/es/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/es/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/es/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/es/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } },
       "citation": [
         {"@type": "CreativeWork", "name": "Snore Timeline on the App Store", "url": "https://apps.apple.com/us/app/id6751759381"},
         {"@type": "CreativeWork", "name": "AutoSleep on the App Store", "url": "https://apps.apple.com/us/app/id1164801111"},
@@ -138,20 +138,55 @@
         {"@type": "CreativeWork", "name": "How to access your HRV data on Apple Health", "url": "https://www.ultrahuman.com/blog/how-to-access-your-hrv-data-on-apple-health/"},
         {"@type": "CreativeWork", "name": "Galaxy Watch and iPhone compatibility", "url": "https://www.samsung.com/us/support/answer/ANS10004668/"}
       ],
-      "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"]}
+      "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"] }
     }
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "¿Hay alguna app de seguimiento del sueño sin suscripción y sin ninguna compra?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Snore Timeline no tiene compras dentro de la app de ningún tipo, y la app Salud integrada de Apple no cuesta nada si tienes un Apple Watch. La tabla comparativa recoge las opciones de pago único."}},
-        {"@type": "Question", "name": "¿Puede una app gratis leer mi anillo Oura sin membresía?", "acceptedAnswer": {"@type": "Answer", "text": "No en un Gen3 ni en un Ring 4, porque Oura solo envía datos a Apple Salud a los miembros activos. Un anillo Gen2 se sincroniza sin ella, y la tabla de wearables recoge las demás marcas."}},
-        {"@type": "Question", "name": "¿Registra Snore Timeline el sueño automáticamente?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, con un reloj o un anillo: las noches que escribe en Apple Salud aparecen solas en la app. Una automatización de Atajos puede iniciar la grabación de audio a la hora de acostarte."}},
-        {"@type": "Question", "name": "¿Puedo registrar el sueño gratis sin un Apple Watch?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, con una app para el teléfono que escuche o detecte el movimiento junto a la cama. Snore Timeline estima las fases a partir de los sonidos de tu respiración; registrar sin reloj explica la colocación y la configuración."}},
-        {"@type": "Question", "name": "¿Qué app sin suscripción graba los ronquidos?", "acceptedAnswer": {"@type": "Answer", "text": "De las cinco de esta lista, solo Snore Timeline graba sonido. Apps de ronquidos sin suscripción compara por coste las apps dedicadas a grabar ronquidos."}}
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "¿Hay alguna app de seguimiento del sueño sin suscripción y sin ninguna compra?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Snore Timeline no tiene compras dentro de la app de ningún tipo, y la app Salud integrada de Apple no cuesta nada si tienes un Apple Watch. La tabla comparativa recoge las opciones de pago único."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "¿Puede una app gratis leer mi anillo Oura sin membresía?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No en un Gen3 ni en un Ring 4, porque Oura solo envía datos a Apple Salud a los miembros activos. Un anillo Gen2 se sincroniza sin ella, y la tabla de wearables recoge las demás marcas."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "¿Registra Snore Timeline el sueño automáticamente?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí, con un reloj o un anillo: las noches que escribe en Apple Salud aparecen solas en la app. Una automatización de Atajos puede iniciar la grabación de audio a la hora de acostarte."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "¿Puedo registrar el sueño gratis sin un Apple Watch?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí, con una app para el teléfono que escuche o detecte el movimiento junto a la cama. Snore Timeline estima las fases a partir de los sonidos de tu respiración; registrar sin reloj explica la colocación y la configuración."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "¿Qué app sin suscripción graba los ronquidos?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "De las cinco de esta lista, solo Snore Timeline graba sonido. Apps de ronquidos sin suscripción compara por coste las apps dedicadas a grabar ronquidos."
+                      }
+                }
+          ]
     }
     </script>
 </head>
@@ -277,8 +312,8 @@
                                     <tr><th scope="row">Apple Watch</th><td>Ninguna</td><td>Todo</td><td>Sí, VFC incluida</td></tr>
                                     <tr><th scope="row">Oura Gen3, Ring 4</th><td>Opcional, 5,99 $/mes o 69,99 $/año</td><td>Solo tres puntuaciones diarias</td><td>No, necesita membresía</td></tr>
                                     <tr><th scope="row">WHOOP</th><td>Obligatoria, de 199 $ a 359 $/año</td><td>Nada nuevo tras la prueba</td><td>No, deja de recoger datos</td></tr>
-                                    <tr><th scope="row">Google Health (Fitbit)</th><td>Opcional, 9,99 $/mes</td><td>Puntuación del sueño, fases, preparación</td><td>Sí, fases, frecuencia cardíaca, SpO2; sin VFC</td></tr>
-                                    <tr><th scope="row">Garmin</th><td>Opcional, 69,99 $/año</td><td>Todas las funciones existentes</td><td>Sí, sueño y frecuencia cardíaca; sin VFC</td></tr>
+                                    <tr><th scope="row">Google Health (Fitbit)</th><td>Opcional, 9,99 $/mes</td><td>Puntuación del sueño, fases, preparación</td><td>Sí, fases, frecuencia cardiaca, SpO2; sin VFC</td></tr>
+                                    <tr><th scope="row">Garmin</th><td>Opcional, 69,99 $/año</td><td>Todas las funciones existentes</td><td>Sí, sueño y frecuencia cardiaca; sin VFC</td></tr>
                                     <tr><th scope="row">Withings</th><td>Opcional, 99,99 $/año</td><td>Tus lecturas en su app</td><td>Sí para cuentas creadas antes del 13 oct. 2026; No después</td></tr>
                                     <tr><th scope="row">Polar</th><td>Opcional, 8,99 $/mes</td><td>Polar Flow completo</td><td>Sí, solo las horas de sueño</td></tr>
                                     <tr><th scope="row">Ultrahuman</th><td>Ninguna</td><td>Datos del anillo y de la app</td><td>No está claro; el fabricante menciona la VFC y la temperatura</td></tr>
@@ -323,7 +358,7 @@
                         <h3 id="app-sleep-plus-plus">Sleep++</h3>
                         <p>Sleep++ lee lo que el Apple Watch registra en Apple Salud y añade una puntuación de preparación. Desde la versión 4.8 no tiene app del Apple Watch y necesita iOS 26 <a href="#sources">[5]</a>.</p>
                         <ul>
-                            <li><strong>Versión gratuita:</strong> fases, frecuencia cardíaca, frecuencia respiratoria, oxígeno en sangre y preparación de las últimas 7 noches.</li>
+                            <li><strong>Versión gratuita:</strong> fases, frecuencia cardiaca, frecuencia respiratoria, oxígeno en sangre y preparación de las últimas 7 noches.</li>
                             <li><strong>Precio:</strong> Pago único, 1,99 $, para el historial completo <a href="#sources">[4]</a>. Necesita un Apple Watch.</li>
                             <li><strong>Etiqueta de privacidad:</strong> Data Not Linked to You (Datos no vinculados contigo): Location, Identifiers, Usage Data, Diagnostics.</li>
                             <li><strong>Reseñas:</strong> 35 de sus 50 reseñas sobre el sueño (12 ene. 2025 a 1 nov. 2026) dan una o dos estrellas. Tres de octubre echan de menos la app del Apple Watch que se eliminó.</li>
@@ -511,6 +546,7 @@
                     <li><a href="/es/support/faq">Preguntas frecuentes</a></li>
                     <li><a href="/es/blog/">Guías</a></li>
                     <li><a href="/es/support/contact">Contacto</a></li>
+                    <li><a href="/es/tip">Donar</a></li>
                 </ul>
             </div>
         </div>

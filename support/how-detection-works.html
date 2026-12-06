@@ -64,7 +64,7 @@
       "url": "https://snoretimeline.com/support/how-detection-works",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-09-09",
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-28",
       "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
       "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
@@ -104,7 +104,7 @@
                     <span class="support-eyebrow">Recording</span>
                     <h1 class="privacy-title">How Sound Detection Works</h1>
                     <p class="privacy-updated">What the app listens for, how it decides, and what the numbers mean.</p>
-                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-09-09">9 Sep 2026</time> &middot; Updated <time datetime="2026-11-14">14 Nov 2026</time></p>
+                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-09-09">9 Sep 2026</time> &middot; Updated <time datetime="2026-12-28">28 Dec 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -190,7 +190,7 @@
 </svg>
                         <figcaption>Audio gets classified the moment it happens, on your phone. Every sound is labeled in real time, and none of it goes anywhere.</figcaption>
                     </figure>
-                        <p>Some apps save battery by sampling. They wake up every so often, listen for a moment, and go back to sleep, so whatever happens in between is lost. Snore Timeline listens the whole time, using Apple's Sound Analysis framework on the phone itself. Every sound gets processed as it happens, and nothing is uploaded. For how that compares with other snoring apps, see <a href="/blog/snoring-app-privacy-labels">which snoring apps collect your data</a>.</p>
+                        <p>Some apps save battery by sampling. They wake up every so often, listen for a moment, and go back to sleep, so whatever happens in between is lost. Snore Timeline listens the whole time, using a sound model on the phone itself: Apple's Sound Analysis framework on iPhone, and Google's YAMNet on Android. Every sound gets processed as it happens, and nothing is uploaded. For how that compares with other snoring apps, see <a href="/blog/snoring-app-privacy-labels">which snoring apps collect your data</a>.</p>
                         <p>You'll notice two things as a result:</p>
                         <ul>
                             <li><strong>Detection starts right away.</strong> There's no calibration or setup step. The first snore of the night counts the same as the hundredth.</li>
@@ -211,6 +211,7 @@
                         <div class="callout callout--tip">
                             <span class="callout-label">Tip</span>
                             <p>Let the timeline tell you which way to go. Lots of stray events that play back as nothing? Lower the sensitivity. Snores you can hear in the recording that the app missed? Raise it. Balanced is a good starting point for most people.</p>
+                        <p>On Android, this setting is <strong>Snore Certainty</strong>, and it works the other way. The levels are <strong>Any hint, Possible, Balanced, Likely, and Certain</strong>. Move toward <strong>Any hint</strong> to catch more snores, and toward <strong>Certain</strong> to get fewer false ones.</p>
                         </div>
                     </div>
 
@@ -244,7 +245,7 @@
                             </div>
                             <figcaption>The bands below use the same scale. Slow vibrations are the low band, fast ones are the high band. Snoring lives down low. The faint hiss of an exhale lives up high. You'll need headphones or speakers to hear it.</figcaption>
                         </figure>
-                        <p>Zoom all the way in on the waveform and each bar splits into stacked shades of orange, showing where that sound's energy sits across the frequency range:</p>
+                        <p>Zoom in on the waveform until each bar is one second, one step before the closest view. Bars with no detected sound split into stacked shades of orange, showing where the energy sits across the frequency range:</p>
                         <ul>
                             <li><strong>Darker orange</strong>: low frequencies, roughly 50 to 250 Hz, the deep rumble of snoring.</li>
                             <li><strong>Medium orange</strong>: mid frequencies, about 250 to 1500 Hz, harmonics and vowel sounds.</li>
@@ -271,24 +272,24 @@
                                     <span class="wave-key" data-band="low">Low</span>
                                 </span>
                             </div>
-                            <figcaption>Two real recordings, colored the way the app paints the waveform, with each bar split into low, mid, and high energy. Press play and follow the line. On the breathing clip, watch the bright high band flick up on every exhale even though the sound stays soft. On the snoring clip the dark low band takes over. When that high-band rhythm stops, that's what points to a possible <a href="/support/breathing-disruptions">breathing disruption</a>.</figcaption>
+                            <figcaption>Two real recordings, colored the way the app paints the waveform, with each bar split into low, mid, and high energy. Press play and follow the line. On the breathing clip, watch the bright high band flick up on every exhale even though the sound stays soft. On the snoring clip the dark low band takes over.</figcaption>
                         </figure>
-                        <p>For breathing, the bright high band is the one that matters. Every exhale makes a faint hiss, a soft &#8220;sss&#8221;, and that hiss sits up in the high band. Snore Timeline follows it to track your breathing all night, and that tracking is what <a href="/support/breathing-disruptions">breathing-disruption detection</a> and the <a href="/support/sleep-stages">sleep stage estimates</a> are built on. It's also why a phone that's too far away, or a noisy room, weakens both features. The hiss is quiet, so it's the first thing to disappear.</p>
+                        <p>For breathing, the bright high band is the one that matters. Every exhale makes a faint hiss, a soft &#8220;sss&#8221;, and that hiss sits up in the high band. Snore Timeline follows it to track your breathing all night, and that tracking is what the <a href="/support/sleep-stages">sleep stage estimates</a> are built on. A separate model finds <a href="/support/breathing-disruptions">breathing disruptions</a>. It's also why a phone that's too far away, or a noisy room, weakens both features. The hiss is quiet, so it's the first thing to disappear.</p>
                         <p>You only get the frequency detail on the 1-second bars, one step out from the <a href="/support/timeline-and-playback#real-time-view">real-time view</a>. At wider zoom levels the bars are solid. <a href="/support/timeline-and-playback#reading-the-waveform">Timeline &amp; Playback</a> covers reading the waveform as a whole.</p>
-                        <div class="callout callout--tip"><span class="callout-label">Try it</span><p>Zoom all the way in on a quiet stretch of your night and look for short bursts of bright orange with almost nothing underneath them. That's your breathing.</p></div>
+                        <div class="callout callout--tip"><span class="callout-label">Try it</span><p>Zoom in to the 1-second bars on a quiet stretch of your night and look for short bursts of bright orange with almost nothing underneath them. That's your breathing.</p></div>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/shot-frequency-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-frequency-full.png" alt="Full app screen" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/shot-frequency-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/shot-frequency-full.png" alt="Snore Timeline with the player open on the 1-second bars during an episode" loading="lazy" width="600" height="1305">
                                 </picture>
-                                <span class="magnify-region" style="left:0.0%;top:7.6%;width:100.0%;height:21.3%"></span>
+                                <span class="magnify-region" style="left:3.2%;top:40.2%;width:93.8%;height:18.4%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Zoomed in</span>
                                 <picture>
-                                    <source srcset="/support/img/shot-frequency.webp" type="image/webp">
-                                    <img src="/support/img/shot-frequency.png" alt="Zoomed-in waveform with stacked orange frequency bands during a snoring episode" loading="lazy" width="900" height="385">
+                                    <source srcset="/support/img/ios/shot-frequency.webp" type="image/webp">
+                                    <img src="/support/img/ios/shot-frequency.png" alt="1-second bars in stacked shades of orange, with rose bars where the app heard snoring" loading="lazy" width="1000" height="426">
                                 </picture>
                                 <figcaption>Frequency colors on the 1-second bars.</figcaption>
                             </div>
@@ -297,20 +298,20 @@
 
                     <div class="privacy-section" id="loud-sound-detection">
                         <h2>Loud Sound Detection</h2>
-                        <p>The classifier takes care of snoring and sleep talking by itself. Loud Sound Detection is for everything else. It creates an episode whenever a sound rises above a volume threshold, whatever the sound turns out to be. That picks up the noises the classifier can't name, like whispered sleep talking too quiet to count as speech, teeth grinding, the rustle of you turning over, or whatever else happened in the room. It's off by default. Turn it on in Settings, or from the switch on the <em>Your first night</em> card before your first full night.</p>
-                        <p>The threshold has two modes, set under <strong>Threshold Mode</strong> in Settings:</p>
+                        <p>The classifier takes care of snoring and sleep talking by itself. Loud Sound Detection is for everything else. It creates an episode whenever a sound rises above a volume threshold, whatever the sound turns out to be. That picks up the noises the classifier can't name, like whispered sleep talking too quiet to count as speech, teeth grinding, the rustle of you turning over, or whatever else happened in the room. It's off by default. Turn it on in Settings under <strong>Loud Sounds</strong>, or from the switch on the <em>Your first night</em> card before your first full night.</p>
+                        <p>The threshold has two modes, set under <strong>Threshold</strong> on the same page:</p>
                         <ul>
                             <li><strong>Automatic</strong>, the default. The app measures your room's background noise while you record and sets the threshold 5 dB above it, so the steady hum of an ordinary room doesn't trigger it. The background level is the night's quiet floor, the level the room stays above 90% of the time, counted between 28 and 45 dB. The app re-measures it every minute, so a fan that comes on or a window that opens raises the threshold and a quieter room lowers it, and each night starts from the last night it measured. Settings shows the measured level, which night it came from, and the dB it resolves to.</li>
                             <li><strong>Fixed</strong>. A dB slider you set yourself, for when you want the same line every night. If you had set a level before Automatic existed, you're still on Fixed at that level.</li>
                         </ul>
                         <p>The quieter the room, the lower the threshold sits, and the more you'll catch. A quiet bedroom at 28 dB puts the line at 33 dB.</p>
-                        <p>Each Loud Sound episode shows the room it happened in. The card carries the room's level, like <em>34 dB room</em>, and the episode details add <strong>Room Noise Floor</strong> and <strong>Detection Threshold</strong>, for example "Automatic: 5 dB above the room's floor when it fired (34 dB)." Episodes recorded before this was added show the floor without the threshold line.</p>
+                        <p>Each Loud Sound episode shows the room it happened in. The card carries the room's level, like <em>Room 34 dB</em>, and the episode's own page adds <strong>Room Noise Floor</strong> and <strong>Detection Threshold</strong>, for example "Automatic: 5 dB above the room's floor when it fired (34 dB)." Episodes recorded before this was added show the floor without the threshold line.</p>
                         <figure class="support-figure support-figure--card">
                             <picture>
-                                <source srcset="/support/img/shot-loud-room.webp" type="image/webp">
-                                <img src="/support/img/shot-loud-room.png" alt="A Loud Sound episode card reading 105 dB peak, 94 dB average, and 36 dB room, with Volume Analysis details listing Peak Volume and Average Volume" loading="lazy" width="603" height="600">
+                                <source srcset="/support/img/ios/shot-loud-room.webp" type="image/webp">
+                                <img src="/support/img/ios/shot-loud-room.png" alt="A Loud sounds episode card: 5:41 AM, 2 minutes 11 seconds, 105 dB peak, 23 sounds, Room 36 dB" loading="lazy" width="1000" height="346">
                             </picture>
-                            <figcaption>A Loud Sound episode with its room level. This one predates the threshold line, so it shows the floor only.</figcaption>
+                            <figcaption>A loud sound in a quiet room. The card shows the peak and the room's level.</figcaption>
                         </figure>
                         <p>Sometimes you'll see things filed under Loud Sound that you were sure were snores. That happens when background noise covers up the breathing patterns the snoring classifier relies on. It needs a clean signal to call something a snore, and once a room sits above about 45 dB at rest, more sounds get logged as Loud Sound signals instead of snoring. The next section covers what to do about it.</p>
                     </div>
@@ -327,23 +328,23 @@
                         <p>When you can't control the noise, in a hotel room say, work with what you've got:</p>
                         <ul>
                             <li><strong>Move the phone closer to your head</strong> so your breathing stays audible over the hum. <a href="/support/getting-started#placement">Getting Started</a> covers placement.</li>
-                            <li><strong>Raise the <a href="#confidence">sensitivity</a></strong> so the app still picks up the softer sounds through the background.</li>
+                            <li><strong>Raise the <a href="#confidence">sensitivity</a></strong> so the app still picks up the softer sounds through the background. On Android, move Snore Certainty toward <strong>Any hint</strong>.</li>
                         </ul>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/shot-loud-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-loud-full.png" alt="Full app screen" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/shot-loud-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/shot-loud-full.png" alt="A loud-sound episode's page in Snore Timeline" loading="lazy" width="600" height="1305">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:67.6%;width:96.0%;height:23.9%"></span>
+                                <span class="magnify-region" style="left:1.9%;top:14.2%;width:96.1%;height:30.8%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Zoomed in</span>
                                 <picture>
-                                    <source srcset="/support/img/shot-loud.webp" type="image/webp">
-                                    <img src="/support/img/shot-loud.png" alt="Loud sounds detected episode with peak and average decibels and a Loud Sound Signals badge" loading="lazy" width="1000" height="500">
+                                    <source srcset="/support/img/ios/shot-loud.webp" type="image/webp">
+                                    <img src="/support/img/ios/shot-loud.png" alt="Loud sounds detected for over a minute, with the waveform, a 47 dB peak and a 42 dB average" loading="lazy" width="1000" height="697">
                                 </picture>
-                                <figcaption>A night recorded above the 45 dB noise floor.</figcaption>
+                                <figcaption>A loud-sound episode's own page.</figcaption>
                             </div>
                         </figure>
                     </div>
@@ -392,13 +393,14 @@
                     <li><a href="/support/faq">FAQ</a></li>
                     <li><a href="/blog/">Guides</a></li>
                     <li><a href="/support/contact">Contact</a></li>
+                    <li><a href="/tip">Donate</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
     <script src="/support/pitch-demo.js"></script>
     <script>SnorePitch.init('#pitch-demo');</script>
     <script src="/support/breath-demo.js?v=2"></script>

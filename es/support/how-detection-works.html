@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/es/support/how-detection-works",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-09-09",
-      "dateModified": "2026-11-07",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/es/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/es/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/es/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/es/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">Grabación</span>
                     <h1 class="privacy-title">Cómo funciona la detección de sonidos</h1>
                     <p class="privacy-updated">Qué escucha la app, cómo decide y qué significan los números.</p>
-                    <p class="article-meta">Por <a href="/es/about">Menelik Tucker</a> &middot; Publicado <time datetime="2026-09-09">9 de septiembre de 2026</time> &middot; Actualizado <time datetime="2026-11-07">7 de noviembre de 2026</time></p>
+                    <p class="article-meta">Por <a href="/es/about">Menelik Tucker</a> &middot; Publicado <time datetime="2026-09-09">9 de septiembre de 2026</time> &middot; Actualizado <time datetime="2026-12-28">28 de diciembre de 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -135,7 +135,7 @@
                             <li><strong>Risas</strong>. La gente se ríe mientras duerme.</li>
                             <li><strong>Sonidos fuertes</strong>, cualquier cosa por encima del ruido de fondo de tu habitación, o de un nivel que tú fijas. Más sobre esto <a href="#loud-sound-detection">más adelante</a>.</li>
                         </ul>
-                        <p>Los ronquidos, jadeos y tos forman el grupo respiratorio. La app también sigue tu respiración a lo largo de la noche. Si se queda en silencio unos 10 segundos o más y después llega un sonido de recuperación claramente más fuerte que ese silencio, queda marcado como una interrupción respiratoria. <a href="/es/support/breathing-disruptions">Interrupciones respiratorias</a> entra a fondo en el tema.</p>
+                        <p>Los ronquidos, los jadeos y la tos forman el grupo respiratorio. La app también sigue tu respiración a lo largo de la noche con un segundo modelo, entrenado con grabaciones de laboratorio del sueño, que marca los tramos de 8 segundos o más que suenan como una vía respiratoria bloqueada. Esas son las interrupciones respiratorias, y <a href="/es/support/breathing-disruptions">Interrupciones respiratorias</a> las explica a fondo.</p>
                         <p>¿Y cómo distingue un ronquido de una tos? Cada tipo de sonido tiene su propia huella acústica. Los ronquidos concentran casi toda su energía en el rango bajo y medio, más o menos de 50 Hz a 3 kHz, y eso los separa del habla, la tos y el ruido de la habitación. El clasificador mira tanto la forma del sonido como su composición de frecuencias antes de decidirse por una etiqueta. La mayor parte del ruido de fondo no recibe ninguna.</p>
                         <p>A veces se equivoca. Cuando dos sonidos se solapan, o un edredón amortigua uno, un evento acaba en la categoría equivocada. Si una etiqueta te parece rara, reproduce ese momento y escúchalo tú. Y recuerda que todo esto es análisis de audio para tu propia información. La app no diagnostica apnea del sueño ni ninguna otra cosa.</p>
                     </div>
@@ -192,7 +192,7 @@
 </svg>
                         <figcaption>El audio se clasifica en el momento en que ocurre, en tu teléfono. Cada sonido se etiqueta en tiempo real, y nada de eso sale a ningún lado.</figcaption>
                     </figure>
-                        <p>Algunas apps ahorran batería con muestreo. Se despiertan de vez en cuando, escuchan un momento y se vuelven a dormir, así que lo que pase en medio se pierde. Snore Timeline escucha todo el tiempo, con el framework Sound Analysis de Apple en el propio teléfono. Cada sonido se procesa a medida que ocurre, y no se sube nada. Para ver cómo se compara con otras apps de ronquidos, consulta <a href="/es/blog/snoring-app-privacy-labels">qué apps de ronquidos recopilan tus datos</a>.</p>
+                        <p>Algunas apps ahorran batería con muestreo. Se despiertan de vez en cuando, escuchan un momento y se vuelven a dormir, así que lo que pase en medio se pierde. Snore Timeline escucha todo el tiempo, con un modelo de sonido en el propio teléfono: el framework Sound Analysis de Apple en el iPhone y YAMNet de Google en Android. Cada sonido se procesa a medida que ocurre, y no se sube nada. Para ver cómo se compara con otras apps de ronquidos, consulta <a href="/es/blog/snoring-app-privacy-labels">qué apps de ronquidos recopilan tus datos</a>.</p>
                         <p>Vas a notar dos cosas por eso:</p>
                         <ul>
                             <li><strong>La detección empieza enseguida.</strong> No hay calibración ni configuración previa. El primer ronquido de la noche cuenta igual que el centésimo.</li>
@@ -213,6 +213,7 @@
                         <div class="callout callout--tip">
                             <span class="callout-label">Consejo</span>
                             <p>Deja que la línea de tiempo te diga hacia dónde ir. ¿Muchos eventos sueltos que al reproducirlos no son nada? Baja la sensibilidad. ¿Ronquidos que se oyen en la grabación y la app no detectó? Súbela. Equilibrada es un buen punto de partida para casi todo el mundo.</p>
+                        <p>En Android, este ajuste es <strong>Certeza del ronquido</strong> y funciona al revés. Los niveles son <strong>Cualquier indicio, Posible, Intermedio, Probable y Seguro</strong>. Muévelo hacia <strong>Cualquier indicio</strong> para captar más ronquidos, y hacia <strong>Seguro</strong> para tener menos falsos positivos.</p>
                         </div>
                     </div>
 
@@ -228,7 +229,7 @@
                         <p>Cada episodio tiene un nivel máximo y uno medio. Toma los números como referencia personal. Un teléfono en la mesita no es un sonómetro calibrado.</p>
                         <p>La app sabe qué micrófono está en uso y corrige las lecturas mientras tu teléfono reproduce audio, como música o un pódcast.</p>
                         <p>Cada sonido es una mezcla de frecuencias. La frecuencia es la rapidez con la que vibra el aire, medida en hercios (Hz). Los sonidos graves vibran despacio y los agudos vibran rápido. Pulsa reproducir, arrastra el control y mira cómo la onda se aprieta según sube el tono:</p>
-                        <figure class="pitch-demo" id="pitch-demo" data-band-low="Baja" data-band-mid="Media" data-band-high="Alta"
+                        <figure class="pitch-demo" id="pitch-demo" data-band-low="Low" data-band-mid="Mid" data-band-high="High"
                                 aria-label="Arrastra para cambiar el tono y ver cómo una frecuencia más alta vibra más rápido">
                             <div class="pitch-stage"><canvas class="pitch-canvas" width="960" height="170"></canvas></div>
                             <div class="pitch-head">
@@ -237,7 +238,7 @@
                             </div>
                             <input type="range" class="pitch-slider" min="0" max="1000" value="300" aria-label="Arrastra para cambiar el tono">
                             <div class="pitch-controls">
-                                <button type="button" class="pitch-play" aria-pressed="false" data-label-play="Reproducir" data-label-stop="Detener">
+                                <button type="button" class="pitch-play" aria-pressed="false" data-label-play="Play" data-label-stop="Stop">
                                     <svg class="pitch-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                                     <svg class="pitch-pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
                                     <span class="pitch-play-label">Reproducir</span>
@@ -246,7 +247,7 @@
                             </div>
                             <figcaption>Las bandas de abajo usan la misma escala. Las vibraciones lentas son la banda baja, las rápidas la alta. El ronquido está abajo del todo. El leve silbido de una exhalación, arriba del todo. Necesitas auriculares o altavoces para oírlo.</figcaption>
                         </figure>
-                        <p>Amplía al máximo la forma de onda y cada barra se divide en capas de tonos naranja, que muestran dónde se sitúa la energía de ese sonido a lo largo del rango de frecuencias:</p>
+                        <p>Amplía la forma de onda hasta que cada barra sea un segundo, un paso antes de la vista más cercana. Las barras sin ningún sonido detectado se dividen en capas de tonos naranja, que muestran dónde se sitúa la energía a lo largo del rango de frecuencias:</p>
                         <ul>
                             <li><strong>Naranja oscuro</strong>: frecuencias bajas, aproximadamente de 50 a 250 Hz, el retumbo profundo de los ronquidos.</li>
                             <li><strong>Naranja medio</strong>: frecuencias medias, aproximadamente de 250 a 1500 Hz, armónicos y sonidos vocálicos.</li>
@@ -259,9 +260,9 @@
                                 <button class="wave-tab" type="button" data-clip="snoring" aria-pressed="false">Ronquidos</button>
                             </div>
                             <div class="wave-stage"><canvas class="wave-canvas" width="960" height="240"></canvas></div>
-                            <div class="wave-status" aria-live="polite" data-inhale="Inhalación" data-exhale="Exhalación &mdash; más energía en la banda alta" data-idle="Pulsa reproducir y sigue cada respiración"></div>
+                            <div class="wave-status" aria-live="polite" data-inhale="Inhale" data-exhale="Exhale. More energy in the high band" data-idle="Press play and follow each breath"></div>
                             <div class="wave-bar">
-                                <button type="button" class="wave-play" aria-pressed="false" data-label-play="Reproducir" data-label-stop="Pausa">
+                                <button type="button" class="wave-play" aria-pressed="false" data-label-play="Play" data-label-stop="Pause">
                                     <svg class="wave-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                                     <svg class="wave-pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
                                     <span class="wave-play-label">Reproducir</span>
@@ -273,24 +274,24 @@
                                     <span class="wave-key" data-band="low">Baja</span>
                                 </span>
                             </div>
-                            <figcaption>Dos grabaciones reales, coloreadas tal como la app pinta la forma de onda, con cada barra dividida en energía baja, media y alta. Pulsa reproducir y sigue la línea. En el clip de respiración, la banda alta brillante salta en cada exhalación aunque el sonido siga siendo suave. En el clip de ronquidos, la banda baja oscura se impone. Cuando ese ritmo de la banda alta se detiene, eso apunta a una posible <a href="/es/support/breathing-disruptions">interrupción respiratoria</a>.</figcaption>
+                            <figcaption>Dos grabaciones reales, coloreadas tal como la app pinta la forma de onda, con cada barra dividida en energía baja, media y alta. Pulsa reproducir y sigue la línea. En el clip de respiración, la banda alta brillante salta en cada exhalación aunque el sonido siga siendo suave. En el clip de ronquidos, la banda baja oscura se impone.</figcaption>
                         </figure>
-                        <p>Para la respiración, la banda alta brillante es la que importa. Cada exhalación produce un leve silbido, una suave «sss», y ese silbido se sitúa arriba, en la banda alta. Snore Timeline lo sigue para rastrear tu respiración toda la noche, y sobre ese rastreo se construyen la <a href="/es/support/breathing-disruptions">detección de interrupciones respiratorias</a> y las <a href="/es/support/sleep-stages">estimaciones de fases del sueño</a>. También por eso un teléfono demasiado lejos, o una habitación ruidosa, debilita ambas funciones. El silbido es muy suave, así que es lo primero que desaparece.</p>
+                        <p>Para la respiración, la banda alta brillante es la que importa. Cada exhalación produce un leve silbido, una suave «sss», y ese silbido se sitúa arriba, en la banda alta. Snore Timeline lo usa para seguir tu respiración toda la noche, y sobre ese seguimiento se construyen las <a href="/es/support/sleep-stages">estimaciones de fases del sueño</a>. Otro modelo distinto encuentra las <a href="/es/support/breathing-disruptions">interrupciones respiratorias</a>. También por eso un teléfono demasiado lejos, o una habitación ruidosa, debilita ambas funciones. El silbido es muy suave, así que es lo primero que desaparece.</p>
                         <p>El detalle de frecuencia solo lo tienes en las barras de 1 segundo, un paso por fuera de la <a href="/es/support/timeline-and-playback#real-time-view">vista en tiempo real</a>. Con niveles de zoom más amplios las barras son de color sólido. <a href="/es/support/timeline-and-playback#reading-the-waveform">Línea de tiempo y reproducción</a> trata cómo leer la forma de onda en su conjunto.</p>
-                        <div class="callout callout--tip"><span class="callout-label">Pruébalo</span><p>Amplía al máximo un tramo silencioso de tu noche y busca ráfagas cortas de naranja brillante con casi nada debajo. Esa es tu respiración.</p></div>
+                        <div class="callout callout--tip"><span class="callout-label">Pruébalo</span><p>Amplía hasta las barras de 1 segundo en un tramo silencioso de tu noche y busca ráfagas cortas de naranja brillante con casi nada debajo. Esa es tu respiración.</p></div>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/es/shot-frequency-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-frequency-full.png" alt="Pantalla completa de la app" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/es/shot-frequency-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/es/shot-frequency-full.webp" alt="Snore Timeline con el reproductor abierto en las barras de 1 segundo durante un episodio" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:0.0%;top:7.6%;width:100.0%;height:21.3%"></span>
+                                <span class="magnify-region" style="left:3.2%;top:40.2%;width:93.8%;height:18.4%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Ampliado</span>
                                 <picture>
-                                    <source srcset="/support/img/es/shot-frequency.webp" type="image/webp">
-                                    <img src="/support/img/shot-frequency.png" alt="Forma de onda ampliada con bandas de frecuencia naranja apiladas durante un episodio de ronquido" loading="lazy" width="900" height="385">
+                                    <source srcset="/support/img/ios/es/shot-frequency.webp" type="image/webp">
+                                    <img src="/support/img/ios/es/shot-frequency.webp" alt="Barras de 1 segundo en capas de tonos naranja, con barras rosas donde la app oyó ronquidos" loading="lazy" width="1000" height="428">
                                 </picture>
                                 <figcaption>Colores de frecuencia en las barras de 1 segundo.</figcaption>
                             </div>
@@ -299,20 +300,20 @@
 
                     <div class="privacy-section" id="loud-sound-detection">
                         <h2>Detección de sonidos fuertes</h2>
-                        <p>De los ronquidos y el hablar dormido se encarga el clasificador por su cuenta. La Detección de sonidos fuertes es para todo lo demás. Crea un episodio cada vez que un sonido supera un umbral de volumen, sea lo que sea ese sonido. Así se recogen los ruidos que el clasificador no sabe nombrar, como hablar dormido en susurros demasiado bajo para contar como habla, el rechinar de dientes, el roce de las sábanas al darte la vuelta, o lo que fuera que pasó en la habitación. Viene desactivada. Actívala en Ajustes, o con el interruptor de la tarjeta <em>Tu primera noche</em> antes de tu primera noche completa.</p>
-                        <p>El umbral tiene dos modos, que se eligen en <strong>Modo de umbral</strong> dentro de Ajustes:</p>
+                        <p>De los ronquidos y el hablar dormido se encarga el clasificador por su cuenta. La Detección de sonidos fuertes es para todo lo demás. Crea un episodio cada vez que un sonido supera un umbral de volumen, sea lo que sea ese sonido. Así se recogen los ruidos que el clasificador no sabe nombrar, como hablar dormido en susurros demasiado bajo para contar como habla, el rechinar de dientes, el roce de las sábanas al darte la vuelta, o lo que fuera que pasó en la habitación. Viene desactivada. Actívala en Ajustes, en <strong>Sonidos fuertes</strong>, o con el interruptor de la tarjeta <em>Tu primera noche</em> antes de tu primera noche completa.</p>
+                        <p>El umbral tiene dos modos, que se eligen en <strong>Umbral</strong>, en la misma página:</p>
                         <ul>
                             <li><strong>Automático</strong>, el predeterminado. La app mide el ruido de fondo de tu habitación mientras grabas y fija el umbral 5 dB por encima, para que el zumbido constante de una habitación normal no lo active. El nivel de fondo es el suelo silencioso de la noche, el nivel por encima del cual se mantiene la habitación el 90% del tiempo, contado entre 28 y 45 dB. La app lo vuelve a medir cada minuto, así que un ventilador que arranca o una ventana que se abre lo suben y una habitación más silenciosa lo baja, y cada noche parte de la última noche que midió. Ajustes muestra el nivel medido, de qué noche viene y los dB a los que se traduce.</li>
                             <li><strong>Fijo</strong>. Un deslizador de dB que pones tú, para cuando quieres el mismo umbral cada noche. Si habías fijado un nivel antes de que existiera el modo Automático, sigues en Fijo con ese nivel.</li>
                         </ul>
                         <p>Cuanto más silenciosa sea la habitación, más bajo queda el umbral y más captarás. Un dormitorio silencioso a 28 dB pone el umbral en 33 dB.</p>
-                        <p>Cada episodio de Sonido fuerte muestra la habitación en la que ocurrió. La tarjeta lleva el nivel de la habitación, como <em>habitación a 34 dB</em>, y los detalles del episodio añaden <strong>Ruido de fondo de la habitación</strong> y <strong>Umbral de detección</strong>, por ejemplo «Automático: 5 dB por encima del ruido de fondo de la habitación al activarse (34 dB)». Los episodios grabados antes de que se añadiera esto muestran el ruido de fondo sin la línea del umbral.</p>
+                        <p>Cada episodio de Sonido fuerte muestra la habitación en la que ocurrió. La tarjeta lleva el nivel de la habitación, como <em>Ambiente 34 dB</em>, y la página del episodio añade <strong>Ruido de fondo de la habitación</strong> y <strong>Umbral de detección</strong>, por ejemplo «Automático: 5 dB por encima del ruido de fondo de la habitación al activarse (34 dB)». Los episodios grabados antes de que se añadiera esto muestran el ruido de fondo sin la línea del umbral.</p>
                         <figure class="support-figure support-figure--card">
                             <picture>
-                                <source srcset="/support/img/es/shot-loud-room.webp" type="image/webp">
-                                <img src="/support/img/shot-loud-room.png" alt="Una tarjeta de episodio de Sonido fuerte con 105 dB de pico, 94 dB de media y habitación a 36 dB, con detalles de Análisis de volumen que incluyen Volumen máximo y Volumen promedio" loading="lazy" width="603" height="600">
+                                <source srcset="/support/img/ios/es/shot-loud-room.webp" type="image/webp">
+                                <img src="/support/img/ios/es/shot-loud-room.webp" alt="Una tarjeta de episodio de Sonidos fuertes: 5:41, 2 minutos 11 segundos, pico de 105 dB, 23 sonidos, Ambiente 36 dB" loading="lazy" width="1000" height="346">
                             </picture>
-                            <figcaption>Un episodio de Sonido fuerte con el nivel de su habitación. Este es anterior a la línea del umbral, así que solo muestra el ruido de fondo.</figcaption>
+                            <figcaption>Un sonido fuerte en una habitación silenciosa. La tarjeta muestra el pico y el nivel de la habitación.</figcaption>
                         </figure>
                         <p>A veces verás sonidos clasificados como Sonido fuerte que tú jurarías que eran ronquidos. Eso pasa cuando el ruido de fondo tapa los patrones respiratorios en los que se apoya el clasificador de ronquidos. Necesita una señal limpia para llamar ronquido a algo, y en cuanto una habitación pasa de unos 45 dB en reposo, más sonidos se registran como señales de Sonido fuerte en lugar de ronquidos. La siguiente sección explica qué hacer al respecto.</p>
                     </div>
@@ -329,23 +330,23 @@
                         <p>Cuando no puedes controlar el ruido, en una habitación de hotel por ejemplo, trabaja con lo que tienes:</p>
                         <ul>
                             <li><strong>Acerca el teléfono a tu cabeza</strong> para que tu respiración siga siendo audible sobre el zumbido. <a href="/es/support/getting-started#placement">Primeros pasos</a> trata la colocación.</li>
-                            <li><strong>Sube la <a href="#confidence">sensibilidad</a></strong> para que la app siga captando los sonidos más suaves a través del ruido de fondo.</li>
+                            <li><strong>Sube la <a href="#confidence">sensibilidad</a></strong> para que la app siga captando los sonidos más suaves a través del ruido de fondo. En Android, mueve Certeza del ronquido hacia <strong>Cualquier indicio</strong>.</li>
                         </ul>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/es/shot-loud-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-loud-full.png" alt="Pantalla completa de la app" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/es/shot-loud-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/es/shot-loud-full.webp" alt="La página de un episodio de sonido fuerte en Snore Timeline" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:67.6%;width:96.0%;height:23.9%"></span>
+                                <span class="magnify-region" style="left:1.9%;top:14.2%;width:96.1%;height:30.8%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Ampliado</span>
                                 <picture>
-                                    <source srcset="/support/img/es/shot-loud.webp" type="image/webp">
-                                    <img src="/support/img/shot-loud.png" alt="Episodio de sonidos fuertes detectados con decibelios máximos y medios y una insignia de Señales de sonido fuerte" loading="lazy" width="1000" height="500">
+                                    <source srcset="/support/img/ios/es/shot-loud.webp" type="image/webp">
+                                    <img src="/support/img/ios/es/shot-loud.webp" alt="Sonidos fuertes detectados en un lapso de más de un minuto, con la forma de onda, un pico de 47 dB y un promedio de 42 dB" loading="lazy" width="1000" height="697">
                                 </picture>
-                                <figcaption>Una noche grabada por encima del nivel de ruido de 45 dB.</figcaption>
+                                <figcaption>La página propia de un episodio de sonido fuerte.</figcaption>
                             </div>
                         </figure>
                     </div>
@@ -394,13 +395,14 @@
                     <li><a href="/es/support/faq">FAQ</a></li>
                     <li><a href="/es/blog/">Guías</a></li>
                     <li><a href="/es/support/contact">Contacto</a></li>
+                    <li><a href="/es/tip">Donar</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Todos los derechos reservados.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
     <script src="/support/pitch-demo.js"></script>
     <script>SnorePitch.init('#pitch-demo');</script>
     <script src="/support/breath-demo.js?v=2"></script>

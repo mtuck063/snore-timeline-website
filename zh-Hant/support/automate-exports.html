@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="zh-TW">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="text-scale" content="scale">
+
+    <!-- Primary Meta Tags -->
+    <title>在 iPhone 和 Android 上自動匯出 Snore Timeline 資料 - Snore Timeline 支援</title>
+    <meta name="title" content="在 iPhone 和 Android 上自動匯出 Snore Timeline 資料 - Snore Timeline 支援">
+    <meta name="description" content="用 Apple 的捷徑、Tasker 或 MacroDroid，每天把打鼾和睡眠資料存到 iCloud 雲碟或其他資料夾。iPhone 與 Android 逐步教學。">
+    <meta name="robots" content="index, follow">
+
+    <!-- Theme Color for Mobile Browsers -->
+    <meta name="theme-color" content="#0F1419">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://snoretimeline.com/zh-Hant/support/automate-exports">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://snoretimeline.com/zh-Hant/support/automate-exports">
+    <meta property="og:title" content="在 iPhone 和 Android 上自動匯出 Snore Timeline 資料 - Snore Timeline 支援">
+    <meta property="og:description" content="用 Apple 的捷徑、Tasker 或 MacroDroid，每天把打鼾和睡眠資料存到 iCloud 雲碟或其他資料夾。iPhone 與 Android 逐步教學。">
+    <meta property="og:image" content="https://snoretimeline.com/app-screenshot.png">
+    <meta property="og:site_name" content="Snore Timeline">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://snoretimeline.com/zh-Hant/support/automate-exports">
+    <meta property="twitter:title" content="在 iPhone 和 Android 上自動匯出 Snore Timeline 資料 - Snore Timeline 支援">
+    <meta property="twitter:description" content="用 Apple 的捷徑、Tasker 或 MacroDroid，每天把打鼾和睡眠資料存到 iCloud 雲碟或其他資料夾。iPhone 與 Android 逐步教學。">
+    <meta property="twitter:image" content="https://snoretimeline.com/app-screenshot.png">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/styles.css">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "支援", "item": "https://snoretimeline.com/zh-Hant/support/" },
+        { "@type": "ListItem", "position": 2, "name": "自動匯出", "item": "https://snoretimeline.com/zh-Hant/support/automate-exports" }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "自動匯出你的 Snore Timeline 資料",
+      "description": "用 Apple 的捷徑、Tasker 或 MacroDroid，每天把打鼾和睡眠資料存到 iCloud 雲碟或其他資料夾。iPhone 與 Android 逐步教學。",
+      "url": "https://snoretimeline.com/zh-Hant/support/automate-exports",
+      "image": "https://snoretimeline.com/app-screenshot.png",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-31",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+    }
+    </script>
+</head>
+<body data-support-page="automate-exports" data-group="help">
+    <a class="skip-link" href="#main">跳至主要內容</a>
+    <!-- Support header -->
+    <header class="support-topbar">
+        <div class="support-topbar-inner">
+            <a href="/zh-Hant/" class="support-topbar-brand">
+                <img src="/logo.png" alt="Snore Timeline 標誌">
+                <span>Snore Timeline</span>
+            </a>
+            <span class="support-topbar-eyebrow">支援</span>
+            <span class="support-topbar-spacer"></span>
+            <a href="/zh-Hant/support/contact" class="home-topbar-link">聯絡我們</a>
+            <a href="https://apps.apple.com/app/apple-store/id6751759381?pt=126594410&ct=Marketing%20Website&mt=8" class="support-topbar-cta" target="_blank" rel="noopener noreferrer">開啟 App
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+        </div>
+        <svg class="support-topbar-wave" viewBox="0 0 1200 6" preserveAspectRatio="none" aria-hidden="true"><path d="M0 3 Q15 0 30 3 T60 3 T90 3 T120 3 T150 3 T180 3 T210 3 T240 3 T270 3 T300 3 T330 3 T360 3 T390 3 T420 3 T450 3 T480 3 T510 3 T540 3 T570 3 T600 3 T630 3 T660 3 T690 3 T720 3 T750 3 T780 3 T810 3 T840 3 T870 3 T900 3 T930 3 T960 3 T990 3 T1020 3 T1050 3 T1080 3 T1110 3 T1140 3 T1170 3 T1200 3" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+    </header>
+
+    <section class="support-page">
+        <div class="support-layout">
+            <aside class="support-sidebar">
+                <nav class="support-nav"></nav>
+            </aside>
+
+            <main class="support-main" id="main" tabindex="-1">
+                <nav class="breadcrumb" aria-label="麵包屑導覽">
+                    <a href="/zh-Hant/support/">支援</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">自動匯出</span>
+                </nav>
+
+                <header class="support-header">
+                    <span class="support-eyebrow">指南</span>
+                    <h1 class="privacy-title">自動儲存你的睡眠資料</h1>
+                    <p class="privacy-updated">在 iPhone 上用捷徑，在 Android 上用自動化 App，把每晚的資料送進資料夾。</p>
+                    <p class="article-meta">作者 <a href="/zh-Hant/about">Menelik Tucker</a> &middot; 發布於 <time datetime="2026-12-30">2026年12月30日</time></p>
+                </header>
+
+                <div class="privacy-content">
+                    <details class="toc-box">
+                        <summary>本頁內容</summary>
+                        <ul>
+                            <li><a href="#iphone">iPhone：把每晚資料存到資料夾</a></li>
+                            <li><a href="#options">「匯出夜晚資料」能做什麼</a></li>
+                            <li><a href="#recipes">更多用法</a></li>
+                            <li><a href="#android">Android：定時匯出昨晚的資料</a></li>
+                            <li><a href="#computer">在電腦上使用這個資料夾</a></li>
+                            <li><a href="#problems">如果沒有成功</a></li>
+                        </ul>
+                    </details>
+
+                    <p class="privacy-intro">不用打開 App，手機也能每天把昨晚的資料存進資料夾。在 iPhone 上，你可以用 Apple 的「捷徑」App 設定。在 Android 上，則使用 Tasker 或 MacroDroid 這類自動化 App。設定大約需要五分鐘。</p>
+
+                    <div class="privacy-section" id="iphone">
+                        <h2>iPhone：把每晚資料存到資料夾</h2>
+                        <h3>製作捷徑</h3>
+                        <ol class="export-steps">
+                            <li>打開<strong>捷徑</strong> App，點一下 <strong>+</strong>。</li>
+                            <li>搜尋<strong>匯出夜晚資料</strong>並加入。</li>
+                            <li>點一下「匯出夜晚資料」中的格式，選擇 <strong>AI 聊天檔案</strong>或<strong>試算表 (CSV)</strong>。</li>
+                            <li>搜尋<strong>儲存檔案</strong>，加在「匯出夜晚資料」下方。它會自動使用「匯出夜晚資料」產生的檔案。</li>
+                            <li>點一下「儲存檔案」上的箭頭，關閉<strong>詢問儲存位置</strong>。</li>
+                            <li>點一下資料夾名稱，選擇一個資料夾，例如 iCloud 雲碟裡的資料夾。</li>
+                            <li>開啟<strong>如果檔案存在即覆寫</strong>。這樣就算捷徑執行兩次，也只會有一個檔案。</li>
+                        </ol>
+                        <figure class="support-figure support-figure--phone">
+                            <picture>
+                                <source srcset="/support/img/shot-shortcut-export.webp" type="image/webp">
+                                <img src="/support/img/shot-shortcut-export.png" alt="包含兩個動作的捷徑：「匯出夜晚資料」設為「AI 聊天檔案」，接著是「儲存檔案」，其中「詢問儲存位置」已關閉，「如果檔案存在即覆寫」已開啟" loading="lazy" width="1206" height="2622">
+                            </picture>
+                            <figcaption>完成的捷徑：先「匯出夜晚資料」，再「儲存檔案」。</figcaption>
+                        </figure>
+                        <h3>先自己執行一次</h3>
+                        <p>請不要跳過這個部分。第一次執行時，iOS 會要求儲存檔案的權限，而捷徑自動執行時，沒有人在場可以回應。</p>
+                        <ol class="export-steps">
+                            <li>點一下播放按鈕。</li>
+                            <li>當 iOS 詢問是否儲存檔案時，點一下<strong>永遠允許</strong>。</li>
+                            <li>在「檔案」App 中打開那個資料夾。你應該會看到以當晚日期命名的檔案，像是「Snore Timeline 2026-12-27.txt」。</li>
+                        </ol>
+                        <h3>排定執行時間</h3>
+                        <ol class="export-steps">
+                            <li>在「捷徑」裡點一下<strong>自動化</strong>，再點一下<strong>+</strong>。</li>
+                            <li>選擇<strong>特定時間</strong>，設為<strong>下午 1:00</strong>，再選<strong>每天</strong>。</li>
+                            <li>選擇<strong>立即執行</strong>。</li>
+                            <li>點一下<strong>下一步</strong>，選擇你剛才製作的捷徑。</li>
+                        </ol>
+                        <p>請設在下午 1:00 或更晚。Snore Timeline 的一晚是從中午算到隔天中午，所以到那時昨晚的資料已經完整。你起床後，Apple Watch 也可能需要一到三個小時才能整理好睡眠階段。</p>
+                        <p>隔天下午，檢查一下資料夾。如果沒有檔案，而你的 iPhone 在下午 1:00 是鎖定的，請改選你平常正在用手機的時間。</p>
+                    </div>
+
+                    <div class="privacy-section" id="options">
+                        <h2>「匯出夜晚資料」能做什麼</h2>
+                        <p>點一下這個動作上的箭頭，就會看到它的選項：</p>
+                        <div role="region" aria-labelledby="cap-options" tabindex="0" class="cmp-table-wrap">
+                            <table class="cmp-table">
+                                <caption id="cap-options">「匯出夜晚資料」的選項。</caption>
+                                <thead>
+                                    <tr><th scope="col">選項</th><th scope="col">功能</th><th scope="col">不更改時</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><th scope="row">格式</th><td>附有說明、給 AI 看的文字檔，或給試算表用的 CSV</td><td>AI 聊天檔案</td></tr>
+                                    <tr><th scope="row">日期</th><td>當晚開始那天的日期</td><td>昨晚</td></tr>
+                                    <tr><th scope="row">晚數</th><td>要包含幾晚，從 1 到 90，以選定的日期為最後一晚</td><td>1</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p>兩種格式都會帶上你的睡眠因素和備註，但都不含音訊，因為在背景匯出太久可能會被中斷。想保留錄音，請使用<a href="/zh-Hant/support/export-and-sharing#audio-export">匯出面板</a>。</p>
+                    </div>
+
+                    <div class="privacy-section" id="recipes">
+                        <h2>更多用法</h2>
+                        <p>「匯出夜晚資料」會把檔案交給下一個動作，所以你可以把「儲存檔案」換成別的動作。</p>
+                        <ul>
+                            <li><strong>每週一份給 AI 聊天的檔案。</strong>把「晚數」設為 7，每週日執行。把檔案附加到聊天，再用<a href="/zh-Hant/support/analyze-with-ai#what-to-ask">AI 指南</a>裡的提示詞來問。</li>
+                            <li><strong>寄一封電子郵件給自己。</strong>在「匯出夜晚資料」後面加上<strong>傳送電子郵件</strong>，把檔案放進郵件裡。想要完全不用動手就寄出，請關閉<strong>顯示編寫工作表</strong>。</li>
+                            <li><strong>Dropbox。</strong>把「儲存檔案」換成<strong>儲存Dropbox檔案</strong>。</li>
+                            <li><strong>你自己的伺服器。</strong>加入<strong>取得URL內容</strong>，把方式設為<strong>POST</strong>，要求內文設為<strong>檔案</strong>。這適合自己有架 Home Assistant 之類的服務，而且會寫接收端程式的人。</li>
+                        </ul>
+                    </div>
+
+                    <div class="privacy-section" id="android">
+                        <h2>Android：定時匯出昨晚的資料</h2>
+                        <p>Android 版 Snore Timeline 有一個叫做<strong>匯出昨晚</strong>的捷徑。它會直接儲存報告，不會顯示任何畫面。先試一次：</p>
+                        <ol>
+                            <li>打開某一晚，點一下頂端的<strong>分享按鈕</strong>，選擇<strong>試算表</strong>。在「包含內容」底下，開啟你想放進檔案的項目。捷徑會沿用這些開關的設定。</li>
+                            <li>按住 App 圖示，再輕觸<strong>匯出昨晚</strong>。</li>
+                            <li>在「檔案」App 中，打開<strong>下載 &gt; SnoreTimeline Reports &gt; Last Night</strong>，確認檔案在裡面。</li>
+                        </ol>
+                        <h3>用自動化 App 執行</h3>
+                        <p>在 Tasker、MacroDroid 或 Automate 裡，建立每天觸發一次的條件，讓它啟動<strong>匯出昨晚</strong>捷徑。如果你的自動化 App 是用傳送 Intent 的方式，請啟動這個 Activity：</p>
+                        <pre class="code-block" tabindex="0"><code>Action:  com.meneliktucker.snoretimeline.EXPORT_LAST_NIGHT
+Package: com.meneliktucker.snoretimeline
+Class:   com.meneliktucker.snoretimeline.ui.ExportLastNightActivity
+Target:  Activity</code></pre>
+                        <p>Android 會限制 App 在背景打開其他 App。如果沒有出現檔案，請到 Android 的設定，允許你的自動化 App <strong>顯示在其他應用程式上層</strong>，或改選螢幕亮著的時間。</p>
+                        <h3>複製到雲端</h3>
+                        <p>Snore Timeline 不會上傳任何東西。FolderSync 或 Autosync 這類同步 App 可以把 Last Night 資料夾複製到 Google 雲端硬碟或 Dropbox。</p>
+                        <div class="callout callout--tip">
+                            <span class="callout-label">設定為只上傳</span>
+                            <p><strong>選擇單向上傳。</strong>如果有選項會刪除手機上已經沒有的檔案，請把它關閉。Snore Timeline 每次匯出前都會清空 Last Night 資料夾，所以雙向同步也會把雲端上較早的夜晚刪掉。每個檔案的名稱都有日期，所以新的夜晚不會取代舊的。</p>
+                        </div>
+                    </div>
+
+                    <div class="privacy-section" id="computer">
+                        <h2>在電腦上使用這個資料夾</h2>
+                        <p>資料夾同步到電腦之後，電腦上的任何程式都能讀取。如果你存的是 iPhone 的 CSV，可以用這段 Python 指令碼把它們合併成一份試算表。把它放在同一個資料夾裡執行：</p>
+                        <pre class="code-block" tabindex="0"><code>import csv, glob
+
+nights = {}
+for path in sorted(glob.glob("Snore Timeline *.csv")):
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        for row in csv.DictReader(f):
+            nights[row["夜晚"]] = row
+
+with open("all-nights.csv", "w", encoding="utf-8-sig", newline="") as f:
+    out = csv.DictWriter(f, fieldnames=list(nights[max(nights)]), extrasaction="ignore")
+    out.writeheader()
+    out.writerows(nights[night] for night in sorted(nights))</code></pre>
+                        <p>欄位名稱會依照 iPhone 的語言顯示。如果你的第一欄不叫<code>夜晚</code>，請把指令碼裡的名稱換成你的欄位名稱。</p>
+                        <p>像 Claude Code 這種在電腦上執行的 AI 工具，也可以讀取整個資料夾，你就不必一個一個附加檔案。</p>
+                    </div>
+
+                    <div class="privacy-section" id="problems">
+                        <h2>如果沒有成功</h2>
+                        <ul>
+                            <li><strong>「該日期沒有錄音資料。」</strong>你那晚沒有錄音，或是手錶的資料還沒傳過來。打開 Snore Timeline 進行同步，再執行一次捷徑。「匯出夜晚資料」會在這裡停下來，避免空白檔案取代完好的檔案。</li>
+                            <li><strong>它要你打開 Snore Timeline。</strong>打開 App 一次，再重新執行捷徑。App 更新後第一次執行時可能會這樣。</li>
+                            <li><strong>「所選位置不存在。」</strong>資料夾已被刪除，或是你已登出 iCloud 雲碟。需要的話請先登入，再到「儲存檔案」中重新選擇資料夾。</li>
+                            <li><strong>什麼都沒存下來，也沒有錯誤訊息。</strong>手動執行一次捷徑。如果 iOS 詢問權限，請點一下<strong>永遠允許</strong>。</li>
+                        </ul>
+                        <p>還是不行嗎？<a href="/zh-Hant/support/contact">傳訊息給我</a>，告訴我它停在哪一步。</p>
+                    </div>
+
+                    <div class="related-pages">
+                        <h2>相關內容</h2>
+                        <ul>
+                            <li><a href="/zh-Hant/support/analyze-with-ai">指南：向 AI 詢問你的睡眠</a></li>
+                            <li><a href="/zh-Hant/support/export-and-sharing">匯出與分享</a></li>
+                            <li><a href="/zh-Hant/support/siri-and-shortcuts">Siri、捷徑與小工具</a></li>
+                            <li><a href="/zh-Hant/support/android">Android 版 Snore Timeline</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <nav class="support-pager" id="support-pager" aria-label="更多支援頁面"></nav>
+            </main>
+        </div>
+    </section>
+
+    <!-- Support footer -->
+    <footer class="support-footer">
+        <div class="support-footer-inner">
+            <div class="support-footer-col">
+                <a href="/zh-Hant/" class="support-footer-brand"><img src="/logo.png" alt="">Snore Timeline</a>
+                <p>記錄、檢視並理解你的打鼾、呼吸與睡眠，全部都在你的裝置上完成。</p>
+                <p><a href="/zh-Hant/support/">支援</a> &middot; <a href="/zh-Hant/privacy">隱私權</a></p>
+            </div>
+            <div class="support-footer-col">
+                <h2>了解</h2>
+                <ul>
+                    <li><a href="/zh-Hant/support/getting-started">開始使用</a></li>
+                    <li><a href="/zh-Hant/support/how-detection-works">偵測如何運作</a></li>
+                    <li><a href="/zh-Hant/support/timeline-and-playback">時間軸與播放</a></li>
+                    <li><a href="/zh-Hant/support/breathing-disruptions">呼吸中斷</a></li>
+                    <li><a href="/zh-Hant/support/sleep-stages">睡眠階段</a></li>
+                </ul>
+            </div>
+            <div class="support-footer-col">
+                <h2>更多內容</h2>
+                <ul>
+                    <li><a href="/zh-Hant/support/apple-watch">Apple Watch 與健康</a></li>
+                    <li><a href="/zh-Hant/support/export-and-sharing">匯出與分享</a></li>
+                    <li><a href="/zh-Hant/support/troubleshooting">疑難排解</a></li>
+                    <li><a href="/zh-Hant/support/android">Android</a></li>
+                    <li><a href="/zh-Hant/support/faq">常見問題</a></li>
+                    <li><a href="/zh-Hant/blog/">指南</a></li>
+                    <li><a href="/zh-Hant/support/contact">聯絡我們</a></li>
+                    <li><a href="/zh-Hant/tip">贊助</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="support-footer-bottom">&copy; 2026 Snore Timeline. 版權所有。</div>
+    </footer>
+
+    <script src="/support/support-nav.js?v=13"></script>
+</body>
+</html>

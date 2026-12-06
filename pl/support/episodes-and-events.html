@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/pl/support/episodes-and-events",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-10-30",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/pl/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/pl/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/pl/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/pl/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">Twoje wyniki</span>
                     <h1 class="privacy-title">Epizody, sygnały i zdarzenia</h1>
                     <p class="privacy-updated">Jak pojedyncze dźwięki chrapania stają się epizodami, które przeglądasz każdego ranka.</p>
-                    <p class="article-meta">Autor: <a href="/pl/about">Menelik Tucker</a> &middot; Opublikowano <time datetime="2026-06-13">13 czerwca 2026</time> &middot; Zaktualizowano <time datetime="2026-10-30">30 października 2026</time></p>
+                    <p class="article-meta">Autor: <a href="/pl/about">Menelik Tucker</a> &middot; Opublikowano <time datetime="2026-06-13">13 czerwca 2026</time> &middot; Zaktualizowano <time datetime="2026-12-28">28 grudnia 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -127,7 +127,7 @@
                         <h2>Sygnały a epizody</h2>
                         <p>Za każdym razem, gdy Snore Timeline usłyszy chrapnięcie, liczy jeden <strong>sygnał chrapania</strong>. Sygnał to najmniejsza jednostka, jaką aplikacja śledzi, jedno wykryte chrapnięcie. Więcej sygnałów, więcej chrapania.</p>
                         <p><strong>Epizod</strong> to grupa sygnałów, które wystąpiły blisko siebie. Ciąg naprzemiennego chrapania około 2 w nocy pojawia się jako jeden epizod mieszczący dziesiątki sygnałów, a to mówi ci, jak długo to trwało i jak gęste było.</p>
-                        <p>Obie warstwy widać też w trakcie nocy. Podczas nagrywania Live Activity pokazuje dwa bieżące liczniki, <strong>liczbę epizodów</strong> przy ikonie fali dźwiękowej i <strong>liczbę sygnałów</strong> przy ikonie księżyca. Dają zgrubne pojęcie o tym, jak idzie noc. Pełne zestawienie jest w aplikacji następnego ranka. W artykule <a href="/pl/support/siri-and-shortcuts#live-activity">Live Activity</a> znajdziesz instrukcję konfiguracji.</p>
+                        <p>Liczbę epizodów możesz śledzić też w trakcie nocy. Podczas nagrywania Live Activity może pokazywać, ile <strong>epizodów</strong> aplikacja dotąd znalazła, na przykład „12 epizodów chrapania”. Daje to zgrubne pojęcie o tym, jak idzie noc. Pełne zestawienie jest w aplikacji następnego ranka. W artykule <a href="/pl/support/siri-and-shortcuts#live-activity">Live Activity</a> znajdziesz instrukcję konfiguracji.</p>
                     </div>
 
                     <div class="privacy-section" id="grouping">
@@ -188,10 +188,10 @@
                             </svg>
                             <figcaption>Przerwa 20-sekundowa pozostaje wewnątrz epizodu. 30 sekund ciszy dzieli go na dwa.</figcaption>
                         </figure>
-                        <p>Ciche momenty wewnątrz epizodu też nie giną. Cichy odcinek dłuższy niż 10 sekund w obrębie epizodu jest zapisywany jako <strong>znacząca przerwa</strong>, dzięki czemu widzisz pauzy, a epizod się nie rozpada.</p>
+                        <p>Ciche momenty wewnątrz epizodu też nie giną. Cichy odcinek dłuższy niż 10 sekund w obrębie epizodu jest liczony jako <strong>cicha pauza</strong>. Strona epizodu pokazuje, ile ich było i jak długo trwała najdłuższa.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Wskazówka</span>
-                            <p>Znacząca przerwa to nie to samo co zaburzenie oddychania. Aplikacja oznacza zaburzenie oddychania tylko wtedy, gdy słyszalne oddychanie w poprzedniej minucie ustępuje miejsca co najmniej 10 sekundom całkowitej ciszy, którą następnie przerywa sygnał chrapania. Artykuł <a href="/pl/support/breathing-disruptions#detection-conditions">Zaburzenia oddychania</a> przedstawia pełen zestaw warunków.</p>
+                            <p>Cicha pauza to nie to samo co zaburzenie oddychania. Zaburzenie to odcinek trwający co najmniej 8 sekund, cichy lub nie, który według modelu wykrywającego brzmi jak zablokowane drogi oddechowe. Artykuł <a href="/pl/support/breathing-disruptions#detection-conditions">Zaburzenia oddychania</a> wyjaśnia, jak model to rozpoznaje.</p>
                         </div>
                     </div>
 
@@ -204,37 +204,37 @@
                             <li><strong>Szczytowa głośność</strong>: najgłośniejszy moment, w decybelach.</li>
                             <li><strong>Średnia głośność</strong>: ogólny poziom głośności.</li>
                             <li><strong>Zestawienie zdarzeń</strong>: liczba chrapnięć, gwałtownych wdechów, kaszlnięć i mówienia przez sen.</li>
-                            <li><strong>Chrapnięcia na minutę</strong>: tempo chrapania w danym epizodzie, pokazywane obok statystyk głośności przy epizodach chrapania dłuższych niż minuta.</li>
+                            <li><strong>Sygnałów na minutę</strong>: jak często pojawiały się dźwięki, w epizodach dłuższych niż minuta.</li>
                             <li><strong>Opis w prostym języku</strong>: coś w rodzaju „Głośne chrapanie w ciągu ponad 20 minut z jednym zaburzeniem oddychania".</li>
                             <li><strong>Szum tła w pokoju</strong> i <strong>Próg wykrywania</strong> przy epizodach Głośnego dźwięku: stały poziom tła w pokoju tej nocy oraz poziom, który dźwięk musiał przekroczyć. Oba wyjaśnia sekcja <a href="/pl/support/how-detection-works#loud-sound-detection">Wykrywanie głośnych dźwięków</a>.</li>
                         </ul>
-                        <p>Epizody chrapania dłuższe niż mniej więcej pięć minut zamieniają mały pasek przebiegu fali na <strong>wykres tempa</strong>. To linia pokazująca liczbę chrapnięć na minutę w trakcie epizodu, z opisaną najbardziej i najmniej intensywną minutą oraz z ewentualnymi zaburzeniami oddychania narysowanymi jako cieniowane pasma w ich rzeczywistym miejscu i o rzeczywistej szerokości. Stuknij w dowolny punkt wykresu, aby rozpocząć odtwarzanie od tej chwili, a wskaźnik odtwarzania przesunie się wzdłuż linii razem z dźwiękiem. Zamiast „ten epizod był zły" dostajesz „szczyt wyniósł 37 chrapnięć na minutę, tuż przed tą przerwą".</p>
+                        <p>Stuknij epizod, aby otworzyć jego stronę. Jeśli to epizod chrapania dłuższy niż pięć minut, strona pokazuje <strong>wykres tempa</strong> zamiast przebiegu fali. To linia pokazująca liczbę chrapnięć na minutę w trakcie epizodu, z opisaną najbardziej i najmniej intensywną minutą oraz z ewentualnymi zaburzeniami oddychania narysowanymi jako cieniowane pasma w ich rzeczywistym miejscu i o rzeczywistej szerokości. Stuknij w dowolny punkt wykresu, aby rozpocząć odtwarzanie od tej chwili, a wskaźnik odtwarzania przesunie się wzdłuż linii razem z dźwiękiem. Zamiast „ten epizod był zły” dostajesz „szczyt wyniósł 37 chrapnięć na minutę, tuż przed tym zaburzeniem”.</p>
                         <figure class="support-figure support-figure--phone">
                             <picture>
-                                <source srcset="/support/img/pl/shot-rate-charts.webp" type="image/webp">
-                                <img src="/support/img/shot-rate-charts.png" alt="Karta epizodu z wykresem tempa chrapnięć na minutę, który osiąga szczyt 28 chrapnięć na minutę" loading="lazy" width="603" height="1311">
+                                <source srcset="/support/img/ios/pl/shot-rate-charts.webp" type="image/webp">
+                                <img src="/support/img/ios/pl/shot-rate-charts.webp" alt="Strona epizodu: Głośne chrapanie przez ponad 10 minut, z zaburzeniem oddychania, wykresem tempa ze szczytem 41 chrapnięć na minutę, 293 sygnałami chrapania i wynikiem 24,4 sygnału na minutę" loading="lazy" width="600" height="1304">
                             </picture>
-                            <figcaption>Wykresy tempa na kartach epizodów oraz odczyt chrapnięć/min na żywo pod przebiegiem fali.</figcaption>
+                            <figcaption>Wykres tempa na stronie epizodu.</figcaption>
                         </figure>
                         <p>Odczyty głośności podawane są w dB SPL, a aplikacja mierzy do 105 dB. Czytaj to jak miernik głośności. Każdy epizod dostaje wartość szczytową i średnią, i to ma znaczenie, bo długi epizod z jednym głośnym wybuchem to co innego niż krótki, który przez cały czas był głośny. Artykuł <a href="/pl/support/how-detection-works#decibels">Jak działa wykrywanie</a> omawia skalę decybeli.</p>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/pl/shot-episodes.webp" type="image/webp">
-                                    <img src="/support/img/shot-episodes.png" alt="Lista epizodów w Snore Timeline" loading="lazy" width="600" height="1170">
+                                    <source srcset="/support/img/ios/pl/shot-episodes.webp" type="image/webp">
+                                    <img src="/support/img/ios/pl/shot-episodes.webp" alt="Lista Epizody chrapania: karty z tytułami Głośne chrapanie i Wyraźne chrapanie, z godziną, czasem trwania i szczytem głośności, każda z przyciskiem odtwarzania" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:69.7%;width:96.0%;height:24.5%"></span>
+                                <span class="magnify-region" style="left:4.0%;top:50.9%;width:92.0%;height:13.6%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Powiększony widok</span>
                                 <picture>
-                                    <source srcset="/support/img/pl/shot-episode-card.webp" type="image/webp">
-                                    <img src="/support/img/shot-episode-card.png" alt="Karta epizodu pokazująca czas rozpoczęcia i zakończenia, czas trwania, szczytowe i średnie decybele oraz znacznik Sygnały chrapania" loading="lazy" width="1000" height="498">
+                                    <source srcset="/support/img/ios/pl/shot-episode-card.webp" type="image/webp">
+                                    <img src="/support/img/ios/pl/shot-episode-card.webp" alt="Karta epizodu z tytułem Wyraźne chrapanie: 8:28, 24 sekundy, szczyt 59 dB, przycisk odtwarzania i przebieg fali" loading="lazy" width="1000" height="322">
                                 </picture>
-                                <figcaption>Każdy epizod pokazuje czas trwania, szczytowe i średnie dB, znaczniki zdarzeń oraz opis w prostym języku, taki jak &#8220;Ciche chrapanie z wieloma okresami ciszy.&#8221;</figcaption>
+                                <figcaption>Każda karta pokazuje krótki tytuł, na przykład „Ciche chrapanie”, godzinę rozpoczęcia, czas trwania, szczyt w dB oraz ewentualne gwałtowne wdechy, kaszlnięcia i zaburzenia oddychania. Stuknij ją, aby zobaczyć średnią i pełne podsumowanie.</figcaption>
                             </div>
                         </figure>
-                        <p>Epizody są też związane z samym nagraniem. Stuknij dowolny epizod na osi czasu, aby odtworzyć ten fragment nagrania, ze wzmocnieniem dźwięku ułatwiającym usłyszenie dźwięków snu. Artykuł <a href="/pl/support/timeline-and-playback#playback">Oś czasu i odtwarzanie</a> pokazuje, jak.</p>
+                        <p>Epizody są też związane z samym nagraniem. Stuknij przycisk odtwarzania na karcie dowolnego epizodu, aby odtworzyć ten fragment nagrania, ze wzmocnieniem dźwięku ułatwiającym usłyszenie dźwięków snu. Artykuł <a href="/pl/support/timeline-and-playback#playback">Oś czasu i odtwarzanie</a> pokazuje, jak to zrobić.</p>
                     </div>
 
                     <div class="privacy-section" id="descriptions">
@@ -247,11 +247,11 @@
                             <li><strong>Wyraźne</strong>: 48–56 dB</li>
                             <li><strong>Głośne</strong>: 56 dB i powyżej</li>
                         </ul>
-                        <p><strong>Wzorce rytmu</strong> opisują odstępy między sygnałami:</p>
+                        <p><strong>Spójność rytmu</strong>, na stronie każdego epizodu trwającego co najmniej pięć minut, opisuje odstępy między sygnałami:</p>
                         <ul>
                             <li><strong>Rytmiczne</strong>: regularne odstępy między chrapnięciami</li>
                             <li><strong>Regularne</strong>: niewielkie wahania w rytmie</li>
-                            <li><strong>Przerywane</strong>: aktywność z przerwami</li>
+                            <li><strong>Z przerwami</strong>: sygnały, które ustawały i wracały albo pojawiały się w nierównych odstępach</li>
                         </ul>
                         <p><strong>Trendy</strong> podają kierunek, czy chrapanie stawało się głośniejsze, cichło, czy trzymało się na stałym poziomie przez cały epizod.</p>
                         <p>Czyli opis taki jak „Głośne chrapanie w ciągu ponad 20 minut" oznacza, że głośność epizodu wpadła w pasmo 56+ dB, a on sam przekroczył 20 minut. Każde słowo odsyła do liczby, którą możesz sprawdzić w metrykach samego epizodu.</p>
@@ -259,7 +259,7 @@
 
                     <div class="privacy-section" id="event-types">
                         <h2>Typy epizodów i zdarzeń</h2>
-                        <p>Chrapanie to nie jedyna rzecz, którą aplikacja klasyfikuje, a epizody mają etykietę typu, dzięki czemu możesz przejrzeć noc i przeskoczyć do fragmentów, które cię interesują. Są cztery typy:</p>
+                        <p>Chrapanie to nie jedyna rzecz, którą aplikacja klasyfikuje, a tytuł każdego epizodu mówi, co w nim było. Filtruj i sortuj pozwala pokazać tylko wybrane rodzaje. Aplikacja grupuje je tak:</p>
                         <ul>
                             <li><strong>Oddechowe</strong>: chrapanie, gwałtowne wdechy, kaszlnięcia i zaburzenia oddychania.</li>
                             <li><strong>Mówienie przez sen</strong>: mowa wykryta podczas snu.</li>
@@ -271,7 +271,7 @@
                         <p>Jeśli widzisz więcej etykiet Głośny dźwięk, niż byś się spodziewał, przyczyną jest zwykle pokój. Hałas w tle przykrywa wzorce oddychania, na których opiera się klasyfikator chrapania, a gdy pomieszczenie w spoczynku przekracza około 45 dB, więcej dźwięków trafia do rejestru jako sygnały Głośnego dźwięku zamiast epizodów chrapania. Ograniczenie wentylatorów, generatorów białego szumu, klimatyzacji i włączonego telewizora pomaga aplikacji klasyfikować chrapanie dokładniej. Artykuł <a href="/pl/support/how-detection-works#background-noise">Hałas w tle</a> wskazuje, co wyciszyć w pierwszej kolejności.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Wskazówka</span>
-                            <p>Chcesz wiedzieć, ile razy chrapałeś zeszłej nocy? Otwórz tę noc i sprawdź sumy dla całej nocy oraz listę epizodów. Każdy epizod pokazuje własną liczbę sygnałów, z gwałtownymi wdechami i kaszlnięciami liczonymi osobno, obok chrapania.</p>
+                            <p>Chcesz wiedzieć, ile razy chrapałeś zeszłej nocy? Otwórz tę noc i sprawdź sumy dla całej nocy oraz listę epizodów. Stuknij epizod, aby zobaczyć jego własną liczbę sygnałów, z gwałtownymi wdechami i kaszlnięciami liczonymi osobno.</p>
                         </div>
                         <p>O jednym warto pamiętać. Snore Timeline analizuje wyłącznie dźwięk. Liczby epizodów i etykiety zdarzeń służą twojemu własnemu wglądowi albo temu, by zabrać je do lekarza, a aplikacja nie diagnozuje bezdechu sennego ani żadnego innego schorzenia.</p>
                     </div>
@@ -320,12 +320,13 @@
                     <li><a href="/pl/support/faq">FAQ</a></li>
                     <li><a href="/pl/blog/">Poradniki</a></li>
                     <li><a href="/pl/support/contact">Kontakt</a></li>
+                    <li><a href="/pl/tip">Przekaż darowiznę</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Wszelkie prawa zastrzeżone.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

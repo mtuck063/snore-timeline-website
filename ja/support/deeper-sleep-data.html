@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/ja/support/deeper-sleep-data",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-11-07",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/ja/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/ja/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/ja/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/ja/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">ガイド</span>
                     <h1 class="privacy-title">より深く知る：睡眠ステージ・生体指標・トレンド</h1>
                     <p class="privacy-updated">音声・睡眠ステージ・ウォッチのセンサーデータを組み合わせて、数ヶ月にわたってグラフ化できる全体像を作る。</p>
-                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 公開日 <time datetime="2026-06-13">2026年6月13日</time> &middot; 更新日 <time datetime="2026-11-07">2026年11月7日</time></p>
+                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 公開日 <time datetime="2026-06-13">2026年6月13日</time> &middot; 更新日 <time datetime="2026-12-28">2026年12月28日</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -121,7 +121,7 @@
                         </ul>
                     </details>
 
-                    <p class="privacy-intro">ほとんどの夜を録音していて、いびきの回数ではもう驚かなくなった方へ。このガイドはその先を扱います。睡眠ステージ推定器にクリーンなデータを与える方法、Apple Watchの生体指標を組み込む方法、それらのシグナルをタイムラインと照らし合わせて読む方法、そして週や月をまたいでトレンドをグラフ化できるよう、すべてをスプレッドシートに取り込む方法を紹介します。ここに挙げる数値はすべて個人的な推定値です。臨床的な測定値ではありません。目的は自分のデータのパターンを見つけ、より的確な質問をすることです。</p>
+                    <p class="privacy-intro">ほとんどの夜を録音していて、いびきの回数ではもう驚かなくなった方へ。このガイドはその先を扱います。睡眠ステージ推定器にクリーンなデータを与える方法、Apple Watchの生体指標を組み込む方法、それらのシグナルをタイムラインと照らし合わせて読む方法、トレンドで数か月にわたって追う方法、そして自分でグラフを作りたいときにすべてをスプレッドシートに取り込む方法を紹介します。ここに挙げる数値はすべて個人的な推定値です。臨床的な測定値ではありません。目的は自分のデータのパターンを見つけ、より的確な質問をすることです。</p>
 
                     <div class="privacy-section" id="set-up-for-good-stage-data">
                         <h2>正確なステージデータのための設定</h2>
@@ -130,7 +130,7 @@
                         <ol>
                             <li><strong>近くに置く。</strong>スマートフォンを頭から約30〜60センチの位置に置いてください。呼吸音は距離とともに急速に小さくなり、ステージの判定はその微かな呼吸に頼っています。詳しい根拠は<a href="/ja/support/getting-started#placement">はじめに</a>にあります。</li>
                             <li><strong>静かな部屋。</strong>扇風機、ホワイトノイズマシン、空気清浄機、エアコン、つけっぱなしのテレビは、アプリが必要とする呼吸音を覆い隠します。呼吸がアプリの聞き分けられる水準を下回ると、その区間はステージではなく<strong>無音</strong>として記録されます。無音も休息中の睡眠として数えられますが、その時間帯のステージの詳細は失われます。</li>
-                            <li><strong>一貫したベースライン。</strong>アプリは録音の最初の部分で個人の呼吸ベースライン、つまり典型的な呼吸数と規則性を割り出し、残りの夜をそれと比べて測定します。呼吸数は検出された睡眠の最初の10〜15分ほどで安定します。毎晩同じ方法で録音すれば、そのベースラインはトレンド全体で比較できるままになります。</li>
+                            <li><strong>一貫した基準値。</strong>アプリは録音の最初の部分で個人の呼吸の基準値、つまり典型的な呼吸数と規則性を割り出し、残りの夜をそれと比べて測定します。呼吸数は検出された睡眠の最初の10〜15分ほどで安定します。毎晩同じ方法で録音すれば、その基準値はトレンド全体で比較できるままになります。</li>
                         </ol>
                         <p>長時間の録音は推定を鋭くします。数時間あれば、アプリはより完全な睡眠サイクルを見られるからです。各シグナルがどうステージに対応するかは<a href="/ja/support/sleep-stages#how-it-works">睡眠ステージ</a>で解説しており、<a href="/ja/support/sleep-stages#hypnogram">ハイプノグラム</a>のセクションではステージチャートの読み方を説明しています。</p>
                         <div class="callout callout--tip">
@@ -145,18 +145,18 @@
                         <p>ペアリングされたウォッチは、サマリーとエクスポートに生体指標も加えます：</p>
                         <ul>
                             <li><strong>心拍数</strong>（平均、最小、最大、安静時推定値を含む）。</li>
-                            <li><strong>心拍変動（HRV）</strong>。</li>
-                            <li><strong>血中酸素濃度（SpO2）</strong>。ウォッチのSpO2データがあると、アプリは酸素飽和度が95%を下回った時間の割合と最低値を表示できます。</li>
+                            <li><strong>心拍変動（HRV）</strong>（iPhone のみ）。</li>
+                            <li><strong>血中酸素ウェルネス（SpO2）</strong>。ウォッチのSpO2データがあると、アプリはその夜の最低値と平均値を表示します。</li>
                             <li><strong>呼吸数</strong>（ウォッチからのデータと、アプリ独自の音声推定値を並べて表示）。</li>
-                            <li><strong>手首の皮膚温</strong>（1夜ごとの集計データに表示）。</li>
+                            <li><strong>手首皮膚温</strong>（iPhone のみ。1夜ごとの集計データに表示）。</li>
                         </ul>
-                        <p>これらはすべて、iPhone ではヘルスケア、Android では<a href="/ja/support/android#health-connect">ヘルスコネクト</a>経由で入ってきます。Snore Timeline はそこからウォッチの生体指標を読み取り、マイクへのアクセスだけでも完全に動作するので、ウォッチはあくまで追加であって必須ではありません。ヘルスケアなどへのアクセス許可は、対応する機能をオンにしたときだけ求められます。設定手順、生体指標の全リスト、その他のウェアラブルに関する注意事項は<a href="/ja/support/apple-watch#biometrics">Apple Watch と生体指標</a>にあり、データのやり取りの詳細は<a href="/ja/support/apple-watch#apple-health">ヘルスケア</a>と<a href="/ja/support/apple-watch#other-wearables">その他のウェアラブル</a>のセクションにあります。</p>
+                        <p>これらはすべて、iPhone ではヘルスケア経由で入ってきます。Android では、HRV と手首皮膚温を除くすべてが<a href="/ja/support/android#health-connect">ヘルスコネクト</a>経由で入ってきます。Snore Timeline はそこからウォッチの生体指標を読み取り、マイクへのアクセスだけでも完全に動作するので、ウォッチはあくまで追加であって必須ではありません。ヘルスケアなどへのアクセス許可は、対応する機能をオンにしたときだけ求められます。設定手順、生体指標の全リスト、その他のウェアラブルに関する注意事項は<a href="/ja/support/apple-watch#biometrics">Apple Watch と生体指標</a>にあり、データのやり取りの詳細は<a href="/ja/support/apple-watch#apple-health">ヘルスケア</a>と<a href="/ja/support/apple-watch#other-wearables">その他のウェアラブル</a>のセクションにあります。</p>
                         <figure class="support-figure support-figure--phone">
                             <picture>
-                                <source srcset="/support/img/ja/shot-biometrics.webp" type="image/webp">
-                                <img src="/support/img/shot-biometrics.png" alt="ウォッチの生体指標と音声指標が並んで表示された夜間サマリー" loading="lazy" width="600" height="1207">
+                                <source srcset="/support/img/ios/ja/shot-biometrics.webp" type="image/webp">
+                                <img src="/support/img/ios/ja/shot-biometrics.webp" alt="睡眠スコアのページの睡眠バイタル。Apple Watchによる安静時心拍数58 bpm、HRV 97 ms、呼吸数は毎分16.9回、血中酸素ウェルネス94%" loading="lazy" width="600" height="1304">
                             </picture>
-                            <figcaption>夜間サマリーでは、ウォッチの生体指標がアプリの音声指標の隣に並びます。</figcaption>
+                            <figcaption>睡眠スコアのページに表示されたウォッチの計測値。</figcaption>
                         </figure>
                     </div>
 
@@ -164,33 +164,33 @@
                         <h2>全体像を読み取る</h2>
                         <p>一つのシグナルだけでは、ほとんど何も分かりません。価値は、1夜分をまとめて読み取り、それを毎晩続けることから生まれます。次の順序でサマリーを確認してください：</p>
                         <ol>
-                            <li><strong>ハイプノグラムから始める。</strong>夜全体の形をつかみます。深い睡眠がいつ集中したか、朝方にレム睡眠がどれだけ増えたか、どこで目が覚めたか。Snore Timelineは一般的な目安として、深い睡眠を睡眠時間の約13〜23%、レム睡眠を約20〜25%としています。</li>
+                            <li><strong>ハイプノグラムから始める。</strong>睡眠スコアのページにあります。睡眠スコアのカードで<strong>詳細を見る</strong>をタップしてください。まず夜全体の形をつかみます。深い睡眠がいつ集中したか、朝方にレム睡眠がどれだけ増えたか、どこで目が覚めたか。Snore Timelineは一般的な目安として、深い睡眠を睡眠時間の約13〜23%、レム睡眠を約20〜25%としています。</li>
                             <li><strong>いびきと呼吸の乱れを重ねる。</strong><a href="/ja/support/episodes-and-events">エピソードリスト</a>を開き、騒がしい時間帯がどこに落ちたかを見ます。激しいいびきは浅いステージと重なっていましたか、それとも<a href="/ja/support/breathing-disruptions">呼吸の乱れ</a>のかたまりと重なっていましたか。タイムラインを使えば任意の瞬間にジャンプして再生できます。<a href="/ja/support/timeline-and-playback">タイムラインと再生</a>をご覧ください。</li>
                             <li><strong>生体指標を加える。</strong>ウォッチのSpO2が同じ時間帯に下がったか、騒がしい区間を通じて心拍数が高いままだったかを確認します。これらは気づいておくべき相関です。原因を証明するものではありません。</li>
-                            <li><strong>睡眠スコアを最後に読む。</strong>0〜100のスコアはこれらすべてを一つの数値にまとめます。睡眠時間が最も大きな比重を占め、7時間以上が理想とされます。深い睡眠とレム睡眠の割合、効率、寝つきの時間、覚醒回数、就寝時刻の一貫性、いびき、呼吸の乱れも反映されます。スコアバッジをタップすると要素ごとの内訳が出ます。<a href="/ja/support/sleep-score#score">睡眠スコア</a>のページで各入力を説明しています。</li>
+                            <li><strong>睡眠スコアを最後に読む。</strong>0〜100のスコアはこれらすべてを一つの数値にまとめます。睡眠時間が最も大きな比重を占め、7時間以上が理想とされます。深い睡眠とレム睡眠の割合、寝つきの時間、目が覚めていた時間、覚醒回数、就寝時刻の一貫性、いびき、呼吸の乱れも反映されます。睡眠スコアのカードで<strong>詳細を見る</strong>をタップすると要素ごとの内訳が出ます。<a href="/ja/support/sleep-score#score">睡眠スコア</a>のページで各入力を説明しています。</li>
                         </ol>
-                        <p>Snore Timelineは<a href="/ja/support/apple-watch#sleep-bank">睡眠バンク</a>も記録しています。睡眠バンクは1夜ごとの<a href="/ja/support/sleep-score#sleep-goal">睡眠目標</a>（変更しない限り7時間）と比べるので、一夜だけで判断せず、睡眠不足が積み上がる様子を確認できます。<a href="/ja/support/sleep-score#weekly-trends">週間トレンド</a>ビューと<a href="/ja/support/sleep-score#sleep-deficit">睡眠不足</a>のデータと組み合わせれば、1回の辛い夜に反応するのではなく、時間をかけた方向を読めます。</p>
+                        <p>Snore Timelineは<a href="/ja/support/apple-watch#sleep-bank">睡眠バンク</a>も記録しています。睡眠バンクは1夜ごとの<a href="/ja/support/sleep-score#sleep-goal">睡眠目標</a>（変更しない限り7時間）と比べるので、一夜だけで判断せず、睡眠不足が積み上がる様子を確認できます。<a href="/ja/support/sleep-score#weekly-trends">トレンド</a>では、バイタル、睡眠ステージ、<a href="/ja/support/sleep-score#sleep-deficit">睡眠不足</a>を数か月にわたってグラフで見られます。1回の辛い夜に反応するのではなく、どちらに向かっているかを読めます。</p>
                     </div>
 
                     <div class="privacy-section" id="analyze-trends-in-a-spreadsheet">
                         <h2>スプレッドシートでトレンドを分析する</h2>
-                        <p>アプリ内のトレンドはほとんどの疑問に答えますが、スプレッドシートを使えば独自の指標をグラフ化し、アプリの外で記録している情報と夜のデータを結びつけられます。Snore Timelineは1つのZIPにまとめたCSVファイルとしてデータをエクスポートします。次の手順でエクスポートを作成してください：</p>
+                        <p>トレンドは1週間、1年、または記録したすべての夜をグラフにするので、スプレッドシートは要らないかもしれません。アプリの外で記録している情報と夜のデータを結びつけたいときや、独自のグラフを作りたいときに使ってください。Snore Timelineは1つのZIPにまとめたCSVファイルとしてデータをエクスポートします。次の手順でエクスポートを作成してください：</p>
                         <ol>
-                            <li>エクスポート画面を開き、期間を選びます。過去7日間、過去30日間、または全期間。トレンド分析には「全期間」を選び、スプレッドシート内でフィルタリングします。</li>
+                            <li>夜を開き、上部の<strong>共有ボタン</strong>をタップして<strong>全期間</strong>を選びます。絞り込みはスプレッドシートの中でできます。</li>
                             <li>必要なカテゴリを選びます。それぞれが独立したCSVになります。<strong>夜間サマリー</strong>（1夜1行）、<strong>睡眠ステージ</strong>（スマートフォンとウォッチからの経時的なステージ）、<strong>検出されたイベント</strong>（いびき、寝言、咳、あえぎ、呼吸の乱れ）、<strong>Watchバイオメトリクス</strong>。</li>
-                            <li>レポートを生成し、「エクスポートを共有」をタップしてZIPをメール、メッセージ、AirDrop、またはクラウドドライブに送ります。ファイルはNumbers、Excel、またはGoogle Sheetsで開けます。</li>
+                            <li><strong>エクスポート</strong>をタップします。共有シートが開くので、ZIPをメール、メッセージ、AirDropで送ったり、クラウドドライブに保存したりできます。ファイルはNumbers、Excel、またはGoogle Sheetsで開けます。</li>
                         </ol>
-                        <p>多くの夜にわたるトレンドをグラフ化するなら、<strong>夜間サマリーCSV</strong>がメインのテーブルです。1夜1行で、列には夜（日付）、睡眠スコア、睡眠効率、総睡眠時間（秒）、入眠時間（秒）、浅い睡眠（秒）、深い睡眠（秒）、レム睡眠（秒）、無音（秒）、覚醒（秒）、WASO（秒）、覚醒回数、平均呼吸数（bpm）、エピソード数、最大ピーク（dB）、平均ピーク（dB）、いびきシグナル合計、あえぎイベント合計、咳イベント合計、寝言イベント合計、呼吸の乱れ合計などがあります。時間は秒単位なので、時間単位でグラフ化するには3600で割ってください。</p>
+                        <p>多くの夜にわたるトレンドをグラフ化するなら、<strong>夜間サマリーCSV</strong>がメインのテーブルです。1夜1行で、列には夜（日付）、睡眠スコア、睡眠効率、総睡眠時間（秒）、入眠時間（秒）、浅い睡眠（秒）、深い睡眠（秒）、レム睡眠（秒）、無音 (秒)、覚醒（秒）、WASO (秒)、覚醒回数、平均呼吸数（bpm）、エピソード数、いびきスコア、最大ピーク（dB）、平均ピーク（dB）、いびきシグナル合計、あえぎイベント合計、咳イベント合計、寝言イベント合計、呼吸の乱れ合計、1時間あたりの呼吸の乱れなどがあり、その後ろにも呼吸に関する列が続きます。時間は秒単位なので、時間単位でグラフ化するには3600で割ってください。</p>
                         <p>補足ファイルを使うと、さらに細かい粒度まで下りられます：</p>
                         <ul>
                             <li><strong>睡眠ステージCSV</strong>には、夜（日付）、ソース、ステージ、開始時刻、終了時刻、時間（秒）、理由、呼吸数（bpm）が含まれます。ソース列でそのステージがSnore Timelineからのものかウォッチからのものかがわかるので、両者を比較できます。</li>
-                            <li><strong>検出されたイベントCSV</strong>には、種類、タイムスタンプ、終了時刻、ピーク dB、ソース、無音開始、無音時間（秒）、回復強度（dB）が含まれます。無音と回復の列は、呼吸の乱れの行にだけ値が入ります。</li>
-                            <li><strong>Watchバイオメトリクス</strong>は2つのファイルで提供されます：個別の計測値のサンプルファイル（夜、ソース、指標、タイムスタンプ、値、単位）と、心拍数・HRV・SpO2・呼吸数・手首の皮膚温の1夜ごとのサマリーを含む集計ファイル。</li>
+                            <li><strong>検出されたイベントCSV</strong>には、種類、タイムスタンプ、終了時刻、ピーク dB、ソース、無音開始、無音時間（秒）、回復強度（dB）、無音、完全閉塞の可能性大、グループ、グループ内の順番、呼吸再開時の音、睡眠ステージが含まれます。無音開始と無音時間の列は呼吸の乱れの開始と長さを、最後の6列はその内容を表します。</li>
+                            <li><strong>Watchバイオメトリクス</strong>は2つのファイルで提供されます：個別の計測値のサンプルファイル（夜、ソース、指標、タイムスタンプ、値、単位）と、心拍数・SpO2・呼吸数（iPhone では HRV と手首皮膚温も）の1夜ごとのサマリーを含む集計ファイル。</li>
                         </ul>
                         <p>タイムスタンプはタイムゾーン付きのISO 8601形式（例：2024-01-15T22:30:45-08:00）で、夜の識別子はYYYY-MM-DD形式なので、並べ替えもフィルタリングもきれいに効きます。トレンドをグラフ化するには、x軸に夜（日付）、y軸に関心のある指標を置きます。たとえば、90日間の睡眠スコア、週ごとの呼吸の乱れの合計、総睡眠時間に占める深い睡眠の割合などです。全カラムのリファレンスと音声のバンドル設定は<a href="/ja/support/export-and-sharing#csv-files">エクスポートと共有</a>にあり、<a href="/ja/support/export-and-sharing#export-report">「レポートをエクスポート」</a>のセクションでファイルの作成方法を説明しています。</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">ヒント</span>
-                            <p>取得を自動化しましょう。スケジュールに沿ってエクスポートを開くショートカットを作れば、手作業なしでスプレッドシートを最新に保てます。<a href="/ja/support/siri-and-shortcuts">Siri・ショートカット・ウィジェット</a>をご覧ください。</p>
+                            <p>アプリを開かずに、毎晩のデータをフォルダに保存することもできます。手順は<a href="/ja/support/automate-exports">睡眠データを自動で保存する</a>にあります。ふだんの言葉で質問したいときは、<a href="/ja/support/analyze-with-ai">このガイド</a>を見ながら夜のデータをAIチャットに渡してください。</p>
                         </div>
                     </div>
 
@@ -198,7 +198,7 @@
                         <h2>限界について</h2>
                         <div class="callout callout--medical">
                             <span class="callout-label">重要</span>
-                            <p>このガイドのすべての指標は、自分の理解のための推定値です。どれも臨床的な測定値でも診断でもありません。Snore Timelineはステージ、呼吸数、呼吸の乱れを音から割り出し、心拍数とSpO2はコンシューマー向けウェアラブルから読み取ります。臨床の睡眠ステージ判定は脳波、眼球運動、筋活動を使いますが、音ではそれらを捉えられません。そのため音声ベースのステージ推定は、睡眠ポリグラフ検査との一致率がおおよそ70%前後で、それも保証されたものではありません。音から数える乱れのカウントは、聴き取れる回復音を伴わないイベントを取りこぼすので、控えめな下限値として扱ってください。このアプリは睡眠時無呼吸症候群も、その他のいかなる疾患も診断しません。トレンドが気になる場合、または日中の眠気、朝の頭痛に気づいた場合、あるいは誰かに呼吸が止まっていたと言われた場合は、録音データとエクスポートを医療機関と共有し、解釈は医師に委ねてください。</p>
+                            <p>このガイドのすべての指標は、自分の理解のための推定値です。どれも臨床的な測定値でも診断でもありません。Snore Timelineはステージ、呼吸数、呼吸の乱れを音から割り出し、心拍数とSpO2はコンシューマー向けウェアラブルから読み取ります。臨床の睡眠ステージ判定は脳波、眼球運動、筋活動を使いますが、音ではそれらを捉えられません。そのため音声ベースのステージ推定は、睡眠ポリグラフ検査との一致率がおおよそ70%前後で、それも保証されたものではありません。音から数える乱れの回数は、部分的な閉塞のほとんどを見逃し、呼吸が静かな人では聞き取れる音も少ないので、最小値として扱ってください。このアプリは睡眠時無呼吸症候群も、その他のいかなる疾患も診断しません。トレンドが気になる場合、または日中の眠気、朝の頭痛に気づいた場合、あるいは誰かに呼吸が止まっていたと言われた場合は、録音データとエクスポートを医療機関と共有し、解釈は医師に委ねてください。</p>
                         </div>
                         <p>複数の夜にわたって読み取ってください。1回の荒れた計測値は、騒がしい部屋やスマートフォンが遠すぎたことが原因であることが多く、睡眠そのものについては何も示していません。意味があるのはトレンドのほうです。ステージの<a href="/ja/support/sleep-stages#accuracy">精度に関する注意事項</a>と、ステージが<a href="/ja/support/sleep-stages#no-stages">表示されない場合</a>のガイダンスは、一つの数値を頼りにする前に読む価値があります。</p>
                     </div>
@@ -247,12 +247,13 @@
                     <li><a href="/ja/support/faq">よくある質問</a></li>
                     <li><a href="/ja/blog/">ガイド</a></li>
                     <li><a href="/ja/support/contact">お問い合わせ</a></li>
+                    <li><a href="/ja/tip">寄付する</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

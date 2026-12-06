@@ -82,9 +82,9 @@
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "首页", "item": "https://snoretimeline.com/zh/"},
-        {"@type": "ListItem", "position": 2, "name": "指南", "item": "https://snoretimeline.com/zh/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "无需订阅的睡眠追踪应用（2026）", "item": "https://snoretimeline.com/zh/blog/sleep-tracker-no-subscription"}
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://snoretimeline.com/zh/" },
+        { "@type": "ListItem", "position": 2, "name": "指南", "item": "https://snoretimeline.com/zh/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "无需订阅的睡眠追踪应用（2026）", "item": "https://snoretimeline.com/zh/blog/sleep-tracker-no-subscription" }
       ]
     }
     </script>
@@ -95,14 +95,14 @@
       "headline": "无需订阅的睡眠追踪应用（2026）",
       "description": "五款免费或一次性付费的 iPhone 睡眠追踪应用、各自的使用条件，以及哪些戒指和手表无需会员就能把睡眠发送到 Apple 健康。",
       "url": "https://snoretimeline.com/zh/blog/sleep-tracker-no-subscription",
-      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://snoretimeline.com/zh/blog/sleep-tracker-no-subscription"},
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://snoretimeline.com/zh/blog/sleep-tracker-no-subscription" },
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-11-08",
       "dateModified": "2026-11-08",
       "articleSection": "Compare",
       "inLanguage": "zh",
-      "author": {"@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about"},
-      "publisher": {"@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": {"@type": "ImageObject", "url": "https://snoretimeline.com/logo.png"}},
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/zh/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/zh/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/zh/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/zh/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } },
       "citation": [
         {"@type": "CreativeWork", "name": "Snore Timeline on the App Store", "url": "https://apps.apple.com/us/app/id6751759381"},
         {"@type": "CreativeWork", "name": "AutoSleep on the App Store", "url": "https://apps.apple.com/us/app/id1164801111"},
@@ -138,20 +138,55 @@
         {"@type": "CreativeWork", "name": "How to access your HRV data on Apple Health", "url": "https://www.ultrahuman.com/blog/how-to-access-your-hrv-data-on-apple-health/"},
         {"@type": "CreativeWork", "name": "Galaxy Watch and iPhone compatibility", "url": "https://www.samsung.com/us/support/answer/ANS10004668/"}
       ],
-      "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"]}
+      "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"] }
     }
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "有没有既无订阅、也完全没有购买项目的睡眠追踪应用？", "acceptedAnswer": {"@type": "Answer", "text": "有。Snore Timeline 没有任何 App 内购买项目；如果您有 Apple Watch，Apple 自带的“健康”App 也分文不取。一次性付费的选择见对比表。"}},
-        {"@type": "Question", "name": "没有会员，免费应用能读取我的 Oura 戒指吗？", "acceptedAnswer": {"@type": "Answer", "text": "Gen3 或 Ring 4 不行，因为 Oura 只为有效会员把数据发送到 Apple 健康。Gen2 戒指无需会员即可同步，其他品牌见可穿戴设备表。"}},
-        {"@type": "Question", "name": "Snore Timeline 会自动追踪睡眠吗？", "acceptedAnswer": {"@type": "Answer", "text": "会，前提是有手表或戒指：它们写入 Apple 健康的夜晚会自动出现在应用里。快捷指令自动化可以在就寝时间开始音频录制。"}},
-        {"@type": "Question", "name": "没有 Apple Watch 能免费追踪睡眠吗？", "acceptedAnswer": {"@type": "Answer", "text": "能，用一款在床边聆听或感知动作的手机应用。Snore Timeline 根据您的呼吸声估算睡眠阶段；摆放位置和设置见不戴手表的追踪。"}},
-        {"@type": "Question", "name": "哪款无需订阅的应用能录鼾声？", "acceptedAnswer": {"@type": "Answer", "text": "在这五款中，只有 Snore Timeline 录制声音。无需订阅的打鼾应用按费用对比了专门的鼾声录音应用。"}}
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "有没有既无订阅、也完全没有购买项目的睡眠追踪应用？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "有。Snore Timeline 没有任何 App 内购买项目；如果您有 Apple Watch，Apple 自带的“健康”App 也分文不取。一次性付费的选择见对比表。"
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "没有会员，免费应用能读取我的 Oura 戒指吗？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Gen3 或 Ring 4 不行，因为 Oura 只为有效会员把数据发送到 Apple 健康。Gen2 戒指无需会员即可同步，其他品牌见可穿戴设备表。"
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Snore Timeline 会自动追踪睡眠吗？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "会，前提是有手表或戒指：它们写入 Apple 健康的夜晚会自动出现在应用里。快捷指令自动化可以在就寝时间开始音频录制。"
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "没有 Apple Watch 能免费追踪睡眠吗？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "能，用一款在床边聆听或感知动作的手机应用。Snore Timeline 根据您的呼吸声估算睡眠阶段；摆放位置和设置见不戴手表的追踪。"
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "哪款无需订阅的应用能录鼾声？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "在这五款中，只有 Snore Timeline 录制声音。无需订阅的打鼾应用按费用对比了专门的鼾声录音应用。"
+                      }
+                }
+          ]
     }
     </script>
 </head>
@@ -511,6 +546,7 @@
                     <li><a href="/zh/support/faq">常见问题</a></li>
                     <li><a href="/zh/blog/">指南</a></li>
                     <li><a href="/zh/support/contact">联系我们</a></li>
+                    <li><a href="/zh/tip">捐赠</a></li>
                 </ul>
             </div>
         </div>

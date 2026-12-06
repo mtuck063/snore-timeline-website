@@ -82,9 +82,9 @@
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://snoretimeline.com/zh-Hant/"},
-        {"@type": "ListItem", "position": 2, "name": "指南", "item": "https://snoretimeline.com/zh-Hant/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "不用訂閱的睡眠追蹤 App（2026）", "item": "https://snoretimeline.com/zh-Hant/blog/sleep-tracker-no-subscription"}
+        { "@type": "ListItem", "position": 1, "name": "首頁", "item": "https://snoretimeline.com/zh-Hant/" },
+        { "@type": "ListItem", "position": 2, "name": "指南", "item": "https://snoretimeline.com/zh-Hant/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "不用訂閱的睡眠追蹤 App（2026）", "item": "https://snoretimeline.com/zh-Hant/blog/sleep-tracker-no-subscription" }
       ]
     }
     </script>
@@ -95,14 +95,14 @@
       "headline": "不用訂閱的睡眠追蹤 App（2026）",
       "description": "五款免費或一次買斷的 iPhone 睡眠追蹤 App、各自需要什麼，以及哪些戒指和手錶不需要會員資格就能把睡眠傳到「健康」App。",
       "url": "https://snoretimeline.com/zh-Hant/blog/sleep-tracker-no-subscription",
-      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://snoretimeline.com/zh-Hant/blog/sleep-tracker-no-subscription"},
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://snoretimeline.com/zh-Hant/blog/sleep-tracker-no-subscription" },
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-11-08",
       "dateModified": "2026-11-08",
       "articleSection": "Compare",
       "inLanguage": "zh-Hant",
-      "author": {"@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about"},
-      "publisher": {"@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": {"@type": "ImageObject", "url": "https://snoretimeline.com/logo.png"}},
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/zh-Hant/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/zh-Hant/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/zh-Hant/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/zh-Hant/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } },
       "citation": [
         {"@type": "CreativeWork", "name": "Snore Timeline on the App Store", "url": "https://apps.apple.com/us/app/id6751759381"},
         {"@type": "CreativeWork", "name": "AutoSleep on the App Store", "url": "https://apps.apple.com/us/app/id1164801111"},
@@ -138,20 +138,55 @@
         {"@type": "CreativeWork", "name": "How to access your HRV data on Apple Health", "url": "https://www.ultrahuman.com/blog/how-to-access-your-hrv-data-on-apple-health/"},
         {"@type": "CreativeWork", "name": "Galaxy Watch and iPhone compatibility", "url": "https://www.samsung.com/us/support/answer/ANS10004668/"}
       ],
-      "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"]}
+      "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr p"] }
     }
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "有沒有完全不用訂閱、也沒有任何購買項目的睡眠追蹤 App？", "acceptedAnswer": {"@type": "Answer", "text": "有。Snore Timeline 沒有任何形式的 App 內購買項目，而只要你有 Apple Watch，Apple 內建的「健康」App 也完全免費。一次買斷的選擇列在比較表中。"}},
-        {"@type": "Question", "name": "沒有會員資格，免費 App 能讀取我的 Oura 戒指嗎？", "acceptedAnswer": {"@type": "Answer", "text": "Gen3 或 Ring 4 不行，因為 Oura 只為有效會員把資料傳到「健康」App。Gen2 戒指不需要會員資格就能同步，其他品牌請見穿戴裝置表格。"}},
-        {"@type": "Question", "name": "Snore Timeline 會自動追蹤睡眠嗎？", "acceptedAnswer": {"@type": "Answer", "text": "會，搭配手錶或戒指時：它們寫入「健康」App 的夜晚會自動出現在 App 中。「捷徑」自動化可以在就寢時間開始錄音。"}},
-        {"@type": "Question", "name": "沒有 Apple Watch，可以免費追蹤睡眠嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以，用一款在床邊聆聽或感測動作的手機 App。Snore Timeline 從你的呼吸聲估算睡眠階段；擺放位置與設定請見不用手錶追蹤。"}},
-        {"@type": "Question", "name": "哪款不用訂閱的 App 會錄下打鼾聲？", "acceptedAnswer": {"@type": "Answer", "text": "這裡的五款中，只有 Snore Timeline 會錄音。不用訂閱的打鼾 App 依費用比較了專門的打鼾錄音 App。"}}
-      ]
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "有沒有完全不用訂閱、也沒有任何購買項目的睡眠追蹤 App？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "有。Snore Timeline 沒有任何形式的 App 內購買項目，而只要你有 Apple Watch，Apple 內建的「健康」App 也完全免費。一次買斷的選擇列在比較表中。"
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "沒有會員資格，免費 App 能讀取我的 Oura 戒指嗎？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Gen3 或 Ring 4 不行，因為 Oura 只為有效會員把資料傳到「健康」App。Gen2 戒指不需要會員資格就能同步，其他品牌請見穿戴裝置表格。"
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Snore Timeline 會自動追蹤睡眠嗎？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "會，搭配手錶或戒指時：它們寫入「健康」App 的夜晚會自動出現在 App 中。「捷徑」自動化可以在就寢時間開始錄音。"
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "沒有 Apple Watch，可以免費追蹤睡眠嗎？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "可以，用一款在床邊聆聽或感測動作的手機 App。Snore Timeline 從你的呼吸聲估算睡眠階段；擺放位置與設定請見不用手錶追蹤。"
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "哪款不用訂閱的 App 會錄下打鼾聲？",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "這裡的五款中，只有 Snore Timeline 會錄音。不用訂閱的打鼾 App 依費用比較了專門的打鼾錄音 App。"
+                      }
+                }
+          ]
     }
     </script>
 </head>
@@ -511,6 +546,7 @@
                     <li><a href="/zh-Hant/support/faq">常見問題</a></li>
                     <li><a href="/zh-Hant/blog/">指南</a></li>
                     <li><a href="/zh-Hant/support/contact">聯絡我們</a></li>
+                    <li><a href="/zh-Hant/tip">贊助</a></li>
                 </ul>
             </div>
         </div>

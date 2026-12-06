@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/it/support/how-detection-works",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-09-09",
-      "dateModified": "2026-11-07",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/it/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/it/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/it/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/it/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">Registrazione</span>
                     <h1 class="privacy-title">Come funziona il rilevamento dei suoni</h1>
                     <p class="privacy-updated">Cosa ascolta l'app, come decide e cosa significano i numeri.</p>
-                    <p class="article-meta">Di <a href="/it/about">Menelik Tucker</a> &middot; Pubblicato il <time datetime="2026-09-09">9 set 2026</time> &middot; Aggiornato il <time datetime="2026-11-07">7 nov 2026</time></p>
+                    <p class="article-meta">Di <a href="/it/about">Menelik Tucker</a> &middot; Pubblicato il <time datetime="2026-09-09">9 set 2026</time> &middot; Aggiornato il <time datetime="2026-12-28">28 dic 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -135,7 +135,7 @@
                             <li><strong>Risata</strong>. Nel sonno si ride.</li>
                             <li><strong>Suoni forti</strong>, tutto ciò che supera il rumore di fondo della tua stanza, o un livello che decidi tu. Più avanti ne parliamo <a href="#loud-sound-detection">meglio</a>.</li>
                         </ul>
-                        <p>Russamento, respiri affannosi e colpi di tosse formano il gruppo respiratorio. L'app segue anche la tua respirazione per tutta la notte. Se cala il silenzio per una decina di secondi o più e poi arriva un suono di ripresa nettamente più forte di quel silenzio, viene segnalato come un'interruzione respiratoria. <a href="/it/support/breathing-disruptions">Interruzioni respiratorie</a> le tratta come si deve.</p>
+                        <p>Russamento, respiri affannosi e colpi di tosse formano il gruppo respiratorio. L'app segue anche la tua respirazione per tutta la notte con un secondo modello, addestrato su registrazioni di laboratori del sonno, che segna i tratti di 8 secondi o più che sembrano vie aeree bloccate. Sono le interruzioni respiratorie, e <a href="/it/support/breathing-disruptions">Interruzioni respiratorie</a> le tratta come si deve.</p>
                         <p>Come fa allora a distinguere un russamento da un colpo di tosse? Ogni tipo di suono ha la sua impronta acustica. Il russamento concentra quasi tutta la sua energia nelle frequenze basse e medie, all'incirca tra 50 Hz e 3 kHz, e questo lo separa dalla voce, dai colpi di tosse e dal rumore della stanza. Il classificatore guarda sia la forma del suono sia la sua composizione in frequenza prima di decidersi per un'etichetta. La maggior parte del rumore di fondo non ne riceve nessuna.</p>
                         <p>A volte sbaglia. Quando due suoni si sovrappongono, o un piumone ne attutisce uno, un evento finisce nella categoria sbagliata. Se un'etichetta ti sembra strana, riascolta quel momento e giudica tu. E ricorda che tutto questo è analisi audio per una tua informazione personale. L'app non diagnostica l'apnea notturna né altro.</p>
                     </div>
@@ -192,11 +192,11 @@
 </svg>
                         <figcaption>L'audio viene classificato nel momento stesso in cui si verifica, sul tuo telefono. Ogni suono è etichettato in tempo reale, e niente di tutto ciò va da nessuna parte.</figcaption>
                     </figure>
-                        <p>Alcune app risparmiano batteria con il campionamento. Si attivano ogni tanto, ascoltano un istante e tornano a riposo, così tutto ciò che accade nel mezzo va perso. Snore Timeline ascolta di continuo, con il framework Sound Analysis di Apple sul telefono stesso. Ogni suono viene elaborato nel momento in cui si verifica, e nulla viene caricato. Per un confronto con le altre app per il russamento, vedi <a href="/it/blog/snoring-app-privacy-labels">quali app per il russamento raccolgono i tuoi dati</a>.</p>
+                        <p>Alcune app risparmiano batteria con il campionamento. Si attivano ogni tanto, ascoltano un istante e tornano a riposo, così tutto ciò che accade nel mezzo va perso. Snore Timeline ascolta di continuo, con un modello sonoro sul telefono stesso: il framework Sound Analysis di Apple su iPhone e YAMNet di Google su Android. Ogni suono viene elaborato nel momento in cui si verifica, e nulla viene caricato. Per un confronto con le altre app per il russamento, vedi <a href="/it/blog/snoring-app-privacy-labels">quali app per il russamento raccolgono i tuoi dati</a>.</p>
                         <p>Ne noterai due conseguenze:</p>
                         <ul>
                             <li><strong>Il rilevamento parte subito.</strong> Non c'è alcuna calibrazione né configurazione. Il primo russamento della notte conta quanto il centesimo.</li>
-                            <li><strong>La timeline non ha buchi.</strong> Poiché l'app non smette mai di ascoltare, un intervallo silenzioso significa che la stanza era silenziosa, e quegli intervalli alimentano l'analisi della respirazione e degli <a href="/it/support/sleep-stages">stadi del sonno</a>.</li>
+                            <li><strong>La timeline non ha buchi.</strong> Poiché l'app non smette mai di ascoltare, un intervallo silenzioso significa che la stanza era silenziosa, e quegli intervalli alimentano l'analisi della respirazione e degli <a href="/it/support/sleep-stages">fasi del sonno</a>.</li>
                         </ul>
                         <p>Tutto gira sul dispositivo. Il tuo audio non lascia mai il tuo telefono. L'<a href="/it/privacy">Informativa sulla privacy</a> chiarisce cosa significa in pratica.</p>
                         <p>Il rilevamento in tempo reale significa anche che l'app può intervenire mentre russi. <a href="/it/support/snore-nudge">Il Colpetto anti-russamento</a> riproduce un suono breve dal tuo iPhone, oppure ti tocca il polso tramite Apple Watch, appena il russamento viene confermato, e spesso basta questo per farti cambiare posizione. La maggior parte dei tracker può solo raccontartelo al mattino.</p>
@@ -213,6 +213,7 @@
                         <div class="callout callout--tip">
                             <span class="callout-label">Suggerimento</span>
                             <p>Lascia che sia la timeline a dirti da che parte andare. Tanti eventi sparsi che all'ascolto non danno nulla? Abbassa la sensibilità. Russamenti che senti nella registrazione e che l'app ha perso? Alzala. Bilanciata è un buon punto di partenza per quasi tutti.</p>
+                        <p>Su Android questa impostazione è <strong>Certezza del russamento</strong>, e funziona al contrario. I livelli sono <strong>Ogni indizio, Possibile, Bilanciato, Probabile e Certo</strong>. Spostati verso <strong>Ogni indizio</strong> per cogliere più russamento, e verso <strong>Certo</strong> per avere meno falsi rilevamenti.</p>
                         </div>
                     </div>
 
@@ -220,15 +221,15 @@
                         <h2>Decibel e colori delle frequenze</h2>
                         <p>Il volume compare in tutta l'app in dB SPL, su una scala che va da circa 28 dB (quasi silenzio) fino a 105 dB (fastidiosamente forte). Leggila come un misuratore di volume. Come riferimento approssimativo per il russamento:</p>
                         <ul>
-                            <li><strong>Sotto i 40 dB circa</strong>: russamento lieve</li>
+                            <li><strong>Sotto i 40 dB circa</strong>: russamento debole</li>
                             <li><strong>Da 40 a 48 dB</strong>: russamento leggero</li>
                             <li><strong>Da 48 a 56 dB</strong>: russamento udibile</li>
-                            <li><strong>56 dB e oltre</strong>: russamento forte</li>
+                            <li><strong>56 dB e oltre</strong>: russamento intenso</li>
                         </ul>
                         <p>Ogni episodio ha un livello di picco e uno medio. Prendi i numeri come riferimento personale. Un telefono sul comodino non è un fonometro tarato.</p>
                         <p>L'app sa quale microfono è in uso e corregge le letture mentre il telefono riproduce audio, per esempio musica o un podcast.</p>
                         <p>Ogni suono è un insieme di frequenze. La frequenza è la velocità con cui l'aria vibra, misurata in hertz (Hz). I suoni gravi vibrano lentamente e quelli acuti vibrano in fretta. Premi play, trascina il cursore e guarda l'onda stringersi man mano che il tono sale:</p>
-                        <figure class="pitch-demo" id="pitch-demo" data-band-low="Bassa" data-band-mid="Media" data-band-high="Alta"
+                        <figure class="pitch-demo" id="pitch-demo" data-band-low="Low" data-band-mid="Mid" data-band-high="High"
                                 aria-label="Trascina per cambiare l'altezza e vedere come una frequenza più alta vibra più velocemente">
                             <div class="pitch-stage"><canvas class="pitch-canvas" width="960" height="170"></canvas></div>
                             <div class="pitch-head">
@@ -237,7 +238,7 @@
                             </div>
                             <input type="range" class="pitch-slider" min="0" max="1000" value="300" aria-label="Trascina per cambiare l'altezza">
                             <div class="pitch-controls">
-                                <button type="button" class="pitch-play" aria-pressed="false" data-label-play="Riproduci" data-label-stop="Ferma">
+                                <button type="button" class="pitch-play" aria-pressed="false" data-label-play="Play" data-label-stop="Stop">
                                     <svg class="pitch-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                                     <svg class="pitch-pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
                                     <span class="pitch-play-label">Riproduci</span>
@@ -246,7 +247,7 @@
                             </div>
                             <figcaption>Le bande qui sotto usano la stessa scala. Le vibrazioni lente sono la banda bassa, quelle rapide la banda alta. Il russamento sta in fondo. Il debole sibilo di un'espirazione sta in cima. Servono cuffie o altoparlanti per sentirlo.</figcaption>
                         </figure>
-                        <p>Ingrandisci al massimo la forma d'onda e ogni barra si divide in tonalità di arancione sovrapposte, che mostrano dove si colloca l'energia di quel suono lungo la gamma di frequenze:</p>
+                        <p>Ingrandisci la forma d'onda finché ogni barra vale un secondo, un passo prima della vista più ravvicinata. Le barre senza suoni rilevati si dividono in tonalità di arancione sovrapposte, che mostrano dove si colloca l'energia lungo la gamma di frequenze:</p>
                         <ul>
                             <li><strong>Arancione scuro</strong>: frequenze basse, all'incirca da 50 a 250 Hz, il rombo profondo del russamento.</li>
                             <li><strong>Arancione medio</strong>: frequenze medie, circa da 250 a 1.500 Hz, armoniche e suoni vocalici.</li>
@@ -259,9 +260,9 @@
                                 <button class="wave-tab" type="button" data-clip="snoring" aria-pressed="false">Russamento</button>
                             </div>
                             <div class="wave-stage"><canvas class="wave-canvas" width="960" height="240"></canvas></div>
-                            <div class="wave-status" aria-live="polite" data-inhale="Inspirazione" data-exhale="Espirazione &mdash; più energia nella banda alta" data-idle="Premi play e segui ogni respiro"></div>
+                            <div class="wave-status" aria-live="polite" data-inhale="Inhale" data-exhale="Exhale. More energy in the high band" data-idle="Press play and follow each breath"></div>
                             <div class="wave-bar">
-                                <button type="button" class="wave-play" aria-pressed="false" data-label-play="Riproduci" data-label-stop="Pausa">
+                                <button type="button" class="wave-play" aria-pressed="false" data-label-play="Play" data-label-stop="Pause">
                                     <svg class="wave-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                                     <svg class="wave-pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
                                     <span class="wave-play-label">Riproduci</span>
@@ -273,24 +274,24 @@
                                     <span class="wave-key" data-band="low">Bassa</span>
                                 </span>
                             </div>
-                            <figcaption>Due registrazioni reali, colorate come l'app dipinge la forma d'onda, con ogni barra suddivisa in energia bassa, media e alta. Premi play e segui la linea. Nella clip della respirazione la banda alta brillante si alza a ogni espirazione, anche se il suono resta soffuso. Nella clip del russamento prende il sopravvento la banda bassa scura. Quando quel ritmo della banda alta si interrompe, è questo che indica una possibile <a href="/it/support/breathing-disruptions">interruzione respiratoria</a>.</figcaption>
+                            <figcaption>Due registrazioni reali, colorate come l'app dipinge la forma d'onda, con ogni barra suddivisa in energia bassa, media e alta. Premi play e segui la linea. Nella clip della respirazione la banda alta brillante si alza a ogni espirazione, anche se il suono resta soffuso. Nella clip del russamento prende il sopravvento la banda bassa scura.</figcaption>
                         </figure>
-                        <p>Per la respirazione la banda alta brillante è quella che conta. Ogni espirazione produce un debole sibilo, un morbido &#8220;sss&#8221;, e quel sibilo sta in cima alla banda alta. Snore Timeline lo segue per tracciare la tua respirazione per tutta la notte, e su questo tracciamento si basano il <a href="/it/support/breathing-disruptions">rilevamento delle interruzioni respiratorie</a> e le <a href="/it/support/sleep-stages">stime delle fasi del sonno</a>. È anche il motivo per cui un telefono troppo lontano, o una stanza rumorosa, indebolisce entrambe le funzioni. Il sibilo è tenue, quindi è la prima cosa a sparire.</p>
+                        <p>Per la respirazione la banda alta brillante è quella che conta. Ogni espirazione produce un debole sibilo, un morbido &#8220;sss&#8221;, e quel sibilo sta in cima alla banda alta. Snore Timeline lo segue per tracciare la tua respirazione per tutta la notte, e su questo tracciamento si basano le <a href="/it/support/sleep-stages">stime delle fasi del sonno</a>. Un modello separato trova le <a href="/it/support/breathing-disruptions">interruzioni respiratorie</a>. È anche il motivo per cui un telefono troppo lontano, o una stanza rumorosa, indebolisce entrambe le funzioni. Il sibilo è tenue, quindi è la prima cosa a sparire.</p>
                         <p>Il dettaglio delle frequenze lo trovi solo sulle barre da 1 secondo, un passo fuori dalla <a href="/it/support/timeline-and-playback#real-time-view">vista in tempo reale</a>. Ai livelli di zoom più ampi le barre sono in tinta unita. <a href="/it/support/timeline-and-playback#reading-the-waveform">Timeline &amp; Riproduzione</a> tratta la lettura della forma d'onda nel suo insieme.</p>
-                        <div class="callout callout--tip"><span class="callout-label">Prova</span><p>Ingrandisci al massimo un tratto silenzioso della tua notte e cerca brevi raffiche di arancione brillante con quasi nulla sotto. Quella è la tua respirazione.</p></div>
+                        <div class="callout callout--tip"><span class="callout-label">Prova</span><p>Ingrandisci fino alle barre da 1 secondo in un tratto silenzioso della tua notte e cerca brevi raffiche di arancione brillante con quasi nulla sotto. Quella è la tua respirazione.</p></div>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/it/shot-frequency-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-frequency-full.png" alt="Schermata completa dell'app" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/it/shot-frequency-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/it/shot-frequency-full.webp" alt="Snore Timeline con il player aperto sulle barre da 1 secondo durante un episodio" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:0.0%;top:7.6%;width:100.0%;height:21.3%"></span>
+                                <span class="magnify-region" style="left:3.2%;top:40.2%;width:93.8%;height:18.4%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Ingrandito</span>
                                 <picture>
-                                    <source srcset="/support/img/it/shot-frequency.webp" type="image/webp">
-                                    <img src="/support/img/shot-frequency.png" alt="Forma d'onda ingrandita con bande di frequenza arancioni sovrapposte durante un episodio di russamento" loading="lazy" width="900" height="385">
+                                    <source srcset="/support/img/ios/it/shot-frequency.webp" type="image/webp">
+                                    <img src="/support/img/ios/it/shot-frequency.webp" alt="Barre da 1 secondo in tonalità di arancione sovrapposte, con barre rosa dove l'app ha sentito russare" loading="lazy" width="1000" height="476">
                                 </picture>
                                 <figcaption>Colori delle frequenze sulle barre da 1 secondo.</figcaption>
                             </div>
@@ -299,20 +300,20 @@
 
                     <div class="privacy-section" id="loud-sound-detection">
                         <h2>Rilevamento suoni forti</h2>
-                        <p>Di russamento e sonniloquio si occupa il classificatore da solo. Il Rilevamento suoni forti serve per tutto il resto. Crea un episodio ogni volta che un suono supera una soglia di volume, qualunque cosa poi risulti essere. Così si raccolgono i rumori che il classificatore non sa nominare, come un sonniloquio sussurrato troppo debole per contare come parlato, il digrignamento dei denti, il fruscio quando ti giri, o qualsiasi altra cosa sia successa nella stanza. È disattivato per impostazione predefinita. Attivalo nelle Impostazioni, oppure dall'interruttore nella scheda <em>La tua prima notte</em> prima della tua prima notte completa.</p>
-                        <p>La soglia ha due modalità, che si scelgono in <strong>Modalità soglia</strong> nelle Impostazioni:</p>
+                        <p>Di russamento e sonniloquio si occupa il classificatore da solo. Il Rilevamento suoni forti serve per tutto il resto. Crea un episodio ogni volta che un suono supera una soglia di volume, qualunque cosa poi risulti essere. Così si raccolgono i rumori che il classificatore non sa nominare, come un sonniloquio sussurrato troppo debole per contare come parlato, il digrignamento dei denti, il fruscio quando ti giri, o qualsiasi altra cosa sia successa nella stanza. È disattivato per impostazione predefinita. Attivalo nelle Impostazioni, sotto <strong>Suoni forti</strong>, oppure dall'interruttore nella scheda <em>La tua prima notte</em> prima della tua prima notte completa.</p>
+                        <p>La soglia ha due modalità, che si scelgono in <strong>Soglia</strong> nella stessa pagina:</p>
                         <ul>
                             <li><strong>Automatico</strong>, quella predefinita. L'app misura il rumore di fondo della tua stanza mentre registri e imposta la soglia 5 dB più in alto, così il ronzio costante di una stanza normale non la fa scattare. Il livello di fondo è la base silenziosa della notte, il livello sopra cui la stanza resta il 90% del tempo, conteggiato tra 28 e 45 dB. L'app lo rimisura ogni minuto, così un ventilatore che parte o una finestra che si apre la alzano e una stanza più silenziosa la abbassa, e ogni notte riparte dall'ultima notte misurata. Le Impostazioni mostrano il livello misurato, da quale notte arriva e i dB a cui corrisponde.</li>
                             <li><strong>Fisso</strong>. Un cursore in dB che imposti tu, per quando vuoi la stessa linea ogni notte. Se avevi impostato un livello prima che esistesse Automatico, sei ancora su Fisso a quel livello.</li>
                         </ul>
                         <p>Più la stanza è silenziosa, più in basso si assesta la soglia e più cose catturi. Una camera silenziosa a 28 dB porta la linea a 33 dB.</p>
-                        <p>Ogni episodio di Suono forte mostra la stanza in cui è avvenuto. La scheda riporta il livello della stanza, per esempio <em>34 dB ambiente</em>, e i dettagli dell'episodio aggiungono <strong>Rumore di fondo dell'ambiente</strong> e <strong>Soglia di rilevamento</strong>, per esempio «Automatica: 5 dB sopra il rumore di fondo dell'ambiente al momento dell'attivazione (34 dB).» Gli episodi registrati prima di questa aggiunta mostrano il rumore di fondo senza la riga della soglia.</p>
+                        <p>Ogni episodio di Suono forte mostra la stanza in cui è avvenuto. La scheda riporta il livello della stanza, per esempio <em>Ambiente 34 dB</em>, e la pagina dell'episodio aggiunge <strong>Rumore di fondo dell'ambiente</strong> e <strong>Soglia di rilevamento</strong>, per esempio «Automatica: 5 dB sopra il rumore di fondo dell'ambiente al momento dell'attivazione (34 dB).» Gli episodi registrati prima di questa aggiunta mostrano il rumore di fondo senza la riga della soglia.</p>
                         <figure class="support-figure support-figure--card">
                             <picture>
-                                <source srcset="/support/img/it/shot-loud-room.webp" type="image/webp">
-                                <img src="/support/img/shot-loud-room.png" alt="Una scheda di episodio di Rumore forte con 105 dB di picco, 94 dB di media e 36 dB ambiente, e i dettagli Analisi del volume con Volume di picco e Volume medio" loading="lazy" width="603" height="600">
+                                <source srcset="/support/img/ios/it/shot-loud-room.webp" type="image/webp">
+                                <img src="/support/img/ios/it/shot-loud-room.webp" alt="Una scheda di episodio Suoni forti: 5:41, 2 minuti e 11 secondi, picco di 105 dB, 23 suoni, Ambiente 36 dB" loading="lazy" width="1000" height="346">
                             </picture>
-                            <figcaption>Un episodio di Suono forte con il livello della stanza. Questo è precedente alla riga della soglia, quindi mostra solo il rumore di fondo.</figcaption>
+                            <figcaption>Un suono forte in una stanza silenziosa. La scheda mostra il picco e il livello della stanza.</figcaption>
                         </figure>
                         <p>Ogni tanto vedrai finire tra i Suoni forti cose che eri sicuro fossero russamenti. Succede quando il rumore di fondo copre gli schemi respiratori su cui si appoggia il classificatore del russamento. Gli serve un segnale pulito per chiamare russamento qualcosa, e una volta che una stanza supera i 45 dB circa a riposo, più suoni vengono registrati come segnali di suoni forti invece che come russamento. La sezione successiva spiega cosa farci.</p>
                     </div>
@@ -329,23 +330,23 @@
                         <p>Quando il rumore non lo controlli, in una camera d'albergo per esempio, sfrutta quello che hai:</p>
                         <ul>
                             <li><strong>Avvicina il telefono alla testa</strong> in modo che la tua respirazione resti udibile sopra il ronzio. <a href="/it/support/getting-started#placement">Primi passi</a> tratta il posizionamento.</li>
-                            <li><strong>Aumenta la <a href="#confidence">sensibilità</a></strong> così che l'app raccolga ancora i suoni più deboli attraverso il rumore di fondo.</li>
+                            <li><strong>Aumenta la <a href="#confidence">sensibilità</a></strong> così che l'app raccolga ancora i suoni più deboli attraverso il rumore di fondo. Su Android sposta Certezza del russamento verso <strong>Ogni indizio</strong>.</li>
                         </ul>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/it/shot-loud-full.webp" type="image/webp">
-                                    <img src="/support/img/shot-loud-full.png" alt="Schermata completa dell'app" loading="lazy" width="600" height="1207">
+                                    <source srcset="/support/img/ios/it/shot-loud-full.webp" type="image/webp">
+                                    <img src="/support/img/ios/it/shot-loud-full.webp" alt="La pagina di un episodio di suono forte in Snore Timeline" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:67.6%;width:96.0%;height:23.9%"></span>
+                                <span class="magnify-region" style="left:1.9%;top:14.2%;width:96.1%;height:30.8%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Ingrandito</span>
                                 <picture>
-                                    <source srcset="/support/img/it/shot-loud.webp" type="image/webp">
-                                    <img src="/support/img/shot-loud.png" alt="Episodio di suoni forti rilevati con decibel di picco e medi e badge Segnali di suoni forti" loading="lazy" width="1000" height="500">
+                                    <source srcset="/support/img/ios/it/shot-loud.webp" type="image/webp">
+                                    <img src="/support/img/ios/it/shot-loud.webp" alt="Suoni forti rilevati nell'arco di oltre un minuto, con la forma d'onda, un picco di 47 dB e una media di 42 dB" loading="lazy" width="1000" height="697">
                                 </picture>
-                                <figcaption>Una notte registrata con un livello di rumore di fondo superiore a 45 dB.</figcaption>
+                                <figcaption>La pagina di un episodio di suono forte.</figcaption>
                             </div>
                         </figure>
                     </div>
@@ -394,13 +395,14 @@
                     <li><a href="/it/support/faq">FAQ</a></li>
                     <li><a href="/it/blog/">Guide</a></li>
                     <li><a href="/it/support/contact">Contatti</a></li>
+                    <li><a href="/it/tip">Dona</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Tutti i diritti riservati.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
     <script src="/support/pitch-demo.js"></script>
     <script>SnorePitch.init('#pitch-demo');</script>
     <script src="/support/breath-demo.js?v=2"></script>

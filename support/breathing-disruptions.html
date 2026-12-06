@@ -64,7 +64,7 @@
       "url": "https://snoretimeline.com/support/breathing-disruptions",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-31",
       "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
       "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
@@ -104,7 +104,7 @@
                     <span class="support-eyebrow">Your results</span>
                     <h1 class="privacy-title">Breathing Disruption Detection</h1>
                     <p class="privacy-updated">What the app listens for, how accurate it is, and how to read the numbers.</p>
-                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-06-13">13 Jun 2026</time> &middot; Updated <time datetime="2026-11-14">14 Nov 2026</time></p>
+                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-06-13">13 Jun 2026</time> &middot; Updated <time datetime="2026-12-31">31 Dec 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -116,6 +116,7 @@
                             <li><a href="#accuracy">How accurate it is</a></li>
                             <li><a href="#metrics">Reading your number</a></li>
                             <li><a href="#card">What the card shows</a></li>
+                            <li><a href="#compare-watch">Compare with Apple Watch</a></li>
                             <li><a href="#timeline-markers">On your timeline</a></li>
                             <li><a href="#older-nights">Nights from before the update</a></li>
                             <li><a href="#gasps">Gasps vs. breathing disruptions</a></li>
@@ -161,13 +162,26 @@
 
                     <div class="privacy-section" id="accuracy">
                         <h2>How accurate it is</h2>
-                        <p>These numbers come from sleep-lab testing on people who snore or breathe loud enough for the phone to hear, which is who Snore Timeline is built for.</p>
+                        <p><strong>A mark is almost always real. A missing mark tells you little.</strong> The app marks a disruption only when the signs are clear, so it gets few wrong and misses many.</p>
+                        <p>I compared the app's detector with sleep-lab recordings, where sensors at the nose showed when the airway was blocked. The results depend on how severe a person's sleep apnea is:</p>
+                        <div role="region" aria-labelledby="cap-dis-accuracy" tabindex="0" class="cmp-table-wrap">
+                        <table class="cmp-table cmp-table--fit">
+                            <caption id="cap-dis-accuracy">Detector results on sleep-lab recordings.</caption>
+                            <thead><tr><th scope="col">Result</th><th scope="col">71 people, most with severe sleep apnea</th><th scope="col">13 people with milder sleep apnea</th></tr></thead>
+                            <tbody>
+                                <tr><td>Marks that matched a real blockage</td><td>99%</td><td>About 94%</td></tr>
+                                <tr><td>Full blockages the app found</td><td>About 60%</td><td>About 20%</td></tr>
+                                <tr><td>Partial blockages the app found</td><td>About 10%</td><td>About 4%</td></tr>
+                            </tbody>
+                        </table>
+                        </div>
+                        <p>In a full blockage, almost no air gets through. In a partial one, the airway narrows without closing.</p>
                         <ul>
-                            <li><strong>When it marks a disruption, it's right 99% of the time.</strong> Sensors at the nose showed the airway was fully or partly blocked at that moment.</li>
-                            <li><strong>It finds about 60% of full blockages,</strong> but few partial ones, where the airway narrows without closing.</li>
-                            <li><strong>Treat your number as a minimum.</strong> A sleep study counts full and partial blockages, so in testing it found about 3 times as many as the app. For people whose airway mostly closes fully it was closer to 1.5 times. In testing the app never counted more than the sleep study did.</li>
+                            <li><strong>Treat your number as a minimum.</strong> In the first group, the sleep study typically counted about 3 times as many disruptions as the app. The gap is wider in milder cases.</li>
+                            <li><strong>A low number doesn't rule out sleep apnea.</strong> One person in the milder group had 57 full blockages in the lab, and the app marked none.</li>
+                            <li><strong>Quiet breathing hides disruptions.</strong> The app can't mark a sound the phone doesn't pick up.</li>
                         </ul>
-                        <p>If you breathe quietly, or your airway mostly narrows rather than closes, the app hears less and misses more. Your trend across many nights tells you more than any single night.</p>
+                        <p>The recordings came from lab microphones. I haven't compared a phone on a nightstand with a sleep study, so your results may differ. Your trend across many nights tells you more than any single night.</p>
                     </div>
 
                     <div class="privacy-section" id="metrics">
@@ -190,33 +204,52 @@
 
                     <div class="privacy-section" id="card">
                         <h2>What the card shows</h2>
-                        <p>The breathing disruption card sits under the <a href="/support/snore-score">Snore Score</a> in your nightly summary. Tap the Snore Score header to open it. Below the rate and band you'll find:</p>
+                        <p>The breathing disruption card sits under the <a href="/support/snore-score">Snore Score</a> in your nightly summary. Tap <strong>View Breakdown</strong> on the Snore Score card to open it. Below the rate and band you'll find:</p>
                         <ul>
                             <li><strong>Clusters.</strong> Disruptions that came within 2 minutes of each other, with the total and the longest cluster.</li>
                             <li><strong>Time disrupted.</strong> The share of your sleep spent in a disruption.</li>
                             <li><strong>Typical length</strong> and the longest one, plus a breakdown of how long they lasted: 8 to 15, 15 to 25, 25 to 40, and 40 seconds or more.</li>
                             <li><strong>Through the night.</strong> A bar for every 15 minutes, with REM sleep shaded if you wore an Apple Watch. Tap a bar to see only those disruptions and play them.</li>
-                            <li><strong>The list.</strong> Each disruption reads like "14 silent seconds, then a gasp" or "11 seconds of choked snoring". The strongest ones carry the label <strong>Likely a full airway blockage</strong>: silent for 15 seconds or more, or ended with a loud gasp. Tap play to hear it or jump to that moment on the timeline.</li>
+                            <li><strong>The list.</strong> Each disruption reads like "14 silent seconds, then a gasp" or "11 seconds of choked snoring". The strongest ones carry the label <strong>Likely a full airway blockage</strong>: silent for 15 seconds or more, or silent and ended with a loud breath or gasp. Tap play to hear it or jump to that moment on the timeline.</li>
                             <li><strong>REM sleep.</strong> With 20 minutes or more of Apple Watch REM, the card shows whether your disruptions bunched up in dreaming sleep or spread across the night.</li>
                             <li><strong>Blood oxygen.</strong> Your lowest and average reading, if your <a href="/support/apple-watch#biometrics">Apple Watch</a> recorded it.</li>
                         </ul>
                         <p>The "How are breathing disruptions detected?" button under the card opens the full explanation in the app.</p>
                     </div>
 
+                    <div class="privacy-section" id="compare-watch">
+                        <h2>Compare with Apple Watch</h2>
+                        <p>Apple Watch Series 9 or later, Ultra 2 or later, and SE 3 record a nightly reading that Apple calls Breathing Disturbances. If yours does, a <strong>Compare with Apple Watch</strong> card below the disruption card puts that reading next to Snore Timeline's:</p>
+                        <ul>
+                            <li><strong>Two hourly rates</strong> for the night, one from your watch and one from your recording.</li>
+                            <li><strong>A one-line verdict</strong>: Snore Timeline agrees, counted more, or counted fewer.</li>
+                            <li><strong>A chart of your last 30 nights.</strong> Tap a night to see its two numbers.</li>
+                        </ul>
+                        <p>Expect the numbers to differ. The watch measures small wrist movements. Snore Timeline listens for snoring or breathing that cuts out. Two readings that rise on the same nights tell you more than two that match exactly.</p>
+                        <p>The watch's reading reaches Apple Health some hours after you wake, so the card can say <strong>Waiting</strong> in the morning. If you don't see the card, tap <strong>Re-import history</strong> in Settings under Apple Health and allow the new data type.</p>
+                    </div>
+
                     <div class="privacy-section" id="timeline-markers">
                         <h2>On your timeline</h2>
-                        <p>Each disruption shows on the waveform as a faint pale-purple band at every zoom level, so you can scan a whole night and spot clusters. On the snoring chart, tap a disruption to see whether the airway was likely fully blocked, how long airflow stopped, what sound breathing restarted with, and your nearest blood oxygen and sleep stage. <a href="/support/timeline-and-playback#playback">Playing it back</a> lands differently than reading a number, and the audio is what makes it worth bringing to a doctor.</p>
+                        <p>Each disruption shows on the waveform as a faint pale-purple band at every zoom level, so you can scan a whole night and spot clusters. Under the snoring chart, tap <strong>Breathing Disruptions</strong> and step through them with the arrows to see whether the airway was likely fully blocked, how long airflow stopped, what sound breathing restarted with, and your nearest blood oxygen and sleep stage. <a href="/support/timeline-and-playback#playback">Playing it back</a> lands differently than reading a number, and the audio is what makes it worth bringing to a doctor.</p>
+                        <figure class="support-figure support-figure--card">
+                            <picture>
+                                <source srcset="/support/img/ios/shot-disruption-detail.webp" type="image/webp">
+                                <img src="/support/img/ios/shot-disruption-detail.png" alt="Disruption 1 of 2 at 2:38:55 AM: airflow obstructed for 12 seconds, breathing restarted with a loud snort, light sleep, nearest blood oxygen 92% three minutes after" loading="lazy" width="1000" height="366">
+                            </picture>
+                            <figcaption>One disruption, with the arrows to step to the next.</figcaption>
+                        </figure>
                     </div>
 
                     <div class="privacy-section" id="older-nights">
                         <h2>Nights from before the update</h2>
-                        <p>The earlier detector only counted a long silence followed by a gasp, so it found far fewer disruptions. Nights recorded before the update keep their old counts and old card, marked "Recorded with the earlier detector". Their audio is gone, so they can't be checked again. Expect your numbers to jump on new nights. That's the old detector undercounting, not your breathing getting worse. Compare recent nights with each other, not with older ones. The <a href="/support/android">Android app</a> still uses the earlier detector.</p>
+                        <p>The earlier detector only counted a long silence followed by a gasp, so it found far fewer disruptions. Nights recorded before the update keep their old counts and old card, marked "Recorded with the earlier detector". Their audio is gone, so they can't be checked again. Expect your numbers to jump on new nights. That's the old detector undercounting, not your breathing getting worse. Compare recent nights with each other, not with older ones. The <a href="/support/android">Android app</a> uses the new model too.</p>
                     </div>
 
                     <div class="privacy-section" id="gasps">
                         <h2>Gasps vs. breathing disruptions</h2>
                         <p>A gasp is one sound, a sudden forceful breath in, and the app still logs it as its own event on the timeline. A breathing disruption is the whole blocked stretch. When a disruption ends with a gasp, cough, loud snort or loud breath, the list names it, so you can see which gasps followed a blockage. <a href="/support/episodes-and-events#event-types">Episodes &amp; Events</a> covers gasps with the other event types.</p>
-                        <p>Disruptions also feed into your <a href="/support/sleep-score#sleep-factors">sleep score</a> and show in your <a href="/support/sleep-score#weekly-trends">Weekly Summary</a> and factor comparisons.</p>
+                        <p>Disruptions also feed into your <a href="/support/sleep-score#sleep-factors">sleep score</a> and show in <a href="/support/sleep-score#weekly-trends">Trends</a> and in factor comparisons. The Trends card charts your hourly rate, and breaks down how many were likely fully blocked, how long they lasted and how often they came in clusters.</p>
                     </div>
 
                     <div class="privacy-section" id="cpap">
@@ -231,7 +264,7 @@
                         <p>The model was trained and tested on <a href="https://doi.org/10.1038/s41597-021-00977-w" rel="noopener noreferrer">PSG-Audio</a> sleep-lab recordings, and the app has not been clinically validated.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tip</span>
-                            <p>Put your phone on the nightstand near your head, not under a pillow or blanket, and turn off loud fans and white noise if you can. Wear your Apple Watch to add sleep stages and blood oxygen. The <a href="/support/getting-started#placement">placement guide</a> covers the setup.</p>
+                            <p>Put your phone on the nightstand near your head, not under a pillow or blanket, and turn off loud fans and white noise if you can. Wear your Apple Watch to add sleep stages and blood oxygen. On Android, wear a watch or ring that shares them with Health Connect. The <a href="/support/getting-started#placement">placement guide</a> covers the setup.</p>
                         </div>
                     </div>
 
@@ -289,12 +322,13 @@
                     <li><a href="/support/faq">FAQ</a></li>
                     <li><a href="/blog/">Guides</a></li>
                     <li><a href="/support/contact">Contact</a></li>
+                    <li><a href="/tip">Donate</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

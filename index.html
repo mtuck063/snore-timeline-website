@@ -78,9 +78,9 @@
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
-    <link rel="preload" href="/hero-tour-poster.webp?v=10" as="image" type="image/webp" fetchpriority="high">
+    <link rel="preload" href="/hero/night-poster.webp?v=3" as="image" type="image/webp" fetchpriority="high">
 
-    <link rel="stylesheet" href="styles.css?v=34">
+    <link rel="stylesheet" href="styles.css?v=37">
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -118,7 +118,7 @@
           "@context": "https://schema.org",
           "@type": "MobileApplication",
           "name": "Snore Timeline",
-          "description": "Snore and sleep talking recorder with on-device sleep talk transcription, a smart alarm that wakes you in light sleep, a nightly sleep and recovery score, sleep stages, breathing pause detection, and Apple Watch snore nudges. Works with Apple Watch, Oura, Garmin, Whoop, and Ultrahuman through Apple Health. Complete privacy, all processing on-device.",
+          "description": "Snore and sleep talking recorder with on-device sleep talk transcription, a smart alarm that wakes you in light sleep, a nightly sleep and recovery score, sleep stages, breathing pause detection, and Apple Watch snore nudges. Works with Apple Watch, Oura, Garmin, Whoop, and Ultrahuman through Apple Health or Health Connect. Complete privacy, all processing on-device.",
           "applicationCategory": "HealthApplication",
           "operatingSystem": "iOS, Android, watchOS",
           "offers": {
@@ -150,29 +150,35 @@
                 "Custom Alarm Sounds: Import an Audio File or Record Your Own",
                 "Nightly Sleep Score (0 to 100)",
                 "Nightly Snore Score (0 to 100) from Snoring Duration, Loudness, and Snore Rate",
-                "Nightly Recovery Score from HRV, Resting Heart Rate, Heart Rate Dip, SpO2, and Wrist Temperature",
+                "Nightly Recovery Score from HRV, Resting Heart Rate, Heart Rate Dip, SpO2, and Wrist Temperature (HRV and Temperature on iPhone)",
                 "Overnight Vitals Rated Against Your Own 28-Night Baseline",
                 "Sleep Stage Estimation from Breathing Audio (Awake, Light, Deep, REM)",
-                "Snore Nudge: A Sound, iPhone Vibration, or Wrist Tap When You Snore",
+                "Snore Nudge: A Sound, Phone Vibration, or Wrist Tap When You Snore",
                 "Snore Nudge Levels: Nudge on Every Snore or Only on Significant Snoring",
                 "One Nudge Length, 2 to 30 Seconds, for the Tone, the Vibration and the Wrist Taps",
-                "Silent Wrist Taps on Apple Watch, Garmin, Fitbit, Huawei, and Other Watches That Show iPhone Notifications",
+                "Silent Wrist Taps on Apple Watch, Garmin, Fitbit, Huawei, and Other Watches That Show Phone Notifications",
                 "App Store Privacy Label: Data Not Collected. On-Device Processing, No Account",
-                "Works with Apple Watch, Oura, Garmin, Whoop, and Ultrahuman Through Apple Health",
+                "Works with Apple Watch, Oura, Garmin, Whoop, and Ultrahuman Through Apple Health or Health Connect",
                 "Apple Watch App with Sleep Score Complication and Silent Wrist-Tap Alarm",
                 "Snoring Episodes Grouped with Duration and Intensity",
-                "Snores-Per-Minute Charts and Weekly Trends",
+                "Snores-Per-Minute Charts for Each Night",
+                "Trends for Snoring, Breathing, Sleep and Vitals by Week, Month, Year or All Nights",
+                "Sleep Factor Comparisons: Nights With and Without Each Change You Try",
+                "Nap Recording with an Alarm and Its Own Summary",
+                "Home Screen Widgets with Your Score, Time Asleep, Week and Sleep Balance",
+                "Two-Column iPad Layout, Split View and Stage Manager",
+                "Backup and Restore to Move Every Night to a New Phone of the Same Kind",
                 "Loud Sound Detection with an Automatic Threshold Set 5 dB Above Your Room",
                 "Recording Status in the Dynamic Island and Lock Screen, with One-Tap Stop, Start Now During the Delay, and One-Tap Resume",
                 "Tonight Page with a Bedtime Countdown and Checks Before You Sleep",
                 "Sleep Factor Guides with Trial Lengths for Common Snoring Fixes",
                 "Enhanced Audio Playback",
                 "Sleep Bank: Weekly Sleep Deficit Against Your Own Sleep Goal (6 to 10 Hours)",
-                "Export CSV Data and Audio for 7 Days, 30 Days, or All Time",
-                "Live Heart Rate and HRV During Recording",
+                "Export CSV Data for 7 Days, 30 Days, All Time, or Your Own Dates, Plus One Night's Audio",
+                "Live Heart Rate During Recording",
                 "AirPods and Bluetooth Microphone Support",
                 "Smart Storage Management",
-                "Bedtime Recording Reminder",
+                "Bedtime Reminder",
                 "VoiceOver and Voice Control Support"
           ],
           "review": [
@@ -383,7 +389,15 @@
           "name": "Why did my recording stop in the middle of the night?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Usually a phone call, another app that takes the microphone, or AirPods disconnecting. Keep the phone plugged in with Sleep Focus on. If something does interrupt it, your Lock Screen shows a Resume Recording button."
+            "text": "Usually a phone call, another app that takes the microphone, or AirPods disconnecting. Keep the phone plugged in with Sleep Focus or Do Not Disturb on. If something does interrupt it, the app tries to resume by itself. If it can't on iPhone, your Lock Screen shows a Resume Recording button."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "On Android, why did my recording stop after an app update?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google Play often installs updates overnight, and Android closes the app to install one. Snore Timeline restarts the recording by itself if notifications, full screen notifications, and alarms in Do Not Disturb are allowed. The next morning's banner has a button for any that are off."
           }
         },
         {
@@ -391,7 +405,7 @@
           "name": "Where are my recordings, and how do I share them?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tap the download arrow on an episode to save that clip to the Files app. For the whole night, open Export Report to get a ZIP with the audio and spreadsheets you can send to your doctor."
+            "text": "Tap an episode, then tap Save audio to Files at the bottom of its page (Save audio on Android). For the whole night, tap the share button at the top of that night, choose Spreadsheets, and turn on Audio. You get a ZIP you can send to your doctor."
           }
         },
         {
@@ -399,7 +413,7 @@
           "name": "Does it work with my Apple Watch or another watch?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Your phone does the recording. A watch adds heart rate, HRV, and blood oxygen through Apple Health or Health Connect, and Apple Watch, Garmin, Fitbit, and most other watches can tap your wrist when you snore."
+            "text": "Your phone does the recording. A watch adds heart rate and blood oxygen through Apple Health or Health Connect, plus HRV on iPhone, and Apple Watch, Garmin, Fitbit, and most other watches can tap your wrist when you snore."
           }
         },
         {
@@ -416,6 +430,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes, every feature is free, with no ads or subscription. There's no account, detection runs on your phone, and nothing is uploaded. The App Store privacy label reads Data Not Collected."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it catch silent breathing pauses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. About 70% of the breathing disruptions the app finds are silent. In sleep-lab testing it found about 60% of full blockages in people who mostly had severe sleep apnea, and about 20% in milder cases, so treat the count as a minimum. It can't diagnose sleep apnea."
           }
         },
         {
@@ -458,14 +480,12 @@
             <div class="star star-5"></div>
         </div>
 
-        <div class="container hero-content">
-            <article class="hero-text">
-                <h1 class="hero-title">
-                    <span class="hero-title-line">Hear your whole night, not samples of it.</span>
-                </h1>
-                <p class="hero-subtitle">
-                    Snoring, sleep talking, teeth grinding, and breathing pauses from last night, on a timeline you can tap to play. Free, with no account and no subscription.
-                </p>
+        <!-- Each step shows one slide in the phone. A slide is an <img> or a muted <video>;
+             --focus is how far the phone moves up on small screens to show the part described. -->
+        <div class="container ht" id="hero-steps">
+            <div class="ht-text">
+                <h1 class="hero-title ht-title">Hear your whole night, not samples of it.</h1>
+                <p class="hero-subtitle ht-sub">Snoring, sleep talking and breathing pauses, on a timeline you can tap to play. Free, no account.</p>
                 <div class="hero-buttons">
                     <a href="https://apps.apple.com/app/apple-store/id6751759381?pt=126594410&ct=Marketing%20Website&mt=8" class="app-store-badge app-store-badge-large" data-store-badge="ios" target="_blank" rel="noopener noreferrer">
                         <svg viewBox="0 0 24 24" fill="currentColor">
@@ -487,7 +507,6 @@
                     </a>
                 </div>
                 <p class="hero-rating"><span class="hero-rating-stars">★★★★★</span> Loved on the App Store &amp; Google Play</p>
-                <p class="hero-tip-nudge">Free on iOS &amp; Android</p>
                 <div class="hero-trust-badges">
                     <div class="trust-badge">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -510,29 +529,43 @@
                         <span>No Subscription</span>
                     </div>
                 </div>
-            </article>
-            <aside class="hero-visual" aria-label="App preview">
-                <div class="phone-scene" id="phone-scene">
-                    <div class="phone-glow"></div>
-                    <span class="phone-contact-shadow" aria-hidden="true"></span>
-                    <div class="phone-float">
-                        <div class="phone-swing">
-                            <div class="phone-3d">
-                            <div class="phone-frame">
-                                <div class="phone-screen">
-                                    <video id="hero-video" poster="/hero-tour-poster.webp?v=10" class="app-screenshot" width="720" height="1566" muted loop playsinline aria-label="Snore Timeline showing a night: the timeline, a snore, sleep talking and a loud sound played back, the sleep score and stages, and watch vitals">
-                                        <source src="/hero-tour.mp4?v=10" type="video/mp4">
-                                        <source src="/hero-tour.webm?v=10" type="video/webm">
-                                    </video>
-                                    <span class="phone-island" aria-hidden="true"></span>
-                                    <span class="phone-glare" aria-hidden="true"></span>
-                                </div>
-                            </div>
-                            </div>
-                        </div>
+            </div>
+            <div class="ht-window" role="img" aria-label="Snore Timeline on an iPhone: a night's snoring chart, the list of snores, watch vitals, trends, and the button that starts a recording">
+                <div class="phone-frame ht-phone" style="--focus:-26%">
+                    <div class="phone-screen">
+                            <video class="ht-slide is-on" poster="/hero/night-poster.webp?v=3" src="/hero/night.mp4?v=3" width="640" height="1392" muted playsinline preload="auto" aria-hidden="true" style="--focus:-26%" data-marks='[[0.3,3.0,50,34.4,99,15,"r"],[3.9,6.2,25.0,65.1,48,8.4,"l"],[6.4,8.45,50,81.4,20,8,"r"]]'></video>
+                            <video class="ht-slide" poster="/hero/snores-poster.webp?v=3" src="/hero/snores.mp4?v=3" width="640" height="1392" muted playsinline preload="none" aria-hidden="true" style="--focus:0%" data-marks='[[0.2,2.4,86.1,28.4,18,8.5,"r"],[3.3,7.6,50,35.3,100,8,"r"]]'></video>
+                            <video class="ht-slide" poster="/hero/vitals-poster.webp?v=1" src="/hero/vitals.mp4?v=1" width="640" height="1392" muted playsinline preload="none" aria-hidden="true" style="--focus:0%" data-marks='[[0.3,1.73,72.4,29.7,49.4,6.2,"r"],[1.83,3.42,73.7,34.7,46.7,6.2,"r"],[4.55,6.6,30,39.7,58,6.5,"l"]]'></video>
+                            <video class="ht-slide" poster="/hero/trends-poster.webp?v=1" src="/hero/trends.mp4?v=1" width="640" height="1392" muted playsinline preload="none" aria-hidden="true" style="--focus:0%" data-marks='[[5.22,99,50,21.9,97,6.6,"r"]]'></video>
+                            <video class="ht-slide" poster="/hero/tonight-poster.webp?v=3" src="/hero/tonight.mp4?v=3" width="640" height="1392" muted playsinline preload="none" aria-hidden="true" style="--focus:-40%" data-marks='[[0.3,1.95,50,56.5,92,8,"r"],[6.2,10.1,50,75.6,104,24,"r"]]'></video>
+                        <div class="phone-island"></div>
                     </div>
+                    <svg class="ht-marks" viewBox="0 0 100 217.4" aria-hidden="true"><path pathLength="1"/><path pathLength="1"/></svg>
                 </div>
-            </aside>
+            </div>
+            <div class="ht-side">
+                <ol class="ht-steps">
+                        <li class="ht-step is-on">
+                            <button type="button" aria-current="true"><span class="ht-step-title">See the whole night</span><span class="ht-step-text">Every snore, talk and pause, minute by minute.</span></button>
+                        </li>
+                        <li class="ht-step">
+                            <button type="button" aria-current="false"><span class="ht-step-title">Press play on any snore</span><span class="ht-step-text">Each one shows its time and loudness.</span></button>
+                        </li>
+                        <li class="ht-step">
+                            <button type="button" aria-current="false"><span class="ht-step-title">Add heart rate from your watch</span><span class="ht-step-text">See your resting heart rate next to your snoring.</span></button>
+                        </li>
+                        <li class="ht-step">
+                            <button type="button" aria-current="false"><span class="ht-step-title">Find out what helps</span><span class="ht-step-text">Compare nights with and without a remedy.</span></button>
+                        </li>
+                        <li class="ht-step">
+                            <button type="button" aria-current="false"><span class="ht-step-title">Tap the mic at bedtime</span><span class="ht-step-text">Put your phone down and sleep. The app records until morning.</span></button>
+                        </li>
+                </ol>
+                <div class="ht-bar">
+                    <div class="ht-dots"><button type="button" class="ht-dot is-on" aria-label="See the whole night"></button><button type="button" class="ht-dot" aria-label="Tap any snore to hear it"></button><button type="button" class="ht-dot" aria-label="Add heart rate from your watch"></button><button type="button" class="ht-dot" aria-label="Find out what helps"></button><button type="button" class="ht-dot" aria-label="Tap the mic at bedtime"></button></div>
+                    <button type="button" class="ht-pause" aria-label="Pause" data-play="Play" data-pause="Pause"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="ht-i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="ht-i-play" d="M8 5l11 7-11 7z"/></svg></button>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -810,7 +843,7 @@ I learned about this app on Reddit, from the developer himself, I believe. I dec
             <div class="hv-trust-item">
                 <span class="hv-trust-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16v10H4zM2.5 7h19v4h-19zM12 7v14"/><path d="M12 7c-1.5-3.5-6-3.5-6-1s4 1 6 1zm0 0c1.5-3.5 6-3.5 6-1s-4 1-6 1z"/></svg></span>
                 <h3>No subscription</h3>
-                <p>Every feature is free, kept going by tips.</p>
+                <p>Every feature is free, kept going by donations.</p>
             </div>
             <div class="hv-trust-item">
                 <span class="hv-trust-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h1.5M7 8v8M10.5 5v14M14 9v6M17.5 6.5v11M21 12h-1"/></svg></span>
@@ -826,15 +859,19 @@ I learned about this app on Reddit, from the developer himself, I believe. I dec
             <h2 class="section-title" id="faq-heading">Questions</h2>
             <details class="hv-q">
                 <summary>Why did my recording stop in the middle of the night?</summary>
-                <p>Usually a phone call, another app that takes the microphone, or AirPods disconnecting. Keep the phone plugged in with Sleep Focus on. If something does interrupt it, your Lock Screen shows a Resume Recording button. <a href="/support/troubleshooting#stopped-recording">Fix a stopped recording</a></p>
+                <p>Usually a phone call, another app that takes the microphone, or AirPods disconnecting. Keep the phone plugged in with Sleep Focus or Do Not Disturb on. If something does interrupt it, the app tries to resume by itself. If it can't on iPhone, your Lock Screen shows a Resume Recording button. <a href="/support/troubleshooting#stopped-recording">Fix a stopped recording</a></p>
+            </details>
+            <details class="hv-q">
+                <summary>On Android, why did my recording stop after an app update?</summary>
+                <p>Google Play often installs updates overnight, and Android closes the app to install one. Snore Timeline restarts the recording by itself if notifications, full screen notifications, and alarms in Do Not Disturb are allowed. The next morning's banner has a button for any that are off. <a href="/support/android#app-updates">Recording through an update</a></p>
             </details>
             <details class="hv-q">
                 <summary>Where are my recordings, and how do I share them?</summary>
-                <p>Tap the download arrow on an episode to save that clip to the Files app. For the whole night, open Export Report to get a ZIP with the audio and spreadsheets you can send to your doctor. <a href="/support/export-and-sharing">Exporting and sharing</a></p>
+                <p>Tap an episode, then tap Save audio to Files at the bottom of its page (Save audio on Android). For the whole night, tap the share button at the top of that night, choose Spreadsheets, and turn on Audio. You get a ZIP you can send to your doctor. <a href="/support/export-and-sharing">Exporting and sharing</a></p>
             </details>
             <details class="hv-q">
                 <summary>Does it work with my Apple Watch or another watch?</summary>
-                <p>Your phone does the recording. A watch adds heart rate, HRV, and blood oxygen through Apple Health or Health Connect, and Apple Watch, Garmin, Fitbit, and most other watches can tap your wrist when you snore. <a href="/support/apple-watch">Watches and wearables</a></p>
+                <p>Your phone does the recording. A watch adds heart rate and blood oxygen through Apple Health or Health Connect, plus HRV on iPhone, and Apple Watch, Garmin, Fitbit, and most other watches can tap your wrist when you snore. <a href="/support/apple-watch">Watches and wearables</a></p>
             </details>
             <details class="hv-q">
                 <summary>Can it tell my snoring apart from my partner's, a fan, or music?</summary>
@@ -843,6 +880,10 @@ I learned about this app on Reddit, from the developer himself, I believe. I dec
             <details class="hv-q">
                 <summary>Is it really free? What happens to my data?</summary>
                 <p>Yes, every feature is free, with no ads or subscription. There's no account, detection runs on your phone, and nothing is uploaded. The App Store privacy label reads Data Not Collected.</p>
+            </details>
+            <details class="hv-q">
+                <summary>Does it catch silent breathing pauses?</summary>
+                <p>Yes. About 70% of the breathing disruptions the app finds are silent. In sleep-lab testing it found about 60% of full blockages in people who mostly had severe sleep apnea, and about 20% in milder cases, so treat the count as a minimum. It can't diagnose sleep apnea. <a href="/support/breathing-disruptions">Breathing disruptions</a></p>
             </details>
             <details class="hv-q">
                 <summary>Can it detect sleep apnea?</summary>
@@ -866,9 +907,9 @@ I learned about this app on Reddit, from the developer himself, I believe. I dec
                 <img class="hv-tip-icon" src="/logo.png" alt="" width="56" height="56">
                 <span class="hv-tip-text">
                     <strong>Free, and made by one person</strong>
-                    <span>If Snore Timeline helped you, you can chip in once. Nothing renews.</span>
+                    <span>If Snore Timeline helped you, you can donate once. Nothing renews.</span>
                 </span>
-                <span class="hv-tip-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4h2c.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="currentColor"/></svg>Chip in once</span>
+                <span class="hv-tip-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4h2c.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="currentColor"/></svg>Donate</span>
             </a>
         </div>
     </section>
@@ -961,6 +1002,7 @@ I learned about this app on Reddit, from the developer himself, I believe. I dec
                     <li><a href="/support/android">Android</a></li>
                     <li><a href="/support/faq">FAQ</a></li>
                     <li><a href="/support/contact">Contact</a></li>
+                    <li><a href="/tip">Donate</a></li>
                 </ul>
             </div>
         </div>
@@ -976,6 +1018,6 @@ I learned about this app on Reddit, from the developer himself, I believe. I dec
         <a href="https://apps.apple.com/app/apple-store/id6751759381?pt=126594410&ct=Marketing%20Website&mt=8" class="btn btn-primary" data-store-cta target="_blank" rel="noopener noreferrer"><svg class="store-cta-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>Download</a>
     </div>
 
-    <script src="script.js?v=38"></script>
+    <script src="script.js?v=40"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
     <!-- Primary Meta Tags -->
     <title>レポートのエクスポートとデータの共有 - Snore Timeline サポート</title>
     <meta name="title" content="レポートのエクスポートとデータの共有 - Snore Timeline サポート">
-    <meta name="description" content="Snore Timeline のデータをエクスポート：CSVレポート、音声クリップ、iPhone・Android上のファイル保存先、医師へのレポート共有方法を解説します。">
+    <meta name="description" content="Snore Timelineのデータをエクスポートする方法。CSVスプレッドシート、AIチャット用ファイル、音声クリップ、iPhoneとAndroidでの保存先、医師へのレポートの渡し方を説明します。">
     <meta name="robots" content="index, follow">
 
     <!-- Theme Color for Mobile Browsers -->
@@ -22,7 +22,7 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://snoretimeline.com/ja/support/export-and-sharing">
     <meta property="og:title" content="レポートのエクスポートとデータの共有 - Snore Timeline サポート">
-    <meta property="og:description" content="Snore Timeline のデータをエクスポート：CSVレポート、音声クリップ、iPhone・Android上のファイル保存先、医師へのレポート共有方法を解説します。">
+    <meta property="og:description" content="Snore Timelineのデータをエクスポートする方法。CSVスプレッドシート、AIチャット用ファイル、音声クリップ、iPhoneとAndroidでの保存先、医師へのレポートの渡し方を説明します。">
     <meta property="og:image" content="https://snoretimeline.com/app-screenshot.png">
     <meta property="og:site_name" content="Snore Timeline">
 
@@ -30,7 +30,7 @@
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://snoretimeline.com/ja/support/export-and-sharing">
     <meta property="twitter:title" content="レポートのエクスポートとデータの共有 - Snore Timeline サポート">
-    <meta property="twitter:description" content="Snore Timeline のデータをエクスポート：CSVレポート、音声クリップ、iPhone・Android上のファイル保存先、医師へのレポート共有方法を解説します。">
+    <meta property="twitter:description" content="Snore Timelineのデータをエクスポートする方法。CSVスプレッドシート、AIチャット用ファイル、音声クリップ、iPhoneとAndroidでの保存先、医師へのレポートの渡し方を説明します。">
     <meta property="twitter:image" content="https://snoretimeline.com/app-screenshot.png">
 
     <!-- Favicons -->
@@ -59,14 +59,14 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Snore Timeline でのレポートのエクスポートとデータの共有",
-      "description": "Snore Timeline のデータをエクスポート：CSVレポート、音声クリップ、iPhone・Android上のファイル保存先、医師へのレポート共有方法を解説します。",
+      "headline": "Snore Timelineのレポートのエクスポートとデータの共有",
+      "description": "Snore Timelineのデータをエクスポートする方法。CSVスプレッドシート、AIチャット用ファイル、音声クリップ、iPhoneとAndroidでの保存先、医師へのレポートの渡し方を説明します。",
       "url": "https://snoretimeline.com/ja/support/export-and-sharing",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-10-30",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2027-01-01",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/ja/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/ja/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/ja/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/ja/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -105,152 +105,208 @@
                 <header class="support-header">
                     <span class="support-eyebrow">デバイスと健康</span>
                     <h1 class="privacy-title">レポートのエクスポートとデータの共有</h1>
-                    <p class="privacy-updated">録音した夜のデータを CSVレポートや音声ファイルに変換して、保存・分析したり、医師に渡したりできます。</p>
-                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 公開日 <time datetime="2026-06-13">2026年6月13日</time> &middot; 更新日 <time datetime="2026-10-30">2026年10月30日</time></p>
+                    <p class="privacy-updated">録音した夜を、保存、分析、医師への相談に使えるCSVレポートや音声ファイルにできます。</p>
+                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 公開日 <time datetime="2026-06-13">2026年6月13日</time> &middot; 更新日 <time datetime="2027-01-01">2027年1月1日</time></p>
                 </header>
 
                 <div class="privacy-content">
                     <details class="toc-box">
                         <summary>このページの内容</summary>
                         <ul>
-                            <li><a href="#export-report">「レポートをエクスポート」シート</a></li>
+                            <li><a href="#export-report">エクスポートシート</a></li>
+                            <li><a href="#ideas">データの活用アイデア</a></li>
                             <li><a href="#csv-files">CSVファイルの列ごとの説明</a></li>
                             <li><a href="#audio-export">音声のエクスポート</a></li>
                             <li><a href="#file-locations">ファイルの保存先</a></li>
                             <li><a href="#doctor">医師への共有</a></li>
+                            <li><a href="#new-iphone">新しいiPhoneへ移行する</a></li>
                         </ul>
                     </details>
 
-                    <p class="privacy-intro">Snore Timeline が録音したものはすべてデバイス上に残り、使い道は自由です。エクスポート機能はそれを外に出すためのものです。数週間分の睡眠データをスプレッドシートに引き出す、特定のエピソードの音声を保存する、あるいは一式まとめて一つのレポートにしてどこへでも送る。このページでは、各エクスポートの方法、ファイルの中身、エクスポート後の保存場所を順に見ていきます。</p>
+                    <p class="privacy-intro">Snore Timelineが記録したものはすべてデバイスに残り、どう使うかは自由です。取り出すときに使うのがエクスポート機能です。数週間分の睡眠データをスプレッドシートにする、AIチャットに読めるファイルを渡す、気になるエピソードの音声を保存する。このページでは、それぞれの方法、ファイルの中身、保存先を順に説明します。</p>
 
                     <div class="privacy-section" id="export-report">
-                        <h2>「レポートをエクスポート」シート</h2>
-                        <p>「レポートをエクスポート」シートは主要なエクスポートツールです。データを CSV スプレッドシートファイルとして一つの ZIP アーカイブにまとめ、必要なら音声も一緒に入れます。開くには、基準にしたい夜に移動し、いびきエピソードリストの上部にある<strong>ダウンロードアイコン</strong>をタップして、<strong>「レポートをエクスポート」</strong>を選びます。</p>
-                        <p>シートでは次の 2 点を選びます：</p>
+                        <h2>エクスポートシート</h2>
+                        <p>夜の画面を開き、上部の<strong>共有ボタン</strong>をタップします。iPhone では、<strong>設定 &gt; エクスポート</strong>からも開けます。選ぶのは次の3つです。</p>
                         <ul>
-                            <li><strong>日付範囲。</strong><strong>過去7日間</strong>、<strong>過去30日間</strong>、<strong>全期間</strong>から選びます。この範囲がレポートに含まれる CSV データの量を決めます。</li>
-                            <li><strong>カテゴリ。</strong>含めるデータの種類をトグルで選択します。各カテゴリは ZIP 内の個別の CSV ファイルになります：
+                            <li><strong>日付。</strong><strong>この夜</strong>、<strong>7日間</strong>、<strong>30日間</strong>、<strong>全期間</strong>から選びます。それ以外の期間にしたいときは<strong>日付を選択</strong>をタップし、カレンダーで最初の夜と最後の夜を選んでください。点が付いているのはデータのある夜です。</li>
+                            <li><strong>ファイルの種類。</strong><strong>スプレッドシート</strong>を選ぶと、CSVファイルの入ったZIPができ、音声も入れられます。<strong>AIチャット用ファイル</strong>を選ぶと、ChatGPT、Claude、Gemini向けのテキストファイルが1つできます。<strong>医師向けレポート</strong>を選ぶと、<a href="#doctor">医師に見せる</a>ための、最大90晩分のPDFができます。Android では、ページの下のほうに専用の項目があります。</li>
+                            <li><strong>含める内容</strong>（スプレッドシートの場合）。スイッチごとにCSVが追加されます。
                                 <ul>
-                                    <li><strong>夜間サマリー</strong>：1 夜ごとの集計統計。</li>
-                                    <li><strong>睡眠ステージ</strong>：スマートフォンと Apple Watch の両方のソースからの時系列の睡眠ステージ。</li>
+                                    <li><strong>夜間サマリー</strong>：1晩の統計を1行にまとめたもの。</li>
+                                    <li><strong>睡眠ステージ</strong>：スマートフォンとウォッチの両方から得た、時間ごとの睡眠ステージ。</li>
                                     <li><strong>検出されたイベント</strong>：いびき、寝言、咳、あえぎ、呼吸の乱れ。</li>
-                                    <li><strong>Watchバイオメトリクス</strong>：接続された <a href="/ja/support/apple-watch#biometrics">Apple Watch</a> からの心拍数、HRV、SpO2、呼吸数。</li>
-                                    <li><strong>音声</strong>（任意）：エピソードごとのクリップ、一晩録音、またはその両方。</li>
+                                    <li><strong>Watchバイオメトリクス</strong>：接続した<a href="/ja/support/apple-watch#biometrics">ウォッチやリング</a>の心拍数、SpO2、呼吸数。iPhone では HRV も含みます。</li>
+                                    <li><strong>音声</strong>：エピソードクリップ、または一晩全体。</li>
                                 </ul>
                             </li>
                         </ul>
-                        <p>一つ知っておいてください。音声は、CSV データでもっと広い日付範囲を選んでいても、いま表示している夜だけが対象です。そうすることでレポートのサイズが扱える大きさに収まります。一週間分の連続音声はスプレッドシートをはるかに超えるサイズになるからです。アプリは何かを生成する前にサイズの見積もりを表示します。</p>
+                        <p><strong>エクスポート</strong>をタップします。ファイルができると共有シートが開くので、「ファイル」アプリに保存するか、ほかのアプリに送ってください。</p>
+                        <p>スプレッドシートの期間を広げても、音声は開いている夜の分だけです。1週間分の音声を入れると、スプレッドシートとは比べものにならないサイズになります。</p>
                         <figure class="support-figure support-figure--phone support-figure--video">
                             <div class="support-video-frame">
-                                <video loading="lazy" src="/support/video/ja/export.mp4?v=1" poster="/support/video/ja/export.webp?v=1" width="720" height="1566" muted loop playsinline autoplay preload="metadata" aria-label="動画：「レポートをエクスポート」を開き、過去30日間を選び、エクスポートを生成して共有シートを開く"></video>
+                                <video loading="lazy" src="/support/video/en/export-sheet.mp4?v=1" poster="/support/video/en/export-sheet.webp?v=1" width="720" height="1566" muted loop playsinline autoplay preload="metadata" aria-label="動画：夜の画面で共有ボタンをタップし、30日間を選んでスプレッドシートをエクスポートし、共有シートを開くところ"></video>
                             </div>
-                            <figcaption>範囲を選んで ZIP を生成し、共有するかファイルアプリに保存します。</figcaption>
+                            <figcaption>日付を選んでエクスポートし、ZIPを共有するか「ファイル」アプリに保存します。</figcaption>
                         </figure>
-                        <h3>所要時間とキャンセル方法</h3>
-                        <p>エクスポートの実行中、アプリは「夜間サマリーを追加中…」「睡眠ステージを追加中…」「録音を収集中…」「一晩の音声を作成中…」「仕上げ中…」といったステータスメッセージとともに 0 から 100 パーセントまでの進捗を表示します。データのみのエクスポートは速く終わります。かさばるのは音声です。音声の推定サイズが <strong>1 GB</strong> を超えると、アプリはエクスポートに数分かかり、一時ストレージをかなり使う可能性があると警告します。</p>
-                        <p>シートの前で待っている必要はありません。音声を含むエクスポートは、シートを閉じたりほかのアプリに切り替えたりしても続き、iOS 26 ではシステムが<strong>レポートをエクスポート中</strong>として進捗を表示します。いつでも止められます。生成中はボタンに<strong>「タップでキャンセル」</strong>と表示されます。タップするとエクスポートが止まり、シートがアイドル状態に戻ります。</p>
-                        <p>エクスポートのあとで日付範囲、カテゴリ、音声のオプションを変えると、ボタンは<strong>エクスポートを生成</strong>に戻るので、次にタップすると、いま選んでいる内容でレポートが作られます。</p>
+                        <h3>かかる時間とキャンセルの方法</h3>
+                        <p>エクスポート中は、ボタンに進み具合がパーセントで表示されます。1か月分のスプレッドシートなら数秒です。1年近く録音していると、「全期間」には数分かかることがあります。「検出されたイベント」は音ごとに1行になるためです。夜ごとの数値だけでよければオフにしてください。音声が<strong>1 GB</strong>を超えるときは、アプリが知らせます。</p>
+                        <p>処理中にシートを閉じても、ほかのアプリに切り替えてもかまいません。iOS 26では、音声を含むエクスポートの進み具合が<strong>レポートをエクスポート中</strong>としてシステムに表示されます。中止するには、ボタンをもう一度タップします。</p>
                         <h3>「選択した範囲にデータがありません」</h3>
-                        <p>選んだ範囲に録音がない場合、アプリは<strong>「選択した範囲にデータがありません」</strong>と表示し、ファイルは作りません。たいていは、その期間に録音した夜がなかったということです。範囲を「過去30日間」または「全期間」に広げるか、実際に録音した夜を含む日付を選んでください。</p>
+                        <p>選んだ夜のどれにもデータがないときに表示されます。期間を広げるか、<strong>日付を選択</strong>の点を見て、データのある夜を探してください。</p>
+                        </div>
+
+                    <div class="privacy-section" id="ideas">
+                        <h2>データの活用アイデア</h2>
+                        <ul>
+                            <li><strong><a href="/ja/support/analyze-with-ai">夜ごとのデータについてAIに質問する。</a></strong>コピーして使えるプロンプトで、いびきが悪化する原因を探せます。</li>
+                            <li><strong><a href="/ja/support/automate-exports">毎晩のデータを自動で保存する。</a></strong>iCloud Drive、Dropbox、自分のサーバに送れます。</li>
+                            <li><strong><a href="/ja/support/doctor-ready-data">診察の準備をする。</a></strong>1か月分のデータと、聞いてほしいクリップを持っていきましょう。</li>
+                            <li><strong><a href="/ja/support/analyze-with-ai#oximeter">パルスオキシメーターと比べる。</a></strong>呼吸の乱れのあとに酸素の値が下がっているかを確かめられます。</li>
+                        </ul>
                     </div>
 
                     <div class="privacy-section" id="csv-files">
                         <h2>CSVファイルの列ごとの説明</h2>
-                        <p>すべての CSV ファイルは Excel、Numbers、Google スプレッドシート、その他のスプレッドシートアプリで開けます。タイムスタンプはタイムゾーン付きの ISO 8601（例：<code>2024-01-15T22:30:45-08:00</code>）、夜の識別子は <code>YYYY-MM-DD</code> 形式のプレーンな ISO 日付です。カンマ、引用符、改行を含むテキストは引用符で囲まれるので、どのアプリでも正しく読み込めます。フォーマットは意図的に一貫させてあり、何ヶ月分もの夜をクリーンアップなしでソート、フィルタリング、グラフ化できます。</p>
+                        <p>CSVファイルは、Excel、Numbers、Google スプレッドシートなど、どのスプレッドシートアプリでも開けます。タイムスタンプはタイムゾーン付きのISO 8601（例：<code>2024-01-15T22:30:45-08:00</code>）、夜の日付は<code>YYYY-MM-DD</code>形式です。カンマ、引用符、改行を含むテキストは引用符で囲んであるので、正しく読み込めます。書式はわざと統一してあり、何か月分でも手直しなしで並べ替え、絞り込み、グラフ化ができます。iPhoneでは、空のセルはアプリがその値を測定しなかったという意味です。Androidでは「該当なし」と入ります。列名はスマートフォンの言語に合わせて変わり、iPhoneではファイル名も変わります。</p>
                         <h3>夜間サマリー</h3>
-                        <p>1 夜 1 行で、その夜全体をカバーします。列は 4 つのグループに分かれます：</p>
+                        <p>1晩が1行で、その夜全体をまとめています。列は6つのグループに分かれます。</p>
                         <ul>
                             <li><strong>録音：</strong>夜、メモ、録音総時間（秒）、合計サイズ（MB）、最初の録音開始、最後の録音終了。</li>
-                            <li><strong>睡眠：</strong>睡眠スコア、睡眠効率、総睡眠時間（秒）、入眠時間（秒）、睡眠の検出方法、浅い睡眠（秒）、深い睡眠（秒）、レム睡眠（秒）、無音（秒）、覚醒（秒）、WASO（秒）、覚醒回数、平均呼吸数（bpm）。<a href="/ja/support/sleep-score">睡眠スコア</a>と<a href="/ja/support/sleep-stages">睡眠ステージ</a>のページでこれらの値の算出方法を説明しています。</li>
-                            <li><strong>いびき：</strong>最初のエピソード開始、最後のエピソード終了、エピソード数、いびき総時間（秒）、最大ピーク（dB）、平均ピーク（dB）。</li>
+                            <li><strong>睡眠：</strong>睡眠スコア、睡眠効率、総睡眠時間（秒）、入眠時間（秒）、睡眠の検出方法、浅い睡眠（秒）、深い睡眠（秒）、レム睡眠（秒）、無音 (秒)、覚醒（秒）、WASO (秒)、覚醒回数、平均呼吸数（bpm）。それぞれの値の求め方は、<a href="/ja/support/sleep-score">睡眠スコア</a>と<a href="/ja/support/sleep-stages">睡眠ステージ</a>のページで説明しています。</li>
+                            <li><strong>いびき：</strong>最初のエピソード開始、最後のエピソード終了、エピソード数、いびき総時間（秒）、いびきスコア、最大ピーク（dB）、平均ピーク（dB）。スコアについては<a href="/ja/support/snore-score">いびきのスコア</a>のページで説明しています。</li>
                             <li><strong>イベント：</strong>いびきシグナル合計、あえぎイベント合計、咳イベント合計、寝言イベント合計、呼吸の乱れ合計。</li>
+                            <li><strong>呼吸：</strong>呼吸の乱れの検出器、1時間あたりの呼吸の乱れ、呼吸の乱れの区分、乱れていた時間 (秒)、典型的な乱れの長さ (秒)、最長の乱れ (秒)、乱れのグループ数、最長グループ (秒)、完全閉塞の可能性大の件数、無音の乱れ、レム睡眠での1時間あたりの乱れ、その他の睡眠での1時間あたりの乱れ、最低血中酸素ウェルネス (%)、平均血中酸素ウェルネス (%)。検出器の列には、今の検出器で録音した夜は「呼吸モデル v2」、それより前の夜は「呼吸モデル v1」と入ります。</li>
+                            <li><strong>睡眠要因：</strong>最後の列「睡眠要因」には、その夜に付けたタグがセミコロン区切りで入ります。iPhoneのみです。</li>
                         </ul>
-                        <p>単位は列名に入っています。時間は秒、サイズはメガバイト、呼吸数は呼吸回数/分。「最大ピーク」と「平均ピーク」は、その夜に検出されたすべてのエピソードにわたる最大・平均デシベル値です。</p>
+                        <p>単位は列名に書いてあります。時間は秒、サイズはメガバイト、呼吸数は1分あたりの回数、血中酸素ウェルネスはパーセントです。「最大ピーク」と「平均ピーク」は、その夜に検出された全エピソードのデシベル値の最大と平均です。</p>
                         <h3>睡眠ステージ</h3>
-                        <p>1 ステージセグメントにつき 1 行で、列は次のとおりです：<strong>夜、ソース、ステージ、開始時刻、終了時刻、時間（秒）、理由、呼吸数（bpm）</strong>。「ソース」はステージが Snore Timeline の音声分析から来たものか、ウォッチやその他のヘルスケアのデータソースから来たものかを示すので、並べて比較できます。</p>
+                        <p>ステージの区間ごとに1行で、列は<strong>夜、ソース、ステージ、開始時刻、終了時刻、時間（秒）、理由、呼吸数（bpm）</strong>です。「ソース」を見れば、そのステージがSnore Timelineの音声分析によるものか、ウォッチなどヘルスケアのデータによるものかがわかるので、2つを並べて比べられます。</p>
                         <h3>検出されたイベント</h3>
-                        <p>1 検出音につき 1 行で、列は次のとおりです：<strong>種類、タイムスタンプ、終了時刻、ピーク dB、ソース、無音開始、無音時間（秒）、回復強度（dB）</strong>。「種類」はイベントの種類で、いびき、寝言、咳、あえぎ、呼吸の乱れなどです。無音と回復の列は<a href="/ja/support/breathing-disruptions#metrics">呼吸の乱れ</a>イベントに入力されます。そこでは無音のギャップと回復音の強度が意味を持つ数値です。</p>
+                        <p>検出された音ごとに1行で、列は<strong>種類、タイムスタンプ、終了時刻、ピーク dB、ソース、無音開始、無音時間（秒）、回復強度（dB）、無音、完全閉塞の可能性大、グループ、グループ内の順番、呼吸再開時の音、睡眠ステージ</strong>です。「種類」には、いびき、寝言、咳、あえぎ、呼吸の乱れなどが入ります。<a href="/ja/support/breathing-disruptions#metrics">呼吸の乱れ</a>の場合、「ソース」はどの検出器が見つけたか（今の検出器は「呼吸モデル v2」）、「無音開始」と「無音時間」は始まった時刻と長さを示します。最後の6列でわかるのは、無音だったか、完全閉塞の可能性が高いか、どのグループの何番目か、どんな音で呼吸が再開したか、そのときの睡眠ステージです。</p>
                         <h3>Watchバイオメトリクス</h3>
-                        <p>Watchバイオメトリクスを含めると、2 つの CSV ファイルが追加されます：</p>
+                        <p>Watchバイオメトリクスを含めると、CSVファイルが2つ増えます。</p>
                         <ul>
-                            <li><strong>Watchバイオメトリクスサンプル</strong>は、夜、ソース、指標、タイムスタンプ、値、単位の列で個別の測定値をリストアップします。心拍数、HRV、SpO2、呼吸数などのメトリクスが含まれます。</li>
-                            <li><strong>Watchバイオメトリクス集計</strong>は 1 夜ごとのサマリーです。総睡眠時間とベッドにいた時間、睡眠ステージ別の時間、心拍数（平均・最小・最大・推定安静時）、HRV、SpO2 の平均と最小値、呼吸数、手首の皮膚温。</li>
+                            <li><strong>Watchバイオメトリクス 測定値</strong>には、心拍数、SpO2、呼吸数などの測定値が1件ずつ入ります。iPhone では HRV も入ります。列は、夜、ソース、指標、タイムスタンプ、値、単位です。</li>
+                            <li><strong>Watchバイオメトリクス 夜ごとの集計</strong>は、1晩ごとのまとめです。総睡眠時間とベッドにいた時間、睡眠ステージごとの時間、心拍数の平均、最小、最大と安静時の推定値、SpO2の平均と最小、呼吸数が入ります。iPhone では HRV と手首皮膚温も入ります。</li>
                         </ul>
-                        <p>これらはすべて、接続された Apple Watch からヘルスケアを通じて届きます。</p>
+                        <p>これらの測定値は、お使いのApple Watch、リング、バンドからヘルスケアを通じて届きます。</p>
                     </div>
 
                     <div class="privacy-section" id="audio-export">
                         <h2>音声のエクスポート</h2>
-                        <p>CSV ファイルは夜の状況を説明します。音声はその証拠です。録音をスマートフォンから取り出す方法は次のとおりです。</p>
-                        <h3>単一エピソード</h3>
-                        <p>エピソードリストで、エピソードの横にある<strong>ダウンロードボタン</strong>をタップして音声クリップを保存します。各クリップは前後に 2 秒のパディングがあるので、いびきの途中から始まるのではなく、前後の流れの中で聞けます。アイコンはダウンロードがどこまで進んだかを示します：</p>
+                        <p>CSVファイルが夜の説明なら、音声はその証拠です。録音をスマートフォンから取り出す方法を説明します。</p>
+                        <h3>エピソードを1つだけ</h3>
+                        <p>エピソードをタップしてページを開き、一番下の<strong>音声を“ファイル”に保存</strong>（Androidでは<strong>音声を保存</strong>）をタップします。前後に数秒ずつ余裕を持たせてあるので、いびきの途中からではなく、その前後の様子も聞けます。アイコンはダウンロードの状態を示します。</p>
                         <ul>
-                            <li><strong>ダウンロードアイコン</strong>：ダウンロード準備完了。</li>
-                            <li><strong>回転する進捗サークル</strong>：ダウンロード中。</li>
-                            <li><strong>時計アイコン</strong>：キュー待ち。アプリは同時に最大 2 つのクリップをダウンロードし、残りは順番を待ちます。</li>
-                            <li><strong>共有アイコン</strong>：完了して保存済み。タップすると iOS の共有シートが開き、ファイルをどこにでも送信できます。</li>
-                            <li><strong>赤い X</strong>：ダウンロードに失敗しました。タップすると再試行します。</li>
+                            <li><strong>ダウンロードアイコン</strong>：ダウンロードできます。</li>
+                            <li><strong>回転する円</strong>：ダウンロード中です。</li>
+                            <li><strong>時計アイコン</strong>：順番待ちです。同時にダウンロードするクリップは2つまでで、残りは順番を待ちます。</li>
+                            <li><strong>共有アイコン</strong>：保存が終わりました。タップするとiOSの共有シートが開き、好きなところに送れます。</li>
+                            <li><strong>赤いX</strong>：ダウンロードに失敗しました。タップするとやり直します。</li>
                         </ul>
-                        <p>クリップが保存されると、「エピソード『（22:42）』をファイルフォルダに保存しました」というメッセージが出ます。最初のダウンロードのあとアプリはコピーを持っているので、同じクリップをもう一度共有するのは一瞬です。ほかのアプリに切り替えてもダウンロードはしばらく続き、失敗した場合は途中までのファイルが削除されます。どの品質で録音したクリップも、Bluetooth マイクで録音したクリップも、同じようにダウンロードできます。</p>
-                        <h3>一晩全体、またはすべてのエピソードを一括</h3>
-                        <p>いびきエピソードリストの上部にある<strong>ダウンロードアイコン</strong>をタップして<strong>レポートをエクスポート</strong>を開き、<strong>音声を含める</strong>をオンにします。一晩分を 1 つの連続ファイルにするなら<strong>一晩録音</strong>、すべてのエピソードを一度に取り出すなら<strong>エピソードごとのクリップ</strong>を選びます。<strong>エクスポートを生成</strong>をタップし、続けて<strong>エクスポートを共有</strong>をタップすれば、どこにでも送れます。</p>
-                        <h3>レポートにまとめて</h3>
-                        <p>音声は、オンのままにしたカテゴリの CSV と同じ ZIP に入るので、1 回のエクスポートで一晩の数値とその音をまとめて持ち出せます。この音声は、データにどの日付範囲を選んでいても、常にいま表示している夜のものです。</p>
+                        <p>クリップが保存されると、次のようなメッセージが表示されます：エピソード「22:42」を“ファイル”に保存しました。一度ダウンロードするとアプリがコピーを残しておくので、同じクリップは次からすぐに共有できます。ほかのアプリに切り替えてもダウンロードはしばらく続き、失敗したときは途中までのファイルを削除します。どの音質で録音したクリップも、Bluetoothマイクで録音したクリップも、手順は同じです。</p>
+                        <h3>一晩全体、またはすべてのエピソードをまとめて</h3>
+                        <p>夜を開き、上部の<strong>共有ボタン</strong>をタップします。<strong>スプレッドシート</strong>を選び、<strong>音声</strong>をオンにします。1つの連続したファイルにするなら<strong>一晩全体</strong>、すべてのエピソードをまとめて取り出すなら<strong>エピソードクリップ</strong>を選びます。それぞれサイズが表示されます。<strong>エクスポート</strong>をタップしたら、ファイルを保存するか、好きなところに送ってください。</p>
+                        <h3>レポートと一緒に</h3>
+                        <p>音声は、オンにしたカテゴリのCSVと同じZIPに入ります。1回のエクスポートで、その夜の数値と音を一緒に持ち出せます。データの日付をどう選んでも、音声は必ず開いている夜のものです。</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">ヒント</span>
-                            <p>音声をエクスポートする前に、録音品質設定を確認してください。品質が高いほどファイルは大きくなり、エクスポートも大きくなります。<a href="/ja/support/storage-and-quality#quality-tiers">ストレージと音声品質</a>でトレードオフを説明しています。</p>
+                            <p>音声をエクスポートする前に、録音品質の設定を確認してください。品質が高いほどファイルは大きくなり、エクスポートのサイズも増えます。どちらを取るかは<a href="/ja/support/storage-and-quality#quality-tiers">ストレージと音声品質</a>で説明しています。</p>
                         </div>
                     </div>
 
                     <div class="privacy-section" id="file-locations">
                         <h2>ファイルの保存先</h2>
-                        <p>iPhone では、エクスポートしたものはすべて Snore Timeline フォルダーに入り、ファイルアプリで見られます：</p>
+                        <p>iPhoneでは、エクスポートしたものはすべてSnore Timelineフォルダに入ります。「ファイル」アプリで次のように開けます。</p>
                         <ol class="export-steps">
                             <li><strong>ファイル</strong>アプリを開く</li>
                             <li>画面下部の<strong>ブラウズ</strong>をタップ</li>
-                            <li>「場所」の下にある<strong>この iPhone 内</strong>をタップ</li>
-                            <li><strong>Snore Timeline</strong> フォルダーを開く</li>
+                            <li>「場所」の下にある<strong>このiPhone内</strong>をタップ</li>
+                            <li><strong>Snore Timeline</strong>フォルダを開く</li>
                         </ol>
-                        <p>フォルダー内のファイルは種類ごとに分けられています：</p>
+                        <p>中のファイルは種類ごとに分かれています。</p>
                         <div class="file-path-list">
                             <div class="file-path-item">
-                                <span class="file-path">ファイル &gt; この iPhone 内 &gt; Snore Timeline</span>
-                                <span class="file-path-desc">エクスポート画面からの ZIP レポート（日付範囲で命名）</span>
+                                <span class="file-path">ファイル &gt; このiPhone内 &gt; Snore Timeline &gt; Reports</span>
+                                <span class="file-path-desc">エクスポートシートで作ったZIPレポート、AIチャット用ファイル、医師向けレポート（名前は日付）</span>
                             </div>
                             <div class="file-path-item">
-                                <span class="file-path">ファイル &gt; この iPhone 内 &gt; Snore Timeline &gt; Exported Recordings</span>
-                                <span class="file-path-desc">一晩の音声エクスポート全体</span>
+                                <span class="file-path">ファイル &gt; このiPhone内 &gt; Snore Timeline &gt; Exported Recordings</span>
+                                <span class="file-path-desc">一晩全体の音声</span>
                             </div>
                             <div class="file-path-item">
-                                <span class="file-path">ファイル &gt; この iPhone 内 &gt; Snore Timeline &gt; Snoring Episodes</span>
-                                <span class="file-path-desc">個別のエピソード音声クリップ</span>
+                                <span class="file-path">ファイル &gt; このiPhone内 &gt; Snore Timeline &gt; Snoring Episodes</span>
+                                <span class="file-path-desc">エピソードごとの音声クリップ</span>
                             </div>
                         </div>
-                        <p>ZIP レポートは <code>YYYY-MM-DD</code> 形式の日付範囲で命名されます。1 日分なら「SnoreTimeline Report 2024-01-15」、範囲指定なら「SnoreTimeline Report 2024-01-08 to 2024-01-15」といった具合で、レポートだらけのフォルダーでも並び順と検索が保たれます。各夜の音声フォルダーには全体の統計をまとめた <strong>Nightly Summary.csv</strong> とエピソードごとのメトリクスをまとめた <strong>Snoring Episodes.csv</strong> も入っているので、夜ごとにダウンロードした音声はそのデータと一緒に移動します。</p>
-                        <p>フォルダーを探し回る必要はありません。エクスポート画面に<strong>「以前のエクスポートはファイルアプリで確認できます」</strong>というリンクがあり、そこから開けます。</p>
-                        <p><strong>Android の場合</strong>、ファイルアプリを開き、<strong>ダウンロード</strong>に移動して、<strong>Exported Recordings</strong> または <strong>Snoring Episodes</strong> を開きます。<a href="/ja/support/android#file-locations">Android ページ</a>で他のプラットフォームの違いについて説明しています。</p>
+                        <p>ZIPレポートの名前には、期間が<code>YYYY-MM-DD</code>形式で入ります。1日分なら「SnoreTimeline レポート 2024-01-15」、期間なら「SnoreTimeline レポート 2024-01-08〜2024-01-15」です。レポートがたまっても日付順に並び、検索もできます。AIチャット用ファイルの名前は「Snore Timeline」で始まり、日付の付き方は同じです。</p>
+                        <p>フォルダを探し回る必要はありません。エクスポートシートの<strong>以前のエクスポート</strong>をタップすると開きます。</p>
+                        <p><strong>Androidの場合</strong>は、ファイルアプリを開いて<strong>ダウンロード</strong>に進み、エクスポートしたファイルなら<strong>SnoreTimeline Reports</strong>を、個別のクリップなら<strong>Snoring Episodes</strong>を開いてください。各フォルダの内容は<a href="/ja/support/android#file-locations">Androidのページ</a>にまとめてあります。</p>
                         <figure class="support-figure support-figure--phone">
                             <picture>
                                 <source srcset="/support/img/shot-files.webp" type="image/webp">
-                                <img src="/support/img/shot-files.png" alt="iPhone のファイルアプリに表示された Snore Timeline フォルダー（レポートと音声フォルダーを含む）" loading="lazy" width="600" height="1239">
+                                <img src="/support/img/shot-files.png" alt="「ファイル」アプリのSnore Timelineフォルダ。レポートと音声のフォルダが並んでいる" loading="lazy" width="600" height="1239">
                             </picture>
-                            <figcaption>iPhone のファイルアプリに保存されたエクスポートレポートと音声。</figcaption>
+                            <figcaption>iPhoneの「ファイル」アプリで見た、エクスポート済みのレポートと音声。</figcaption>
                         </figure>
                     </div>
 
                     <div class="privacy-section" id="doctor">
                         <h2>医師への共有</h2>
-                        <p>エクスポートを生成したら、<strong>エクスポートを共有</strong>をタップして標準の iOS 共有シートを開きます。そこからメール、メッセージ、AirDrop で ZIP レポートを送ったり、別のアプリに保存したりできます。レポートには夜間サマリー、睡眠ステージ、検出されたイベント、Watchバイオメトリクスの CSV スプレッドシートが入り、選んでいれば音声録音も入ります。</p>
-                        <p>日付範囲が広いほど、レポートの説得力が増します。1 晩だけでは外れ値かもしれません。過去30日間や全期間なら、医師が見たいパターンが出てきます。ある夜が際立っているなら、その夜を表示してからエクスポートすると音声も一緒に付いてきます。あえぎや無音のギャップは、医師が実際に聞けるほうが話しやすいからです。<a href="/ja/support/doctor-ready-data">医師向けデータの準備ガイド</a>では、診察用のレポートをどう組み立てるかを説明しています。</p>
-                        <p>レポートは話し合うためのものとして扱ってください。診断ではありません。Snore Timeline は自分の理解のために音声と睡眠データを分析します。医療機器ではなく、睡眠時無呼吸症候群やその他の疾患を診断するものでもありません。データはあなたが共有すると決めるまでデバイスの外に出ません。詳細は<a href="/ja/privacy">プライバシーポリシー</a>をご覧ください。</p>
+                        <p>エクスポートシートで<strong>医師向けレポート</strong>を選びます。呼吸の乱れといびきをまとめた短いPDFができます。ウォッチ、リング、バンドを着けていれば、その測定値も載ります。音声クリップは最大5つまで追加でき、<strong>共有</strong>でPDFと一緒に送れます。</p>
+                        <p>期間は30日以上、最大90晩で選びましょう。1晩だけでは、たまたまの結果かもしれません。期間が長いほうが、医師にパターンを見せられます。iPhone と Android の手順は<a href="/ja/support/doctor-ready-data#building-a-report">医師向けデータの準備ガイド</a>にあります。項目の意味を医師に聞かれたら、<a href="/ja/support/doctor-report">医療従事者向けのページ</a>を送ってください。</p>
+                        <p>医師が元の数値を必要としている場合は、<strong>スプレッドシート</strong>をエクスポートして、ZIPを送ります。</p>
+                        <p>レポートは相談の材料であり、診断ではありません。Snore Timelineは、自分の睡眠を知るために音声と睡眠データを分析するアプリです。医療機器ではなく、睡眠時無呼吸症候群などの病気を診断するものでもありません。自分で共有するまで、データがデバイスの外に出ることはありません。詳しくは<a href="/ja/privacy">プライバシーポリシー</a>をご覧ください。</p>
+                    </div>
+
+                    <div class="privacy-section" id="new-iphone">
+                        <h2>新しいiPhoneへ移行する</h2>
+                        <p>Snore Timelineにはアカウントもクラウドのコピーもないので、データは1つのバックアップファイルにして自分で移します。中には夜のデータ、メモ、睡眠要因、設定、カスタムのアラーム音が入り、必要なら録音も入れられます。</p>
+                        <figure class="support-figure support-figure--phone">
+                            <picture>
+                                <source srcset="/support/img/ios/ja/shot-move-iphone.webp" type="image/webp">
+                                <img src="/support/img/ios/ja/shot-move-iphone.webp" alt="設定の「新しいiPhoneへ移行」。「録音を含める」「バックアップを作成」「バックアップファイルを選択」が表示されている" loading="lazy" width="600" height="1304">
+                            </picture>
+                            <figcaption>どちらのiPhoneでも同じ画面を使います。古いほうで「バックアップを作成」、新しいほうで「バックアップファイルを選択」をタップします。</figcaption>
+                        </figure>
+                        <p><strong>古いiPhoneで：</strong></p>
+                        <ol>
+                            <li>Snore Timelineの設定を開き、<strong>新しいiPhoneへ移行</strong>をタップします。</li>
+                            <li>音声も移したい場合は<strong>録音を含める</strong>をオンにします。増えるサイズが画面に表示されます。波形とエピソードは、オフのままでも移ります。</li>
+                            <li><strong>バックアップを作成</strong>をタップし、できあがるまでアプリを開いたままにします。</li>
+                            <li><strong>AirDropで送信</strong>をタップして新しいiPhoneを選ぶか、「ファイル」アプリに保存します。</li>
+                        </ol>
+                        <figure class="support-figure support-figure--phone">
+                            <picture>
+                                <source srcset="/support/img/ios/ja/shot-move-send.webp" type="image/webp">
+                                <img src="/support/img/ios/ja/shot-move-send.webp" alt="バックアップが完成したページ。チェックマーク、ファイルサイズ、番号付きのAirDropの手順、「AirDropで送信」ボタンがある" loading="lazy" width="600" height="1304">
+                            </picture>
+                            <figcaption>バックアップができると、AirDropの手順がアプリに表示されます。</figcaption>
+                        </figure>
+                        <p><strong>新しいiPhoneで：</strong></p>
+                        <ol>
+                            <li>Snore Timelineをインストールして設定を開き、<strong>新しいiPhoneへ移行</strong>をタップします。</li>
+                            <li><strong>バックアップファイルを選択</strong>をタップし、バックアップを選びます。AirDropで受け取ったファイルは、「ファイル」アプリの「ダウンロード」にあります。</li>
+                            <li>バックアップの内容を確認し、<strong>復元</strong>をタップします。</li>
+                            <li>復元には1〜2分かかることがあります。その間はアプリを開いたままにしてください。アプリを閉じて開き直すように表示されたら、次に起動したときに復元が完了します。</li>
+                            <li><strong>ヘルスケアと連携</strong>が表示されたらタップします。この許可は、iOSがiPhoneごとに別々に管理しています。</li>
+                        </ol>
+                        <div class="callout callout--tip">
+                            <span class="callout-label">メモ</span>
+                            <p>復元すると、そのiPhoneにあるSnore Timelineのデータはすべて置き換わります。2つのデータは統合されません。元に戻したくなったら、14日以内なら同じ画面の<strong>復元を取り消す</strong>で以前のデータに戻せます。その場合、復元後に録音したものは消えます。</p>
+                        </div>
+                        <p>バックアップや復元の前に、録音を停止してください。バックアップに新しいバージョンが必要だと新しいiPhoneに表示されたら、先にそのiPhoneのSnore Timelineをアップデートしてください。</p>
                     </div>
 
                     <div class="related-pages">
                         <h2>関連ページ</h2>
                         <ul>
+                            <li><a href="/ja/support/analyze-with-ai">ガイド：睡眠についてAIに質問する</a></li>
+                            <li><a href="/ja/support/automate-exports">ガイド：エクスポートを自動化する</a></li>
                             <li><a href="/ja/support/doctor-ready-data">ガイド：医師向けデータの準備</a></li>
                             <li><a href="/ja/support/episodes-and-events">エピソードとイベント</a></li>
-                            <li><a href="/ja/support/apple-watch">Apple Watch とバイオメトリクス</a></li>
+                            <li><a href="/ja/support/apple-watch">Apple Watchとバイオメトリクス</a></li>
                             <li><a href="/ja/support/storage-and-quality">ストレージと音声品質</a></li>
                         </ul>
                     </div>
@@ -289,12 +345,13 @@
                     <li><a href="/ja/support/faq">よくある質問</a></li>
                     <li><a href="/ja/blog/">ガイド</a></li>
                     <li><a href="/ja/support/contact">お問い合わせ</a></li>
+                    <li><a href="/ja/tip">寄付する</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

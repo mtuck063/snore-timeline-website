@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/it/support/episodes-and-events",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-06-13",
-      "dateModified": "2026-10-30",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/it/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/it/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/it/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/it/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">I tuoi risultati</span>
                     <h1 class="privacy-title">Episodi, segnali ed eventi</h1>
                     <p class="privacy-updated">Come i singoli suoni di russamento diventano gli episodi che consulti ogni mattina.</p>
-                    <p class="article-meta">Di <a href="/it/about">Menelik Tucker</a> &middot; Pubblicato il <time datetime="2026-06-13">13 giu 2026</time> &middot; Aggiornato il <time datetime="2026-10-30">30 ott 2026</time></p>
+                    <p class="article-meta">Di <a href="/it/about">Menelik Tucker</a> &middot; Pubblicato il <time datetime="2026-06-13">13 giu 2026</time> &middot; Aggiornato il <time datetime="2026-12-28">28 dic 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -127,7 +127,7 @@
                         <h2>Segnali ed episodi</h2>
                         <p>Ogni volta che Snore Timeline sente una russata, conta un <strong>segnale di russamento</strong>. Un segnale è la più piccola unità che l'app registra, una singola russata rilevata. Più segnali, più russamento.</p>
                         <p>Un <strong>episodio</strong> è un gruppo di segnali capitati ravvicinati. Un periodo di russamento a intermittenza verso le 2 di notte appare come un unico episodio che contiene decine di segnali, e questo ti dice quanto è andato avanti e quanto era denso.</p>
-                        <p>Puoi vedere entrambi i livelli anche durante la notte. Mentre registri, la Live Activity mostra due conteggi in corsa, il <strong>numero di episodi</strong> accanto a un'icona a forma d'onda e il <strong>numero di segnali</strong> accanto a un'icona di luna. Ti danno un'idea di massima di come sta andando la notte. Il dettaglio completo è nell'app la mattina dopo. Consulta <a href="/it/support/siri-and-shortcuts#live-activity">Live Activity</a> per come configurarla.</p>
+                        <p>Puoi seguire il numero di episodi anche durante la notte. Mentre registri, l'Attività in tempo reale può mostrare quanti <strong>episodi</strong> l'app ha trovato finora, per esempio "12 episodi di russamento". Ti danno un'idea di massima di come sta andando la notte. Il dettaglio completo è nell'app la mattina dopo. Vedi <a href="/it/support/siri-and-shortcuts#live-activity">Attività in tempo reale</a> per sapere come configurarla.</p>
                     </div>
 
                     <div class="privacy-section" id="grouping">
@@ -188,10 +188,10 @@
                             </svg>
                             <figcaption>Un intervallo di 20 secondi resta all'interno di un episodio. 30 secondi di silenzio lo dividono in due.</figcaption>
                         </figure>
-                        <p>Anche i momenti di quiete dentro un episodio non vanno persi. Un tratto di silenzio più lungo di 10 secondi all'interno di un episodio viene registrato come <strong>pausa significativa</strong>, così vedi le interruzioni senza che l'episodio si sfaldi.</p>
+                        <p>Anche i momenti di quiete dentro un episodio non vanno persi. Un tratto di silenzio più lungo di 10 secondi all'interno di un episodio viene contato come <strong>pausa silenziosa</strong>. La pagina dell'episodio mostra quante ce ne sono state e quanto è durata la più lunga.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Suggerimento</span>
-                            <p>Una pausa significativa non è la stessa cosa di un'interruzione respiratoria. L'app segnala un'interruzione solo quando una respirazione udibile nel minuto precedente lascia il posto a 10 o più secondi di silenzio completo, e poi un segnale di russamento lo rompe. <a href="/it/support/breathing-disruptions#detection-conditions">Interruzioni respiratorie</a> espone l'insieme completo delle condizioni.</p>
+                            <p>Una pausa silenziosa non è la stessa cosa di un'interruzione respiratoria. Un'interruzione è un tratto di 8 secondi o più che, secondo il modello di rilevamento dell'app, sembra vie aeree bloccate, con o senza silenzio. <a href="/it/support/breathing-disruptions#detection-conditions">Interruzioni respiratorie</a> spiega come decide il modello.</p>
                         </div>
                     </div>
 
@@ -204,37 +204,37 @@
                             <li><strong>Volume di picco</strong>: il momento più forte, in decibel.</li>
                             <li><strong>Volume medio</strong>: il livello sonoro complessivo.</li>
                             <li><strong>Dettaglio degli eventi</strong>: il conteggio di russamenti, respiri affannosi, colpi di tosse e sonniloquio.</li>
-                            <li><strong>Russate al minuto</strong>: il ritmo di russamento dell'episodio, mostrato accanto alle statistiche di volume sugli episodi di russamento più lunghi di un minuto.</li>
+                            <li><strong>Segnali al minuto</strong>: con quale frequenza sono arrivati i suoni, negli episodi più lunghi di un minuto.</li>
                             <li><strong>Riepilogo in linguaggio naturale</strong>: qualcosa come "Russamento intenso per oltre 20 minuti, con un'interruzione respiratoria".</li>
                             <li><strong>Rumore di fondo dell'ambiente</strong> e <strong>Soglia di rilevamento</strong>, negli episodi di Suono forte: il livello di fondo costante della stanza quella notte e il livello che il suono ha dovuto superare. <a href="/it/support/how-detection-works#loud-sound-detection">Rilevamento suoni forti</a> spiega entrambi.</li>
                         </ul>
-                        <p>Gli episodi di russamento più lunghi di circa cinque minuti scambiano la piccola striscia della forma d'onda con un <strong>grafico del ritmo</strong>. È una linea che traccia le russate al minuto lungo l'episodio, con il minuto più intenso e quello più tranquillo etichettati, e le eventuali interruzioni respiratorie disegnate come bande ombreggiate nella loro posizione e ampiezza reali. Tocca un punto qualsiasi del grafico per far partire la riproduzione da quel momento, e un indicatore segue la linea mentre l'audio va. Invece di "questo episodio è stato brutto" ottieni "ha toccato 37 russate al minuto, subito prima di quell'interruzione".</p>
+                        <p>Tocca un episodio per aprirne la pagina. Se è un episodio di russamento più lungo di cinque minuti, la pagina mostra un <strong>grafico del ritmo</strong> al posto della forma d'onda. È una linea che traccia le russate al minuto lungo l'episodio, con il minuto più intenso e quello più tranquillo etichettati, e le eventuali interruzioni respiratorie disegnate come bande ombreggiate nella loro posizione e ampiezza reali. Tocca un punto qualsiasi del grafico per far partire la riproduzione da quel momento, e un indicatore segue la linea mentre l'audio va. Invece di "questo episodio è stato brutto" ottieni "ha toccato 37 russate al minuto, subito prima di quell'interruzione".</p>
                         <figure class="support-figure support-figure--phone">
                             <picture>
-                                <source srcset="/support/img/it/shot-rate-charts.webp" type="image/webp">
-                                <img src="/support/img/shot-rate-charts.png" alt="Una scheda di episodio con un grafico delle russate al minuto che raggiunge un picco di 28 russate al minuto" loading="lazy" width="603" height="1311">
+                                <source srcset="/support/img/ios/it/shot-rate-charts.webp" type="image/webp">
+                                <img src="/support/img/ios/it/shot-rate-charts.webp" alt="La pagina di un episodio: Russamento intenso nell'arco di oltre 10 minuti, con un'interruzione respiratoria, un grafico del ritmo con un picco di 41 russate al minuto, 293 segnali di russamento e 24,4 segnali al minuto" loading="lazy" width="600" height="1304">
                             </picture>
-                            <figcaption>I grafici del ritmo sulle schede degli episodi e la lettura in tempo reale delle russate/min sotto la forma d'onda.</figcaption>
+                            <figcaption>Il grafico del ritmo nella pagina di un episodio.</figcaption>
                         </figure>
                         <p>Le misurazioni del volume sono in dB SPL, e l'app misura fino a 105 dB. Leggile come un misuratore di volume. Ogni episodio riceve un picco e una media, e questo conta, perché un episodio lungo con un solo scoppio forte è un'altra cosa rispetto a uno breve rimasto forte per tutta la durata. <a href="/it/support/how-detection-works#decibels">Come funziona il rilevamento</a> copre la scala dei decibel.</p>
                         <figure class="feature-magnify">
                             <div class="feature-magnify-phone">
                                 <picture>
-                                    <source srcset="/support/img/it/shot-episodes.webp" type="image/webp">
-                                    <img src="/support/img/shot-episodes.png" alt="Elenco degli episodi di Snore Timeline" loading="lazy" width="600" height="1170">
+                                    <source srcset="/support/img/ios/it/shot-episodes.webp" type="image/webp">
+                                    <img src="/support/img/ios/it/shot-episodes.webp" alt="L'elenco Episodi di russamento: schede intitolate Russamento intenso e Russamento udibile con ora, durata e picco di volume, ognuna con un pulsante di riproduzione" loading="lazy" width="600" height="1304">
                                 </picture>
-                                <span class="magnify-region" style="left:2.0%;top:69.7%;width:96.0%;height:24.5%"></span>
+                                <span class="magnify-region" style="left:4.0%;top:50.9%;width:92.0%;height:13.6%"></span>
                             </div>
                             <div class="magnify-detail">
                                 <span class="magnify-lens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Vista ingrandita</span>
                                 <picture>
-                                    <source srcset="/support/img/it/shot-episode-card.webp" type="image/webp">
-                                    <img src="/support/img/shot-episode-card.png" alt="Una scheda di episodio che mostra l'ora di inizio e di fine, la durata, i decibel di picco e medi e un badge Segnali di russamento" loading="lazy" width="1000" height="498">
+                                    <source srcset="/support/img/ios/it/shot-episode-card.webp" type="image/webp">
+                                    <img src="/support/img/ios/it/shot-episode-card.webp" alt="Una scheda di episodio intitolata Russamento udibile: 8:28, 24 secondi, picco di 59 dB, un pulsante di riproduzione e la forma d'onda" loading="lazy" width="1000" height="322">
                                 </picture>
-                                <figcaption>Ogni episodio mostra la propria durata, i dB di picco e medi, i badge degli eventi e un riepilogo in linguaggio naturale come &#8220;Russamento leggero, con diversi periodi di silenzio.&#8221;</figcaption>
+                                <figcaption>Ogni scheda mostra un titolo breve come &#8220;Russamento leggero&#8221;, l'ora di inizio, la durata, i dB di picco e gli eventuali respiri affannosi, colpi di tosse o interruzioni respiratorie. Toccala per vedere la media e il riepilogo completo.</figcaption>
                             </div>
                         </figure>
-                        <p>Gli episodi sono legati anche all'audio. Tocca un qualsiasi episodio sulla timeline per riprodurre quella parte della tua registrazione, con il miglioramento audio che rende i suoni del sonno più facili da sentire. <a href="/it/support/timeline-and-playback#playback">Timeline e riproduzione</a> mostra come.</p>
+                        <p>Gli episodi sono legati anche all'audio. Tocca il pulsante di riproduzione sulla scheda di un episodio per riprodurre quella parte della tua registrazione, con il miglioramento audio che rende i suoni del sonno più facili da sentire. <a href="/it/support/timeline-and-playback#playback">Timeline e riproduzione</a> mostra come.</p>
                     </div>
 
                     <div class="privacy-section" id="descriptions">
@@ -247,11 +247,11 @@
                             <li><strong>Udibile</strong>: da 48 a 56 dB</li>
                             <li><strong>Intenso</strong>: 56 dB e oltre</li>
                         </ul>
-                        <p>I <strong>pattern ritmici</strong> descrivono la distanza tra i segnali:</p>
+                        <p>La <strong>Costanza del ritmo</strong>, nella pagina di ogni episodio di cinque minuti o più, descrive la distanza tra i segnali:</p>
                         <ul>
                             <li><strong>Ritmico</strong>: intervalli costanti tra i russamenti</li>
                             <li><strong>Regolare</strong>: variazioni minime nei tempi</li>
-                            <li><strong>Intermittente</strong>: attività a intermittenza</li>
+                            <li><strong>Intermittente</strong>: segnali che si fermavano e ripartivano, o che arrivavano a intervalli irregolari</li>
                         </ul>
                         <p>Le <strong>tendenze</strong> danno la direzione, se il russamento è diventato più forte, si è attenuato o è rimasto stabile nel corso dell'episodio.</p>
                         <p>Quindi un riepilogo come "Russamento intenso per oltre 20 minuti" significa che il volume dell'episodio è finito nella fascia da 56 dB in su ed è andato oltre i 20 minuti. Ogni parola rimanda a un numero che puoi controllare nelle statistiche dell'episodio stesso.</p>
@@ -259,7 +259,7 @@
 
                     <div class="privacy-section" id="event-types">
                         <h2>Tipi di episodi ed eventi</h2>
-                        <p>Il russamento non è l'unica cosa che l'app classifica, e gli episodi portano un'etichetta di tipo così puoi scorrere la notte e saltare alle parti che ti interessano. Esistono quattro tipi:</p>
+                        <p>Il russamento non è l'unica cosa che l'app classifica, e il titolo di ogni episodio dice cosa conteneva. Filtra e ordina ti permette di mostrare solo i tipi che vuoi. L'app li raggruppa così:</p>
                         <ul>
                             <li><strong>Respiratorio</strong>: russamenti, respiri affannosi, colpi di tosse e interruzioni respiratorie.</li>
                             <li><strong>Sonniloquio</strong>: parlato rilevato durante il sonno.</li>
@@ -271,7 +271,7 @@
                         <p>Se stai vedendo più etichette Suono forte di quante te ne aspetteresti, di solito il motivo è la stanza. Il rumore di fondo copre gli schemi respiratori su cui si appoggia il classificatore dei russamenti, e non appena una stanza sta sopra i 45 dB circa a riposo, più suoni finiscono registrati come segnali Suono forte invece che come episodi di russamento. Tagliare ventilatori, generatori di rumore bianco, impianti di climatizzazione e una TV lasciata accesa aiuta l'app a classificare il russamento più accuratamente. <a href="/it/support/how-detection-works#background-noise">Rumore di fondo</a> spiega cosa silenziare per primo.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Suggerimento</span>
-                            <p>Vuoi sapere quante volte hai russato la scorsa notte? Apri quella notte e guarda i totali della notte e l'elenco degli episodi. Ogni episodio mostra il proprio numero di segnali, con respiri affannosi e colpi di tosse contati a parte, accanto al russamento.</p>
+                            <p>Vuoi sapere quante volte hai russato la scorsa notte? Apri quella notte e guarda i totali della notte e l'elenco degli episodi. Tocca un episodio per vedere il suo numero di segnali, con respiri affannosi e colpi di tosse contati a parte.</p>
                         </div>
                         <p>Una cosa da tenere a mente. Snore Timeline analizza solo l'audio. I conteggi degli episodi e le etichette degli eventi servono alla tua comprensione personale, o da portare a un medico, e l'app non diagnostica l'apnea del sonno né alcun'altra condizione.</p>
                     </div>
@@ -320,12 +320,13 @@
                     <li><a href="/it/support/faq">FAQ</a></li>
                     <li><a href="/it/blog/">Guide</a></li>
                     <li><a href="/it/support/contact">Contatti</a></li>
+                    <li><a href="/it/tip">Dona</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. Tutti i diritti riservati.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

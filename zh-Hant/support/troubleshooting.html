@@ -64,9 +64,9 @@
       "url": "https://snoretimeline.com/zh-Hant/support/troubleshooting",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-09-09",
-      "dateModified": "2026-11-07",
-      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
-      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+      "dateModified": "2026-12-30",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/zh-Hant/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/zh-Hant/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/zh-Hant/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/zh-Hant/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
     </script>
 </head>
@@ -106,7 +106,7 @@
                     <span class="support-eyebrow">說明</span>
                     <h1 class="privacy-title">疑難排解</h1>
                     <p class="privacy-updated">為什麼會發生，以及如何解決。</p>
-                    <p class="article-meta">作者 <a href="/zh-Hant/about">Menelik Tucker</a> &middot; 發布於 <time datetime="2026-09-09">2026年9月9日</time> &middot; 更新於 <time datetime="2026-11-07">2026年11月7日</time></p>
+                    <p class="article-meta">作者 <a href="/zh-Hant/about">Menelik Tucker</a> &middot; 發布於 <time datetime="2026-09-09">2026年9月9日</time> &middot; 更新於 <time datetime="2026-12-30">2026年12月30日</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -114,6 +114,7 @@
                         <summary>本頁內容</summary>
                         <ul>
                             <li><a href="#stopped-recording">錄音在半夜中斷</a></li>
+                            <li><a href="#silent-stretch">夜裡有一段沒有聲音</a></li>
                             <li><a href="#blank-timeline">醒來發現時間軸空白</a></li>
                             <li><a href="#focus-setup">避免來電和提醒打斷錄音</a></li>
                             <li><a href="#other-audio">錄音時聆聽音訊</a></li>
@@ -131,207 +132,235 @@
                         </ul>
                     </details>
 
-                    <p class="privacy-intro">大多數錄音問題都出在幾個地方：來電或其他應用程式搶走麥克風、電池耗盡，或儲存空間用完。本頁把每個常見症狀和它背後的原因、解決方法放在一起，讓你在下一個夜晚之前就知道該調整什麼。</p>
+                    <p class="privacy-intro">在下方清單中找到你遇到的問題。每個段落都先告訴你解決方法，再說明原因。錄音中斷大多是這三種原因之一：來電或其他 App 占用了麥克風、電量過低，或手機空間用完。</p>
 
                     <div class="privacy-section" id="stopped-recording">
                         <h2>錄音在半夜中斷</h2>
-                        <p>最常見的原因是中斷。來電、系統鬧鐘，或其他搶走麥克風的應用程式，都會讓錄音暫停。這時你會看到 <strong>錄音已暫停</strong>，應用程式接著自行嘗試恢復，以 1、3、7、12、20 秒逐次拉長的間隔最多重試五次。</p>
-                        <p id="recording-paused">如果手機鎖定時這些重試都失敗了，錄音會維持暫停，並告訴你這件事。鎖定畫面、動態島和主畫面小工具都會切換成 <strong>錄音已暫停</strong>，並顯示 <strong>繼續錄音</strong> 按鈕。如果暫停 30 秒後你還沒繼續，接著會跳出一則有聲音的通知：「其他 App 中斷了錄音。點一下以繼續。」這是時效性通知，所以「睡眠」專注模式會讓它通過。點一下其中任何一個，都會打開應用程式並重新開始錄音；你自己打開應用程式也一樣。夜晚停在暫停狀態時什麼都不會錄到，所以一發現就請盡快繼續。如果你人在旁邊，應用程式仍然拿不回麥克風，就會顯示 <strong>無法繼續錄音</strong>。</p>
-                        <p>音樂、Podcast 和冥想應用程式可以整夜播放，而不會讓錄音停止。<a href="#other-audio">錄音時聆聽音訊</a>說明了運作方式。</p>
-                        <p>其他原因：</p>
+                        <p>在 iPhone 上，如果 App 顯示<strong>錄音已暫停</strong>，點一下<strong>繼續錄音</strong>。這個按鈕在鎖定畫面、動態島和主畫面小工具上都有。你也可以直接打開 App。暫停期間不會錄下任何聲音，所以一發現就請繼續錄音。</p>
+                        <p>在 Android 上，沒有需要點的按鈕。<strong>錄音已暫停</strong>通知會說明是什麼占用了麥克風，麥克風空出來後，錄音會自動恢復。如果是其他 App 在錄音，請關閉那個 App。</p>
+                        <p>為了避免再次發生，睡前請這樣做：</p>
+                        <ol>
+                            <li>為手機接上電源。</li>
+                            <li>把手機<strong>螢幕朝下</strong>放在離頭部 30 到 60 公分的地方。在有「永遠顯示」的 iPhone 上，這樣可以省電，並避免出現<a href="#silent-stretch">沒有聲音的片段</a>。</li>
+                            <li>開啟<strong>睡眠專注模式或勿擾模式</strong>，讓來電無法占用麥克風。</li>
+                            <li>關閉其他會錄音的 App，例如語音備忘錄。</li>
+                            <li>確認至少有 500 MB 的可用空間（Android 上為 100 MB）。如果不夠，請參閱<a href="#storage-full">儲存空間已滿</a>。</li>
+                        </ol>
+                        <p>常見原因如下：</p>
                         <ul>
-                            <li><strong>低耗電模式或電量偏低。</strong>應用程式整夜開著麥克風，電池撐不住時錄音就會提前結束。電量偏低時，iOS 也會關掉背景中的應用程式。</li>
-                            <li><strong>錄音期間儲存空間用完。</strong>當裝置已無空間可儲存音訊時，你會看到 <strong>儲存空間已滿：錄音已停止</strong>。</li>
-                            <li><strong>另一個會錄音的應用程式</strong>，例如語音備忘錄或一通來電，在夜裡搶走麥克風。</li>
+                            <li><strong>來電、系統鬧鐘或其他 App</strong> 占用了麥克風。</li>
+                            <li><strong>電量過低。</strong>電量剩 10% 且手機沒有在充電時，App 會停止錄音以節省電力。那一晚會顯示橫幅告訴你。電量偏低時，iOS 也可能關閉背景中的 App。</li>
+                            <li><strong>手機空間用完。</strong>你會看到<strong>儲存空間已滿：錄音已停止</strong>。</li>
                         </ul>
-                        <p>若要減少半夜中斷：</p>
+                        <p id="recording-paused"><strong>App 會自動做什麼。</strong>麥克風被占用時，iPhone App 最多會嘗試恢復五次，每次之間分別等待 1、3、7、12 和 20 秒，所以短暫的中斷通常會自行恢復。如果手機已鎖定，而且五次都失敗，錄音會維持暫停。30 秒後，你會收到一則有聲音的通知：「其他 App 中斷了錄音。點一下以繼續。」睡眠專注模式不會擋下它。如果你打開 App 後，它還是無法使用麥克風，就會顯示<strong>無法繼續錄音</strong>。Android App 會整晚不斷嘗試；如果是來電，會等通話結束。</p>
+                        <p>音樂、Podcast 和冥想 App 可以整夜播放，不會讓錄音停止。請參閱<a href="#other-audio">錄音時聆聽音訊</a>。</p>
+                    </div>
+
+                    <div class="privacy-section" id="silent-stretch">
+                        <h2>夜裡有一段沒有聲音</h2>
+                        <p>想錄下整夜的聲音，請選擇以下其中一種做法：</p>
                         <ul>
-                            <li>讓手機<strong>插著電源</strong>，<strong>正面朝下</strong>放在三十到六十公分外。正面朝下會讓具備永遠顯示的 iPhone 熄屏，插著電源則能避免電量不足造成的提前中斷。</li>
-                            <li>開啟<strong>睡眠專注模式或勿擾模式</strong>，讓來電和提醒不會打斷錄音。</li>
-                            <li>開始前<strong>關閉會錄音的應用程式</strong>，例如語音備忘錄。</li>
-                            <li>確認你有足夠的可用空間，或設定儲存空間限制（請參閱<a href="/zh-Hant/support/storage-and-quality#freeing-space">儲存空間與品質</a>）。</li>
+                            <li><strong>將手機螢幕朝下放置。</strong>放下時螢幕會變暗，麥克風則會繼續錄音。</li>
+                            <li><strong>如果你想讓螢幕朝上</strong>，請打開 iPhone 的「設定」&gt;「螢幕顯示與亮度」，關閉「永遠顯示」。</li>
                         </ul>
-                        <div class="callout callout--tip">
-                            <span class="callout-label">小提示</span>
-                            <p>短暫的中斷通常靠那五次恢復嘗試就能自己回來。上面這些習慣，主要是為了應付時間超過應用程式等待上限的中斷。</p>
-                        </div>
+                        <p>有些 iPhone 會在 iOS 夜間關閉「永遠顯示」時將麥克風靜音。錄音會繼續進行，但在你拿起手機之前都沒有聲音。如果持續 5 分鐘以上，那一晚會顯示橫幅並列出時間，例如「凌晨 2:10 至 4:45 靜音」。</p>
+                        <p>App 無法找回沒有聲音的部分，因為麥克風當時沒有送出任何聲音。</p>
                     </div>
 
                     <div class="privacy-section" id="blank-timeline">
                         <h2>醒來發現時間軸空白</h2>
-                        <p>時間軸空白，通常表示錄音根本沒擷取到音訊，或是在夜晚很早就停了。請逐項檢查：</p>
+                        <p>時間軸空白，通常表示 App 完全沒有收到聲音，或錄音很早就停了。請依序檢查：</p>
                         <ol>
-                            <li><strong>麥克風權限。</strong>請在 iOS 設定 &gt; Snore Timeline &gt; 麥克風中確認已授予權限。若關閉，應用程式便無法錄音，並會顯示 <strong>麥克風無法使用。請檢查權限。</strong></li>
-                            <li><strong>錄音延遲。</strong>延遲期間不會錄下任何聲音，延遲最長可設為 180 分鐘。如果錄音在這段時間內被中斷或停止，就不會儲存任何內容。另外，延遲只會在你點一下「錄製」或「開始倒數」之後才開始倒數。只在「設定」裡調好延遲，並不會開始一晚的錄音。</li>
-                            <li><strong>可用空間。</strong>若儲存空間過低，應用程式不會啟動，並會顯示 <strong>無法錄音：僅剩 (82)MB</strong>。</li>
-                            <li><strong>另一個應用程式佔用了麥克風。</strong>若其他應用程式全程佔用麥克風，錄音可能從一開始就被阻擋。</li>
+                            <li><strong>麥克風權限。</strong>如果麥克風按鈕顯示劃上斜線的麥克風，點一下它。App 會顯示<strong>需要麥克風取用權限</strong>。點一下<strong>打開設定</strong>，再開啟「麥克風」。你也可以在 iPhone 的「設定」&gt;「App」&gt; Snore Timeline 找到這個開關。</li>
+                            <li><strong>錄音延遲。</strong>打開「設定」&gt;「錄音延遲」，看看設定的等待時間有多長。延遲最長可達 180 分鐘，期間不會錄下任何聲音。如果延遲還沒結束，錄音就先結束了，就不會有任何內容可以顯示。</li>
+                            <li><strong>這一晚開始錄音了嗎？</strong>設定延遲並不會開始錄音。點一下「錄製」或<strong>立即開始倒數</strong>之後，倒數才會開始。</li>
+                            <li><strong>可用空間。</strong>如果你看到類似<strong>無法錄音：僅剩 82MB</strong> 的訊息，表示錄音根本沒有開始。請參閱<a href="#storage-full">儲存空間已滿</a>。</li>
+                            <li><strong>其他 App。</strong>如果有其他 App 正在使用麥克風，請先關閉它，再重新錄音。</li>
+                            <li><strong>距離。</strong>讓手機保持在離頭部 30 到 60 公分的地方。</li>
                         </ol>
-                        <p>擺放位置也有講究。讓手機保持在距離頭部三十到六十公分處，聲音才擷取得清楚。回頭看看應用程式當時顯示過的狀態訊息，然後在下次錄音前確認權限和可用空間。也可能只是安靜的一晚，幾乎沒有可偵測的聲音，這是正常結果，不代表哪裡故障。</p>
+                        <p>如果以上都沒問題，可能只是那一晚很安靜，沒有什麼聲音可以偵測。</p>
                     </div>
 
                     <div class="privacy-section" id="focus-setup">
                         <h2>避免來電和提醒打斷錄音</h2>
-                        <p>來電和系統鬧鐘會接管麥克風，讓錄音暫停。若要讓整夜不被打斷：</p>
+                        <p>來電和系統鬧鐘會占用麥克風，讓錄音暫停。睡前請開啟<strong>睡眠專注模式或勿擾模式</strong>，讓來電和通知保持靜音。</p>
                         <ul>
-                            <li>在睡眠時段開啟<strong>睡眠專注模式或勿擾模式</strong>，讓來電和通知保持靜音，且不會搶用麥克風。</li>
-                            <li>想聽音樂、Podcast 或助眠聲音，就讓它們繼續播放。它們會和錄音同時進行，<a href="#other-audio">下一節</a>會說明。</li>
+                            <li>你可以讓音樂、Podcast 或助眠聲音繼續播放。它們會和錄音同時進行，<a href="#other-audio">下一節</a>有說明。</li>
+                            <li>在睡眠專注模式期間，就寢提醒仍會出現在鎖定畫面上。它不會打斷已經在進行的錄音。</li>
                         </ul>
-                        <p>萬一真的被中斷，應用程式會顯示 <strong>錄音已暫停</strong> 並最多嘗試恢復五次，所以短暫的中斷通常能自己回來。如果暫停發生在錄音延遲期間，延遲不會重新計時：應用程式會把剩下的分鐘數跑完，然後開始錄音。選用的就寢錄音提醒被標示為時效性通知，睡眠專注模式下也照樣會送到鎖定畫面。它只是提醒你開始錄音，不會打斷已在進行中的錄音。<a href="/zh-Hant/support/getting-started#through-the-night">入門指南</a>頁面說明了全新安裝時的同一套設定。</p>
+                        <p>如果還是有來電進來，App 會顯示<strong>錄音已暫停</strong>，並嘗試恢復最多五次。其他睡前設定請參閱<a href="/zh-Hant/support/getting-started#through-the-night">開始使用</a>。</p>
                     </div>
 
                     <div class="privacy-section" id="other-audio">
                         <h2>錄音時聆聽音訊</h2>
-                        <p>Snore Timeline 錄音時，你可以聽著音樂、Podcast、有聲書或冥想應用程式入睡。其他應用程式會繼續播放，錄音也會整夜持續進行。</p>
+                        <p>你可以聽著音樂、Podcast、有聲書或冥想 App 入睡。它會繼續播放，Snore Timeline 也會繼續錄音。在點一下「錄製」之前或之後開始播放都可以，不需要再回到 App。</p>
                         <ul>
-                            <li><strong>隨時都能開始播放音訊</strong>，在你點下錄音之前或之後都可以。另一個應用程式開始播放約 2 秒後，Snore Timeline 會在背景調整它的錄音，不需要回到應用程式。其他音訊停止後，它會在 20 秒後切換回來。</li>
-                            <li><strong>透過手機揚聲器播放時</strong>，其他應用程式會以正常音量播放。麥克風也聽得到它，所以手機播放音訊期間，應用程式會修正它的響度讀數，並把音樂或雨聲這類穩定的聲音當作背景噪音追蹤，而不是當成打鼾。房間越安靜，結果仍然越乾淨。</li>
-                            <li><strong>透過 AirPods 或耳機播放時</strong>，請在「設定」中選擇 <strong>iPhone 麥克風</strong>，讓耳機保持完整音質。iOS 可能會把其他應用程式的音量調低一點，因為聲音不是從手機發出時，Snore Timeline 會維持在最準確的錄音模式。<a href="#bluetooth">Bluetooth 與 AirPods</a>有更多關於麥克風設定的說明。</li>
+                            <li><strong>如果你用手機揚聲器播放</strong>，其他 App 會以正常音量播放。麥克風也聽得到它，所以 App 會修正音量讀數，並把音樂或雨聲這類穩定的聲音當作背景噪音。不過房間越安靜，結果還是越清楚。</li>
+                            <li><strong>如果你使用 AirPods 或耳機</strong>，請打開「設定」&gt;<strong>麥克風</strong>，選擇 <strong>iPhone 麥克風</strong>。這樣耳機就能保持完整音質。iOS 可能會把其他 App 的音量調低一點。請參閱 <a href="#bluetooth">Bluetooth 與 AirPods</a>。</li>
                         </ul>
-                        <p>來電和系統鬧鐘仍會讓錄音暫停，結束後應用程式會自行恢復。有少數音訊應用程式在開始播放時仍可能搶走麥克風。發生這種情況時，錄音會暫停，你會收到繼續錄音按鈕和一則通知，詳見<a href="#recording-paused">錄音在半夜中斷</a>。</p>
+                        <p>其他音訊開始播放約 2 秒後，App 會調整錄音方式；音訊停止 20 秒後，再切換回來。</p>
+                        <p>有少數音訊 App 在開始播放時仍可能占用麥克風。這時錄音會暫停，你會收到一則通知，在 iPhone 上還會看到<strong>繼續錄音</strong>按鈕。請參閱<a href="#recording-paused">App 會自動做什麼</a>。</p>
                     </div>
 
                     <div class="privacy-section" id="mic-busy">
                         <h2>狀態訊息說明</h2>
-                        <p>Snore Timeline 會用簡短的狀態訊息讓你了解目前的狀況：</p>
-                        <ul>
-                            <li><strong>錄音已暫停</strong>：來電、鬧鐘或另一個應用程式接管了麥克風，錄音暫時中斷。</li>
-                            <li><strong>正在嘗試恢復錄音…</strong> 和 <strong>正在重試恢復...</strong>：應用程式正在嘗試取回麥克風。</li>
-                            <li><strong>錄音已恢復！</strong>：恢復成功。</li>
-                            <li><strong>無法繼續錄音</strong>：應用程式在五次嘗試後放棄。</li>
-                            <li><strong>其他 App 的音訊阻擋了錄音</strong>：Snore Timeline 在背景執行時，另一個 App 正在播放音訊，iOS 因此拒絕重新啟動麥克風。錄音會維持暫停，直到你在鎖定畫面、小工具或通知上點一下<strong>繼續錄音</strong>，或打開 App。</li>
-                            <li><strong>被通話或音訊阻擋</strong>：來電或系統音訊（例如鬧鐘）正在使用麥克風。</li>
-                            <li><strong>儲存空間已滿：錄音已停止</strong> 和 <strong>無法錄音：僅剩 (82)MB</strong>：兩者都表示需要更多可用空間。</li>
-                            <li><strong>已切換至 (AirPods、iPhone 麥克風、耳機麥克風)</strong>：你的音訊輸入已切換到所示的裝置，錄音持續進行而未中斷。</li>
-                        </ul>
-                        <p>有人問過，錄音被中斷又恢復之後，錄音延遲會不會重新計時。不會。延遲是一次性的入睡計時器，只在錄音開始時套用。中斷之後應用程式立刻重新擷取音訊，不會再安靜地等一段延遲。如果中斷就發生在延遲期間，倒數會從剩下的時間繼續。</p>
+                        <p>找到你看到的訊息：</p>
+                        <div role="region" aria-labelledby="cap-messages" tabindex="0" class="cmp-table-wrap">
+                            <table class="cmp-table" style="min-width:0">
+                            <caption id="cap-messages">狀態訊息與處理方式。</caption>
+                            <thead><tr><th scope="col">訊息</th><th scope="col">處理方式</th></tr></thead>
+                            <tbody>
+                            <tr><th scope="row">錄音已暫停</th><td>來電、鬧鐘或其他 App 占用了麥克風。如果沒有自動恢復，點一下<strong>繼續錄音</strong>。</td></tr>
+                            <tr><th scope="row">正在嘗試恢復錄音…</th><td>App 正在嘗試重新取得麥克風。請等幾秒。</td></tr>
+                            <tr><th scope="row">正在重試恢復...</th><td>第一次嘗試失敗，App 正在再試一次。請等幾秒。</td></tr>
+                            <tr><th scope="row">錄音已恢復！</th><td>App 已重新開始錄音。你不需要做任何事。</td></tr>
+                            <tr><th scope="row">無法繼續錄音</th><td>五次嘗試都失敗了。請結束通話或關閉其他 App，再開始新的錄音。</td></tr>
+                            <tr><th scope="row">其他 App 的音訊阻擋了錄音</th><td>其他 App 正在播放音訊，iOS 不允許重新啟動麥克風。請在鎖定畫面、小工具或通知上點一下<strong>繼續錄音</strong>，或打開 App。</td></tr>
+                            <tr><th scope="row">被通話或音訊阻擋</th><td>來電或系統音訊（例如鬧鐘）正在使用麥克風。請先結束它。</td></tr>
+                            <tr><th scope="row">儲存空間已滿：錄音已停止</th><td>手機空間在夜間用完了。請<a href="#storage-full">釋放空間</a>。</td></tr>
+                            <tr><th scope="row">無法錄音：僅剩 82MB</th><td>空間不足，無法開始錄音。數字是你剩下的空間。在 Android 上，顯示的訊息是<strong>儲存空間不足，無法開始錄音</strong>。請<a href="#storage-full">釋放空間</a>。</td></tr>
+                            <tr><th scope="row">已切換至 AirPods</th><td>App 現在改用訊息中的裝置錄音。錄音沒有中斷。</td></tr>
+                            </tbody>
+                            </table>
+                        </div>
+                        <p><strong>中斷之後，錄音延遲會重新計時嗎？</strong>不會。中斷之後，App 會立刻重新開始錄音。如果中斷發生在延遲期間，倒數會從停下的地方繼續。</p>
                     </div>
 
                     <div class="privacy-section" id="bluetooth">
                         <h2>Bluetooth 與 AirPods</h2>
-                        <p>Snore Timeline 可搭配包括 AirPods 在內的 Bluetooth 音訊裝置使用。「設定」中的<strong>麥克風</strong>設定控制由哪個麥克風錄音：</p>
+                        <p>Snore Timeline 可搭配 AirPods 和其他 Bluetooth 裝置使用。要選擇用哪個麥克風錄音，請打開「設定」&gt;<strong>麥克風</strong>：</p>
                         <ul>
-                            <li><strong>自動</strong>：只要耳機已連線，就透過耳機的麥克風錄音。</li>
-                            <li><strong>iPhone 麥克風</strong>：即使耳機已連線，也使用手機的內建麥克風錄音。</li>
+                            <li><strong>iPhone 麥克風</strong>：一律用手機錄音。如果你會用 AirPods 聽著音樂或 Podcast 入睡，請選這個。AirPods 會整夜保持完整音質。</li>
+                            <li><strong>自動</strong>：只要耳機已連線，就透過耳機錄音。這時你用 AirPods 聆聽的聲音，會切換成較低的通話音質。</li>
                         </ul>
-                        <p><strong>喜歡戴著 AirPods 聽音樂或 Podcast 入睡？</strong>那就選 iPhone 麥克風。手機的內建麥克風負責錄音，AirPods 整夜保持完整音質的音訊連線。選自動的話，錄音會交給 AirPods 本身的麥克風，這會讓耳機在你聆聽時切到音質較差的通話模式。</p>
-                        <p>夜間音訊輸入若在內建麥克風、有線耳機和 Bluetooth 麥克風之間切換，應用程式會顯示 <strong>已切換至 (AirPods、iPhone 麥克風、耳機麥克風)</strong>，錄音不會中斷。</p>
-                        <p>透過 Bluetooth 耳機錄音時有兩點要留意：</p>
+                        <p>我建議使用 iPhone 麥克風，並把手機螢幕朝下放在離頭部 30 到 60 公分的地方。偵測功能就是針對這個位置調校的，在那裡也最能聽清楚你的呼吸。</p>
+                        <p>如果你透過耳機錄音：</p>
                         <ul>
-                            <li><strong>Bluetooth 耳機會消耗自身的電池</strong>，電力用完就會斷線，音訊輸入裝置也跟著改變。</li>
-                            <li><strong>AirPods 戴在耳內或耳朵附近</strong>，擷取到的聲音音量和清晰度跟手機麥克風不一樣。</li>
+                            <li><strong>耳機可能會沒電。</strong>耳機斷線後，錄音會改用手機的麥克風繼續，你會看到類似<strong>已切換至 iPhone 麥克風</strong>的訊息。</li>
+                            <li><strong>聲音的音量讀數會不同。</strong>AirPods 戴在耳朵裡，所以它的讀數不能和手機的讀數比較。</li>
                         </ul>
-                        <p>想在整夜獲得最一致的結果，就把手機正面朝下放在三十到六十公分外，讓內建麥克風負責錄音。偵測就是照著這個擺放位置校準的，擷取到的呼吸聲也最穩定。</p>
                     </div>
 
                     <div class="privacy-section" id="battery">
                         <h2>電池與充電</h2>
-                        <p>整夜錄音確實會耗電，因為麥克風在你睡覺時保持運作。在許多 iPhone 上，螢幕是最主要的因素：</p>
+                        <p>為手機接上電源，並將螢幕朝下放置。麥克風整夜開著，所以錄音確實會耗電。</p>
                         <ul>
-                            <li><strong>正面朝下可把耗電量減半。</strong>具備永遠顯示的 iPhone 整夜正面朝上放，耗電量約為正面朝下的兩倍，因為朝下會關閉螢幕。</li>
-                            <li><strong>邊充電邊錄音沒問題。</strong>不管手機有沒有插電，應用程式都會在鎖定螢幕的狀態下於背景繼續錄音，所以整夜充電只會讓電池保持滿電。</li>
+                            <li><strong>螢幕朝下</strong>會關閉顯示器。有「永遠顯示」的 iPhone 如果螢幕朝上，整夜的耗電量可能約為兩倍。螢幕朝下也能避免出現<a href="#silent-stretch">沒有聲音的片段</a>。</li>
+                            <li><strong>充電</strong>不會影響錄音。不管手機有沒有接上電源，App 都能在螢幕鎖定時錄音。</li>
+                            <li><strong>長一點的充電線</strong>能讓手機一邊充電，一邊保持在離頭部 30 到 60 公分的地方。</li>
                         </ul>
-                        <p>用一條能搆到床頭櫃的充電線，讓手機在充電時也保持在三十到六十公分外。如果不是提前停止而是完全沒錄到東西，那也請檢查麥克風權限和可用空間，這兩者都可能讓錄音根本啟動不了。</p>
+                        <p>如果錄音根本沒有開始，原因大概不是電池。請參閱<a href="#blank-timeline">醒來發現時間軸空白</a>。</p>
                     </div>
 
                     <div class="privacy-section" id="storage-full">
                         <h2>儲存空間已滿</h2>
-                        <p>Snore Timeline 需要可用空間來儲存音訊。錄音開始時空間不足，會顯示 <strong>無法錄音：僅剩 (82)MB</strong>，錄音不會開始。空間在錄音期間用完，你會看到 <strong>儲存空間已滿：錄音已停止</strong>。應用程式大約需要 500 MB 的可用空間才能開始。</p>
-                        <p>若要避免發生：</p>
-                        <ul>
-                            <li>設定<strong>儲存空間限制</strong>（1、2、4 或 8 GB），讓應用程式在達到上限時刪除最舊夜晚的音訊。</li>
-                            <li>開啟<strong>保留歷史紀錄</strong>，這樣只會移除音訊檔案，事件、睡眠分析和時間軸歷史紀錄都留著。</li>
-                            <li>開啟<strong>僅保留片段儲存</strong>，以去除靜音片段，只保留含有偵測到事件的片段。</li>
-                            <li>降低音訊品質以縮小檔案大小，並釋放 iPhone 上的一般儲存空間。</li>
-                        </ul>
-                        <p><a href="/zh-Hant/support/storage-and-quality#freeing-space">儲存空間與品質</a>把這些設定逐一說明了一遍。</p>
+                        <p>在 iPhone 上，開始錄音需要大約 500 MB 的可用空間，在 Android 上需要 100 MB。如果不夠，iPhone App 會顯示類似<strong>無法錄音：僅剩 82MB</strong> 的訊息。如果空間在夜間用完，你會看到<strong>儲存空間已滿：錄音已停止</strong>。</p>
+                        <p>要立即釋放空間，請從 iPhone 刪除不需要的 App、照片或影片。</p>
+                        <p>為了避免再次發生，請在 Snore Timeline 打開「設定」&gt;<strong>儲存空間</strong>：</p>
+                        <ol>
+                            <li>開啟<strong>儲存空間限制</strong>，選擇 1、2、4 或 8 GB。達到上限時，App 會清除你最舊的夜晚。</li>
+                            <li>開啟限制下方出現的<strong>保留歷史紀錄</strong>。它一開始是關閉的。開啟時，App 只會刪除音訊。關閉時，App 也會刪除那些夜晚的片段和睡眠分析。</li>
+                            <li>開啟<strong>僅保留片段儲存</strong>，只留下夜裡有片段的部分。</li>
+                        </ol>
+                        <p>你也可以在「設定」中選擇較低的<strong>音訊品質</strong>，讓每次錄音的檔案更小。<a href="/zh-Hant/support/storage-and-quality#freeing-space">儲存空間與品質</a>說明了每項設定。</p>
                     </div>
 
                     <div class="privacy-section" id="detection-off">
                         <h2>偵測似乎不準確</h2>
-                        <p>Snore Timeline 把咳嗽和打鼾、喘息並列成獨立的類別來偵測，所以咳嗽通常會被標示為咳嗽。偵測依據聲學特徵和信心分數運作，所以偶爾會有聲音被歸入錯誤的類別，例如兩個聲音重疊，或寢具悶住其中一個的時候。分類錯誤是自動聲音偵測的正常限制，不代表你的錄音有問題。</p>
-                        <p>某個事件看起來不對，就播放那個時刻的音訊，聽聽看實際發生了什麼。提高靈敏度能捕捉更多微弱的聲音，誤判也會跟著變多；降低靈敏度則只留下較清晰、較大聲的事件。<a href="/zh-Hant/support/how-detection-works#confidence">偵測運作原理</a>說明了每個標籤背後的信心門檻。</p>
+                        <p>請先播放那段聲音，聽聽 App 聽到了什麼。偶爾標錯是正常的，尤其是兩個聲音重疊，或被寢具悶住的時候。這不代表你的錄音有問題。</p>
+                        <p>如果經常發生，請打開「設定」&gt;<strong>鼾聲</strong>，調整<strong>鼾聲靈敏度</strong>：</p>
+                        <ul>
+                            <li><strong>如果 App 漏掉輕微的鼾聲</strong>，請調高。誤判可能會變多。</li>
+                            <li><strong>如果其他聲音被標記為打鼾</strong>，請調低。App 可能會漏掉一些輕微的鼾聲。</li>
+                        </ul>
+                        <p>在 Android 上，這項設定叫做<strong>鼾聲確定度</strong>，滑桿的方向正好相反。如果 App 漏掉了較輕的鼾聲，請把它往<strong>任何跡象</strong>的方向移。如果其他聲音被標成打鼾，請往<strong>確定</strong>的方向移。咳嗽、喘息和打鼾各有自己的標籤。<a href="/zh-Hant/support/how-detection-works#confidence">偵測如何運作</a>說明了 App 如何選擇標籤。</p>
                     </div>
 
                     <div class="privacy-section" id="nudge-sound">
 
                         <h2>聽不到或感覺不到鼾聲輕推</h2>
-
-                        <p>輕推的提示音由應用程式自己的音訊引擎疊在錄音之上播放，而且如果 iPhone 的媒體音量低於一半，應用程式會在提示音播放期間把它調到一半。如果它還是沒傳到你耳朵裡：</p>
-
-                        <ul>
-
-                            <li><strong>檢查送達方式。</strong>如果「設定」裡<strong>輕推方式</strong>下只開啟了震動或手腕輕點，iPhone 依設計就是不出聲的。請開啟聲音。</li>
-
-                            <li><strong>檢查音訊去了哪裡。</strong>提示音會跟著錄音的音訊路徑走。用 AirPods 錄音，它就在 AirPods 裡響；連到 iPhone 的 Bluetooth 喇叭也可能替手機把它放出來。在錄音期間用一次測試輕點，就能聽清它究竟落在哪裡、有多響。</li>
-
-                            <li><strong>檢查音量提醒。</strong>如果錄音開始時應用程式提醒你 iPhone 音量偏低，請在睡前把它調高。應用程式每次播放提示音只會把音量調到一半，想要更大聲就得自己調。「設定」中測試輕點旁邊的警告，會隨著你調整音量即時更新。</li>
-
-                            <li><strong>檢查響鈴時長。</strong>如果提示音在讓你醒到翻身之前就結束了，請在「設定」的「鼾聲輕推」下調高<strong>響鈴時長</strong>。範圍是 2 到 30 秒，預設為 8 秒。同一個時長也決定手機震動多久，以及手錶輕點幾次。</li>
-
-                        </ul>
-
-                        <p>如果你選了震動而手機沒有震動，請檢查兩個 iPhone 設定：「聲音與觸覺回饋」&gt;「觸覺回饋」設為<strong>永遠播放</strong>，以及「輔助使用」&gt;「觸控」&gt;「震動」已開啟。對震動的變更會從你下一次開始錄音時生效。手腕輕點的問題，請見<a href="#wrist-taps">手腕輕點沒有傳來</a>。</p>
-                        <p>提示音不是通知，所以「睡眠」專注模式和靜音開關都靜不了它。「睡眠」專注模式可能會攔下停止聲音的通知，但即時動態上的停止聲音按鈕照樣管用，而且提示音在響鈴時長結束時會自己停止。<a href="/zh-Hant/support/snore-nudge#delivery">鼾聲輕推</a>說明了各種送達方式。</p>
-
+                        <p>打開「設定」&gt;<strong>鼾聲輕推</strong>，依序檢查：</p>
+                        <ol>
+                            <li><strong>聲音開啟了嗎？</strong>看看<strong>輕推方式</strong>下方。如果只開啟了震動或手腕輕點，iPhone 不會發出聲音。</li>
+                            <li><strong>音量夠大嗎？</strong>如果 iPhone 的音量低於一半，App 每次播放提示音時會把它調到一半。如果需要更大聲，請在睡前調高音量。Android App 從不更動你的音量，所以請在睡前調好媒體音量。</li>
+                            <li><strong>輕推持續得夠久嗎？</strong>調高<strong>響鈴時長</strong>。範圍是 2 到 30 秒（Android 上為 0.5 到 30 秒），預設為 8 秒。它也決定手機震動多久，以及手錶輕點幾次。</li>
+                            <li><strong>聲音是不是從別的地方播放？</strong>開始錄音，再點一下<strong>測試輕點</strong>。如果你透過 AirPods 錄音，提示音會在 AirPods 裡播放。已連線的 Bluetooth 喇叭也可能代替手機播放。</li>
+                        </ol>
+                        <p>如果你選了震動，但手機沒有震動：</p>
+                        <ol>
+                            <li>關閉<strong>靜音模式</strong>。這是最常見的原因。</li>
+                            <li>在 iPhone 的「設定」&gt;「聲音與觸覺回饋」&gt;「觸覺回饋」中，選擇<strong>永遠播放</strong>。</li>
+                            <li>在 iPhone 的「設定」&gt;「輔助使用」&gt;「觸控」中，開啟<strong>震動</strong>。</li>
+                            <li>開始新的錄音。對「震動」的更改不會套用到正在進行的錄音。</li>
+                        </ol>
+                        <p>睡眠專注模式和靜音模式不會讓提示音靜音。睡眠專注模式可能會隱藏「停止輕推」通知，但鎖定畫面上的<strong>停止輕推</strong>按鈕仍然有效。關於手腕輕點，請參閱<a href="#wrist-taps">手腕輕點沒有傳來</a>。所有輕推方式請參閱<a href="/zh-Hant/support/snore-nudge#delivery">鼾聲輕推</a>。</p>
                     </div>
 
 
                     <div class="privacy-section" id="wrist-taps">
                         <h2>手腕輕點沒有傳來</h2>
-                        <p>鼾聲輕推和起床鬧鐘是以 iPhone 通知的形式送出手腕輕點，手錶在顯示通知時就會輕點你。在「設定」中點一下<strong>測試輕點</strong>，如果什麼都沒傳來，點一下它下方的<strong>沒有感覺到震動？</strong>查看檢查清單。清單依序涵蓋以下幾項：</p>
+                        <p>鼾聲輕推和起床鬧鐘會以 iPhone 通知的形式送出手腕輕點。手錶顯示通知時就會輕點你。要測試的話，打開「設定」&gt;<strong>鼾聲輕推</strong>，點一下<strong>測試輕點</strong>，然後立刻鎖定 iPhone。iPhone 解鎖時，通知只會留在手機上，手錶收不到。</p>
+                        <p>如果什麼都沒傳來，請依序檢查以下項目。App 裡的<strong>沒有感覺到震動？</strong>也有同一份清單。</p>
                         <ol>
-                            <li><strong>測試後立刻鎖定 iPhone。</strong>iPhone 解鎖時通知會留在 iPhone 上，手錶根本收不到。</li>
-                            <li><strong>放行通知。</strong>在 iPhone 的「設定」&gt;「通知」&gt;「Snore Timeline」中，開啟「允許通知」、「聲音」、「時效性通知」、「鎖定畫面」、「通知中心」和「橫幅」，並把「顯示預覽」設為「永遠」。</li>
-                            <li><strong>使用 Apple Watch 時：</strong>在 iPhone 上的「Watch」App 中，打開「我的手錶」&gt;「通知」，捲動到 App 清單，開啟 Snore Timeline。戴上手錶並解鎖，同時開啟「手腕偵測」。在手錶上，把「設定」&gt;「音效與觸覺回饋」&gt;「觸覺回饋」設為「預設」或「強」。</li>
-                            <li><strong>使用其他手錶時：</strong>在手錶自己的 App 中允許 Snore Timeline，並讓那個 App 在背景中持續執行；晚上關閉手錶的勿擾模式和睡眠模式；並在 iPhone 的「設定」&gt;「藍牙」中為手錶開啟「分享系統通知」。<a href="/zh-Hant/support/snore-nudge#other-watches">其他手錶上的手腕輕點</a>列出了各品牌的步驟。</li>
-                            <li><strong>檢查 iPhone 的專注模式。</strong>關閉「睡眠」和「勿擾模式」，或在其中允許 Snore Timeline。</li>
+                            <li><strong>iPhone 通知。</strong>打開 iPhone 的「設定」&gt;「通知」&gt;「Snore Timeline」。開啟「允許通知」、「聲音」和「具時效性的通知」。在「提示」下勾選「鎖定畫面」。如果你的手錶不是 Apple Watch，還要勾選「通知中心」，並把「顯示預覽」設為「永遠」。</li>
+                            <li><strong>Apple Watch 通知。</strong>在 iPhone 上的「Watch」App 中，打開「我的手錶」&gt;「通知」，捲動到 App 清單，開啟 Snore Timeline。</li>
+                            <li><strong>Apple Watch 觸覺回饋。</strong>戴上手錶並解鎖，並讓「手腕偵測」保持開啟。在手錶上打開「設定」&gt;「音效與觸覺回饋」，確認觸覺回饋已開啟。想要更有力的輕點，請設為<strong>強</strong>。</li>
+                            <li><strong>其他手錶。</strong>在手錶自己的 App 中允許 Snore Timeline，並讓那個 App 在背景中持續執行。晚上關閉手錶的勿擾模式和睡眠模式。在 iPhone 的「設定」&gt;「藍牙」中，為手錶開啟「分享系統通知」。<a href="/zh-Hant/support/snore-nudge#other-watches">其他手錶上的手腕輕點</a>列出了各品牌的步驟。</li>
+                            <li><strong>iPhone 專注模式。</strong>在 iPhone 的「設定」&gt;「專注模式」中，逐一打開你夜間使用的專注模式，例如「睡眠」或「勿擾模式」。在「允許的通知」&gt;「App」下加入 Snore Timeline。</li>
                         </ol>
-                        <p>非 Apple 的手錶還是沒反應？把藍牙關掉再打開，重新啟動手錶，然後再測試一次。如果仍然不行，在手錶的 App 中移除手錶，再重新配對。</p>
-                        <p>如果輕點有傳來，但你睡到感覺不到，<a href="/zh-Hant/support/snore-nudge#sleep-through">如果你睡到感覺不到輕推</a>提供了解決方法。</p>
+                        <p>如果非 Apple Watch 的手錶還是沒有輕點，請把藍牙關掉再打開，重新啟動手錶，然後再測試一次。如果仍然不行，在手錶自己的 App 中移除手錶，再重新配對。</p>
+                        <p>如果輕點有傳來，但你睡到感覺不到，請參閱<a href="/zh-Hant/support/snore-nudge#sleep-through">如果你睡到感覺不到輕推</a>。</p>
                     </div>
 
                     <div class="privacy-section" id="quiet-audio">
                         <h2>音訊比預期更小聲</h2>
-                        <p>有幾個因素會讓播放聽起來比預期更小聲或更悶：</p>
                         <ul>
-                            <li><strong>音訊品質。</strong>在基礎（專注於鼾聲）品質下，較小聲的鼾聲聽起來更悶，輕柔聲音的細節也更少，因為這個設定會壓縮錄音，好聚焦在打鼾所在的較低頻率。在設定中換成標準或高傳真，能擷取到更多細節和清晰度。</li>
-                            <li><strong>麥克風距離。</strong>手機離你越遠，錄音就越微弱。讓它保持在約三十到六十公分外，且麥克風不被遮擋。</li>
+                            <li><strong>把手機移近一點。</strong>讓它保持在離頭部 30 到 60 公分的地方，並且不要遮住麥克風。</li>
+                            <li><strong>提高品質。</strong>打開「設定」&gt;<strong>音訊品質</strong>，選擇「標準」或「高傳真」。「基礎」的檔案較小，但輕微的鼾聲聽起來會悶悶的。更改會從下一次錄音開始套用。</li>
                         </ul>
-                        <p>關於開始錄音還有一點。如果已有一段錄音正在進行（你會看到 <strong>錄音已在進行中</strong>）、儲存空間過低，或麥克風存取權限關閉，Siri 和小工具就無法開始錄音。<a href="/zh-Hant/support/siri-and-shortcuts#siri">Siri、捷徑與小工具</a>說明了這些啟動條件。</p>
+                        <p>如果 Siri 或小工具無法開始錄音，請參閱<a href="/zh-Hant/support/siri-and-shortcuts#why-it-fails">當 Siri 或小工具無法啟動時</a>。</p>
                     </div>
 
                     <div class="privacy-section" id="wearable-data">
                         <h2>穿戴式裝置資料沒有顯示</h2>
-                        <p>Snore Timeline 從「健康」App 讀取睡眠階段與生理數據，所以 Oura、Whoop、Garmin 或其他裝置的資料沒出現，幾乎都是因為資料沒有送進「健康」App，或應用程式沒有讀取權限。對照你看到的情況找出解法：</p>
+                        <p>在 iPhone 上，Snore Timeline 會從 Apple 健康讀取睡眠階段與生命徵象。如果 Oura、Whoop、Garmin 或其他裝置的資料沒出現，可能是裝置沒有把資料傳到「健康」App，或 Snore Timeline 沒有讀取權限。找出你看到的情況：</p>
                         <ul>
-                            <li><strong>那一晚顯示「連接 Apple 健康」。</strong>Snore Timeline 中的 Apple 健康處於關閉狀態。點按該提示，或在「設定」的「健康整合」中開啟 <strong>Apple 健康</strong>，並核准授權表單。</li>
-                            <li><strong>那一晚顯示正在同步你裝置的睡眠資料。</strong>裝置已經記錄了你的睡眠，但它的 App 還沒送出最終的睡眠階段。打開裝置的 App 即可立即同步。資料一到，那一晚會自動補齊。</li>
-                            <li><strong>你的裝置一直沒出現。</strong>打開「健康」App，依序前往「瀏覽」&gt;「睡眠」&gt;「資料來源與取用權限」。如果你裝置的 App 不在列表中，表示它沒有把睡眠寫入「健康」App，請在該 App 自己的設定中開啟「健康」App 連線。如果在列表中，請確認 Snore Timeline 有權讀取睡眠：在「健康」App 中點按你的大頭貼照，然後依序點按「App」&gt;「Snore Timeline」。</li>
-                            <li><strong>整晚都顯示為淺層睡眠。</strong>你的裝置只向「健康」App 寫入了籠統的睡眠時間，沒有細分階段。Snore Timeline 會把這段時間算作淺層睡眠。有些裝置要在其 App 中開啟某項設定後才會送出睡眠階段，所以請檢查它的「健康」App 選項。</li>
-                            <li><strong>有睡眠階段，卻沒有心率或 HRV。</strong>生理數據是另外的權限。請在裝置的 App 中允許，並在「健康」App 中為 Snore Timeline 允許。</li>
-                            <li><strong>較早的夜晚不見了。</strong>在「設定」的 Apple 健康底下點按<strong>「重新匯入歷史紀錄」</strong>。它會從所有來源擷取最多 2 年的夜晚，填補空缺，不覆蓋任何既有資料。</li>
+                            <li><strong>那一晚顯示「連接 Apple 健康」。</strong>點一下它，或打開「設定」&gt;<strong>Apple 健康</strong>並將它開啟。然後在授權表單上允許各類資料。</li>
+                            <li><strong>那一晚顯示正在同步你裝置的睡眠資料。</strong>打開裝置自己的 App，讓它送出整理好的睡眠階段。那一晚的資料接著會自動補齊。</li>
+                            <li><strong>你的裝置一直沒出現。</strong>打開「健康」App，前往「瀏覽」&gt;「睡眠」&gt;「資料來源與取用權限」。如果你裝置的 App 不在列表中，請在該 App 的設定中開啟 Apple 健康連線。如果在列表中，請在「健康」App 中點一下你的大頭貼照，再前往「App」&gt;「Snore Timeline」，允許「睡眠」。</li>
+                            <li><strong>整晚都顯示為淺睡。</strong>你的裝置只送出睡眠時間，沒有睡眠階段，Snore Timeline 會把它算作淺睡。請在裝置的 App 中找找睡眠階段的選項。如果當晚有另一支手錶、戒指或手環記錄了階段，你的睡眠分數會採用那些資料。</li>
+                            <li><strong>有睡眠階段，卻沒有心率或心率變異。</strong>這些資料各有自己的權限。請在裝置的 App 中允許，並在「健康」App 中允許 Snore Timeline 讀取。</li>
+                            <li><strong>較早的夜晚不見了。</strong>打開「設定」&gt;「Apple 健康」，點一下<strong>重新匯入歷史紀錄</strong>。它會匯入最多 2 年的夜晚、補上空缺，並更新最近 30 晚，與 Apple 健康保持一致。</li>
                         </ul>
-                        <p>睡完一整晚還是什麼都沒有？在「設定」中點按<strong>「傳送意見回饋」</strong>，或使用<a href="/zh-Hant/support/contact">聯絡表單</a>，並註明你的裝置型號。完整的設定步驟在<a href="/zh-Hant/support/apple-watch#connect-a-wearable">Apple Watch 與健康</a>頁面。</p>
-                        <p><strong>在 Android 上</strong>，App 改為透過 Health Connect 讀取。請確認：Health Connect 已安裝，「設定」的「整合」下已開啟<strong>Google 健康資料同步</strong>；你裝置的 App 會把睡眠和生命徵象寫入 Health Connect；Snore Timeline 在 Health Connect 的 App 權限中擁有讀取權限。只回報睡眠、不分階段的手環，當晚會顯示為「睡眠」，沒有深層睡眠或快速動眼期的區分。如需較早的夜晚，請在「設定」中輕觸<strong>重新匯入</strong>。<a href="/zh-Hant/support/android#health-connect">Android 頁面</a>有詳細說明。</p>
+                        <p><strong>在 Android 上</strong>，App 會從 Health Connect 讀取資料。請依序檢查：</p>
+                        <ol>
+                            <li>在 Snore Timeline 中，打開「設定」&gt;<strong>Health Connect</strong>，確認它已開啟。如果沒有安裝 Health Connect，這個開關會帶你前往 Google Play。</li>
+                            <li>在你裝置的 App 中，開啟睡眠和生命徵象的 Health Connect 連線。</li>
+                            <li>在 Health Connect 的應用程式權限中，允許 Snore Timeline 讀取這些資料。</li>
+                            <li>如果少了較早的夜晚，請在「設定」的 Health Connect 頁面點一下<strong>重新匯入歷史紀錄</strong>。</li>
+                        </ol>
+                        <p>如果你的追蹤裝置只送出睡眠，不含睡眠階段，Android 會把當晚顯示為「睡眠」，沒有深層睡眠或快速動眼期。請參閱 <a href="/zh-Hant/support/android#health-connect">Android 頁面</a>。</p>
+                        <p>如果睡完一整晚後資料還是沒出現，請在「設定」中點一下<strong>傳送意見回饋</strong>，告訴我你的裝置型號。請附上診斷報告，讓我看到 App 收到了什麼。你也可以使用<a href="/zh-Hant/support/contact">聯絡表單</a>，但從這裡開啟時無法附上報告。完整的設定步驟請參閱<a href="/zh-Hant/support/apple-watch#connect-a-wearable">連接你的手錶、戒指或手環</a>。</p>
                     </div>
 
                     <div class="privacy-section" id="zero-kb-download">
                         <h2>下載的片段存成了 0 KB 的檔案</h2>
-                        <p>舊版本在你下載以基礎或標準品質、或透過 Bluetooth 麥克風錄製的片段時，可能會存成空白檔案。目前的版本能正確匯出這些片段。現在下載失敗時會刪除未完成的檔案，點一下紅色的 X 就會重試；切換到其他 App 時，下載也會再持續一小段時間。</p>
-                        <p>舊版本存下的空白檔案會留在「檔案」App 裡，直到你刪除為止。重新下載那個片段，新檔案就會取代空白檔案。</p>
+                        <p>更新 App，再重新下載那個片段。新檔案會取代空白檔案。</p>
+                        <p>如果你以基礎或標準品質錄音，或透過 Bluetooth 麥克風錄音，舊版本可能會存成空白檔案。空白檔案會留在「檔案」App 裡，直到你取代或刪除它們。</p>
+                        <p>現在如果下載失敗，App 會刪除未完成的檔案。點一下紅色的 X 就能重試。</p>
                     </div>
 
                     <div class="privacy-section" id="restart">
                         <h2>重新啟動應用程式</h2>
-                        <p>應用程式行為異常時，請強制結束並重新開啟：</p>
+                        <p>如果正在錄音，請先停止錄音。用這個方式關閉 App 會結束錄音。接著：</p>
                         <ol>
-                            <li>從螢幕底部往上滑並在中間停頓，以開啟應用程式切換器。在較舊、有主畫面按鈕的 iPhone 上，則改為連按兩下主畫面按鈕。</li>
-                            <li>在 Snore Timeline 的卡片上往上滑以將其關閉。</li>
-                            <li>點一下主畫面上的圖示重新啟動，然後開始一段新的錄音。</li>
+                            <li>從螢幕底部往上滑，並在中間停住。如果你的 iPhone 有主畫面按鈕，則改為連按兩下。</li>
+                            <li>在 Snore Timeline 的卡片上往上滑。</li>
+                            <li>從主畫面打開 Snore Timeline。</li>
                         </ol>
                         <div class="callout callout--tip">
                             <span class="callout-label">仍無法解決？</span>
-                            <p>問題一直沒消失，就從<a href="/zh-Hant/support/contact">支援中心</a>跟我聯絡。請附上你的<strong>手機型號和 iOS 版本</strong>、問題發生時<strong>你正在做什麼</strong>，以及<strong>你看到的錯誤訊息</strong>。有這三項，我通常能很快重現問題。</p>
+                            <p>從<a href="/zh-Hant/support/contact">聯絡頁面</a>傳訊息給我。告訴我你的<strong>手機型號和 iOS 或 Android 版本</strong>、<strong>你當時正在做什麼</strong>，以及<strong>你看到的任何訊息</strong>。有了這些，我通常很快就能找出問題。</p>
                         </div>
                     </div>
 
@@ -379,12 +408,13 @@
                     <li><a href="/zh-Hant/support/faq">常見問題</a></li>
                     <li><a href="/zh-Hant/blog/">指南</a></li>
                     <li><a href="/zh-Hant/support/contact">聯絡我們</a></li>
+                    <li><a href="/zh-Hant/tip">贊助</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline。版權所有。</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>

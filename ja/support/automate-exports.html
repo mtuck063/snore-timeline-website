@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="ja">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="text-scale" content="scale">
+
+    <!-- Primary Meta Tags -->
+    <title>Snore Timelineのエクスポートを自動化する（iPhone・Android） - Snore Timeline サポート</title>
+    <meta name="title" content="Snore Timelineのエクスポートを自動化する（iPhone・Android） - Snore Timeline サポート">
+    <meta name="description" content="いびきと睡眠のデータを、毎日iCloud Driveなどのフォルダに自動で保存する方法。Appleの「ショートカット」、Tasker、MacroDroidを使った手順を、iPhoneとAndroidに分けて説明します。">
+    <meta name="robots" content="index, follow">
+
+    <!-- Theme Color for Mobile Browsers -->
+    <meta name="theme-color" content="#0F1419">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://snoretimeline.com/ja/support/automate-exports">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://snoretimeline.com/ja/support/automate-exports">
+    <meta property="og:title" content="Snore Timelineのエクスポートを自動化する（iPhone・Android） - Snore Timeline サポート">
+    <meta property="og:description" content="いびきと睡眠のデータを、毎日iCloud Driveなどのフォルダに自動で保存する方法。Appleの「ショートカット」、Tasker、MacroDroidを使った手順を、iPhoneとAndroidに分けて説明します。">
+    <meta property="og:image" content="https://snoretimeline.com/app-screenshot.png">
+    <meta property="og:site_name" content="Snore Timeline">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://snoretimeline.com/ja/support/automate-exports">
+    <meta property="twitter:title" content="Snore Timelineのエクスポートを自動化する（iPhone・Android） - Snore Timeline サポート">
+    <meta property="twitter:description" content="いびきと睡眠のデータを、毎日iCloud Driveなどのフォルダに自動で保存する方法。Appleの「ショートカット」、Tasker、MacroDroidを使った手順を、iPhoneとAndroidに分けて説明します。">
+    <meta property="twitter:image" content="https://snoretimeline.com/app-screenshot.png">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/styles.css">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "サポート", "item": "https://snoretimeline.com/ja/support/" },
+        { "@type": "ListItem", "position": 2, "name": "エクスポートの自動化", "item": "https://snoretimeline.com/ja/support/automate-exports" }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Snore Timelineのエクスポートを自動化する",
+      "description": "いびきと睡眠のデータを、毎日iCloud Driveなどのフォルダに自動で保存する方法。Appleの「ショートカット」、Tasker、MacroDroidを使った手順を、iPhoneとAndroidに分けて説明します。",
+      "url": "https://snoretimeline.com/ja/support/automate-exports",
+      "image": "https://snoretimeline.com/app-screenshot.png",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-31",
+      "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
+      "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
+    }
+    </script>
+</head>
+<body data-support-page="automate-exports" data-group="help">
+    <a class="skip-link" href="#main">本文へスキップ</a>
+    <!-- Support header -->
+    <header class="support-topbar">
+        <div class="support-topbar-inner">
+            <a href="/ja/" class="support-topbar-brand">
+                <img src="/logo.png" alt="Snore Timeline ロゴ">
+                <span>Snore Timeline</span>
+            </a>
+            <span class="support-topbar-eyebrow">サポート</span>
+            <span class="support-topbar-spacer"></span>
+            <a href="/ja/support/contact" class="home-topbar-link">お問い合わせ</a>
+            <a href="https://apps.apple.com/app/apple-store/id6751759381?pt=126594410&ct=Marketing%20Website&mt=8" class="support-topbar-cta" target="_blank" rel="noopener noreferrer">アプリを開く
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+        </div>
+        <svg class="support-topbar-wave" viewBox="0 0 1200 6" preserveAspectRatio="none" aria-hidden="true"><path d="M0 3 Q15 0 30 3 T60 3 T90 3 T120 3 T150 3 T180 3 T210 3 T240 3 T270 3 T300 3 T330 3 T360 3 T390 3 T420 3 T450 3 T480 3 T510 3 T540 3 T570 3 T600 3 T630 3 T660 3 T690 3 T720 3 T750 3 T780 3 T810 3 T840 3 T870 3 T900 3 T930 3 T960 3 T990 3 T1020 3 T1050 3 T1080 3 T1110 3 T1140 3 T1170 3 T1200 3" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+    </header>
+
+    <section class="support-page">
+        <div class="support-layout">
+            <aside class="support-sidebar">
+                <nav class="support-nav"></nav>
+            </aside>
+
+            <main class="support-main" id="main" tabindex="-1">
+                <nav class="breadcrumb" aria-label="パンくずリスト">
+                    <a href="/ja/support/">サポート</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">エクスポートの自動化</span>
+                </nav>
+
+                <header class="support-header">
+                    <span class="support-eyebrow">ガイド</span>
+                    <h1 class="privacy-title">睡眠データを自動で保存する</h1>
+                    <p class="privacy-updated">iPhoneは「ショートカット」、Androidは自動化アプリを使って、毎晩のデータをフォルダに送りましょう。</p>
+                    <p class="article-meta">著者 <a href="/ja/about">Menelik Tucker</a> &middot; 公開日 <time datetime="2026-12-30">2026年12月30日</time></p>
+                </header>
+
+                <div class="privacy-content">
+                    <details class="toc-box">
+                        <summary>このページの内容</summary>
+                        <ul>
+                            <li><a href="#iphone">iPhone：毎晩のデータをフォルダに保存する</a></li>
+                            <li><a href="#options">「夜のデータをエクスポート」でできること</a></li>
+                            <li><a href="#recipes">ほかの使い方</a></li>
+                            <li><a href="#android">Android：昨夜のデータを決まった時刻にエクスポートする</a></li>
+                            <li><a href="#computer">パソコンでフォルダを使う</a></li>
+                            <li><a href="#problems">うまくいかないとき</a></li>
+                        </ul>
+                    </details>
+
+                    <p class="privacy-intro">アプリを開かなくても、スマートフォンが昨夜のデータを毎日フォルダに保存できます。iPhoneでは、Appleの「ショートカット」アプリで設定します。Androidでは、TaskerやMacroDroidなどの自動化アプリを使います。設定は5分ほどで終わります。</p>
+
+                    <div class="privacy-section" id="iphone">
+                        <h2>iPhone：毎晩のデータをフォルダに保存する</h2>
+                        <h3>ショートカットを作る</h3>
+                        <ol class="export-steps">
+                            <li><strong>ショートカット</strong>アプリを開き、<strong>+</strong>をタップします。</li>
+                            <li><strong>夜のデータをエクスポート</strong>を検索して追加します。</li>
+                            <li>「夜のデータをエクスポート」の形式をタップし、<strong>AIチャット用ファイル</strong>または<strong>スプレッドシート（CSV）</strong>を選びます。</li>
+                            <li><strong>ファイルを保存</strong>を検索し、「夜のデータをエクスポート」の下に追加します。「夜のデータをエクスポート」のファイルは自動で受け渡されます。</li>
+                            <li>「ファイルを保存」の矢印をタップし、<strong>保存先を尋ねる</strong>をオフにします。</li>
+                            <li>フォルダ名をタップして、iCloud Driveの中など、保存先のフォルダを選びます。</li>
+                            <li><strong>ファイルが存在する場合は上書き</strong>をオンにします。ショートカットを2回実行しても、ファイルは1つのままです。</li>
+                        </ol>
+                        <figure class="support-figure support-figure--phone">
+                            <picture>
+                                <source srcset="/support/img/shot-shortcut-export.webp" type="image/webp">
+                                <img src="/support/img/shot-shortcut-export.png" alt="2つのアクションを並べたショートカット：形式を「AIチャット用ファイル」にした「夜のデータをエクスポート」と、「保存先を尋ねる」をオフ、「ファイルが存在する場合は上書き」をオンにした「ファイルを保存」" loading="lazy" width="1206" height="2622">
+                            </picture>
+                            <figcaption>完成したショートカット。「夜のデータをエクスポート」のあとに「ファイルを保存」が続きます。</figcaption>
+                        </figure>
+                        <h3>一度、自分で実行する</h3>
+                        <p>この手順は飛ばさないでください。初回は、ファイルの保存を許可するかどうかをiOSが尋ねます。自動で実行されるときは、それに答える人がいません。</p>
+                        <ol class="export-steps">
+                            <li>再生ボタンをタップします。</li>
+                            <li>ファイルの保存についてiOSに聞かれたら、<strong>常に許可</strong>をタップします。</li>
+                            <li>「ファイル」アプリで保存先のフォルダを開きます。「Snore Timeline 2026-12-27.txt」のように、夜の日付が名前に入ったファイルがあるはずです。</li>
+                        </ol>
+                        <h3>毎日実行されるようにする</h3>
+                        <ol class="export-steps">
+                            <li>「ショートカット」で<strong>オートメーション</strong>をタップし、<strong>+</strong>をタップします。</li>
+                            <li><strong>時刻</strong>を選び、<strong>午後1:00</strong>に設定して、<strong>毎日</strong>を選びます。</li>
+                            <li><strong>すぐに実行</strong>を選びます。</li>
+                            <li><strong>次へ</strong>をタップし、作ったショートカットを選びます。</li>
+                        </ol>
+                        <p>午後1:00以降にしてください。Snore Timelineは正午から翌日の正午までを1晩と数えるので、この時刻なら昨夜のデータはそろっています。また、Apple Watchの睡眠ステージが確定するまで、起きてから1〜3時間かかることもあります。</p>
+                        <p>翌日の午後、フォルダを確認します。ファイルがなく、午後1:00にiPhoneがロックされていた場合は、普段iPhoneを使っている時刻に変えてください。</p>
+                    </div>
+
+                    <div class="privacy-section" id="options">
+                        <h2>「夜のデータをエクスポート」でできること</h2>
+                        <p>アクションの矢印をタップすると、オプションが表示されます。</p>
+                        <div role="region" aria-labelledby="cap-options" tabindex="0" class="cmp-table-wrap">
+                            <table class="cmp-table">
+                                <caption id="cap-options">「夜のデータをエクスポート」のオプション。</caption>
+                                <thead>
+                                    <tr><th scope="col">オプション</th><th scope="col">内容</th><th scope="col">変更しない場合</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><th scope="row">形式</th><td>AIへの指示が入ったテキストファイル、またはスプレッドシート用のCSV</td><td>AIチャット用ファイル</td></tr>
+                                    <tr><th scope="row">日付</th><td>その夜が始まった日</td><td>昨夜</td></tr>
+                                    <tr><th scope="row">夜の数</th><td>その日付までの何晩分を含めるか（1〜90）</td><td>1</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p>どちらの形式にも睡眠要因とメモが入ります。音声は入りません。バックグラウンドでの長いエクスポートは、途中で打ち切られるおそれがあるからです。録音を残したいときは<a href="/ja/support/export-and-sharing#audio-export">エクスポートシート</a>を使ってください。</p>
+                    </div>
+
+                    <div class="privacy-section" id="recipes">
+                        <h2>ほかの使い方</h2>
+                        <p>「夜のデータをエクスポート」は、次に置いたアクションにファイルを渡します。「ファイルを保存」の代わりに、別のアクションを置くこともできます。</p>
+                        <ul>
+                            <li><strong>AIチャット用の週1回のファイル。</strong>「夜の数」を7にして、毎週日曜日に実行します。できたファイルをチャットに添付し、<a href="/ja/support/analyze-with-ai#what-to-ask">AIのガイド</a>にあるプロンプトを使ってください。</li>
+                            <li><strong>自分宛てのメール。</strong>「夜のデータをエクスポート」のあとに<strong>メールを送信</strong>を置き、メッセージにファイルを入れます。タップなしで送りたい場合は<strong>作成シートを表示</strong>をオフにします。</li>
+                            <li><strong>Dropbox。</strong>「ファイルを保存」を<strong>Dropboxファイルを保存</strong>に置き換えます。</li>
+                            <li><strong>自分のサーバ。</strong><strong>URLの内容を取得</strong>を追加し、「方法」を<strong>POST</strong>、「本文を要求」を<strong>ファイル</strong>にします。Home Assistantのようなものを動かしていて、受け取る側を自分で書ける人向けです。</li>
+                        </ul>
+                    </div>
+
+                    <div class="privacy-section" id="android">
+                        <h2>Android：昨夜のデータを決まった時刻にエクスポートする</h2>
+                        <p>Android版のSnore Timelineには、<strong>昨夜をエクスポート</strong>というショートカットがあります。画面を表示せずにレポートを保存します。まず試してみてください：</p>
+                        <ol>
+                            <li>夜を開き、上部の<strong>共有ボタン</strong>をタップして、<strong>スプレッドシート</strong>を選びます。「含める内容」で、ファイルに入れたい項目をオンにします。ショートカットは、このスイッチの設定を使います。</li>
+                            <li>アプリのアイコンを長押しし、<strong>昨夜をエクスポート</strong>をタップします。</li>
+                            <li>ファイルアプリで<strong>ダウンロード &gt; SnoreTimeline Reports &gt; Last Night</strong>を開き、ファイルがあることを確認します。</li>
+                        </ol>
+                        <h3>自動化アプリから実行する</h3>
+                        <p>Tasker、MacroDroid、Automateのどれかで、<strong>昨夜をエクスポート</strong>のショートカットを起動する毎日のトリガーを作ります。インテントを送る方式の自動化アプリなら、次のアクティビティを起動してください：</p>
+                        <pre class="code-block" tabindex="0"><code>Action:  com.meneliktucker.snoretimeline.EXPORT_LAST_NIGHT
+Package: com.meneliktucker.snoretimeline
+Class:   com.meneliktucker.snoretimeline.ui.ExportLastNightActivity
+Target:  Activity</code></pre>
+                        <p>Androidでは、バックグラウンドから別のアプリを開くことが制限されています。ファイルができない場合は、Androidの設定で自動化アプリに<strong>他のアプリの上に重ねて表示</strong>を許可するか、画面がついている時刻を選んでください。</p>
+                        <h3>クラウドにコピーする</h3>
+                        <p>Snore Timelineがデータをアップロードすることはありません。FolderSyncやAutosyncのような同期アプリを使えば、Last NightフォルダをGoogle ドライブやDropboxにコピーできます。</p>
+                        <div class="callout callout--tip">
+                            <span class="callout-label">アップロードのみに設定する</span>
+                            <p><strong>一方向のアップロードを選びます。</strong>スマートフォンにないファイルを削除するオプションは、すべてオフにしてください。Snore Timelineはエクスポートのたびに、先にLast Nightフォルダを空にします。そのため双方向の同期にすると、過去の夜のファイルがクラウドからも消えてしまいます。ファイル名には日付が入るので、新しい夜が古い夜を上書きすることはありません。</p>
+                        </div>
+                    </div>
+
+                    <div class="privacy-section" id="computer">
+                        <h2>パソコンでフォルダを使う</h2>
+                        <p>フォルダがパソコンに同期されれば、どのソフトからでも読めます。iPhoneでCSVを保存しているなら、次のPythonスクリプトで1つのスプレッドシートにまとめられます。同じフォルダに置いて実行してください。</p>
+                        <pre class="code-block" tabindex="0"><code>import csv, glob
+
+nights = {}
+for path in sorted(glob.glob("Snore Timeline *.csv")):
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        for row in csv.DictReader(f):
+            nights[row["夜"]] = row
+
+with open("all-nights.csv", "w", encoding="utf-8-sig", newline="") as f:
+    out = csv.DictWriter(f, fieldnames=list(nights[max(nights)]), extrasaction="ignore")
+    out.writeheader()
+    out.writerows(nights[night] for night in sorted(nights))</code></pre>
+                        <p>列名はiPhoneの言語に合わせて変わります。最初の列が<code>夜</code>でない場合は、スクリプトの中の名前を実際の列名に書き換えてください。</p>
+                        <p>Claude Codeのようにパソコン上で動くAIツールなら、フォルダごと読めます。ファイルを1つずつ添付する必要はありません。</p>
+                    </div>
+
+                    <div class="privacy-section" id="problems">
+                        <h2>うまくいかないとき</h2>
+                        <ul>
+                            <li><strong>「その日の録音データがありません。」</strong>その夜は録音していないか、ウォッチのデータがまだ届いていません。Snore Timelineを開いて同期してから、ショートカットをもう一度実行してください。「夜のデータをエクスポート」がここで止まるのは、中身のあるファイルを空のファイルで上書きしないためです。</li>
+                            <li><strong>Snore Timelineを開くように求められる。</strong>アプリを一度開いてから、ショートカットをもう一度実行してください。アップデート後の初回に起こることがあります。</li>
+                            <li><strong>「選択した場所は存在しません。」</strong>フォルダが削除されたか、iCloud Driveからサインアウトしています。必要ならサインインし、「ファイルを保存」でフォルダを選び直してください。</li>
+                            <li><strong>何も保存されず、エラーも出ない。</strong>ショートカットを手動で実行してください。iOSが許可を求めてきたら、<strong>常に許可</strong>をタップします。</li>
+                        </ul>
+                        <p>解決しませんか？どの手順で止まるかを書いて、<a href="/ja/support/contact">メッセージを送ってください</a>。</p>
+                    </div>
+
+                    <div class="related-pages">
+                        <h2>関連ページ</h2>
+                        <ul>
+                            <li><a href="/ja/support/analyze-with-ai">ガイド：睡眠についてAIに質問する</a></li>
+                            <li><a href="/ja/support/export-and-sharing">エクスポートと共有</a></li>
+                            <li><a href="/ja/support/siri-and-shortcuts">Siri・ショートカット・ウィジェット</a></li>
+                            <li><a href="/ja/support/android">Android版 Snore Timeline</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <nav class="support-pager" id="support-pager" aria-label="その他のサポートページ"></nav>
+            </main>
+        </div>
+    </section>
+
+    <!-- Support footer -->
+    <footer class="support-footer">
+        <div class="support-footer-inner">
+            <div class="support-footer-col">
+                <a href="/ja/" class="support-footer-brand"><img src="/logo.png" alt="">Snore Timeline</a>
+                <p>いびき・呼吸・睡眠を録音・可視化・理解する。すべてデバイス上で完結します。</p>
+                <p><a href="/ja/support/">サポート</a> &middot; <a href="/ja/privacy">プライバシー</a></p>
+            </div>
+            <div class="support-footer-col">
+                <h2>詳しく知る</h2>
+                <ul>
+                    <li><a href="/ja/support/getting-started">はじめに</a></li>
+                    <li><a href="/ja/support/how-detection-works">検出の仕組み</a></li>
+                    <li><a href="/ja/support/timeline-and-playback">タイムラインと再生</a></li>
+                    <li><a href="/ja/support/breathing-disruptions">呼吸の乱れ</a></li>
+                    <li><a href="/ja/support/sleep-stages">睡眠ステージ</a></li>
+                </ul>
+            </div>
+            <div class="support-footer-col">
+                <h2>その他</h2>
+                <ul>
+                    <li><a href="/ja/support/apple-watch">Apple Watch とヘルスケア</a></li>
+                    <li><a href="/ja/support/export-and-sharing">エクスポートと共有</a></li>
+                    <li><a href="/ja/support/troubleshooting">トラブルシューティング</a></li>
+                    <li><a href="/ja/support/android">Android</a></li>
+                    <li><a href="/ja/support/faq">よくある質問</a></li>
+                    <li><a href="/ja/blog/">ガイド</a></li>
+                    <li><a href="/ja/support/contact">お問い合わせ</a></li>
+                    <li><a href="/ja/tip">寄付する</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
+    </footer>
+
+    <script src="/support/support-nav.js?v=13"></script>
+</body>
+</html>

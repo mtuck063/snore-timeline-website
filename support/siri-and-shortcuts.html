@@ -64,7 +64,7 @@
       "url": "https://snoretimeline.com/support/siri-and-shortcuts",
       "image": "https://snoretimeline.com/app-screenshot.png",
       "datePublished": "2026-09-09",
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-30",
       "author": { "@type": "Person", "@id": "https://snoretimeline.com/about#person", "name": "Menelik Tucker", "url": "https://snoretimeline.com/about" },
       "publisher": { "@type": "Organization", "@id": "https://snoretimeline.com/#organization", "name": "Snore Timeline", "url": "https://snoretimeline.com/", "logo": { "@type": "ImageObject", "url": "https://snoretimeline.com/logo.png" } }
     }
@@ -103,8 +103,8 @@
                 <header class="support-header">
                     <span class="support-eyebrow">Recording</span>
                     <h1 class="privacy-title">Siri, Shortcuts, Widgets &amp; Alarms</h1>
-                    <p class="privacy-updated">Start, stop, and schedule recordings without touching your phone.</p>
-                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-09-09">9 Sep 2026</time> &middot; Updated <time datetime="2026-11-14">14 Nov 2026</time></p>
+                    <p class="privacy-updated">Start and stop recordings by voice, on a schedule, or with one tap.</p>
+                    <p class="article-meta">By <a href="/about">Menelik Tucker</a> &middot; Published <time datetime="2026-09-09">9 Sep 2026</time> &middot; Updated <time datetime="2026-12-30">30 Dec 2026</time></p>
                 </header>
 
                 <div class="privacy-content">
@@ -125,7 +125,7 @@
 
                     <div class="privacy-section" id="siri">
                         <h2>Siri commands</h2>
-                        <p>Snore Timeline has five Siri actions, so you can run a session from your lock screen, CarPlay, a HomePod, or an Apple Watch without unlocking the phone:</p>
+                        <p>Snore Timeline has five Siri actions. Start Recording, Open Date, and Open Yesterday open the app, so a locked iPhone asks you to unlock it first. Stop Recording and Episode Count run without opening the app:</p>
                         <ul>
                             <li><strong>Start Recording.</strong> Say "Hey Siri, start recording with Snore Timeline" or "Begin sleep recording in Snore Timeline."</li>
                             <li><strong>Stop Recording.</strong> Say "Hey Siri, stop recording with Snore Timeline" or "End sleep recording in Snore Timeline."</li>
@@ -137,19 +137,25 @@
                         <p>Recording needs the microphone, so starting a session by voice opens the app to hand it the mic. If a session is already running when you ask Siri to start, it tells you recording is already in progress and asks you to stop the current one first. Use the Stop command to end the night the same hands-free way.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tip</span>
-                            <p>The Episode Count, Open Date, and Open Yesterday commands work in the morning too. Ask for your episode count over coffee and Siri reads back last night's number without you opening the app.</p>
+                            <p>Try Episode Count in the morning. Ask for your episode count over coffee and Siri reads back last night's number without you opening the app.</p>
                         </div>
                     </div>
 
                     <div class="privacy-section" id="automations">
                         <h2>Shortcuts and automations</h2>
-                        <p>Those same five Siri actions show up in the Shortcuts app as building blocks. Add the Start Recording action to a shortcut of your own and you can trigger a session from a tap, an automation, or a chain of steps. A few setups work well:</p>
+                        <p>Those same five Siri actions show up in the Shortcuts app as building blocks, along with <strong>Export Night</strong>, which makes a file of your sleep data. <a href="/support/automate-exports">Save Your Sleep Data Automatically</a> shows how to run it every day. Add the Start Recording action to a shortcut of your own and you can trigger a session from a tap, an automation, or a chain of steps. A few setups work well:</p>
                         <ul>
                             <li><strong>Start by voice with your own phrase.</strong> Build a shortcut around Start Recording and name it whatever comes naturally, so "begin sleep tracking" maps to your own routine.</li>
-                            <li><strong>Schedule a nightly start.</strong> A time-of-day automation in Shortcuts can run Start Recording at, say, 11:00 PM every night. Pair it with the recording delay below if you want a buffer before listening begins.</li>
+                            <li><strong>Schedule a nightly start.</strong> A time-of-day automation in Shortcuts can run Start Recording at, say, 11:00 PM every night. The action opens the app, so if your iPhone is locked at that time you have to unlock it before the recording starts. Pair it with the recording delay below if you want a buffer before listening begins.</li>
                             <li><strong>Combine it with other actions.</strong> Turn on a Sleep Focus, dim the lights, and start the recording in one shortcut, so bedtime is a single trigger.</li>
                         </ul>
-                        <p>If you'd rather not build anything, the app has a simpler reminder built in. Turn on the <strong>Bedtime reminder</strong> in Settings under the Sleep Schedule section and pick a time. The default is 10:00 PM. The app then sends a nightly notification titled <strong>"Start Tonight's Recording"</strong> with the message <strong>"Tap to begin tracking your sleep sounds."</strong> Tapping it opens the app ready to record, and the reminder repeats every day at the time you set. Allow notifications for Snore Timeline the first time you turn it on. The notification is time-sensitive, so it reaches your lock screen during Sleep Focus, which makes it the most reliable way to start at the same time each night.</p>
+                        <p><strong>If you don't want to build a shortcut</strong>, use the app's own reminder:</p>
+                        <ol>
+                            <li>Open Settings and tap <strong>Bedtime Reminder</strong>.</li>
+                            <li>Turn it on and pick a time. The default is 10:00 PM.</li>
+                            <li>The first time, allow notifications for Snore Timeline.</li>
+                        </ol>
+                        <p>Every night at that time you get a notification called <strong>"Start Tonight's Recording"</strong>. Tap it, and the app opens and starts recording. It reaches your Lock Screen during Sleep Focus. If you tap it on an Apple Watch, the watch tells you to start on your iPhone.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Note</span>
                             <p>The app can't tell that you've climbed into bed and start by itself. Every hands-free path still comes down to a tap, a spoken phrase, or a schedule you set up ahead of time.</p>
@@ -158,52 +164,72 @@
 
                     <div class="privacy-section" id="recording-delay">
                         <h2>Recording Delay</h2>
-                        <p>If you don't want the recording to include the time it takes you to fall asleep, set a <strong>Recording Delay</strong>. The app starts the session when you trigger it but waits before it begins listening, so the restless minutes at the start never make it into your night.</p>
-                        <p>Set the delay with the slider in Settings under the Recording section, anywhere from <strong>0 to 180 minutes in 5-minute steps</strong>. It's off by default, so recording starts right away. Setting a delay doesn't start anything by itself: the countdown begins when you tap Record, and the app starts listening on its own when it hits zero. When you move the slider, Settings shows a <strong>Start Countdown</strong> button, so you can set the delay and start the night in one go. Audio during the delay is never recorded, so nothing from that period is captured or analyzed.</p>
-                        <p>When you start a session through Siri or a widget instead of from inside the app, you can include a delay of <strong>up to 120 minutes</strong>, and the app shows a notification confirming the delay it applied. The countdown shows in the Live Activity, which is covered next.</p>
-                        <p>Went to bed earlier than you planned? Tap <strong>Start Now</strong> on the Live Activity or the home screen widget to skip the rest of the delay and start listening right away. It works from the lock screen, with no need to unlock.</p>
+                        <p>A Recording Delay gives you time to fall asleep before the app starts listening. Nothing is recorded during the delay. It's off by default.</p>
+                        <ol>
+                            <li>Open Settings and tap <strong>Recording Delay</strong>.</li>
+                            <li>Turn it on.</li>
+                            <li>Tap <strong>Wait</strong> and choose a time, from 5 to 180 minutes.</li>
+                            <li>At bedtime, tap Record. The countdown starts, and the app starts listening when it ends.</li>
+                        </ol>
+                        <p>Setting a delay doesn't start a recording. If you're going to bed now, tap <strong>Start Countdown Now</strong> on the same page.</p>
+                        <p>If you get sleepy sooner, tap <strong>Start Now</strong> on the Live Activity or the home screen widget. The app starts listening right away, and you don't need to unlock your phone.</p>
+                        <p>The Start Recording action in Siri and Shortcuts has its own delay setting, <strong>up to 120 minutes</strong>.</p>
                     </div>
 
                     <div class="privacy-section" id="live-activity">
                         <h2>The Live Activity</h2>
-                        <p>While a session is running, the Live Activity on your iPhone lock screen keeps the recording visible without you opening the app. It shows:</p>
+                        <p>While a session is running, the Live Activity on your iPhone lock screen keeps the recording visible without you opening the app. Early in the night it reads <strong>Settling in&hellip;</strong> and switches to your time asleep once you drift off. Around that you see:</p>
                         <ul>
-                            <li>The app name and a <strong>"Sleep Recording"</strong> label.</li>
-                            <li>A running timer of how long you've been recording.</li>
-                            <li>The number of detected episodes and the number of detected signals.</li>
+                            <li>When the recording started, like "Recording since 11:42 PM", and the microphone in use.</li>
+                            <li>Your wake-up alarm or smart wake window, and the time of your last <a href="/support/snore-nudge">snore nudge</a>.</li>
+                            <li>A bar for your <a href="/support/sleep-score#sleep-goal">sleep goal</a>, with your heart rate and other vitals if you wear a watch, or your breathing and episode count if you don't.</li>
                             <li>A red <strong>Stop</strong> button that ends the night in one tap, right from the lock screen. It doesn't unlock your phone or open the app.</li>
-                            <li>A <strong>Stop Sound</strong> button in place of the status line while a Snore Nudge tone is playing, so you can silence it from the lock screen without unlocking.</li>
+                            <li>A large <strong>Stop Nudge</strong> button that takes over the card during a Snore Nudge. It ends the sound, the vibration, and the wrist taps, with no need to unlock. The red Stop button comes back when the nudge ends.</li>
                         </ul>
                         <p>On iPhones with a Dynamic Island, the recording lives there too. While recording it shows the elapsed time, and a long press opens a Stop button. During a Recording Delay it shows <strong>Delay</strong> and a countdown, and a long press opens <strong>Start Now</strong> and a cancel button. On the lock screen, the delay shows its countdown above a <strong>Start Now</strong> button and a <strong>Cancel</strong> button. If another app interrupts the recording and it can't restart on its own, the Lock Screen and the Dynamic Island switch to <strong>Recording paused</strong> with a <strong>Resume Recording</strong> button. <a href="/support/troubleshooting#recording-paused">Troubleshooting</a> covers what happens next.</p>
-                        <p>As sounds come in, the Live Activity shows the current detection with an icon and label, like Snoring, Sleep Talking, Gasp, Cough, Loud Sound, Laughter, Screaming, or Crying. After about 8 seconds with no new sound, the status goes back to <strong>"Listening"</strong> so the display stays calm. If a recording delay is running, it shows <strong>"Recording delayed"</strong> with a timer counting down the minutes until listening starts.</p>
+                        
                         
                     </div>
 
                     <div class="privacy-section" id="widgets">
                         <h2>Home screen widgets</h2>
-                        <p>The <strong>Sleep Score widget</strong> puts the controls on your iPhone home screen, in small and medium sizes. It shows last night's sleep score and your episode count, and it has <strong>Start</strong> and <strong>Stop</strong> recording controls, so you can begin or end a session from your home screen. During a Recording Delay the widget shows <strong>Start Now</strong> and <strong>Cancel</strong>. If a recording gets interrupted and can't restart, the widget shows when it paused and a <strong>Resume Recording</strong> button.</p>
-                        <p>The widget labels its data to match the time of day. Yesterday's data is <strong>"Last night,"</strong> and before noon the current day's data is labeled <strong>"Tonight"</strong> so it lines up with when you're looking at it. Starting from the widget uses the same path as Siri, so you can attach a delay of up to 120 minutes here too.</p>
-                        <p>Wear an Apple Watch to bed? The watch has its own complications and controls for starting a session and checking on the night. The <a href="/support/apple-watch#watch-app">Apple Watch</a> page covers what it adds.</p>
+                        <p>The <strong>Sleep Score widget</strong> comes in small and medium sizes for your iPhone home screen. What it shows depends on the time of day:</p>
+                        <ul>
+                            <li><strong>After a night:</strong> your sleep score, time asleep, a bar for each of the last seven nights, and how far you are over or under your <a href="/support/sleep-score#sleep-goal">sleep goal</a> this week, like "2h 36m short this week".</li>
+                            <li><strong>On the medium size:</strong> one highlight from the night too, such as "Fewer snores than usual" or "Low resting HR", and a microphone button that starts a recording.</li>
+                            <li><strong>While you record:</strong> a running clock, your wake-up alarm time and a <strong>Stop</strong> button. A nap gets its own card.</li>
+                            <li><strong>During a Recording Delay:</strong> a countdown with <strong>Start Now</strong> and <strong>Cancel</strong>.</li>
+                            <li><strong>If a recording is interrupted</strong> and can't restart: the time it paused and a <strong>Resume Recording</strong> button.</li>
+                        </ul>
+                        <p>The small widget has a <strong>Record</strong> button only when there's no night to show. Starting from the widget begins a night recording. To record a <a href="/support/naps">nap</a>, start it in the app.</p>
+                        <p>Wear an Apple Watch to bed? The watch app can stop a recording and show your night. The <a href="/support/apple-watch#watch-app">Apple Watch</a> page covers what it adds.</p>
                     </div>
 
                     <div class="privacy-section" id="alarm">
                         <h2>The wake-up alarm</h2>
-                        <p>Snore Timeline can close out the night for you with the <strong>Wake Up</strong> feature in Settings under the Sleep Schedule section. Turn it on and set a wake-up time. The default is 7:00 AM. At that time the app stops your recording, so a session you forgot to end doesn't run on into the morning.</p>
-                        <p>You can also switch on <strong>"Play alarm sound"</strong> to have an alarm go off at the same time. Pick the tone from Radar (the default), Classic, Pulse, Bright, or Alert, or add <a href="/support/wake-up-alarm#custom-sounds">your own sound</a>. When the alarm sounds, you see an <strong>"Alarm Ringing"</strong> notification that reads <strong>"Tap to dismiss."</strong> with a Stop button. Playing the alarm sound needs notifications enabled for Snore Timeline, so allow them if you want an audible wake-up instead of a silent stop.</p>
+                        <p>The wake-up alarm stops your recording at a set time, so a recording you forgot about doesn't run into the morning. It can also ring.</p>
+                        <ol>
+                            <li>Open Settings and tap <strong>Wake-Up Alarm</strong>.</li>
+                            <li>Turn on <strong>Wake Up at a Set Time</strong> and choose the time. The default is 7:00 AM.</li>
+                            <li>To hear an alarm, turn on <strong>Play alarm sound</strong> and tap <strong>Sound</strong> to choose one. You can also add <a href="/support/wake-up-alarm#custom-sounds">your own sound</a>.</li>
+                            <li>If the app asks, allow notifications. The alarm needs them.</li>
+                            <li>To keep recording after the alarm, turn on <strong>Keep recording after the alarm</strong>.</li>
+                        </ol>
+                        <p>When it rings, you see an <strong>"Alarm Ringing"</strong> notification. Tap it, or tap its Stop button, to stop the sound.</p>
                         <div class="callout callout--tip">
                             <span class="callout-label">Tip</span>
-                            <p>Pair the bedtime reminder with the wake-up alarm and your nights take care of themselves. One notification to start, one alarm to stop, and the recording handled in between.</p>
+                            <p>Pair the bedtime reminder with the wake-up alarm and each night takes one tap: tap the notification to start, and the alarm stops the recording in the morning.</p>
                         </div>
                         <p>The alarm does a lot more than ring these days. The <strong>Smart Wake Up Alarm</strong> can go off during light sleep inside a window you choose, the sound fades in instead of blasting, and an Apple Watch can wake you silently with wrist taps. <a href="/support/wake-up-alarm">Smart Wake Up Alarm</a> covers all of it.</p>
                     </div>
 
                     <div class="privacy-section" id="why-it-fails">
                         <h2>When Siri or a widget will not start</h2>
-                        <p>A hands-free start can fail for a handful of reasons, and the app tells you which one in plain words:</p>
+                        <p>Find the message you see:</p>
                         <ul>
                             <li><strong>A session is already running.</strong> You see "Recording is already in progress. Stop the current recording before starting a new one." Stop the active session first.</li>
-                            <li><strong>Storage is low.</strong> You see "Storage is full. Please free up space in Settings before recording." A recording needs about 500 MB free to start. Free up room by adjusting your storage limit or turning on auto-trim in Settings, both covered on the <a href="/support/storage-and-quality#storage-limit">Storage &amp; Quality</a> page.</li>
-                            <li><strong>Microphone access is off.</strong> You see a prompt to enable it under Settings, Privacy and Security, Microphone for Snore Timeline.</li>
+                            <li><strong>Storage is low.</strong> You see "Storage is full. Please free up space in Settings before recording." A recording needs about 500 MB free to start. Delete files you don't need from your iPhone, or open Settings &gt; <strong>Storage</strong> in Snore Timeline and set a limit. Each setting is explained on the <a href="/support/storage-and-quality#storage-limit">Storage &amp; Quality</a> page.</li>
+                            <li><strong>Microphone access is off.</strong> You see "Microphone access is required". Tap <strong>Open Settings</strong> and turn on the microphone for Snore Timeline.</li>
                             <li><strong>Nothing is recording when you ask to stop.</strong> You see "No recording is currently active."</li>
                         </ul>
                         <p>If a session starts fine but cuts out later in the night, that's a different problem. <a href="/support/troubleshooting#stopped-recording">Troubleshooting</a> walks through why a recording stops on its own.</p>
@@ -252,12 +278,13 @@
                     <li><a href="/support/faq">FAQ</a></li>
                     <li><a href="/blog/">Guides</a></li>
                     <li><a href="/support/contact">Contact</a></li>
+                    <li><a href="/tip">Donate</a></li>
                 </ul>
             </div>
         </div>
         <div class="support-footer-bottom">&copy; 2026 Snore Timeline. All rights reserved.</div>
     </footer>
 
-    <script src="/support/support-nav.js?v=8"></script>
+    <script src="/support/support-nav.js?v=13"></script>
 </body>
 </html>
